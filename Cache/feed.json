@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T23:52:51.109378+00:00",
- "collected_at_utc": "2026-12-24T23:52:51.109378+00:00",
+ "generated_at_utc": "2026-12-25T00:02:50.827806+00:00",
+ "collected_at_utc": "2026-12-25T00:02:50.827806+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1055,
+  "japan": 1058,
   "china": 953,
   "taiwan": 319,
-  "korea": 673
+  "korea": 670
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-24T22:32:02+00:00"
+   "newest": "2026-12-24T23:54:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T19:42:19+00:00"
+   "newest": "2026-12-24T23:42:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T20:41:49+00:00"
+   "newest": "2026-12-24T13:21:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T08:38:47+09:00"
+   "newest": "2026-12-25T08:54:24+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T16:41:42+00:00"
+   "newest": "2026-12-24T12:57:32+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T23:49:35+00:00"
+   "newest": "2026-12-25T00:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T21:40:40+00:00"
+   "newest": "2026-12-24T23:44:39+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,77 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 541
+  "ked_global": 542
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen",
+   "url": "https://www.tradingview.com/news/tradingview:ed7d391e329d8:0-key-facts-softbank-values-openai-stake-at-99-6-billion-net-asset-value-was-59-8-trillion-yen/",
+   "published_utc": "2026-12-25T00:00:00+00:00",
+   "title_original": "Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8deef06004a45767"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early",
+   "url": "https://www.tradingview.com/news/tradingview:a2cf6dd459f89:0-key-facts-sk-hynix-approves-10b-fund-posts-record-q3-revenue-completes-buyback-early/",
+   "published_utc": "2026-12-25T00:00:00+00:00",
+   "title_original": "Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9c4c42bc1990a067"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
+   "published_utc": "2026-12-24T23:54:24+00:00",
+   "title_original": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "805ccf63e1a98769"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL",
+   "url": "https://www.tradingview.com/news/macenews:c2071fa52094b:0-japan-nov-employment-rise-led-by-hotels-restaurants-education-learning-support-wholesale-retail/",
+   "published_utc": "2026-12-24T23:52:00+00:00",
+   "title_original": "JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e892459efa406c36"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -398,6 +466,41 @@
    "id": "6e951463bf6b813d"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Tokyo prices rose 3.1% in December (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95dHdNTVVHVUxEeE9CdjVSR1E4eTZjVlpUWTRlei1BQ0lXWno3MHIwQmVWTDJqcFhiaFg2dC1QRl9LTnBsaXNnZGhBckkxcERpSUZiY0RVODhsTHR2YmZYSVJibXdUNDZUZzFFN1hTd3MyWjRaZXg0aV9xUGlmUFU?oc=5",
+   "published_utc": "2026-12-24T23:44:39+00:00",
+   "title_original": "12月の東京物価3.1％上昇（共同通信）",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8cbf72f0145323a8"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
+   "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+   "published_utc": "2026-12-24T23:42:23+00:00",
+   "title_original": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eeefd98278ae1626"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT",
@@ -447,24 +550,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7a08e229f8d77e31"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y18U:0-core-inflation-in-japan-s-capital-accelerates-cements-case-for-more-boj-hikes/",
-   "published_utc": "2026-12-24T23:37:43+00:00",
-   "title_original": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "66c07b2d3e9d8d86"
   },
   {
    "source_id": "tradingview_live",
@@ -725,23 +810,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d1da03d2a7a00dcc"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to raise Coast Guard budget amid security tension",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
-   "published_utc": "2026-12-24T20:41:49+00:00",
-   "title_original": "Japan to raise Coast Guard budget amid security tension",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eb9f13b98d63de99"
   },
   {
    "source_id": "toyo_keizai",
@@ -1554,6 +1622,23 @@
    "live_wire": false,
    "manual": false,
    "id": "76d3cb36fddba859"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to raise Coast Guard budget amid security tension",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
+   "published_utc": "2026-12-24T11:42:49+00:00",
+   "title_original": "Japan to raise Coast Guard budget amid security tension",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eb9f13b98d63de99"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -3966,6 +4051,23 @@
    "live_wire": false,
    "manual": false,
    "id": "16dfc1dfad683e26"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "US chip curbs’ impact on Taiwan limited: Stan Shih",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlZkNCcGJkalFNdVBVaFdpM0ROTWFISzRqSk1iNEZsbk1KYVV0S3ZYdGRrUjBBSlpES2hwcTh4RmVBcHdFa3JPdTczV1lDVldRWnp0RmFRa3VLWUhaQWhtaWUtU01KVjNDU2VIQk1NN204ZEVjNnc?oc=5",
+   "published_utc": "2026-12-23T16:00:00+00:00",
+   "title_original": "US chip curbs’ impact on Taiwan limited: Stan Shih",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "51c549e7adbce66e"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -51998,108 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aa8b89b51e2352af"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Sandisk sees data centers taking 60% of NAND market",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWVaNmFtaHdKWjVQTlZqU3BGUjRFUTlDeC1vWUJUMHdhNW5vVGVLQ1hCekU2dEctQjA2RTFlbTRoYWVxVnpiaXpQV05pOEt4bUVfTjNrcFk0Y0QzcnBZYk1EUTB2ZnZCQV9RV0xGZU5HOENMQVRtLThGeGlQNWh4cV9vbV9SN25sR1Y4a2l3?oc=5",
-   "published_utc": "2026-12-03T07:41:13+00:00",
-   "title_original": "Sandisk sees data centers taking 60% of NAND market",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9732cc896b03837a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Mabuchi Motor - To Buy Back Up To 3.0% Own Shares Worth 12.789 Billion Yen On Tostnet-3",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1U6:0-mabuchi-motor-to-buy-back-up-to-3-0-own-shares-worth-12-789-billion-yen-on-tostnet-3/",
-   "published_utc": "2026-12-03T07:33:11+00:00",
-   "title_original": "Mabuchi Motor - To Buy Back Up To 3.0% Own Shares Worth 12.789 Billion Yen On Tostnet-3",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3f8c8b2bb2ea71f8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1U2:0-paradise-co-ltd-to-acquire-real-estate-worth-220-billion-won/",
-   "published_utc": "2026-12-03T07:28:46+00:00",
-   "title_original": "Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7a5f24250791adc3"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZZ1N6NlprN1dSWGxxREtPWldrLWwtZUdTb1NMMFp5OC1fT0ZDS2NTZUplM29DNUNJNWFWRGlRZ2xDMzE1aWxLcldsY2Izc1o1YWc?oc=5",
-   "published_utc": "2026-12-03T07:23:25+00:00",
-   "title_original": "South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9624b961090ad8a3"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Group names 112 new executives as SK Hynix sets up US teams for Big Tech customers",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGFZYkx6QWprWUR3bVFYQVhXSXQwWW0zeENzX0ZFa2FfMk1IWGphZ2VqREV4c2Ixdk16RDd1VndoVkU5UV9lVzIyYU1mLTlTNTJjZENZRS16RjJPY0hJajB6bGpGMGlkM0p5amVtS3ZhVnMyb0NhYjAyTVgwOFlXZjczX0ZMczJwb2Y2b3ZJU0FqQkxKT1BJcWUwb3Y1TVlzRHc?oc=5",
-   "published_utc": "2026-12-03T07:20:01+00:00",
-   "title_original": "SK Group names 112 new executives as SK Hynix sets up US teams for Big Tech customers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d39c483721f6d6de"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:6a3835a705c42:0-hyundai-motor-company-stock-12-month-price-target-cut-to-krw-478-166-67-implies-75-upside/",
-   "published_utc": "2026-12-03T07:20:00+00:00",
-   "title_original": "Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a6d3c919d2a3e6ae"
   },
   {
    "source_id": "manual_ia",
