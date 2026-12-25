@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T06:52:54.257627+00:00
+Última coleta: 2026-12-25T07:03:06.133052+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,12 +17,15 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
+  - [japan] Liquidity Indicators in the JGB Markets (November)
+  - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
+  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Japan government approves FY2027 draft budget
   - [china] China plans higher fiscal spending in 2027 to support economic growth
   - [japan] Price increase rate in Tokyo's 23 wards is 3.1%, at 3% level for the first time in a year and a half, "Nippon 
   - [china] Concerns grow over ``NVIDIA semiconductors in Iranian drones'' China seeks use in nuclear weapons facilities, 
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
-  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [korea] South Korea customs agency says suspected AI hack exposed data of about 860,000 people
   - [japan] Bank of Japan releases results of connection experiment for on-chain support for central bank money (new econo
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
   - [japan] [Breaking News] Prime Minister Takaichi's ``Responsible and Proactive Fiscal First Year Budget'' Cabinet appro
-  - [taiwan] TSMC Plans 5%-10% Advanced-Node Price Increases in 2027 as Utilization Hits 97%
-  - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
-  - [japan] Remixpoint Buys 5.22 Bitcoin for 40 Million Yen; Smarter Web Holdings Reach 2,120.72 Bitcoin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T06:52:54+00:00",
+      "published_utc": "2026-12-25T07:03:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
