@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T07:52:52.011368+00:00
+Última coleta: 2026-12-25T08:03:21.087975+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [japan] Liquidity Indicators in the JGB Markets (November)
   - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
+  - [japan] Japan government approves FY2027 draft budget | NHK WORLD-JAPAN News
   - [japan] Japan government approves FY2027 draft budget
   - [china] China plans higher fiscal spending in 2027 to support economic growth
   - [japan] Price increase rate in Tokyo's 23 wards is 3.1%, at 3% level for the first time in a year and a half, "Nippon 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'
-  - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T07:52:52+00:00",
+      "published_utc": "2026-12-25T08:03:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
