@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T05:52:50.026911+00:00",
- "collected_at_utc": "2026-12-25T05:52:50.026911+00:00",
+ "generated_at_utc": "2026-12-25T06:03:06.502546+00:00",
+ "collected_at_utc": "2026-12-25T06:03:06.502546+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
+  "japan": 1066,
   "china": 955,
   "taiwan": 318,
-  "korea": 660
+  "korea": 661
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 49.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:24:00+00:00"
+   "newest": "2026-12-25T05:26:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T14:46:53+09:00"
+   "newest": "2026-12-25T14:55:50+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T14:46:53+09:00"
+   "newest": "2026-12-25T14:55:50+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:40:12+00:00"
+   "newest": "2026-12-25T03:54:53+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T05:52:09+00:00"
+   "newest": "2026-12-25T06:01:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 578
+  "ked_global": 579
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+   "published_utc": "2026-12-25T05:55:50+00:00",
+   "title_original": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f328542216106a4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46S00U:0-south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860-000-people/",
+   "published_utc": "2026-12-25T05:53:00+00:00",
+   "title_original": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b3f74360c90f4122"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -398,6 +433,24 @@
    "live_wire": true,
    "manual": false,
    "id": "5644a22e5da04383"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
+   "published_utc": "2026-12-25T05:39:15+00:00",
+   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -646,24 +699,6 @@
    "id": "fe0742cb67fcb712"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRl9kUDY5dGxrU1lBbzQ4RGFHQWFvR2ZmSnkwSWxOTTdzeHoyMXh5U3FFblFWWUdFN0xLcTJKUGpQRTV5TXIyblFScDBWMXJhSF9TQ2czOGNkSm0wZk05YncxbDhZVzZORnF1d0ZfSjdxUEZBTVN3c0EtNTdnYkFFRGxId1ZMRmRwSGNKYk5R?oc=5",
-   "published_utc": "2026-12-25T03:30:41+00:00",
-   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘 (ABEMA TIMES)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5682a56d749af2ec"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Interest rate hike Changes in mortgage loan situation for young people",
@@ -888,24 +923,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
-   "published_utc": "2026-12-25T02:23:23+00:00",
-   "title_original": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2540,8 +2557,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
-   "published_utc": "2026-12-24T12:04:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
+   "published_utc": "2026-12-24T12:04:00+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -2552,7 +2569,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9dd55c64555eef41"
+   "id": "9466ee67b42dea88"
   },
   {
    "source_id": "gn_kr_ked",
@@ -3898,7 +3915,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -3909,7 +3926,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e26f246f7156e821"
+   "id": "d532505e37ec2b6b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12749,6 +12766,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "同花顺财经",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
+   "published_utc": "2026-12-21T01:27:27+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9311d73a7558cd7d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -13340,24 +13375,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "CAIJING.COM.CN",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
-   "published_utc": "2026-12-20T09:37:04+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -34106,23 +34123,6 @@
    "id": "0042a2102dfc03a7"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Ex-BOJ official sees policy rate rising to 1.5%",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpd09GemRNaE0tYlptZlI4c2tJc3NLVW9Zb0JjVXdJa3lFWWxUNU8ybFhmeVV2cWI4MEJZNUtGRVBGUlpQWW1rZ0Etd1BSVWpJXzhfbXBxa2J5Ni05LUlZN0pwT0ZRcC1QVTh0MEFn?oc=5",
-   "published_utc": "2026-12-11T08:00:00+00:00",
-   "title_original": "Ex-BOJ official sees policy rate rising to 1.5%",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "855656efaff902ed"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China Vanke seeks second extension on yuan note due December 28, sources say",
@@ -34344,6 +34344,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f4401358546f4794"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Ex-BOJ official sees policy rate rising to 1.5%",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpd09GemRNaE0tYlptZlI4c2tJc3NLVW9Zb0JjVXdJa3lFWWxUNU8ybFhmeVV2cWI4MEJZNUtGRVBGUlpQWW1rZ0Etd1BSVWpJXzhfbXBxa2J5Ni05LUlZN0pwT0ZRcC1QVTh0MEFn?oc=5",
+   "published_utc": "2026-12-11T06:06:14+00:00",
+   "title_original": "Ex-BOJ official sees policy rate rising to 1.5%",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "855656efaff902ed"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -52093,23 +52110,6 @@
    "live_wire": true,
    "manual": false,
    "id": "75114d083df1daaf"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDFKTG1JOHNZcG5LaFd5MnhhcTBtSVFWSlpoTkhxbmNZblJSTzB1UHR6Vk9Ed2dxanIySFpVNzFodEVlTXhIeF9QcXFmVU1SRkJnYXR3ZXVpT0JZVlB4cUJ2YTE1N21tNnI2QTdUTUVSUm80cDExQW93bEJNX2poeTNNZjR2UU9ITGpDa2IxVnVuTjE0MFRmQnFxNzZwU3FhLW8wLTh6Y0lyQk1GNHJKWXk3c3JRXzNrUVZSSUd1RQ?oc=5",
-   "published_utc": "2026-12-03T14:30:03+00:00",
-   "title_original": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "29aa3fa5fda0eee4"
   },
   {
    "source_id": "manual_ia",

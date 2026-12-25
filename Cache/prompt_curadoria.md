@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T05:52:50.026911+00:00
+Última coleta: 2026-12-25T06:03:06.502546+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
+  🇯🇵 Japão          1066
   🇨🇳 China          955
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
+  - [korea] South Korea customs agency says suspected AI hack exposed data of about 860,000 people
   - [japan] Bank of Japan releases results of connection experiment for on-chain support for central bank money (new econo
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
   - [japan] Japan's unemployment rate rises to 2.5% in November
+  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
   - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
@@ -34,7 +37,6 @@ Total: 3000 manchetes
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
   - [china] China Says US Chip Curbs Will Backfire, Spurring Breakthroughs
   - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
-  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
@@ -48,7 +50,6 @@ Total: 3000 manchetes
   - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
-  - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation, halving the maturity amount, and the unm
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040
   - [china] The central bank launches 200 billion yuan MLF operation today
   - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
-  - [japan] Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T05:52:50+00:00",
+      "published_utc": "2026-12-25T06:03:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
