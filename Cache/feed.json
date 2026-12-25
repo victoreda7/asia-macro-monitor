@@ -1,216 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T12:26:20.864092+00:00",
- "collected_at_utc": "2026-12-25T12:26:20.864092+00:00",
+ "generated_at_utc": "2026-12-25T12:32:52.279350+00:00",
+ "collected_at_utc": "2026-12-25T12:32:52.279350+00:00",
  "degraded": false,
- "sources_ok": 16,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 951,
+  "japan": 1071,
+  "china": 950,
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 244.8,
+ "elapsed_s": 33.5,
  "sources": [
-  {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "name": "DIGITIMES",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_focus",
-   "name": "Focus Taiwan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "name": "Investing Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "name": "NHK World EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "name": "PBoC 中文",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "name": "Reuters China",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "name": "Reuters Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "name": "Reuters Taiwan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "name": "SCMP Economy",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "name": "Yonhap",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -222,12 +30,44 @@
    "newest": "2026-12-25T17:00:00+09:00"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T10:57:04+00:00"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T09:20:00+00:00"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "name": "DIGITIMES",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T02:55:19+00:00"
+  },
+  {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
    "count": 202,
    "error": "",
    "newest": "2026-12-25T05:00:18+00:00"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "name": "Focus Taiwan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-24T01:50:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -243,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T11:36:11+00:00"
+   "newest": "2026-12-25T12:30:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -262,12 +102,36 @@
    "newest": "2026-12-25T08:07:09+00:00"
   },
   {
+   "source_id": "gn_jp_investing",
+   "name": "Investing Japan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T07:08:39+00:00"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T11:33:00+00:00"
+  },
+  {
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
    "count": 25,
    "error": "",
    "newest": "2026-12-25T15:00:00+09:00"
+  },
+  {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-24T06:12:37+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -278,12 +142,36 @@
    "newest": "2026-12-25T07:00:00+00:00"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T08:52:08+00:00"
+  },
+  {
    "source_id": "mof_jp",
    "name": "MOF Japan",
    "ok": true,
    "count": 60,
    "error": "",
    "newest": "2026-12-25T16:00:00+09:00"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T07:00:00+00:00"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "name": "NHK World EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T06:24:54+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -310,12 +198,68 @@
    "newest": ""
   },
   {
+   "source_id": "gn_cn_pboc",
+   "name": "PBoC 中文",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T03:01:56+00:00"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "name": "Reuters China",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T09:26:50+00:00"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "name": "Reuters Japan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T10:00:59+00:00"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T06:37:13+00:00"
+  },
+  {
+   "source_id": "gn_tw_reuters",
+   "name": "Reuters Taiwan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T02:17:43+00:00"
+  },
+  {
    "source_id": "scmp_business",
    "name": "SCMP Business",
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-25T12:10:54+00:00"
+   "newest": "2026-12-25T12:30:08+00:00"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "name": "SCMP Economy",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T03:00:13+00:00"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-24T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -323,7 +267,31 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T12:00:31+00:00"
+   "newest": "2026-12-25T12:31:32+00:00"
+  },
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T08:32:36+00:00"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T11:06:15+00:00"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T11:59:14+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -334,40 +302,48 @@
    "newest": "2026-12-25T12:06:06+00:00"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "name": "Yonhap",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-24T00:33:02+00:00"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T07:58:00+00:00"
+  },
+  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
    "count": 20,
    "error": "",
    "newest": "2026-12-25T19:00:00+09:00"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T11:18:17+00:00"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-25T09:10:05+00:00"
   }
  ],
  "falhas_seguidas": {
-  "gn_asia_bloomberg": 1,
-  "gn_cn_caixin": 1,
-  "gn_tw_digitimes": 1,
-  "gn_tw_focus": 1,
-  "gn_jp_investing": 1,
-  "ked_global": 618,
-  "gn_kr_ked": 1,
-  "gn_kr_herald": 1,
-  "gn_jp_kyodo": 1,
-  "gn_cn_nbs": 1,
-  "gn_jp_nhkworld": 1,
-  "gn_cn_pboc": 1,
-  "gn_cn_reuters": 1,
-  "gn_jp_reuters": 1,
-  "gn_kr_reuters": 1,
-  "gn_tw_reuters": 1,
-  "gn_cn_scmp": 1,
-  "gn_tw_taipeitimes": 1,
-  "gn_tw_udn": 1,
-  "gn_cn_xinhua": 1,
-  "gn_jp_yahoo": 1,
-  "gn_kr_yonhap": 1,
-  "gn_tw_cna": 1,
-  "gn_kr_mk": 1,
-  "gn_kr_bok": 1
+  "ked_global": 619
  },
  "items": [
   {
@@ -458,8 +434,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -473,7 +449,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_kr_bok",
@@ -603,8 +579,8 @@
    "id": "4858a9343f2a1898"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -618,7 +594,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "tradingview_live",
@@ -638,8 +614,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -653,7 +629,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -1262,6 +1238,23 @@
    "live_wire": false,
    "manual": false,
    "id": "705ee1825614d311"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3JBOVAwbzRmWUxjYXY5WWR0UjR5WEhNM0VmY2Z5cVdMUmVqb1psMVlQYnlWZ0tVcVQ4cXdpQUZ5ZHctaGdWazN3dS1fMFBobnE4aVVCa0RrRkFyZjQ4UVRjaGo2TlV5VU1RQUpodkhMTVkxcElaQ1ptME41OS1mUUE4U0hFVFg4UmR0c195TkE1T0JBREtUY1VtLTQ1ZUZiT2dSbHQ2Qm9DaFBpVnlVV0I3MA?oc=5",
+   "published_utc": "2026-12-25T03:21:00+00:00",
+   "title_original": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c9245cca30005ba5"
   },
   {
    "source_id": "tradingview_live",
@@ -2273,24 +2266,6 @@
    "id": "71894ea3569f5498"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪网",
-   "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTTNCR21IR0pPRG5heGtmZ0RJdVVOZTYxSExkeWgxRU4xeW5laEt5M01LaW14V0Z3SGJhWERkblR0NDFNZl9NanBUcjJBNFRsbXJzWTRMMzZ0YW83NDdzd3V1U01WR2t6XzYtMUlEdmhpWU1TN0NoMGV6RFJEYnVsUGlR?oc=5",
-   "published_utc": "2026-12-24T23:04:44+00:00",
-   "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a44b5fe842462fbf"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ",
@@ -2482,8 +2457,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2497,7 +2472,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3379,8 +3354,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3395,7 +3370,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4755,6 +4730,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
+   "published_utc": "2026-12-24T01:37:50+00:00",
+   "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "38c66652b4b24171"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "富途牛牛",
    "title_en": "The Central Bank of China: Today it launched a 58.5 billion yuan overnight reverse repurchase operation, with a bidding volume of 58.5 billion yuan and a winning bid of 58.5 billion yuan. The operating interest rate was 1.25%, the same as before.",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0xxMkZCSnVFTjU4WlMtOEV1VHpqWDB6MDYwYzJ2ZUxrUG5qbFMxZ3h4Qm9XT3llU0YyVm1zdGN0VlV1aHJmaVFycjlrcmYtUktZSEdIYmtVWkwwa2dUVmk2akxPcUJ3WmpFUU5OeXNnUTlTYTJYYWlXZVdWTEtGRHMzUjVxUDNONUUxajZlbzRwdzFy?oc=5",
@@ -5463,8 +5456,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5477,7 +5470,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -52119,24 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "74d2448dd775dcd6"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财富号",
-   "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rX25Bd1JBZXJxcW00SXM3b1JFMzVOSFYxcUJUbmlhbkV1YjJNSDVQVllsWTZZbjZZUzhmV1IwczlmOGJWWjlnSW5qUjNKNlp3ZzFxOXdpUjNvUHRLNWJDeEJTYTlOZWhZaDhv?oc=5",
-   "published_utc": "2026-12-04T00:10:00+00:00",
-   "title_original": "央行：12月4日开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a83c75a11b9d87fb"
   },
   {
    "source_id": "manual_ia",
