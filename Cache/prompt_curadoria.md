@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T11:02:47.985491+00:00
+Última coleta: 2026-12-25T11:12:54.379567+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          952
+  🇨🇳 China          951
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
@@ -21,7 +21,7 @@ Total: 3000 manchetes
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [china] China's central bank vows to maintain financial market stability
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
-  - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
+  - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
   - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T11:02:48+00:00",
+      "published_utc": "2026-12-25T11:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T11:02:47.985491+00:00",
- "collected_at_utc": "2026-12-25T11:02:47.985491+00:00",
+ "generated_at_utc": "2026-12-25T11:12:54.379567+00:00",
+ "collected_at_utc": "2026-12-25T11:12:54.379567+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1070,
-  "china": 952,
+  "china": 951,
   "taiwan": 318,
-  "korea": 660
+  "korea": 661
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T04:58:28+00:00"
+   "newest": "2026-12-25T10:00:59+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T11:00:40+00:00"
+   "newest": "2026-12-25T11:11:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:12:00+00:00"
+   "newest": "2026-12-25T07:58:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:03:29+00:00"
+   "newest": "2026-12-25T09:10:05+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 610
+  "ked_global": 611
  },
  "items": [
   {
@@ -398,8 +398,8 @@
    "id": "a8fb7df5018867ff"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -413,25 +413,25 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Trump said he would sign the chip export control bill to emphasize the good relations between the United States and China | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TSmRLMUk3bHVqSjBnWjFIbGVRdHNJVFNwNlpiNmxyaXlGM0NZbVRzRHRVM0RLYndaUGR4N3J0a2xYOFpWNm1MaDBIbGdESGRsLVBtQ2NDWG1TTFFBbWRV?oc=5",
-   "published_utc": "2026-12-25T09:12:00+00:00",
-   "title_original": "川普稱將簽署晶片出口管制法案強調美中關係良好| 國際",
-   "region": "china",
+   "source_id": "gn_kr_bok",
+   "source_name": "www.ebn.co.kr",
+   "title_en": "A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85TnV6bTFOQzZYbDc3ME5hRzhnX1JsSWIwNEJ1QVl4SWRmX3ZNbjBLWmtrZDlLbzB2dXpodmRiZHFZUU1PZ3J1ZFpvcWwtQk9BVVBsZUc4ZUlpMHlLRU03SjlNYXNuMUl4?oc=5",
+   "published_utc": "2026-12-25T09:10:05+00:00",
+   "title_original": "與 한은에 직격 \"통화정책 독립성과 소재지는 별개\"",
+   "region": "korea",
    "topics": [
-    "trade",
-    "industrial"
+    "monetary",
+    "signaling"
    ],
-   "lang_original": "zh-CN",
+   "lang_original": "ko",
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "aea42d38e4f21981"
+   "id": "891fdc2718f69788"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -543,8 +543,8 @@
    "id": "4858a9343f2a1898"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -558,7 +558,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "tradingview_live",
@@ -578,8 +578,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -593,7 +593,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -1869,6 +1869,24 @@
    "id": "0368897bd31760e5"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Trump said he would sign the chip export control bill to emphasize the good relations between the United States and China | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TSmRLMUk3bHVqSjBnWjFIbGVRdHNJVFNwNlpiNmxyaXlGM0NZbVRzRHRVM0RLYndaUGR4N3J0a2xYOFpWNm1MaDBIbGdESGRsLVBtQ2NDWG1TTFFBbWRV?oc=5",
+   "published_utc": "2026-12-25T00:18:00+00:00",
+   "title_original": "川普稱將簽署晶片出口管制法案強調美中關係良好| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aea42d38e4f21981"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
    "title_en": "Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen",
@@ -2386,8 +2404,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2401,7 +2419,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3060,7 +3078,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -3072,7 +3090,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "focus_taiwan",
@@ -3112,8 +3130,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
-   "published_utc": "2026-12-24T12:04:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
+   "published_utc": "2026-12-24T12:04:00+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -3124,7 +3142,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9dd55c64555eef41"
+   "id": "9466ee67b42dea88"
   },
   {
    "source_id": "gn_kr_ked",
@@ -3283,8 +3301,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3299,7 +3317,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5385,8 +5403,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5399,7 +5417,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -52094,24 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "06c380ed1f9aeb00"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "China mineral curbs hit semiconductor equipment supply chain",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3M4QnJLNjJSeDZ0d3U5cUotbFlDYkdRdzBSb1owRDhCWHFHUEZjTW9HTlhod0gyS1VJbmhfaGZNa3Vjd0VfeGVFUGp3ZzhqeGp3VF9jb1BFOTR5QnVxUjg4MnRPUDQxZEMxZGg5eFZsa29yVnJlRWpjSHZfU1N0Rk80QWZrUVZXTFhzMmpRalJ6VGx2VGh2ZXprcWxacFlDTGJr?oc=5",
-   "published_utc": "2026-12-03T23:37:22+00:00",
-   "title_original": "China mineral curbs hit semiconductor equipment supply chain",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ebe8f5d561248594"
   },
   {
    "source_id": "manual_ia",
