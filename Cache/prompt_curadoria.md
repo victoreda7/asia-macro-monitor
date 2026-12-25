@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T17:52:53.100270+00:00
+Última coleta: 2026-12-25T18:03:03.433748+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1078
@@ -37,6 +37,7 @@ Total: 3000 manchetes
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
+  - [china] China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Liquidity Indicators in the JGB Markets (November)
   - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
   - [japan] Japan government approves FY2027 draft budget | NHK WORLD-JAPAN News
-  - [japan] Japan government approves FY2027 draft budget
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T17:52:54+00:00",
+      "published_utc": "2026-12-25T18:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
