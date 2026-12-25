@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T21:33:17.850971+00:00",
- "collected_at_utc": "2026-12-25T21:33:17.850971+00:00",
+ "generated_at_utc": "2026-12-25T21:42:52.460304+00:00",
+ "collected_at_utc": "2026-12-25T21:42:52.460304+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1082,
-  "china": 945,
+  "china": 946,
   "taiwan": 318,
-  "korea": 655
+  "korea": 654
  },
- "elapsed_s": 59.9,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T21:16:09+00:00"
+   "newest": "2026-12-25T21:20:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:52:41+00:00"
+   "newest": "2026-12-25T21:40:53+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-26T06:15:00+09:00"
+   "newest": "2026-12-26T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 675
+  "ked_global": 676
  },
  "items": [
   {
@@ -2963,6 +2963,23 @@
    "id": "e83503d1afe85278"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYklHVXhxQUxMMUU2LUVHN0lrNUd4MXd6SzNnV0ZCYUZsa2Q4ZDc1U2FJYmpoMkNrSmpUb2lGX2dVbmtIcGNXUlR5QTZnLVlteE5kRjVqY1lIeW5vRWFYRU5MNEYzZnp2Y1F5ckFCSUhjWXRDNUlJbWc5SWl0VGZ5V2VMMk1zZkRqeklDM0dEbjkwTzBOR2VDazdOb1pCU1ctbm42OGV2ODA0Y0h5aE5F?oc=5",
+   "published_utc": "2026-12-24T19:10:15+00:00",
+   "title_original": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains By Reuters",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "69179d9b8fad64d5"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
@@ -3167,6 +3184,40 @@
    "live_wire": false,
    "manual": false,
    "id": "cd8030de996c9fbf"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "US, China agree to extend trade truce, despite tensions",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEdDNqUlZrM2VrUVVqYnF4NFJBeVp0UmJLTkpJalhreFFzMHJFMUp2dFFMYzhtRTRheF81aWtZdHFfSE8zTnAtUjFKanMxRnBocnJ5QUZiRlozZWtuRzBGY2JSMDNGcWdENHA5aFJsckFGa1YxTDZJRg?oc=5",
+   "published_utc": "2026-12-24T16:00:00+00:00",
+   "title_original": "US, China agree to extend trade truce, despite tensions",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5b6917ca245070c"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Trump says chips ‘all come out of Taiwan’",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbUVUZ3huMXp3NUpPWElObU00b1NHRHMyT1pZb0xveTIxMVJvZ0lvQlpRZGFoZ2cydmpEb2daQVVRRU9aeXVCOEprZnVoRTdyLWFZdjhxUXJFaXRoWjVJbXZ5YUFUNjRxeUROVGxkZUN1VlFORlFZT2Fn?oc=5",
+   "published_utc": "2026-12-24T16:00:00+00:00",
+   "title_original": "Trump says chips ‘all come out of Taiwan’",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b4f6a68be13fd2f"
   },
   {
    "source_id": "tradingview_live",
@@ -3833,8 +3884,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Jiemian.com",
    "title_en": "The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the second quarter of 2027 | Macro 6 p.m.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91WDZ1a0VOQTFPUWY2T1UyRXY1YXU2aFBQR1RkTE1DTWtsSmtsNFk3NzNvVDJJSkYtY2FDb09lX3QxbUZUaDY4M3ZpNzdVMllwUFNUREVn?oc=5",
-   "published_utc": "2026-12-24T10:05:44+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYVo0NG11UUhXdFNiNC1pQ0Rla2JxN3MzUjhJQ0pTWVZ4ZEEzQXNDY2t3MklFdG9FRnhqR3BzdjcydE1FUzEwbDJwMzF1UUoxTlo5Zkdtdjk?oc=5",
+   "published_utc": "2026-12-24T10:05:43+00:00",
    "title_original": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
    "region": "china",
    "topics": [
@@ -3844,7 +3895,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3dca3b207dc8e6d9"
+   "id": "e31a29b44e217d3b"
   },
   {
    "source_id": "gn_jp_investing",
@@ -52063,58 +52114,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c5680b46bd49c6c0"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjlRaW9UM1ZHaklrM0l3TEZydXJ2dE9vV2h4YU5VTi10Z0ZOSTZFbFJ3dDBKWWlOZm1zbEc1TGdkNndmVG9JSUtHZFhnZW9UV0QyRjN3cGJ3TExrNm0wWXMzZEtiekl4U0VvemltZEdZQkZjRDEzamtzR2g5dWpmMWE4RFFCallxUFJtb0VB?oc=5",
-   "published_utc": "2026-12-04T03:30:00+00:00",
-   "title_original": "Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1bbe7f2210aabbe"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "재경일보",
-   "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation, achieving a net investment of 300 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoY01HUzkycGV6UWlqOEtmNDlzXzRKZXpSMUxsR2hTdGJ6SkJ3UF9zWlVlQTBmNVdiNDBFLWI3N1ZLYldNcElDMVlDOWlwV3o0OXJZenhsSklwVlZ6TkRUaEZB?oc=5",
-   "published_utc": "2026-12-04T03:03:04+00:00",
-   "title_original": "央行开展8000亿元买断式逆回购操作 实现净投放3000亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "63ec8fd14c9b47de"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Corporate lending expansion widens in Q3: BOK",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZEg2RWdFTHVDY1dhNVowaDZYZExNZ1d2Q21JY2Fzek45dVlFbmN0RUJOTWlHZzc0Z09WSG1LbjJVLVZ4WVJsWWZaMWVERS1YZ0d2UXB4RHdqZw?oc=5",
-   "published_utc": "2026-12-04T03:00:03+00:00",
-   "title_original": "Corporate lending expansion widens in Q3: BOK",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "03e1ab96dd884f8b"
   },
   {
    "source_id": "manual_ia",
