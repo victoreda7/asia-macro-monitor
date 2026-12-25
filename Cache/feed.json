@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T08:23:06.441475+00:00",
- "collected_at_utc": "2026-12-25T08:23:06.441475+00:00",
+ "generated_at_utc": "2026-12-25T08:32:53.744790+00:00",
+ "collected_at_utc": "2026-12-25T08:32:53.744790+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
+  "japan": 1071,
   "china": 951,
   "taiwan": 318,
-  "korea": 661
+  "korea": 660
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T17:13:49+09:00"
+   "newest": "2026-12-25T17:31:04+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:54:53+00:00"
+   "newest": "2026-12-25T03:00:13+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T08:17:17+00:00"
+   "newest": "2026-12-25T08:24:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T07:26:08+00:00"
+   "newest": "2026-12-25T08:27:39+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-25T07:39:45+00:00"
+   "newest": "2026-12-25T08:28:29+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:25:41+00:00"
+   "newest": "2026-12-25T08:09:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,29 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 593
+  "ked_global": 594
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "\"Responsible and proactive fiscal policy\" exceeds 151 trillion yen, the highest ever; next year's budget bill approved by cabinet. \"Tax revenue\" supporting the budget is expected to be the highest ever...Ministry of Finance official points out that it is due to the AI ​​semiconductor boom (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xUTVSaUlTdl9DX3A3RG13VnpaWENXQ2VTMFZJQ25ibkUyeFFIeVViUjV0ZVc1V3d1bTJFYjFHZWJLaDBlbzVKUnVPc0FfQzhNY3FySTB6N0dFeW9YbDVLV0dXTVNGcU1IRVNjY2VvVENNTmloQUZtRnZnODIySmM?oc=5",
+   "published_utc": "2026-12-25T08:27:39+00:00",
+   "title_original": "「責任ある積極財政」過去最大151兆円超 来年度予算案を閣議決定 予算支える「税収」は過去最高の見込みも…財務省幹部「AI半導体ブームのおかげ」と指摘（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75d183e3419feb6c"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -401,8 +421,8 @@
    "id": "4858a9343f2a1898"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -416,7 +436,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "tradingview_live",
@@ -436,8 +456,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -451,7 +471,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -1200,6 +1220,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d27f085cbce6eb6f"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHRERF91OVQxOXlOY3ZQZGp1dG1kUWQzV3NoWWpjc05BQ0NUeXEtSkhLYXcxcXdJLTRxNDlZVmp0UmVPZDd5cnk0bWJCNXgxZVpjZ3RUR0pQY0RLSlBoNGJsQm9LVy1aaHV4Q2o5V1pYWkZJWkw3RVR3VVAxMEpfR3pyejRBVTBPUThVUFpEVy1PYmJqdTVlM19nRmZkRndiMU85cmg0emhWOTZtY0JMbk1HdERrS3NMMFFz0gG7AUFVX3lxTE9pc3NZN0JhUGt3Wkp5VEdnWnRoUDFkSG9QcGZTQnpnT08tYXh2Y3BSOFRkSDlFVE5tY0gtSVNTTndNNFNRUmdkS0RUTGEwaGpTdTVKM00yX1dtTlBXeFFmcTFJNTliWmh1VGRqVGJLNnJOcjhsbjBiaEZ1VmtyempTbDkwck1jNEhmR04xaHluSEZOSHZIMkpLNWRqdmdIdks5R0xBem8ycWo5eWJwQ0ttS19zVnRHSUR2NG8?oc=5",
+   "published_utc": "2026-12-25T03:00:13+00:00",
+   "title_original": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5b9ad6fee231c946"
   },
   {
    "source_id": "yahoo_business",
@@ -2263,8 +2300,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2278,7 +2315,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3143,8 +3180,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3159,7 +3196,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5262,8 +5299,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5276,7 +5313,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -6422,8 +6459,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -6437,7 +6474,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52075,41 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "00b9d5152a0e1f34"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iZmZROUdJMFJ3eXZvUEx3WlJZd25FeXk5clVRR2pMb0w2VHdGSUVNZFhEWUlYR0E4cGZkblBMZG83eWhvZnFIYmhKbjdublpOT2c?oc=5",
-   "published_utc": "2026-12-03T20:49:52+00:00",
-   "title_original": "South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc6d8cbcf95120d3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
-   "published_utc": "2026-12-03T20:48:45+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d48044ef05bc7481"
   },
   {
    "source_id": "manual_ia",

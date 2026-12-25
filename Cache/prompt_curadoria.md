@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T08:23:06.441475+00:00
+Última coleta: 2026-12-25T08:32:53.744790+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
+  🇯🇵 Japão          1071
   🇨🇳 China          951
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
   - [japan] Electricity charges for January usage fall at all 10 major companies
   - [china] Chinese yuan weakens as U.S. chip restrictions spur trade war fears
   - [china] Trump agrees to sign chip export control bill, Beijing reiterates that it will counterattack | Cross-Strait
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [china] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
-  - [china] China Says US Chip Curbs Will Backfire, Spurring Breakthroughs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T08:23:06+00:00",
+      "published_utc": "2026-12-25T08:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
