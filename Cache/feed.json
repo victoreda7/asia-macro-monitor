@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T23:12:52.568626+00:00",
- "collected_at_utc": "2026-12-25T23:12:52.568626+00:00",
+ "generated_at_utc": "2026-12-25T23:22:51.136356+00:00",
+ "collected_at_utc": "2026-12-25T23:22:51.136356+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1083,
-  "china": 947,
+  "china": 948,
   "taiwan": 317,
-  "korea": 653
+  "korea": 652
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:20:00+00:00"
+   "newest": "2026-12-25T13:03:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T23:09:31+00:00"
+   "newest": "2026-12-25T23:16:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-25T16:34:02+00:00"
+   "newest": "2026-12-25T23:09:31+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T20:56:06+00:00"
+   "newest": "2026-12-25T11:06:20+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T17:32:21+00:00"
+   "newest": "2026-12-25T20:35:31+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T21:40:53+00:00"
+   "newest": "2026-12-25T23:17:46+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-26T08:00:00+09:00"
+   "newest": "2026-12-26T08:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 685
+  "ked_global": 686
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of the list for 13 consecutive years at 104.2, and Gunma is at 96.2. Actual regional differences in terms of expenses such as housing and food (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xOHVzZXpKNzQwcGJfNnp5ZDhuRW53WVp3YTRGR09QX1JwZmdEazI2MXdtb2lXSURqbDhSRGZlS2hoQVNDVV85STFBRkE2TG1Dcl92N2sxQU55cGFyX2FnMmF2X1QxLVVmcldMOVdTbXVQTUUwZWQ1eG1JbGtIeDg?oc=5",
+   "published_utc": "2026-12-25T23:17:46+00:00",
+   "title_original": "【全国47都道府県の物価水準】全国平均100に対し東京都「104.2」13年連続トップ、群馬県「96.2」住居・食料など費目別に見る地域差の実態（LIMO）",
+   "region": "japan",
+   "topics": [
+    "inflation",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7ac313544c6ecf40"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -1258,6 +1276,23 @@
    "live_wire": false,
    "manual": false,
    "id": "53b2be5527b78914"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中华网",
+   "title_en": "The central bank has reduced the amount of MLF for three consecutive months, and liquidity management has stabilized.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GcDd2aXN4dEdkZXROV21NU3hJZHl5TXFBdkVDak9XSG5jcGN5U3RYQVNXUWNfS3VXcG9QMDNiOHZDQ0t1MXBLMllMeTlVZXY2TjBycVRfem5TVVM1UzlUX3BsU1Z0WDNVMWxmcEkyYng?oc=5",
+   "published_utc": "2026-12-25T05:55:53+00:00",
+   "title_original": "央行连续三个月缩量续作MLF 流动性管理趋稳",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5b6f54b3e06b69b8"
   },
   {
    "source_id": "tradingview_live",
@@ -3203,6 +3238,24 @@
    "id": "2a073c7097594645"
   },
   {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "published_utc": "2026-12-24T16:18:21+00:00",
+   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd8030de996c9fbf"
+  },
+  {
    "source_id": "gn_tw_taipeitimes",
    "source_name": "Taipei Times",
    "title_en": "US, China agree to extend trade truce, despite tensions",
@@ -5049,7 +5102,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -5060,7 +5113,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e26f246f7156e821"
+   "id": "d532505e37ec2b6b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5858,24 +5911,6 @@
    "live_wire": false,
    "manual": false,
    "id": "71496a5e32fbc333"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "published_utc": "2026-12-23T21:18:00+00:00",
-   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd8030de996c9fbf"
   },
   {
    "source_id": "tradingview_live",
@@ -52080,41 +52115,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ae92db6b714eb3e4"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "AI storage boom lifts NAND sales to record, locks up 2028 supply",
-   "url": "https://www.koreaherald.com/article/10959358",
-   "published_utc": "2026-12-04T04:24:32+00:00",
-   "title_original": "AI storage boom lifts NAND sales to record, locks up 2028 supply",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d1487429d90c783"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister's Attendance and Agrees on Questions on the 7th",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86201",
-   "published_utc": "2026-12-04T04:09:43+00:00",
-   "title_original": "参院自民・立民 消費税減税法案 首相の出席求め7日質疑で合意",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a972ae08c8b1bdb8"
   },
   {
    "source_id": "manual_ia",
