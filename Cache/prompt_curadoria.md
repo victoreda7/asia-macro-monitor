@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T14:02:49.759965+00:00
+Última coleta: 2026-12-25T14:12:49.686003+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [japan] Record-high budget proposal of 151 trillion yen: Prime Minister Koichi "to increase quality employment and wag
   - [japan] Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever
   - [china] China’s Central Bank Makes Market Support Pledge More Explicit
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
   - [japan] Japan's unemployment rate rises to 2.5% in November
   - [japan] Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News
-  - [japan] Takaichi: Budget will drive growth, help fiscal stability
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T14:02:50+00:00",
+      "published_utc": "2026-12-25T14:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
