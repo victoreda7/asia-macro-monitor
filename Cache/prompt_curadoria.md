@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T06:42:52.782147+00:00
+Última coleta: 2026-12-25T06:52:54.257627+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -30,6 +30,7 @@ Total: 3000 manchetes
   - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
   - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
+  - [china] China to Accelerate Fiscal Spending in 2027 to Support Economy
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [china] China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
   - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
@@ -53,10 +54,9 @@ Total: 3000 manchetes
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
   - [japan] [Breaking News] Prime Minister Takaichi's ``Responsible and Proactive Fiscal First Year Budget'' Cabinet appro
+  - [taiwan] TSMC Plans 5%-10% Advanced-Node Price Increases in 2027 as Utilization Hits 97%
   - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
-  - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
-  - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
-  - [china] The People's Bank of China launched a 200 billion yuan MLF operation, halving the maturity amount, and the unm
+  - [japan] Remixpoint Buys 5.22 Bitcoin for 40 Million Yen; Smarter Web Holdings Reach 2,120.72 Bitcoin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T06:42:53+00:00",
+      "published_utc": "2026-12-25T06:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T06:42:52.782147+00:00",
- "collected_at_utc": "2026-12-25T06:42:52.782147+00:00",
+ "generated_at_utc": "2026-12-25T06:52:54.257627+00:00",
+ "collected_at_utc": "2026-12-25T06:52:54.257627+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:20:00+00:00"
+   "newest": "2026-12-25T05:21:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-25T11:18:00+09:00"
+   "newest": "2026-12-25T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T15:38:25+09:00"
+   "newest": "2026-12-25T15:44:46+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T15:37:19+09:00"
+   "newest": "2026-12-25T15:44:46+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:25:51+00:00"
+   "newest": "2026-12-25T05:11:43+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T06:42:04+00:00"
+   "newest": "2026-12-25T06:49:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T06:12:22+00:00"
+   "newest": "2026-12-25T06:37:20+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 583
+  "ked_global": 584
  },
  "items": [
   {
@@ -416,8 +416,8 @@
    "id": "53b2be5527b78914"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T05:55:50+00:00",
@@ -431,7 +431,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_jp_investing",
@@ -571,6 +571,23 @@
    "live_wire": false,
    "manual": false,
    "id": "35988348dbe2e2cd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "China to Accelerate Fiscal Spending in 2027 to Support Economy",
+   "url": "https://www.tradingview.com/news/binance_news:d6003774a094b:0-china-to-accelerate-fiscal-spending-in-2027-to-support-economy/",
+   "published_utc": "2026-12-25T05:27:36+00:00",
+   "title_original": "China to Accelerate Fiscal Spending in 2027 to Support Economy",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "11804b84a1b9d511"
   },
   {
    "source_id": "tradingview_live",
@@ -976,6 +993,23 @@
    "id": "75663707ce95ef1d"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "TSMC Plans 5%-10% Advanced-Node Price Increases in 2027 as Utilization Hits 97%",
+   "url": "https://www.tradingview.com/news/binance_news:517e0d350094b:0-tsmc-plans-5-10-advanced-node-price-increases-in-2027-as-utilization-hits-97/",
+   "published_utc": "2026-12-25T02:46:52+00:00",
+   "title_original": "TSMC Plans 5%-10% Advanced-Node Price Increases in 2027 as Utilization Hits 97%",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "564f65ff7d54e438"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chairman of the China Securities Regulatory Commission | Cross-Strait",
@@ -991,6 +1025,23 @@
    "live_wire": false,
    "manual": false,
    "id": "331c59b12b6292bb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Remixpoint Buys 5.22 Bitcoin for 40 Million Yen; Smarter Web Holdings Reach 2,120.72 Bitcoin",
+   "url": "https://www.tradingview.com/news/binance_news:e423da70b094b:0-remixpoint-buys-5-22-bitcoin-for-40-million-yen-smarter-web-holdings-reach-2-120-72-bitcoin/",
+   "published_utc": "2026-12-25T02:45:50+00:00",
+   "title_original": "Remixpoint Buys 5.22 Bitcoin for 40 Million Yen; Smarter Web Holdings Reach 2,120.72 Bitcoin",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "497cf3a8cc6eae51"
   },
   {
    "source_id": "nhk_economy",
@@ -1026,6 +1077,41 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
+  },
+  {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "A press conference was held regarding the 2027 budget bill and other cabinet decisions.",
+   "url": "https://www.kantei.go.jp/jp/105/statement/2026/1225kaiken.html",
+   "published_utc": "2026-12-25T02:30:00+00:00",
+   "title_original": "令和９年度予算案等閣議決定等についての会見を行いました",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "00a0bd6dd9321b08"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Trump Says He Will Sign AI Chip Export Bill; China Vows Countermeasures",
+   "url": "https://www.tradingview.com/news/binance_news:442e7e2ad094b:0-trump-says-he-will-sign-ai-chip-export-bill-china-vows-countermeasures/",
+   "published_utc": "2026-12-25T02:23:47+00:00",
+   "title_original": "Trump Says He Will Sign AI Chip Export Bill; China Vows Countermeasures",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b7d69ce9237bda6a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1952,8 +2038,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1967,7 +2053,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2832,8 +2918,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -2848,7 +2934,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4933,8 +5019,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -4947,7 +5033,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -6093,8 +6179,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -6108,7 +6194,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52026,91 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2519c584977b8281"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUtnM1luMENGdXVOSXJPbG9xUU1QazgxaElWbk1EeXU5bTl4Y1JWUk5BZml3cUhGcGgwcVptTDFuY2pabGVVcmhuSnNnUVljOWU1MkFkUVl5OHhPYWJJcFMyTW9fdWxPb19pMlV3b293VURtdkNhREFyZDM4bHQ5Z1QyTFU1MkJBM3Z2Rm01Vk5nbEw1MTByZ2F1NkxaWFFncTVXd1F3clBNZEV6VF9NeFQwaw?oc=5",
-   "published_utc": "2026-12-03T16:19:19+00:00",
-   "title_original": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2b4d14904404aca6"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Taoyuan passengers likely to hit 50m",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJcEl3NEU3WFU5cXJhWHhad3p3akNTRXNUX1puSk5zWTBTOVZ5SS1WSlZ2VTdnejM2TTJ3eUdadHVjYW8wNHAxMnhrc3FDaVFNSldoR2l0bXlyTFFCN3lUZTNnYnRDWXdQTkpJWWhnbkdYaTlhSmhMMU5R?oc=5",
-   "published_utc": "2026-12-03T16:00:00+00:00",
-   "title_original": "Taoyuan passengers likely to hit 50m",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d703f1766b6d9fa6"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan vows action against excessive yen moves: Katayama after U.S. talks",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQlJlRUVaSlFyUE5pMzRjcW5yQk5JTVdzVWpwQlhnbHI5NjZiNVVMNUExU3h0YVZTa1d2Nlo1TjJEMU9zb245dWxqakZ3V0xqdnFlSFZ0Znl1UQ?oc=5",
-   "published_utc": "2026-12-03T15:57:00+00:00",
-   "title_original": "Japan vows action against excessive yen moves: Katayama after U.S. talks",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f0b597c6761f023"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deutsche Bank Conference",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E25T:0-mp-materials-says-seeing-strong-interest-from-humanoid-robotics-customers-amid-china-export-controls-deutsche-bank-conference/",
-   "published_utc": "2026-12-03T15:53:56+00:00",
-   "title_original": "MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deutsche Bank Conference",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bf75f6db5104d04b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203006146:0-huang-i-do-believe-nvidia-chips-were-smuggled-to-china-wsj/",
-   "published_utc": "2026-12-03T15:42:00+00:00",
-   "title_original": "Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d3d97c275a260bd3"
   },
   {
    "source_id": "manual_ia",
