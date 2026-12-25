@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T00:42:50.128753+00:00
+Última coleta: 2026-12-25T00:52:52.645892+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1057
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Japan’s cabinet approves record budget, raising sustainability questions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Office vacancies in the city center are doing well with a vacancy rate of 0.87%, but 2027 will be a "year of p
   - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
   - [japan] Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion y
-  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T00:42:50+00:00",
+      "published_utc": "2026-12-25T00:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
