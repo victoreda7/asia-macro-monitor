@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T22:32:52.984335+00:00
+Última coleta: 2026-12-25T22:46:36.259089+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1082
+  🇯🇵 Japão          1083
   🇨🇳 China          947
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  654
+  🇰🇷 Coreia do Sul  653
 
 ## O que já está no feed (não repita)
 
+  - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
   - [china] The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. De
   - [japan] "Best economic books 2026" selected by experts [1st place] A great book that allows you to systematically lear
   - [japan] Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site
   - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
   - [japan] Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than th
-  - [japan] Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T22:32:53+00:00",
+      "published_utc": "2026-12-25T22:46:36+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
