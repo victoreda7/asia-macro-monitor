@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T05:12:51.502000+00:00",
- "collected_at_utc": "2026-12-25T05:12:51.502000+00:00",
+ "generated_at_utc": "2026-12-25T05:22:50.034048+00:00",
+ "collected_at_utc": "2026-12-25T05:22:50.034048+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 662
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T05:06:34+00:00"
+   "newest": "2026-12-25T05:12:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-25T04:36:17+00:00"
+   "newest": "2026-12-25T05:06:34+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T01:39:32+00:00"
+   "newest": "2026-12-25T02:03:17+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:49:10+00:00"
+   "newest": "2026-12-25T04:58:28+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:17:43+00:00"
+   "newest": "2026-12-25T04:58:28+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T05:04:41+00:00"
+   "newest": "2026-12-25T05:12:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 574
+  "ked_global": 575
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "JGBs edge up, yen hovers near intervention zone in holiday-thinned trading",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N480013:0-jgbs-edge-up-yen-hovers-near-intervention-zone-in-holiday-thinned-trading/",
+   "published_utc": "2026-12-25T05:12:26+00:00",
+   "title_original": "JGBs edge up, yen hovers near intervention zone in holiday-thinned trading",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "41308414a3fc0b6c"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+   "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+   "published_utc": "2026-12-25T05:12:22+00:00",
+   "title_original": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fa0c4be9c828f435"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -732,8 +767,8 @@
    "id": "f32854865fd9731b"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T02:23:23+00:00",
@@ -747,7 +782,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1655,8 +1690,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1670,7 +1705,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2364,8 +2399,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
-   "published_utc": "2026-12-24T12:04:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
+   "published_utc": "2026-12-24T12:04:42+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -2376,7 +2411,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9466ee67b42dea88"
+   "id": "9dd55c64555eef41"
   },
   {
    "source_id": "gn_kr_ked",
@@ -2535,8 +2570,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -2551,7 +2586,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4636,8 +4671,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -4650,7 +4685,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -5796,8 +5831,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -5811,7 +5846,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -9721,7 +9756,7 @@
    "source_name": "Reuters",
    "title_en": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKZ1k1YmhOTmxPSDBtQ2lDV1Vtb0x5WGxBbnhvSUVyazd4MVJFVkxQa0F2amxnTTlURlJxVFJlRENBY0NlQkxsWG1KWWp5YXFtVElwMDNZaWZCOVJEZlYtRnRvd25uclI1T1k0NUdmTl9QZVhiTG1naDJaT0dCdnZrTU5uMmhLejlpR0M5dG9CVTVPcEFwWkZLMnUzMTF0SWRMdjRlRnJsVzRsMWhudjZxdjZXVkxUS1RnT1hacU43QQ?oc=5",
-   "published_utc": "2026-12-22T04:09:00+00:00",
+   "published_utc": "2026-12-22T04:16:21+00:00",
    "title_original": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
    "region": "korea",
    "topics": [
@@ -12573,24 +12608,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
-   "published_utc": "2026-12-21T01:27:27+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9311d73a7558cd7d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -13182,6 +13199,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CAIJING.COM.CN",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
+   "published_utc": "2026-12-20T09:37:04+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -52071,41 +52106,6 @@
    "live_wire": false,
    "manual": false,
    "id": "afd1f40deca74261"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新京报",
-   "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
-   "published_utc": "2026-12-03T12:25:00+00:00",
-   "title_original": "中国人民银行：将操作8000亿元买断式逆回购",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "75ba2a04523fb84e"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSW92NV83aXF2WUhXNlkwdUpRcklwQ1ozNHlkclZQNlNMR3haNjQtc2dOamdDeWZKdHRTTjE4S0RaS2xsSVJtYkFLa012Ni1SWTN5TWk3dFh1SENFUXZaWVJTdTNVRDFycU5QSzlzOEwzc1BGOGlLWkcxTGdiYkktQVVjbGZrMlBPd01QWlkzLXk5Uzg0elVFQWxOM2Y2RUxGaHMzUG9IamdCeGlrV19yalpOYzFZTFpZc3BQWUI2R004d1dPVFE?oc=5",
-   "published_utc": "2026-12-03T12:23:05+00:00",
-   "title_original": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "077d4ee97b927ae3"
   },
   {
    "source_id": "manual_ia",
