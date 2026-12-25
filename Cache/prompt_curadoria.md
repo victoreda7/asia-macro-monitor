@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T03:23:06.745147+00:00
+Última coleta: 2026-12-25T03:33:09.359565+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
   - [japan] Japan's record budget rides tax windfall, but long-term fiscal risks loom
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Trade Statistics (First 10 Days of December 2026 [Provisional])
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
   - [japan] MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%
-  - [japan] Tokyo prices rose 3.1% in December (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T03:23:07+00:00",
+      "published_utc": "2026-12-25T03:33:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
