@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T03:33:09.359565+00:00
+Última coleta: 2026-12-25T03:42:51.685745+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -19,7 +19,7 @@ Total: 3000 manchetes
 
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
-  - [japan] Japan's record budget rides tax windfall, but long-term fiscal risks loom
+  - [japan] Japan’s record budget rides tax windfall, but long-term fiscal risks loom
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
@@ -45,7 +45,6 @@ Total: 3000 manchetes
   - [china] Today’s Highlights | The central bank will launch a 200 billion yuan 1-year MLF operation
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
-  - [japan] Japan’s cabinet approves record budget, raising sustainability questions
   - [japan] Interest Rate (December 24 2026)
   - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
   - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [japan] Trade Statistics (First 10 Days of December 2026 [Provisional])
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
   - [japan] MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%
+  - [japan] Tokyo prices rose 3.1% in December (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T03:33:09+00:00",
+      "published_utc": "2026-12-25T03:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
