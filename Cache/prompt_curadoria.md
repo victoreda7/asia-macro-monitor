@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T05:02:57.696736+00:00
+Última coleta: 2026-12-25T05:12:51.502000+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          957
+  🇯🇵 Japão          1064
+  🇨🇳 China          956
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
   - [china] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
+  - [japan] Budget 151.7 trillion yen! If the Takaichi administration's aggressive fiscal policy is not stopped, Japan wil
   - [china] Trump confirmed it! The "Chip Export Control Act" will be signed｜China counterattacks! Intended to commemorate
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [china] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
+  - [china] China Says US Chip Curbs Will Backfire, Spurring Breakthroughs
   - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
   - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [china] Today’s Highlights | The central bank will launch a 200 billion yuan 1-year MLF operation
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
-  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
-  - [japan] Interest Rate (December 24 2026)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T05:02:58+00:00",
+      "published_utc": "2026-12-25T05:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
