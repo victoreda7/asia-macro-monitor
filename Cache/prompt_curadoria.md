@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T14:32:52.101751+00:00
+Última coleta: 2026-12-25T14:42:49.401757+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
+  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea customs agency says suspected AI hack exposed data of about 860,000 people
   - [japan] Bank of Japan releases results of connection experiment for on-chain support for central bank money (new econo
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
-  - [japan] Japan's unemployment rate rises to 2.5% in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T14:32:52+00:00",
+      "published_utc": "2026-12-25T14:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
