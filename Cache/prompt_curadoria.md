@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T07:13:12.177138+00:00
+Última coleta: 2026-12-25T07:22:49.640069+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          952
+  🇯🇵 Japão          1070
+  🇨🇳 China          951
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [china] China stocks log worst week in two months as tighter US chip curbs hit sentiment
   - [japan] Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen
   - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
   - [japan] Liquidity Indicators in the JGB Markets (November)
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
   - [japan] Japan's unemployment rate rises to 2.5% in November
   - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
+  - [japan] Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
   - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
   - [china] China to Accelerate Fiscal Spending in 2027 to Support Economy
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
   - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY27
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
-  - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
-  - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T07:13:12+00:00",
+      "published_utc": "2026-12-25T07:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T07:13:12.177138+00:00",
- "collected_at_utc": "2026-12-25T07:13:12.177138+00:00",
+ "generated_at_utc": "2026-12-25T07:22:49.640069+00:00",
+ "collected_at_utc": "2026-12-25T07:22:49.640069+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 952,
+  "japan": 1070,
+  "china": 951,
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 54.1,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T06:18:36+00:00"
+   "newest": "2026-12-25T07:05:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T16:00:54+09:00"
+   "newest": "2026-12-25T16:18:33+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:54:53+00:00"
+   "newest": "2026-12-25T02:40:12+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T07:03:33+00:00"
+   "newest": "2026-12-25T07:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 586
+  "ked_global": 587
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China stocks log worst week in two months as tighter US chip curbs hit sentiment",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48004K:0-china-stocks-log-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment/",
+   "published_utc": "2026-12-25T07:16:33+00:00",
+   "title_original": "China stocks log worst week in two months as tighter US chip curbs hit sentiment",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6f69a3fbb66818e6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -605,6 +622,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d38fa02bd36c3e73"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mQUF2YV9GS2kteGtNVFc4b1lzcFZtUlJjQVYxcTBwWEVnNkVCM3hTakNSZFFrYl95ZjBpVl9LNndLa2R6YUwwNGVLaHhRZ3dWNGdpcnBtdHBVbERGS2RMeGctQQ?oc=5",
+   "published_utc": "2026-12-25T05:34:49+00:00",
+   "title_original": "Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "50f0802f2ad6a0bf"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -52073,41 +52107,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8de204feaba8f337"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券日报",
-   "title_en": "The central bank launches 800 billion yuan buyout reverse repurchase today",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VQVppWThDWVVpb0dVSnEzZ1VKNWVpMkdPUlZyNlo4Z1BYWDUtNFNYM1p3UHotOTd1R1BxcF9EYzQzb255d0ZuVGFTdE9EdnRVa1pwQzRGR25sdDNxbzlSdmpaMkx4NkJibnN0ZDRDeUtMcjRRZm05Zkl3?oc=5",
-   "published_utc": "2026-12-03T17:32:00+00:00",
-   "title_original": "央行今日开展8000亿元买断式逆回购",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6467a54c1877f45e"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmh5UUJHNTdMdGNFN3Q3X19HTWU2QVNXYm1zU3E2RS1oWmYwNVRLb3E3SWtwOENEdDJzS2JGQTFLdjhrOWZENVMtWTJNODA2UkdFWGNVTng1eWQ5OENubkxzUHQ5Mmtoa053VFE5WllEbUdYS0xwUVFXUWpOSlVWekNQaEtON1UwWGFiQzlXZGE3eU12YXRLZFJMcHVWdHRUMEh6dnFaLS1wa0ZMbV9lbXZuYjJUSk5sb3c?oc=5",
-   "published_utc": "2026-12-03T17:26:00+00:00",
-   "title_original": "China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1200a8ff7af6d86d"
   },
   {
    "source_id": "manual_ia",
