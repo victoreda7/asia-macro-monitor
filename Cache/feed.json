@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T05:42:51.812421+00:00",
- "collected_at_utc": "2026-12-25T05:42:51.812421+00:00",
+ "generated_at_utc": "2026-12-25T05:52:50.026911+00:00",
+ "collected_at_utc": "2026-12-25T05:52:50.026911+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1066,
-  "china": 956,
+  "japan": 1067,
+  "china": 955,
   "taiwan": 318,
   "korea": 660
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T14:41:11+09:00"
+   "newest": "2026-12-25T14:46:53+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T14:41:11+09:00"
+   "newest": "2026-12-25T14:46:53+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T05:41:26+00:00"
+   "newest": "2026-12-25T05:52:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:33:15+00:00"
+   "newest": "2026-12-25T05:44:56+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T01:06:42+00:00"
+   "newest": "2026-12-25T05:25:41+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 577
+  "ked_global": 578
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan releases results of connection experiment for on-chain support for central bank money (new economy)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95UVlIckZjLXk0c1gxZGxCWHU5M2hoNk1wZDd3Z1FuVHgyWTAzcElCY3V2ZXVQdnVEVXBzLXpGaDBCWXV1RWxRQ1RNVGlBbDBEVlh5VjNLT0dDeFZ6LTFITkhZZ3dVWUVEQWhKTlJwNVFNR2toc2JZdDlFM21vUXM?oc=5",
+   "published_utc": "2026-12-25T05:44:56+00:00",
+   "title_original": "日銀、中銀マネーのオンチェーン対応に向けた接続実験の結果公表（あたらしい経済）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6ee7716a86def230"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -365,6 +382,24 @@
    "id": "5c37060e9381e239"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan's unemployment rate rises to 2.5% in November",
+   "url": "https://www.tradingview.com/news/seekingalpha:843b2e712094b:0-japan-s-unemployment-rate-rises-to-2-5-in-november/",
+   "published_utc": "2026-12-25T05:39:56+00:00",
+   "title_original": "Japan's unemployment rate rises to 2.5% in November",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5644a22e5da04383"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Takaichi: Budget will drive growth, help fiscal stability",
@@ -380,6 +415,23 @@
    "live_wire": false,
    "manual": false,
    "id": "289dc77ee5818100"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yZnM0NG5OYnBhVUNJdkpVZlNtZEFqazVWWTZvZ290eUJBak9YZ19XM3Bhbk5ZSzFFaHJub3JULWVsV01ON1FVb3ptbWZDOHVNVVM4eTlhRUZXU2pOdkJPc1NPaldKdC15WTFVLUtMT2xNUno2aUVXTWU2cTRFU1E?oc=5",
+   "published_utc": "2026-12-25T05:33:48+00:00",
+   "title_original": "高市財政、「責任」置き去り 27年度予算案（時事通信）",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "35988348dbe2e2cd"
   },
   {
    "source_id": "tradingview_live",
@@ -838,8 +890,8 @@
    "id": "f32854865fd9731b"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T02:23:23+00:00",
@@ -853,7 +905,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1779,8 +1831,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1794,7 +1846,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2436,7 +2488,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -2448,7 +2500,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "focus_taiwan",
@@ -2488,8 +2540,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
-   "published_utc": "2026-12-24T12:04:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
+   "published_utc": "2026-12-24T12:04:42+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -2500,7 +2552,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9466ee67b42dea88"
+   "id": "9dd55c64555eef41"
   },
   {
    "source_id": "gn_kr_ked",
@@ -2659,8 +2711,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -2675,7 +2727,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4760,8 +4812,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -4774,7 +4826,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -5920,8 +5972,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -5935,7 +5987,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12697,24 +12749,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
-   "published_utc": "2026-12-21T01:27:27+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9311d73a7558cd7d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -13306,6 +13340,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CAIJING.COM.CN",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
+   "published_utc": "2026-12-20T09:37:04+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -34054,6 +34106,23 @@
    "id": "0042a2102dfc03a7"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Ex-BOJ official sees policy rate rising to 1.5%",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpd09GemRNaE0tYlptZlI4c2tJc3NLVW9Zb0JjVXdJa3lFWWxUNU8ybFhmeVV2cWI4MEJZNUtGRVBGUlpQWW1rZ0Etd1BSVWpJXzhfbXBxa2J5Ni05LUlZN0pwT0ZRcC1QVTh0MEFn?oc=5",
+   "published_utc": "2026-12-11T08:00:00+00:00",
+   "title_original": "Ex-BOJ official sees policy rate rising to 1.5%",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "855656efaff902ed"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China Vanke seeks second extension on yuan note due December 28, sources say",
@@ -34275,23 +34344,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f4401358546f4794"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Ex-BOJ official sees policy rate rising to 1.5%",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpd09GemRNaE0tYlptZlI4c2tJc3NLVW9Zb0JjVXdJa3lFWWxUNU8ybFhmeVV2cWI4MEJZNUtGRVBGUlpQWW1rZ0Etd1BSVWpJXzhfbXBxa2J5Ni05LUlZN0pwT0ZRcC1QVTh0MEFn?oc=5",
-   "published_utc": "2026-12-11T06:06:14+00:00",
-   "title_original": "Ex-BOJ official sees policy rate rising to 1.5%",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "855656efaff902ed"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -52058,58 +52110,6 @@
    "live_wire": false,
    "manual": false,
    "id": "29aa3fa5fda0eee4"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
-   "url": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726",
-   "published_utc": "2026-12-03T14:24:25+00:00",
-   "title_original": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "274cdcf634d284ea"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
-   "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
-   "published_utc": "2026-12-03T14:18:55+00:00",
-   "title_original": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5ddc597021d2368"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "COMMENTARY: Economic 'fundamentals' don't warrant yen intervention",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMklXemJ5THFwMVk0a1pfSVN1VkRTbVJpaHRqQ2tyTElVVHBKWndLZjhBSTNtWTZpclo4QzYxLV9Xc0M0Vm9DSHE0WlIydXBOdXUwNFJGU1lXeXp1OVNJNmpJWk9Uc2hxeDhxMWNhdUQtQ2FvNVFkUDJtWm9Ha2Z3WGc4RzZlZWlkdUxpVG4zVGtWTUZUM0c3d3dYbFc4V0RZY3FkMTNmTEtseGczeEFuMUVod1dRcXkyNkY2YUtaZzdfb2lsbW1JNQ?oc=5",
-   "published_utc": "2026-12-03T14:18:03+00:00",
-   "title_original": "COMMENTARY: Economic 'fundamentals' don't warrant yen intervention",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2ea74087774cfc3c"
   },
   {
    "source_id": "manual_ia",

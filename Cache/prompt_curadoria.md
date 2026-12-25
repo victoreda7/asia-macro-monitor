@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T05:42:51.812421+00:00
+Última coleta: 2026-12-25T05:52:50.026911+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          956
+  🇯🇵 Japão          1067
+  🇨🇳 China          955
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan releases results of connection experiment for on-chain support for central bank money (new econo
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
+  - [japan] Japan's unemployment rate rises to 2.5% in November
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
+  - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
   - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launches 200 billion yuan MLF operation today
   - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
   - [japan] Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates
-  - [china] The central bank will carry out 200 billion yuan of MLF operations to maintain sufficient liquidity
-  - [china] Weekly Must-Read: China’s AI Industry Races to Rebuild Its Chip Supply Chain
-  - [taiwan] Key facts: TSMC sees $52.3-$54.3B Q4 revenue; January report planned; ARK buys 25,733 shares
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T05:42:52+00:00",
+      "published_utc": "2026-12-25T05:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
