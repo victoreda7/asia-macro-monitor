@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T05:22:50.034048+00:00
+Última coleta: 2026-12-25T05:33:09.132511+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
-  🇨🇳 China          956
+  🇨🇳 China          957
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  662
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
+  - [china] 中国、消費・民間投資拡大へ財政措置強化 財政省27年方針（ロイター）
   - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
   - [china] What has Trump said on bill passed by Congress to restrict China’s access to AI chips?
   - [china] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
@@ -27,7 +29,6 @@ Total: 3000 manchetes
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
   - [china] China Says US Chip Curbs Will Backfire, Spurring Breakthroughs
   - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
-  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
@@ -41,6 +42,7 @@ Total: 3000 manchetes
   - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
+  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation, halving the maturity amount, and the unm
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Key facts: TSMC sees $52.3-$54.3B Q4 revenue; January report planned; ARK buys 25,733 shares
   - [japan] Japan gov't approves record 151 tril. yen budget, tax cut funding unclear
   - [japan] JGB Issuance Plan for FY2027
-  - [japan] Core inflation in Japan’s capital hits 1-1/2 year high, cements case for more BOJ hikes
-  - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T05:22:50+00:00",
+      "published_utc": "2026-12-25T05:33:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

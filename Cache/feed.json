@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T05:22:50.034048+00:00",
- "collected_at_utc": "2026-12-25T05:22:50.034048+00:00",
+ "generated_at_utc": "2026-12-25T05:33:09.132511+00:00",
+ "collected_at_utc": "2026-12-25T05:33:09.132511+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1064,
-  "china": 956,
+  "china": 957,
   "taiwan": 318,
-  "korea": 662
+  "korea": 661
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -107,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:21:05+00:00"
+   "newest": "2026-12-25T05:26:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -174,22 +190,6 @@
    "newest": "2026-12-24T17:46:24+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-25T14:07:30+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-25T13:39:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:03:17+00:00"
+   "newest": "2026-12-25T01:39:32+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T05:12:26+00:00"
+   "newest": "2026-12-25T05:30:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T04:54:19+00:00"
+   "newest": "2026-12-25T05:14:38+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 575
+  "ked_global": 576,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TOKYO MARKET CLOSE-FX market action subdued on Christmas",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48001E:0-tokyo-market-close-fx-market-action-subdued-on-christmas/",
+   "published_utc": "2026-12-25T05:25:38+00:00",
+   "title_original": "TOKYO MARKET CLOSE-FX market action subdued on Christmas",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c77636788c005aa7"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "中国、消費・民間投資拡大へ財政措置強化 財政省27年方針（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tUi1qNF9OR3k3cHd4Wi0xTVBWUU8xMmNsdWV5RXVSVjd4THNFUEs3SlExSm13SDY1VW8xVHZBcngyMjJIS1FqMlYxaHJ6UzhOQ2FrUXhUTTQ1SDB4V3BMcFBqaGtaLVRPTmxXOXFFVkFjLWM3VkR0N2VXV0dTTTQ?oc=5",
+   "published_utc": "2026-12-25T05:14:38+00:00",
+   "title_original": "中国、消費・民間投資拡大へ財政措置強化 財政省27年方針（ロイター）",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb37dce350dfb154"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -521,24 +557,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe0742cb67fcb712"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRl9kUDY5dGxrU1lBbzQ4RGFHQWFvR2ZmSnkwSWxOTTdzeHoyMXh5U3FFblFWWUdFN0xLcTJKUGpQRTV5TXIyblFScDBWMXJhSF9TQ2czOGNkSm0wZk05YncxbDhZVzZORnF1d0ZfSjdxUEZBTVN3c0EtNTdnYkFFRGxId1ZMRmRwSGNKYk5R?oc=5",
-   "published_utc": "2026-12-25T03:30:41+00:00",
-   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘 (ABEMA TIMES)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5682a56d749af2ec"
   },
   {
    "source_id": "yahoo_business",
@@ -765,6 +783,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
+   "published_utc": "2026-12-25T02:30:37+00:00",
+   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "nhk_politics",
@@ -1479,6 +1515,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f6ec845db081193f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiaHJQc1RJcDRIT0RUZGpBYjBUUHNIdmFOUk1uNVhYRjE5ZzVQcHZUcFktRXQ4UDNPYXJIS2tCRXFiT1dYNEg4MVlCRkRWRU9jZW5oeVZyRFY?oc=5",
+   "published_utc": "2026-12-24T23:24:18+00:00",
+   "title_original": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "71894ea3569f5498"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52055,57 +52108,6 @@
    "live_wire": false,
    "manual": false,
    "id": "977c1c57c5095f7a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Climbs Amid Rising Intervention Risks",
-   "url": "https://www.tradingview.com/news/dpa_afx:1d4a340bb6a23:0-yen-climbs-amid-rising-intervention-risks/",
-   "published_utc": "2026-12-03T13:05:31+00:00",
-   "title_original": "Yen Climbs Amid Rising Intervention Risks",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2e7735a6211bbd43"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "S.Korean investors target niche Japanese stocks as weak yen sweetens buying power",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51S25nNDJKV0pPajJjUkVhZ0I2OTFnMGlVWGc1WUpnNkI2RWJEYzNFdUtMWjdBdTRYVDhpbmJwT2w0aFNkdEVGellmUE1ITFpnVEU0YVk0UDBRMmpqOHdlR1A4Z05QRXEwSnNnNWhINkxpcExFS3c?oc=5",
-   "published_utc": "2026-12-03T12:53:00+00:00",
-   "title_original": "S.Korean investors target niche Japanese stocks as weak yen sweetens buying power",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a86cf19fca6729fa"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财富号",
-   "title_en": "The central bank will carry out 800 billion three-month buyout reverse repurchase #reverse repurchase #liquidity # central bank",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4dXYzb0JQYngwcFZvRVp6bmN0R2dLdWEwaEFTS0dOaHRuSnNZMTcxeWpfbURWNVlTMnZMYmxnYjlZb25LXzAwdU1pVnNDWUhwNERtSW8yVWJta0pNWXJYMTNTZUQ5Z2lZdXh3?oc=5",
-   "published_utc": "2026-12-03T12:28:00+00:00",
-   "title_original": "央行将开展8000亿3个月买断式逆回购#逆回购#流动性#央行",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "afd1f40deca74261"
   },
   {
    "source_id": "manual_ia",
