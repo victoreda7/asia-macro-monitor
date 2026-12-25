@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T12:42:48.809139+00:00",
- "collected_at_utc": "2026-12-25T12:42:48.809139+00:00",
+ "generated_at_utc": "2026-12-25T12:52:51.548625+00:00",
+ "collected_at_utc": "2026-12-25T12:52:51.548625+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T01:50:00+00:00"
   },
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-25T12:30:23+00:00"
+   "newest": "2026-12-25T12:48:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T07:08:39+00:00"
+   "newest": "2026-12-25T11:53:57+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 620
+  "ked_global": 621
  },
  "items": [
   {
@@ -364,6 +364,23 @@
    "live_wire": false,
    "manual": false,
    "id": "008ddec43738a8e7"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHJFZTMzdXh3YktjZkF3aGRYeUJUdjgxSkNlUldldkJfeWtmVlB6Skx2cFd3U0RkX0d1bUlPQ0d5TUJJZW1KRWVZcGVCVjlEYnR2c0FXU3ZCelZZSUNjZm5rTDdCVHcycWttWjFJMkVFSnZBU2o3c0NpS0hPcE1oQmZ1cW14VTdIZGJGWTBsejNVSjJfcC1Sem1sb3BKYkhwSWQtQjM1bGpaLUF4ZHBVMW0wNkRjZXZwQTFJdEpzTQ?oc=5",
+   "published_utc": "2026-12-25T11:53:57+00:00",
+   "title_original": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0cc7484c2d6b38ff"
   },
   {
    "source_id": "tradingview_live",
@@ -398,6 +415,23 @@
    "live_wire": false,
    "manual": false,
    "id": "78cd967bcce7b8e2"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5",
+   "published_utc": "2026-12-25T11:06:16+00:00",
+   "title_original": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d43a8e0f1f4dcf77"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -750,23 +784,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6a23c54e8b67c47d"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHJFZTMzdXh3YktjZkF3aGRYeUJUdjgxSkNlUldldkJfeWtmVlB6Skx2cFd3U0RkX0d1bUlPQ0d5TUJJZW1KRWVZcGVCVjlEYnR2c0FXU3ZCelZZSUNjZm5rTDdCVHcycWttWjFJMkVFSnZBU2o3c0NpS0hPcE1oQmZ1cW14VTdIZGJGWTBsejNVSjJfcC1Sem1sb3BKYkhwSWQtQjM1bGpaLUF4ZHBVMW0wNkRjZXZwQTFJdEpzTQ?oc=5",
-   "published_utc": "2026-12-25T06:33:45+00:00",
-   "title_original": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0cc7484c2d6b38ff"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1312,23 +1329,6 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
-   "title_en": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVdaNjVoWnd3VmJBOXBHNlhLRW9BV1Byb2VVbDR0Ulc1V0VsZmxQaDJ4ekZZQmNXY2JqQXRkZy14Vmp5WFlsV0wwb3ctMHNiTHM1Zy1uN25IenBMTk15R0F4YU5tUFpIdnRzVGFYazJ2anhiUnA3b250UExoR0phMFJTLWY1c2MwQkd1WU5uMDhsaElyUHJmRGk2VUdJcFZHUk1aenFrSTRRMS1QNUpkNlF3?oc=5",
-   "published_utc": "2026-12-25T03:12:00+00:00",
-   "title_original": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a99b526edc552d9"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
    "title_en": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVdaNjVoWnd3VmJBOXBHNlhLRW9BV1Byb2VVbDR0Ulc1V0VsZmxQaDJ4ekZZQmNXY2JqQXRkZy14Vmp5WFlsV0wwb3ctMHNiTHM1Zy1uN25IenBMTk15R0F4YU5tUFpIdnRzVGFYazJ2anhiUnA3b250UExoR0phMFJTLWY1c2MwQkd1WU5uMDhsaElyUHJmRGk2VUdJcFZHUk1aenFrSTRRMS1QNUpkNlF3?oc=5",
    "published_utc": "2026-12-25T03:12:00+00:00",
@@ -1868,6 +1868,23 @@
    "live_wire": false,
    "manual": false,
    "id": "639fd05aceb656e3"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVdaNjVoWnd3VmJBOXBHNlhLRW9BV1Byb2VVbDR0Ulc1V0VsZmxQaDJ4ekZZQmNXY2JqQXRkZy14Vmp5WFlsV0wwb3ctMHNiTHM1Zy1uN25IenBMTk15R0F4YU5tUFpIdnRzVGFYazJ2anhiUnA3b250UExoR0phMFJTLWY1c2MwQkd1WU5uMDhsaElyUHJmRGk2VUdJcFZHUk1aenFrSTRRMS1QNUpkNlF3?oc=5",
+   "published_utc": "2026-12-25T00:29:18+00:00",
+   "title_original": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3a99b526edc552d9"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52094,24 +52111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "34021edb074171fe"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "news.qq.com",
-   "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95MC1hZGlrUm5qR1B0QUhSR09IWVRQRklXRndFUkJnRmxjdVJDQTdoelFjaEFEb3ExZzVZVTc0cEZuSGNTSW44WHRMMzJidEJhSE41dnFR?oc=5",
-   "published_utc": "2026-12-04T00:28:11+00:00",
-   "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74d2448dd775dcd6"
   },
   {
    "source_id": "manual_ia",

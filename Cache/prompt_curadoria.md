@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T12:42:48.809139+00:00
+Última coleta: 2026-12-25T12:52:51.548625+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -18,8 +18,10 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen
+  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
   - [china] China’s central bank vows to maintain financial market stability
+  - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
@@ -40,7 +42,6 @@ Total: 3000 manchetes
   - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
   - [japan] Liquidity Indicators in the JGB Markets (November)
   - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
-  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Japan government approves FY2027 draft budget | NHK WORLD-JAPAN News
   - [japan] Japan government approves FY2027 draft budget
   - [china] China plans higher fiscal spending in 2027 to support economic growth
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China to Accelerate Fiscal Spending in 2027 to Support Economy
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [china] China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
-  - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T12:42:49+00:00",
+      "published_utc": "2026-12-25T12:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
