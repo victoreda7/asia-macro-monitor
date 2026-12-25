@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T18:16:57.011793+00:00
+Última coleta: 2026-12-25T18:23:07.251698+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1078
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
   - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
   - [japan] Liquidity Indicators in the JGB Markets (November)
   - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
-  - [japan] Japan government approves FY2027 draft budget | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T18:16:57+00:00",
+      "published_utc": "2026-12-25T18:23:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
