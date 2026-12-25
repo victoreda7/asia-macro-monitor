@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T13:22:51.174137+00:00
+Última coleta: 2026-12-25T13:33:05.092050+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1073
   🇨🇳 China          950
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
+  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
@@ -33,6 +34,7 @@ Total: 3000 manchetes
   - [japan] Electricity charges for January usage fall at all 10 major companies
   - [china] Chinese yuan weakens as U.S. chip restrictions spur trade war fears
   - [china] Trump agrees to sign chip export control bill, Beijing reiterates that it will counterattack | Cross-Strait
+  - [japan] Environmental assessment costs for the Nishi-Kyushu Shinkansen in the 2017 budget proposal for Shin-Tosu-Takeo
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
   - [japan] Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than th
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
   - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
-  - [china] China to Accelerate Fiscal Spending in 2027 to Support Economy
-  - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T13:22:51+00:00",
+      "published_utc": "2026-12-25T13:33:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
