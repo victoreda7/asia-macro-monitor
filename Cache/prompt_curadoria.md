@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T06:22:50.743065+00:00
+Última coleta: 2026-12-25T06:32:48.621715+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          955
+  🇯🇵 Japão          1067
+  🇨🇳 China          954
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan government approves FY2027 draft budget
+  - [china] China plans higher fiscal spending in 2027 to support economic growth
   - [china] Concerns grow over ``NVIDIA semiconductors in Iranian drones'' China seeks use in nuclear weapons facilities, 
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation, halving the maturity amount, and the unm
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
-  - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
-  - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T06:22:51+00:00",
+      "published_utc": "2026-12-25T06:32:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
