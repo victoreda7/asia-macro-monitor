@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T06:32:48.621715+00:00",
- "collected_at_utc": "2026-12-25T06:32:48.621715+00:00",
+ "generated_at_utc": "2026-12-25T06:42:52.782147+00:00",
+ "collected_at_utc": "2026-12-25T06:42:52.782147+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 954,
+  "japan": 1068,
+  "china": 953,
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T15:28:36+09:00"
+   "newest": "2026-12-25T15:38:25+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T15:23:39+09:00"
+   "newest": "2026-12-25T15:37:19+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T06:32:25+00:00"
+   "newest": "2026-12-25T06:42:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:44:56+00:00"
+   "newest": "2026-12-25T06:12:22+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 582
+  "ked_global": 583
  },
  "items": [
   {
@@ -382,6 +382,23 @@
    "id": "f49a8e8d4bcedbe2"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Price increase rate in Tokyo's 23 wards is 3.1%, at 3% level for the first time in a year and a half, \"Nippon Soba\" has more than doubled, and the price increase for the new iPhone is also affected",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TZHZpTjd4Wl94WFlFNGxXNjdmNF9qN2NCZmJNYU9zOEIxYmI2eV9IRmFaYi1JQ1R6NlIyRXhjRU90aUF6U0Vid2Y3Z2NwbVE4dXktMm14ZzNWcGlVTTdJamNrLTgtekZpdkREandhV00xMWJhc0kyc01SaERGMVk?oc=5",
+   "published_utc": "2026-12-25T06:12:22+00:00",
+   "title_original": "東京23区の物価上昇率3.1％に 1年半ぶりの3％台 「日本そば」は2倍超え 新型iPhone値上げの影響も",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3337da954262268b"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "Concerns grow over ``NVIDIA semiconductors in Iranian drones'' China seeks use in nuclear weapons facilities, Russia... | Politics, Economy, Investment | Toyo Keizai Online",
@@ -399,8 +416,8 @@
    "id": "53b2be5527b78914"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T05:55:50+00:00",
@@ -414,7 +431,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_jp_investing",
@@ -1935,8 +1952,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1950,7 +1967,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2815,8 +2832,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -2831,7 +2848,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4916,8 +4933,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -4930,7 +4947,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -6076,8 +6093,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -6091,7 +6108,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52094,23 +52111,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d3d97c275a260bd3"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Jensen Huang returns to hot seat over Nvidia's chip sales to China",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-returns-to-hot-seat-over-nvidia-s-chip-sales-to-china",
-   "published_utc": "2026-12-03T15:32:53.387743+00:00",
-   "title_original": "Jensen Huang returns to hot seat over Nvidia's chip sales to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0a7ec9b9c89b9bf8"
   },
   {
    "source_id": "manual_ia",
