@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T07:03:06.133052+00:00
+Última coleta: 2026-12-25T07:13:12.177138+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          953
+  🇯🇵 Japão          1069
+  🇨🇳 China          952
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [japan] Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen
   - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
   - [japan] Liquidity Indicators in the JGB Markets (November)
   - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
-  - [japan] [Breaking News] Prime Minister Takaichi's ``Responsible and Proactive Fiscal First Year Budget'' Cabinet appro
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T07:03:06+00:00",
+      "published_utc": "2026-12-25T07:13:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

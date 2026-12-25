@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T07:03:06.133052+00:00",
- "collected_at_utc": "2026-12-25T07:03:06.133052+00:00",
+ "generated_at_utc": "2026-12-25T07:13:12.177138+00:00",
+ "collected_at_utc": "2026-12-25T07:13:12.177138+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 953,
+  "japan": 1069,
+  "china": 952,
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 54.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:11:43+00:00"
+   "newest": "2026-12-25T06:37:13+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T07:01:51+00:00"
+   "newest": "2026-12-25T07:03:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:30:40+00:00"
+   "newest": "2026-12-24T23:28:40+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T06:45:00+00:00"
+   "newest": "2026-12-25T06:57:47+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 585
+  "ked_global": 586
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z07C:0-ogaki-kyoritsu-bank-ltd-to-buy-back-up-to-0-97-of-own-shares-worth-3-billion-yen/",
+   "published_utc": "2026-12-25T07:02:42+00:00",
+   "title_original": "Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6d378a81450c4330"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -4538,23 +4555,6 @@
    "id": "0d44f8fa826932ed"
   },
   {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
-   "published_utc": "2026-12-24T00:52:20+00:00",
-   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b026c9466591cda9"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan’s key services inflation stays elevated in November",
@@ -4776,6 +4776,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c34b959e2012a176"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+   "published_utc": "2026-12-23T22:48:00+00:00",
+   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b026c9466591cda9"
   },
   {
    "source_id": "tradingview_live",
@@ -52091,23 +52108,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1200a8ff7af6d86d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Sen. Britt Spars With Huang Over Chip Sales to China — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203007092:0-sen-britt-spars-with-huang-over-chip-sales-to-china-wsj/",
-   "published_utc": "2026-12-03T17:20:00+00:00",
-   "title_original": "Sen. Britt Spars With Huang Over Chip Sales to China — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b0f0eea6c6081d3e"
   },
   {
    "source_id": "manual_ia",
