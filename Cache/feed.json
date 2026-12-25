@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T14:23:20.608112+00:00",
- "collected_at_utc": "2026-12-25T14:23:20.608112+00:00",
+ "generated_at_utc": "2026-12-25T14:32:52.101751+00:00",
+ "collected_at_utc": "2026-12-25T14:32:52.101751+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1074,
-  "china": 949,
+  "china": 948,
   "taiwan": 318,
-  "korea": 659
+  "korea": 660
  },
- "elapsed_s": 61.6,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:17:43+00:00"
+   "newest": "2026-12-24T02:13:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T11:06:15+00:00"
+   "newest": "2026-12-25T14:16:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 630
+  "ked_global": 631
  },
  "items": [
   {
@@ -4942,6 +4942,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c19b74ecab5ac1f1"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "South Korea's US$600 billion chip hub faces memory cycle risks",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeW1NVS1wSHVSeFJxUmxkOU5pajd0ZGVUd3NyaTdoOXVXLUM3SGtYV1Y0eFp1YmFydkNVck11V1NmeTljX1hrX0FzM0s1X1NQM3lDMklBc19RYnMxWWxELXlPTlpFNHJ2QTE4VHZQc0VaRUpadXNFNE5idHhMVEtCenlEWEhUTUdqNlZpMGEyMk9Da19oSmVMNHIxMWZ2MG5M?oc=5",
+   "published_utc": "2026-12-24T01:16:48+00:00",
+   "title_original": "South Korea's US$600 billion chip hub faces memory cycle risks",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "be31a8064fb8b0fe"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52097,23 +52114,6 @@
    "live_wire": false,
    "manual": false,
    "id": "221285e086da8c86"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
-   "published_utc": "2026-12-04T00:55:00+00:00",
-   "title_original": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2f01700a328140ef"
   },
   {
    "source_id": "manual_ia",
