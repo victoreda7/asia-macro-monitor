@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T10:33:09.615827+00:00",
- "collected_at_utc": "2026-12-25T10:33:09.615827+00:00",
+ "generated_at_utc": "2026-12-25T10:42:49.476211+00:00",
+ "collected_at_utc": "2026-12-25T10:42:49.476211+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 659
  },
- "elapsed_s": 47.4,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:00:47+00:00"
+   "newest": "2026-12-25T02:55:19+00:00"
   },
   {
    "source_id": "ft",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-25T10:06:21+00:00"
+   "newest": "2026-12-25T10:18:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T06:33:45+00:00"
+   "newest": "2026-12-25T07:08:39+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:31:18+00:00"
+   "newest": "2026-12-25T08:32:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 607
+  "ked_global": 608
  },
  "items": [
   {
@@ -6653,6 +6653,24 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "미디어스",
+   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbElnQ2NPU3B2blMtTm1xeDBtREFsRVVyY29Dd3Q5ejRRWlFIeEhZUGxRNnJEM1EwTmwtWmZZbkFZVW93T0pWVUhqNm5XVXdRNV9RYXNSUnNLUUMzUnB1SHF4YVo0aEVpSFgwWNIBcEFVX3lxTE9tZGlRSzItSE9yeTYxLTBlWnM2aXI2eU1jYVpnZ09RTWhldGFmNUptdXdYWVVsZkdseUtWOFRXN2VEazJUZHpWY19OQTlFUFM3d3hXSlRNYk5qVnNKMFFGbV8zTmlhVTlUQWo0UjBMZjc?oc=5",
+   "published_utc": "2026-12-23T07:20:00+00:00",
+   "title_original": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ec4a3841e24a83d4"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "뉴시안",
    "title_en": "The Bank of Korea said, “If the interest rate is raised by 0.75% point, housing prices in the metropolitan area will fall by up to 11.3%.”",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45ek5JYXhKeDAzc1RNek1FOEJKS19tMy11NmxCTnMxX1ljSTdTVU1GVFNzMFpFN1VnaXpUUUl5Zm1OYXdvQlpGWk54VTVmSE1HTDl5VFhGbjlWV0RwMk43b1Q0RFRVVDdYdTY0Yg?oc=5",
@@ -6685,24 +6703,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0902495d4dc56369"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "대한경제",
-   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QSDRNNzhPa2NpRHNBWEpKaGV6Y0pibmJxN3o3YUZRYmxSdFhSeVBmdmFUVWFXbkQ4dzlOa19xRE9JS05QNUZVTDlrWnBZaVRMY1hxcWJmZGlJVjBnY1RQT2xuSUUzZklBejZIMktiU3pVREU?oc=5",
-   "published_utc": "2026-12-23T06:41:24+00:00",
-   "title_original": "한은 “금리 0.75%p 인상시 서울 집값 11.3% 하락 효과”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5533e51ec7823e0"
   },
   {
    "source_id": "gn_jp_kyodo",
