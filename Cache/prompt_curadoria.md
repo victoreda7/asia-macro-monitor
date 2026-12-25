@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T04:52:52.505033+00:00
+Última coleta: 2026-12-25T05:02:57.696736+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
+  - [china] Trump confirmed it! The "Chip Export Control Act" will be signed｜China counterattacks! Intended to commemorate
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [china] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Interest Rate (December 24 2026)
-  - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
-  - [japan] Japan's cabinet approves record budget, raising sustainability questions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T04:52:53+00:00",
+      "published_utc": "2026-12-25T05:02:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
