@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T04:42:52.035036+00:00
+Última coleta: 2026-12-25T04:52:52.505033+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          958
+  🇯🇵 Japão          1063
+  🇨🇳 China          957
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [china] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
   - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
   - [japan] Japan’s record budget rides tax windfall, but long-term fiscal risks loom
   - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
+  - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY27
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
@@ -41,8 +43,8 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040
   - [china] The central bank launches 200 billion yuan MLF operation today
   - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
-  - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [japan] Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates
+  - [china] The central bank will carry out 200 billion yuan of MLF operations to maintain sufficient liquidity
   - [china] Weekly Must-Read: China’s AI Industry Races to Rebuild Its Chip Supply Chain
   - [taiwan] Key facts: TSMC sees $52.3-$54.3B Q4 revenue; January report planned; ARK buys 25,733 shares
   - [japan] Japan gov't approves record 151 tril. yen budget, tax cut funding unclear
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest Rate (December 24 2026)
   - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
   - [japan] Japan's cabinet approves record budget, raising sustainability questions
-  - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
-  - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T04:42:52+00:00",
+      "published_utc": "2026-12-25T04:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
