@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T13:53:12.156613+00:00",
- "collected_at_utc": "2026-12-25T13:53:12.156613+00:00",
+ "generated_at_utc": "2026-12-25T14:02:49.759965+00:00",
+ "collected_at_utc": "2026-12-25T14:02:49.759965+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 659
  },
- "elapsed_s": 37.6,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T08:52:08+00:00"
+   "newest": "2026-12-25T01:33:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T22:28:08+09:00"
+   "newest": "2026-12-25T22:55:47+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T13:50:44+00:00"
+   "newest": "2026-12-25T14:00:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 627
+  "ked_global": 628
  },
  "items": [
   {
@@ -32931,23 +32931,6 @@
    "id": "23585651382c0f53"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "U.S. \"encouraged\" by Japan's higher defense spending plan: spokesman",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2NV9fYWZ1Wl9NbktUNWdfMDlsY25tMy0zY3ZHRU41Nk9ON2JOTm1Ea3FHVjhoMmozV202T3ZlZnRBVktsNmxsRkt2UFNmakV1SnY0SnRtVjAtQQ?oc=5",
-   "published_utc": "2026-12-12T08:36:35+00:00",
-   "title_original": "U.S. \"encouraged\" by Japan's higher defense spending plan: spokesman",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0495a6544a065aa1"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Lin Jialong meets with Ito Yasuichi and hopes that Taiwan and Japan will accelerate the promotion of the Economic and Trade Partnership Agreement | Politics",
@@ -32981,6 +32964,23 @@
    "live_wire": false,
    "manual": false,
    "id": "14f14a33c3c11870"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "U.S. \"encouraged\" by Japan's higher defense spending plan: spokesman",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2NV9fYWZ1Wl9NbktUNWdfMDlsY25tMy0zY3ZHRU41Nk9ON2JOTm1Ea3FHVjhoMmozV202T3ZlZnRBVktsNmxsRkt2UFNmakV1SnY0SnRtVjAtQQ?oc=5",
+   "published_utc": "2026-12-12T08:00:00+00:00",
+   "title_original": "U.S. \"encouraged\" by Japan's higher defense spending plan: spokesman",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0495a6544a065aa1"
   },
   {
    "source_id": "gn_tw_digitimes",
