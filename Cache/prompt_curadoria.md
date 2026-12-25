@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T07:42:50.874182+00:00
+Última coleta: 2026-12-25T07:52:52.011368+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
   - [japan] Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than th
   - [japan] Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen
@@ -31,7 +32,6 @@ Total: 3000 manchetes
   - [china] China plans higher fiscal spending in 2027 to support economic growth
   - [japan] Price increase rate in Tokyo's 23 wards is 3.1%, at 3% level for the first time in a year and a half, "Nippon 
   - [china] Concerns grow over ``NVIDIA semiconductors in Iranian drones'' China seeks use in nuclear weapons facilities, 
-  - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [korea] South Korea customs agency says suspected AI hack exposed data of about 860,000 people
   - [japan] Bank of Japan releases results of connection experiment for on-chain support for central bank money (new econo
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T07:42:51+00:00",
+      "published_utc": "2026-12-25T07:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
