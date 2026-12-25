@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T10:52:51.108160+00:00
+Última coleta: 2026-12-25T11:02:47.985491+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          953
+  🇨🇳 China          952
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  659
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump Retreats on China Chip Bill Veto Threat
+  - [korea] South Korea customs says suspected AI hack leaked personal data
   - [china] China's central bank vows to maintain financial market stability
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
-  - [china] Trump Retreats on China Chip Bill Veto Threat
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
   - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
   - [china] What has Trump said on bill passed by Congress to restrict China’s access to AI chips?
-  - [china] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T10:52:51+00:00",
+      "published_utc": "2026-12-25T11:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
