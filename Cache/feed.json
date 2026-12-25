@@ -1,40 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T05:33:09.132511+00:00",
- "collected_at_utc": "2026-12-25T05:33:09.132511+00:00",
+ "generated_at_utc": "2026-12-25T05:42:51.812421+00:00",
+ "collected_at_utc": "2026-12-25T05:42:51.812421+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 957,
+  "japan": 1066,
+  "china": 956,
   "taiwan": 318,
-  "korea": 661
+  "korea": 660
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 34.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T05:12:22+00:00"
+   "newest": "2026-12-25T05:38:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:26:00+00:00"
+   "newest": "2026-12-25T05:24:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -187,7 +171,23 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T17:46:24+00:00"
+   "newest": "2026-12-25T05:34:49+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-25T14:41:11+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-25T14:41:11+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T01:39:32+00:00"
+   "newest": "2026-12-25T02:03:17+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T05:30:58+00:00"
+   "newest": "2026-12-25T05:41:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T05:14:38+00:00"
+   "newest": "2026-12-25T05:33:15+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,11 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 576,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 577
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure against rising mortgage interest rates",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97500",
+   "published_utc": "2026-12-25T05:40:20+00:00",
+   "title_original": "国交省 住宅ローン金利上昇で対策 10年固定型を提供へ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5c37060e9381e239"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Takaichi: Budget will drive growth, help fiscal stability",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mQUF2YV9GS2kteGtNVFc4b1lzcFZtUlJjQVYxcTBwWEVnNkVCM3hTakNSZFFrYl95ZjBpVl9LNndLa2R6YUwwNGVLaHhRZ3dWNGdpcnBtdHBVbERGS2RMeGctQQ?oc=5",
+   "published_utc": "2026-12-25T05:34:49+00:00",
+   "title_original": "Takaichi: Budget will drive growth, help fiscal stability",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "289dc77ee5818100"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -368,16 +401,18 @@
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
-   "title_en": "中国、消費・民間投資拡大へ財政措置強化 財政省27年方針（ロイター）",
+   "title_en": "China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year policy (Reuters)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tUi1qNF9OR3k3cHd4Wi0xTVBWUU8xMmNsdWV5RXVSVjd4THNFUEs3SlExSm13SDY1VW8xVHZBcngyMjJIS1FqMlYxaHJ6UzhOQ2FrUXhUTTQ1SDB4V3BMcFBqaGtaLVRPTmxXOXFFVkFjLWM3VkR0N2VXV0dTTTQ?oc=5",
    "published_utc": "2026-12-25T05:14:38+00:00",
    "title_original": "中国、消費・民間投資拡大へ財政措置強化 財政省27年方針（ロイター）",
    "region": "china",
    "topics": [
-    "fiscal"
+    "fiscal",
+    "activity",
+    "signaling"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "bb37dce350dfb154"
@@ -557,6 +592,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fe0742cb67fcb712"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRl9kUDY5dGxrU1lBbzQ4RGFHQWFvR2ZmSnkwSWxOTTdzeHoyMXh5U3FFblFWWUdFN0xLcTJKUGpQRTV5TXIyblFScDBWMXJhSF9TQ2czOGNkSm0wZk05YncxbDhZVzZORnF1d0ZfSjdxUEZBTVN3c0EtNTdnYkFFRGxId1ZMRmRwSGNKYk5R?oc=5",
+   "published_utc": "2026-12-25T03:30:41+00:00",
+   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘 (ABEMA TIMES)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5682a56d749af2ec"
   },
   {
    "source_id": "yahoo_business",
@@ -783,24 +836,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
-   "published_utc": "2026-12-25T02:30:37+00:00",
-   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "nhk_politics",
@@ -1519,16 +1554,17 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "Jiemian.com",
-   "title_en": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
+   "title_en": "Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan MLF operation on December 25",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiaHJQc1RJcDRIT0RUZGpBYjBUUHNIdmFOUk1uNVhYRjE5ZzVQcHZUcFktRXQ4UDNPYXJIS2tCRXFiT1dYNEg4MVlCRkRWRU9jZW5oeVZyRFY?oc=5",
    "published_utc": "2026-12-24T23:24:18+00:00",
    "title_original": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
-    "monetary"
+    "monetary",
+    "fx"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "71894ea3569f5498"
@@ -2400,7 +2436,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -2412,7 +2448,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "37a8a1da878f66f6"
+   "id": "8645b74158ec3091"
   },
   {
    "source_id": "focus_taiwan",
@@ -2452,8 +2488,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
-   "published_utc": "2026-12-24T12:04:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
+   "published_utc": "2026-12-24T12:04:00+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -2464,7 +2500,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9dd55c64555eef41"
+   "id": "9466ee67b42dea88"
   },
   {
    "source_id": "gn_kr_ked",
@@ -12661,6 +12697,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "同花顺财经",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
+   "published_utc": "2026-12-21T01:27:27+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9311d73a7558cd7d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -13252,24 +13306,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "CAIJING.COM.CN",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
-   "published_utc": "2026-12-20T09:37:04+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -52074,40 +52110,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ea74087774cfc3c"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFdabW56eFJDZnFmWjNVb3JfZmh1TXdaMXZKaG1sNXhhdGpsbXVkMUxJaDZEWEd2VXBJZm1DaS1xVHlkWndHQjFFc2tiUmhKOXZKZ21wZ3dESGpmbE1GRkVDQ19mOVd6MUU3TEZkSkVwcENaamxHVGVXeTJvS1RhNGpCd2x4bDNfSHJwN3JXZzZDRHk3Rk1iUXBETl94WDc5czB0S012bFFnZDhtNDBVR2JYaw?oc=5",
-   "published_utc": "2026-12-03T14:14:54+00:00",
-   "title_original": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b7b044b957f1e0c6"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "동아일보",
-   "title_en": "[At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per year.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcEpBUm5SSkRBOThDZEU5ZUhQS2JTdUQtVHBVZHAwbWEzVTF3X19JVElNcFB1Wmdzd01iV1NQRThqSlB6QVppS3JZcERDVTJuVTdoSkVLalZhTGFnWXdyd3VOSnhKSHowUF9xYWR0MWlfSWpQWFHSAWZBVV95cUxOODNGd042bVRsTGtxZW91VlVhZWhJUm1Bal84Y2pLR2VKc2lteExVazZ1V2xOUW5odlppZHc0WDBSb2lkcWpNXzBGQjN3d3NRc2cxNHlKZFh0VldDSVUyS2N3S3RKNXc?oc=5",
-   "published_utc": "2026-12-03T14:09:00+00:00",
-   "title_original": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "977c1c57c5095f7a"
   },
   {
    "source_id": "manual_ia",
