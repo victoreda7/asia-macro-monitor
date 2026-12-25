@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T12:03:11.962243+00:00",
- "collected_at_utc": "2026-12-25T12:03:11.962243+00:00",
+ "generated_at_utc": "2026-12-25T12:12:52.073654+00:00",
+ "collected_at_utc": "2026-12-25T12:12:52.073654+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 952,
+  "japan": 1070,
+  "china": 951,
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T11:18:20+00:00"
+   "newest": "2026-12-25T11:36:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-25T10:10:49+00:00"
+   "newest": "2026-12-25T12:10:54+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T12:00:00+00:00"
+   "newest": "2026-12-25T12:00:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T11:35:42+00:00"
+   "newest": "2026-12-25T11:59:14+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-25T11:56:17+00:00"
+   "newest": "2026-12-25T12:06:06+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,28 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 616
+  "ked_global": 617
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen, and the high market color is clear, including defense spending of 13.4 trillion yen and AI investment quota... What will happen to the consumption tax cut and financial resources [N Star Commentary] (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1TmxBWTdxdlh6N3lubnA2WTRidkI3RFJDX0QtTXViTWJpa0ZjS0kxa2xVSzlxa3RLRXotWmVTNmIxSERrcTdIb1J3RFdQYzhjc2pqdWsxRTRLTDNHU2UtMFFkSDlXSGozUkVSYlpsOVhObUhsVEZTd25FOV9wdVU?oc=5",
+   "published_utc": "2026-12-25T11:59:14+00:00",
+   "title_original": "2027年度予算案が閣議決定 過去最大151兆円超、防衛費13.4兆円やAI投資枠など高市カラー鮮明に…消費減税や財源の行方は【Nスタ解説】（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "008ddec43738a8e7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2228,6 +2247,24 @@
    "live_wire": false,
    "manual": false,
    "id": "71894ea3569f5498"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪网",
+   "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTTNCR21IR0pPRG5heGtmZ0RJdVVOZTYxSExkeWgxRU4xeW5laEt5M01LaW14V0Z3SGJhWERkblR0NDFNZl9NanBUcjJBNFRsbXJzWTRMMzZ0YW83NDdzd3V1U01WR2t6XzYtMUlEdmhpWU1TN0NoMGV6RFJEYnVsUGlR?oc=5",
+   "published_utc": "2026-12-24T23:04:44+00:00",
+   "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a44b5fe842462fbf"
   },
   {
    "source_id": "tradingview_live",
@@ -4691,24 +4728,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0deccf768017d98a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
-   "published_utc": "2026-12-24T01:37:50+00:00",
-   "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "38c66652b4b24171"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52094,24 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a83c75a11b9d87fb"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Jiemian.com",
-   "title_en": "Jiemian Morning Post | The central bank will launch an 800 billion yuan buyout reverse repurchase operation; DeepSeek releases AI systemic risk management policy",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TRmo2b2hsU1c0TmRsRFdzRGZJdVF3RGtMWHEzY0JFV2Fmd3BNckpNSlc0SEpxVG9rQlBvOGJ6MXA4WWtaN2JsM1VqYVJoVmFSZnhDS3JMOUg?oc=5",
-   "published_utc": "2026-12-03T23:40:30+00:00",
-   "title_original": "界面早报 | 央行将开展8000亿元买断式逆回购操作；DeepSeek发布AI系统性风险管理政策",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "764fee86150ebb64"
   },
   {
    "source_id": "manual_ia",

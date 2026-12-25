@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T12:03:11.962243+00:00
+Última coleta: 2026-12-25T12:12:52.073654+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          952
+  🇯🇵 Japão          1070
+  🇨🇳 China          951
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [japan] The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen
   - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
   - [china] China’s central bank vows to maintain financial market stability
   - [china] Trump Retreats on China Chip Bill Veto Threat
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [china] China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
   - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
-  - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T12:03:12+00:00",
+      "published_utc": "2026-12-25T12:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
