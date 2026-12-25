@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T06:13:05.981191+00:00
+Última coleta: 2026-12-25T06:22:50.743065+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
@@ -17,7 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [china] ｢イラン製ドローンにエヌビディア半導体｣で高まる懸念 中国は核兵器関連施設での使用を模索､ロシアは… | 政治・経済・投資 | 東洋経済オンライン
+  - [china] Concerns grow over ``NVIDIA semiconductors in Iranian drones'' China seeks use in nuclear weapons facilities, 
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [korea] South Korea customs agency says suspected AI hack exposed data of about 860,000 people
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
   - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
+  - [china] China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
   - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
   - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
   - [china] What has Trump said on bill passed by Congress to restrict China’s access to AI chips?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
   - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T06:13:06+00:00",
+      "published_utc": "2026-12-25T06:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
