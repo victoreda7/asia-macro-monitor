@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T00:22:50.050272+00:00",
- "collected_at_utc": "2026-12-25T00:22:50.050272+00:00",
+ "generated_at_utc": "2026-12-25T00:33:12.865785+00:00",
+ "collected_at_utc": "2026-12-25T00:33:12.865785+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1058,
-  "china": 953,
-  "taiwan": 319,
-  "korea": 670
+  "japan": 1057,
+  "china": 954,
+  "taiwan": 320,
+  "korea": 669
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 36.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:59:21+00:00"
+   "newest": "2026-12-24T08:00:47+00:00"
   },
   {
    "source_id": "ft",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T08:50:00+09:00"
+   "newest": "2026-12-25T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T08:30:21+09:00"
+   "newest": "2026-12-25T09:26:23+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T08:54:24+09:00"
+   "newest": "2026-12-25T09:26:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T00:18:00+00:00"
+   "newest": "2026-12-25T00:22:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T23:44:39+00:00"
+   "newest": "2026-12-25T00:24:50+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T23:15:00+00:00"
+   "newest": "2026-12-25T00:18:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,13 +339,65 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:03:29+00:00"
+   "newest": "2026-12-24T07:16:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 544
+  "ked_global": 545
  },
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 24 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-25T00:30:00+00:00",
+   "title_original": "Interest Rate (December 24 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "639fd05aceb656e3"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+   "published_utc": "2026-12-25T00:26:23+00:00",
+   "title_original": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d1eff8bccb853f22"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves FY27 budget proposal (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rT3VKRWNZQkV0QTU2Y2RKaDI3OUVTMWgxS0VFRlZkNzlRdkdLS2hEbURSQnFHMkRKYldiM1I5V0lkSmEtdmhKU0lBeVBEWHR6U1ppaFRpb1NiSnE5NHB1am5uT1VOU196OFdqSjdQRm5pQ21OM1V0RjR1ZnlyT2c?oc=5",
+   "published_utc": "2026-12-25T00:23:07+00:00",
+   "title_original": "公債依存度26.1％に抑制、高市財政「責任」を死守 27年度予算案を閣議決定（ロイター）",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b529f3a0f0add948"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,6 +414,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0368897bd31760e5"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Trump said he would sign the chip export control bill to emphasize the good relations between the United States and China | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TSmRLMUk3bHVqSjBnWjFIbGVRdHNJVFNwNlpiNmxyaXlGM0NZbVRzRHRVM0RLYndaUGR4N3J0a2xYOFpWNm1MaDBIbGdESGRsLVBtQ2NDWG1TTFFBbWRV?oc=5",
+   "published_utc": "2026-12-25T00:18:00+00:00",
+   "title_original": "川普稱將簽署晶片出口管制法案強調美中關係良好| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aea42d38e4f21981"
   },
   {
    "source_id": "tradingview_live",
@@ -396,6 +466,23 @@
    "live_wire": true,
    "manual": false,
    "id": "9c4c42bc1990a067"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Tokyo prices rose 3.1% in December, the highest level in 1 year and 6 months (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tSnlWRVBsR3dURGpzdVR5bUFVTWdULTBpZDktUkpXNjVicmtVSm5IV18xQ0pTRjJIYmVNUmJTT05yRjhnYnlqN1N2c3E3WWpKSVQ1VF9NVmE3TXVMZzlvQVpSU3NDTW1zQWwzbk1LdUVCbVN4dl9qT1BQckdCMjA?oc=5",
+   "published_utc": "2026-12-24T23:58:54+00:00",
+   "title_original": "12月東京物価3.1％上昇 1年6か月ぶり高水準（共同通信）",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b619245a125aedfe"
   },
   {
    "source_id": "nhk_economy",
@@ -863,8 +950,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -878,7 +965,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1521,7 +1608,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1533,7 +1620,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "focus_taiwan",
@@ -1568,6 +1655,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fc05ec75c583f4ea"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1761,8 +1866,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1777,7 +1882,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2185,6 +2290,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4b11a5802809273b"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUJyX2xHVU9OUGxKSVhIU282ckFkVGJZQnU5cFNrZDIxVXFYY0VjRVB4SWl1eVNRMHFXZDk0MjJ1ZXozUkFGbFBqYzdXdFVQcXVES0dOc1VHLWJqdE4xUTc0clR2TUd0V2FEN1ZRZ1VOd05hWmN4YzBHeGZYcXdEMWtwZjM5NmMwbG1pd3BB?oc=5",
+   "published_utc": "2026-12-24T08:00:47+00:00",
+   "title_original": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01e328d2f26d7156"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3296,23 +3418,6 @@
    "id": "1b2b1ab04dab81f5"
   },
   {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 23 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-24T00:30:00+00:00",
-   "title_original": "Interest Rate (December 23 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "411a6d50abe290e0"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "SK Hynix to commit $10 billion to AI and semiconductor fund",
@@ -3345,24 +3450,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -3811,8 +3898,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3825,7 +3912,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -4954,8 +5041,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4969,7 +5056,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -11696,24 +11783,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
-   "published_utc": "2026-12-21T01:27:27+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9311d73a7558cd7d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -12305,6 +12374,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CAIJING.COM.CN",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
+   "published_utc": "2026-12-20T09:37:04+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -52012,94 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b2663b5cf51e7bcb"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan mulls 300 bil. yen for rare earth development off remote island",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZzZDem9IQ2ZST3E0T2hRTkRXbXIzc1pDVlJSZUh1SkRLT09BdGhueUJWUjhuX3ZocUJfSkIzbndmNGUySm1BRFNQWF91ZHVUZTUwb1FxZEV0dw?oc=5",
-   "published_utc": "2026-12-03T08:00:00+00:00",
-   "title_original": "Japan mulls 300 bil. yen for rare earth development off remote island",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79b99d8566d1cff9"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Sendai City Council December regular meeting opens to submit supplementary budget bill that includes costs to counter soaring prices for welfare facilities (KHB East Japan Broadcasting)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BMHYta0JnSkVMWjFxTlpVbm1ITTdmc2hERHM1Q2s5cXgteDVmX0lTYVJQMnBPY0hvSzNwRlFmUU40cHZ4SkU5WThEWTF4aXBSWmFfa3ZjRXRmNURBWHlQYmNabGg4SVQxXzBlcHBNdnlYZTBWLUhnUjVrWjljMFk?oc=5",
-   "published_utc": "2026-12-03T07:52:16+00:00",
-   "title_original": "福祉施設への物価高騰対策費を含む補正予算案を提出 仙台市議会１２月定例会が開会（khb東日本放送）",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "343d504959c2757f"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction bill agreed to question-and-answer session tomorrow",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85511",
-   "published_utc": "2026-12-03T07:51:54+00:00",
-   "title_original": "参院 自民・立民 国対委員長 消費税減税法案 あす質疑で合意",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1ba250d56ac52671"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Fed Signals Key For Direction of Yen — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203001306:0-fed-signals-key-for-direction-of-yen-market-talk/",
-   "published_utc": "2026-12-03T07:47:00+00:00",
-   "title_original": "Fed Signals Key For Direction of Yen — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f2e6992e9b8ec678"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korean won hits 26-month high against US dollar",
-   "url": "https://www.koreaherald.com/article/10958471",
-   "published_utc": "2026-12-03T07:44:31+00:00",
-   "title_original": "S. Korean won hits 26-month high against US dollar",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e29243e4281f6467"
   },
   {
    "source_id": "manual_ia",

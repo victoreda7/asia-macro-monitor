@@ -7,19 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T00:22:50.050272+00:00
+Última coleta: 2026-12-25T00:33:12.865785+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          953
-  🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  670
+  🇯🇵 Japão          1057
+  🇨🇳 China          954
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (December 24 2026)
+  - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
+  - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
   - [japan] Japan's cabinet approves record budget, raising sustainability questions
+  - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
   - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
+  - [japan] Tokyo prices rose 3.1% in December, the highest level in 1 year and 6 months (Kyodo News)
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL
   - [japan] Trade Statistics (First 10 Days of December 2026 [Provisional])
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Trump to sign China AI chip crackdown bill despite retaliation threat
   - [taiwan] Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December
   - [korea] SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks' Profit
-  - [korea] Samsung Earns 99% of Its Profit From Chips as Stock Rises 1.6%
-  - [china] Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China
-  - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
-  - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
-  - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T00:22:50+00:00",
+      "published_utc": "2026-12-25T00:33:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
