@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T01:52:51.990918+00:00
+Última coleta: 2026-12-25T02:03:07.334500+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          957
+  🇯🇵 Japão          1060
+  🇨🇳 China          956
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
+  - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
   - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040
+  - [china] The central bank launches 200 billion yuan MLF operation today
   - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [japan] Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates
@@ -34,6 +36,7 @@ Total: 3000 manchetes
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Japan’s cabinet approves record budget, raising sustainability questions
   - [japan] Interest Rate (December 24 2026)
+  - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
   - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
   - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.
   - [japan] JAPAN DEC TOKYO TOTAL CPI +3.1% Y/Y (NOV +2.8%); MEDIAN FORECAST +3.1% (RANGE: +2.9% to +3.2%)
-  - [japan] JAPAN DEC TOKYO CORE CPI (EX-FRESH FOOD) +3.1% Y/Y (NOV REVISED +2.8%), MEDIAN FORECAST +3.1% (RANGE: +3.0% TO
-  - [japan] Tokyo Dec core CPI rises 3.1% yr/yr
-  - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T01:52:52+00:00",
+      "published_utc": "2026-12-25T02:03:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
