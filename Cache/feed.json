@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T09:52:49.540170+00:00",
- "collected_at_utc": "2026-12-25T09:52:49.540170+00:00",
+ "generated_at_utc": "2026-12-25T10:02:52.515715+00:00",
+ "collected_at_utc": "2026-12-25T10:02:52.515715+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 659
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T18:31:53+09:00"
+   "newest": "2026-12-25T18:56:19+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T18:45:37+09:00"
+   "newest": "2026-12-25T18:51:04+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:54:53+00:00"
+   "newest": "2026-12-25T03:00:13+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T09:42:25+00:00"
+   "newest": "2026-12-25T09:56:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T08:32:36+00:00"
+   "newest": "2026-12-25T05:31:18+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 603
+  "ked_global": 604
  },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+   "published_utc": "2026-12-25T09:51:04+00:00",
+   "title_original": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b7e9748ea94deca2"
+  },
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
@@ -1409,24 +1427,6 @@
    "live_wire": false,
    "manual": false,
    "id": "805ccf63e1a98769"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "[Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-   "published_utc": "2026-12-25T02:32:15+00:00",
-   "title_original": "【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f32854865fd9731b"
   },
   {
    "source_id": "gn_jp_yahoo",
