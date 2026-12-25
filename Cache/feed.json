@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T02:32:49.312625+00:00",
- "collected_at_utc": "2026-12-25T02:32:49.312625+00:00",
+ "generated_at_utc": "2026-12-25T02:42:53.264774+00:00",
+ "collected_at_utc": "2026-12-25T02:42:53.264774+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1058,
-  "china": 958,
+  "china": 957,
   "taiwan": 319,
-  "korea": 665
+  "korea": 666
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T01:33:42+00:00"
+   "newest": "2026-12-25T00:57:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T11:23:23+09:00"
+   "newest": "2026-12-25T11:32:15+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T11:23:23+09:00"
+   "newest": "2026-12-25T11:36:12+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T02:18:01+00:00"
+   "newest": "2026-12-25T02:40:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-25T00:32:40+00:00"
+   "newest": "2026-12-25T02:31:52+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T10:30:00+09:00"
+   "newest": "2026-12-25T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,12 +343,47 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 558
+  "ked_global": 559
  },
  "items": [
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
+   "title_en": "Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
+   "published_utc": "2026-12-25T02:36:12+00:00",
+   "title_original": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "805ccf63e1a98769"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "[Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+   "published_utc": "2026-12-25T02:32:15+00:00",
+   "title_original": "【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fb6466f2991d51f1"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T02:23:23+00:00",
@@ -362,25 +397,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-   "published_utc": "2026-12-25T02:21:08+00:00",
-   "title_original": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "409d066e735e8dee"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "nhk_politics",
@@ -818,23 +835,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b619245a125aedfe"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
-   "published_utc": "2026-12-24T23:54:24+00:00",
-   "title_original": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "805ccf63e1a98769"
   },
   {
    "source_id": "tradingview_live",
@@ -1320,8 +1320,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1335,7 +1335,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2010,6 +2010,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
@@ -2183,8 +2201,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -2199,7 +2217,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2518,6 +2536,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5d6c4510ea625209"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Food Exports Pay Off” ... Dongwon Surpasses 10 Trillion Won in Sales",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bb2RRb1ZoU2VrU1p6RWpTbS1YNUlDOXlGb0szM2RVcEdYMXo3TjloSVFlWTd1aG9jN3BhYjdZYWpUWVNMZ0M3QThScEc3aC1sNEo0?oc=5",
+   "published_utc": "2026-12-24T08:39:44+00:00",
+   "title_original": "“Food Exports Pay Off” ... Dongwon Surpasses 10 Trillion Won in Sales",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "98c9bdc4b4615515"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3786,24 +3821,6 @@
    "id": "2427eac2e3df975d"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
@@ -4250,8 +4267,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -4264,7 +4281,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -5410,8 +5427,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -5425,7 +5442,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52086,24 +52103,6 @@
    "live_wire": false,
    "manual": false,
    "id": "420b7cb61713f95b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtal9mZDZTXzRTdWJfVkI1M0lyeXpjcEVhOE1udjF1bHB5emZXVlV5QlRhRUhMOG5TY0h3aUVZa3ZBNk5ZOXNFVFdnMEVOY1lZLXc?oc=5",
-   "published_utc": "2026-12-03T09:49:15+00:00",
-   "title_original": "央行12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a498980d9c041ba4"
   },
   {
    "source_id": "manual_ia",

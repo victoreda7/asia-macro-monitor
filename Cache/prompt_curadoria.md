@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T02:32:49.312625+00:00
+Última coleta: 2026-12-25T02:42:53.264774+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
-  🇨🇳 China          958
+  🇨🇳 China          957
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  665
+  🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
+  - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
-  - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
   - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
@@ -44,7 +45,6 @@ Total: 3000 manchetes
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
   - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
   - [japan] Tokyo prices rose 3.1% in December, the highest level in 1 year and 6 months (Kyodo News)
-  - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL
   - [japan] Trade Statistics (First 10 Days of December 2026 [Provisional])
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T02:32:49+00:00",
+      "published_utc": "2026-12-25T02:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
