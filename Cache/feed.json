@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-25T07:22:49.640069+00:00",
- "collected_at_utc": "2026-12-25T07:22:49.640069+00:00",
+ "generated_at_utc": "2026-12-25T07:37:02.128119+00:00",
+ "collected_at_utc": "2026-12-25T07:37:02.128119+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 16,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,14 +11,206 @@
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 287.6,
  "sources": [
+  {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "name": "DIGITIMES",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "name": "Focus Taiwan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "name": "Investing Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "name": "NHK World EN",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "name": "PBoC 中文",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "name": "Reuters China",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "name": "Reuters Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_reuters",
+   "name": "Reuters Taiwan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "name": "SCMP Economy",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "name": "Yonhap",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -30,30 +222,6 @@
    "newest": "2026-12-25T16:00:00+09:00"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T05:21:00+00:00"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T01:10:00+00:00"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "name": "DIGITIMES",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T02:55:19+00:00"
-  },
-  {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
@@ -62,20 +230,12 @@
    "newest": "2026-12-25T05:00:18+00:00"
   },
   {
-   "source_id": "gn_tw_focus",
-   "name": "Focus Taiwan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T01:50:00+00:00"
-  },
-  {
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 41,
+   "count": 44,
    "error": "",
-   "newest": "2026-12-25T11:07:35+08:00"
+   "newest": "2026-12-25T15:19:46+08:00"
   },
   {
    "source_id": "investing_live",
@@ -102,36 +262,12 @@
    "newest": "2026-12-24T22:26:04+00:00"
   },
   {
-   "source_id": "gn_jp_investing",
-   "name": "Investing Japan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T06:33:45+00:00"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T18:40:14+00:00"
-  },
-  {
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
    "count": 25,
    "error": "",
    "newest": "2026-12-25T11:30:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T06:12:37+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -142,14 +278,6 @@
    "newest": "2026-12-25T07:00:00+00:00"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T03:02:00+00:00"
-  },
-  {
    "source_id": "mof_jp",
    "name": "MOF Japan",
    "ok": true,
@@ -158,28 +286,12 @@
    "newest": "2026-12-25T09:52:00+09:00"
   },
   {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T07:00:00+00:00"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "name": "NHK World EN",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T06:24:54+00:00"
-  },
-  {
    "source_id": "nhk_politics",
    "name": "NHK 政治",
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T16:18:33+09:00"
+   "newest": "2026-12-25T16:28:49+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +299,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T16:00:54+09:00"
+   "newest": "2026-12-25T16:30:57+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -198,46 +310,6 @@
    "newest": ""
   },
   {
-   "source_id": "gn_cn_pboc",
-   "name": "PBoC 中文",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T02:03:17+00:00"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "name": "Reuters China",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T04:54:35+00:00"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "name": "Reuters Japan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T04:58:28+00:00"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T06:37:13+00:00"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "name": "Reuters Taiwan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T04:58:28+00:00"
-  },
-  {
    "source_id": "scmp_business",
    "name": "SCMP Business",
    "ok": true,
@@ -246,52 +318,12 @@
    "newest": "2026-12-25T06:29:15+00:00"
   },
   {
-   "source_id": "gn_cn_scmp",
-   "name": "SCMP Economy",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T02:40:12+00:00"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T16:00:00+00:00"
-  },
-  {
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T07:20:00+00:00"
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T23:28:40+00:00"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T14:03:30+00:00"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T06:57:47+00:00"
+   "newest": "2026-12-25T07:33:58+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -302,50 +334,76 @@
    "newest": "2026-12-25T04:18:01+00:00"
   },
   {
-   "source_id": "gn_kr_yonhap",
-   "name": "Yonhap",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T00:33:02+00:00"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T06:10:00+00:00"
-  },
-  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
    "count": 20,
    "error": "",
    "newest": "2026-12-25T15:00:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-25T05:25:41+00:00"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-24T04:03:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 587
+  "gn_asia_bloomberg": 1,
+  "gn_cn_caixin": 1,
+  "gn_tw_digitimes": 1,
+  "gn_tw_focus": 1,
+  "gn_jp_investing": 1,
+  "ked_global": 588,
+  "gn_kr_ked": 1,
+  "gn_kr_herald": 1,
+  "gn_jp_kyodo": 1,
+  "gn_cn_nbs": 1,
+  "gn_jp_nhkworld": 1,
+  "gn_cn_pboc": 1,
+  "gn_cn_reuters": 1,
+  "gn_jp_reuters": 1,
+  "gn_kr_reuters": 1,
+  "gn_tw_reuters": 1,
+  "gn_cn_scmp": 1,
+  "gn_tw_taipeitimes": 1,
+  "gn_tw_udn": 1,
+  "gn_cn_xinhua": 1,
+  "gn_jp_yahoo": 1,
+  "gn_kr_yonhap": 1,
+  "gn_tw_cna": 1,
+  "gn_kr_mk": 1,
+  "gn_kr_bok": 1
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0CF:0-kajima-corporation-to-launch-tender-offer-fudo-tetra-for-5-800-yen-per-share/",
+   "published_utc": "2026-12-25T07:33:58+00:00",
+   "title_original": "Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "baf21f3c359b411c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z02A:0-nishimatsuya-chain-co-ltd-to-buy-back-up-to-1-16-of-shares-worth-1-billion-yen/",
+   "published_utc": "2026-12-25T07:31:05+00:00",
+   "title_original": "Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d067e5182fb3988"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -518,8 +576,8 @@
    "id": "53b2be5527b78914"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T05:55:50+00:00",
@@ -533,7 +591,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "tradingview_live",
@@ -2140,8 +2198,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2155,7 +2213,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3020,8 +3078,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3036,7 +3094,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5121,8 +5179,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5135,7 +5193,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -6281,8 +6339,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -6296,7 +6354,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52073,40 +52131,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d90b9b19e7d60a4f"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3dneS1GTHVZVkxOU1BlTHRUN2lBUDhzaWdDQldwMFNvQVZ2SURRMzk1SV9OWmxZWkI3Wk1qOXNMR1BqbkE4LVFTeU5LMU5ua21renJubXFSb1VoRV9ydF9uSVZOdnRQLUZYbHE1U1ZNSFphTS1tTWppUlAtLTVOYnhlUmlQWEoteFdQT1dJVnV6Z29YczJKdVV4MG1uemNEQXhzY3drMm93c0tBLUQ1blBQdHFHdw?oc=5",
-   "published_utc": "2026-12-03T18:53:45+00:00",
-   "title_original": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "697f07c3aeb72a22"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
-   "url": "https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
-   "published_utc": "2026-12-03T17:42:44+00:00",
-   "title_original": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8de204feaba8f337"
   },
   {
    "source_id": "manual_ia",
