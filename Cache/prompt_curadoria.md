@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T04:52:50.773434+00:00
+Última coleta: 2026-12-26T05:02:51.521566+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -38,9 +38,9 @@ Total: 3000 manchetes
   - [japan] Budget for next year decided; effectiveness focused on whether growth can be achieved
   - [japan] Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
+  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
-  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [taiwan] Taiwan bars China drones from its supply chain
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T04:52:51+00:00",
+      "published_utc": "2026-12-26T05:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
