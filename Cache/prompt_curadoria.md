@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T01:52:52.420493+00:00
+Última coleta: 2026-12-26T02:03:13.015900+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1087
-  🇨🇳 China          947
+  🇯🇵 Japão          1088
+  🇨🇳 China          946
   🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Health Insurance Association to keep national average insurance premium rate unchanged at 9.9% next year
   - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
-  - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T01:52:52+00:00",
+      "published_utc": "2026-12-26T02:03:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
