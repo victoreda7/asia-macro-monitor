@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T00:32:51.077936+00:00
+Última coleta: 2026-12-26T00:42:51.683946+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1087
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
   - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
   - [korea] South Korea’s 3.8% Growth Forecast Masks Eight-Year Low in Job Creation
   - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
-  - [japan] Electricity charges for January usage fall at all 10 major companies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T00:32:51+00:00",
+      "published_utc": "2026-12-26T00:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
