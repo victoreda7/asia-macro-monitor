@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T11:53:10.258765+00:00
+Última coleta: 2026-12-26T12:02:48.295193+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -37,7 +37,6 @@ Total: 3000 manchetes
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
-  - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] Japan's SBI to Launch Yen-Based Tokenized MMF
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
@@ -56,6 +55,7 @@ Total: 3000 manchetes
   - [japan] Japanese Cabinet approves record US$937bn budget
   - [taiwan] Taiwan bars China drones from its supply chain
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
+  - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T11:53:10+00:00",
+      "published_utc": "2026-12-26T12:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
