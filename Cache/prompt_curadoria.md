@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T21:52:50.274862+00:00
+Última coleta: 2026-12-26T22:02:52.320294+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          946
-  🇹🇼 Taiwan         315
+  🇯🇵 Japão          1090
+  🇨🇳 China          948
+  🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
   - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
   - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
   - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Budget for next year decided; effectiveness focused on whether growth can be achieved
   - [japan] Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
-  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T21:52:50+00:00",
+      "published_utc": "2026-12-26T22:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

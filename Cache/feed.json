@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-26T21:52:50.274862+00:00",
- "collected_at_utc": "2026-12-26T21:52:50.274862+00:00",
+ "generated_at_utc": "2026-12-26T22:02:52.320294+00:00",
+ "collected_at_utc": "2026-12-26T22:02:52.320294+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 946,
-  "taiwan": 315,
+  "japan": 1090,
+  "china": 948,
+  "taiwan": 314,
   "korea": 648
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-26T21:48:20+00:00"
+   "newest": "2026-12-26T21:20:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T21:30:06+00:00"
+   "newest": "2026-12-26T21:53:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-27T06:30:00+09:00"
+   "newest": "2026-12-27T06:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 826
+  "ked_global": 827
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... \"The millionaire's 100,000 tsubo\" turned \"Yoyogi Uehara\", 4 minutes from Shinjuku, into a luxury residential area | Life | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968567?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-26T21:45:00+00:00",
+   "title_original": "老後の大邸宅を建てるはずが､嫌になって分譲した…新宿から4分の｢代々木上原｣を高級住宅地に変えた\"大富豪の10万坪\" | ライフ | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d4109d4f61dbed1c"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -1453,6 +1470,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9b83a4ddccb50c4b"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China to Increase Fiscal Spending in 2027 to Spur Domestic Demand",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0J4dkZRdnZZaFJUSERzQlFCYlJDUTQtYThJZ2JZbldxbzJ2eXZuVVVFM1NaV0ZNbWFTaWlZV2g4X0tiaDJCZ0RQclIzeE5tZTF5cUROMG1TYWE3LXZ4VUdFalUwbWFGaVMzXzB3a255Q09zY2N6LVhuNTh2TFMwM1dvMHVRMDlzSWZFS2NGY0R6V3dORS11TkNMbVRiakRUOHlreUdwTm53YjktMXoyVjlpaXhZTGl6RUo0Tg?oc=5",
+   "published_utc": "2026-12-25T09:47:00+00:00",
+   "title_original": "China to Increase Fiscal Spending in 2027 to Spur Domestic Demand",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "205f29f0426dac89"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -3854,6 +3888,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published_utc": "2026-12-24T17:56:00+00:00",
+   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -52076,58 +52127,6 @@
    "live_wire": true,
    "manual": false,
    "id": "759acc36d2eddf07"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "TSMC obtains approval to invest US$1.88 billion in Sony joint venture",
-   "url": "https://focustaiwan.tw/business/202612040021",
-   "published_utc": "2026-12-04T12:24:39+00:00",
-   "title_original": "TSMC obtains approval to invest US$1.88 billion in Sony joint venture",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e0d233deeb9ae51d"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Former Foreign Minister Iwaya revised the three security documents: “Defense costs should not be covered by tax increases”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86611",
-   "published_utc": "2026-12-04T11:58:49+00:00",
-   "title_original": "岩屋前外相 安保3文書改定“防衛費 増税で賄うべきでない”",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9d0aeabfd8269a44"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnlteWlFcTdDZXpFZXZGc2lZSE5tOGRNbjBkcWVHU0VweDdxdEVDLUZnTnRaYTNTYzhCN0dMLTZrbWlBTGk5NTVJT2dWRUQwRG14VWlBdVJhQnZXQ2duQ1A1dGgwc1hKMkJONE9mMm43U0RSTVo5TTVSb085bDdqZi1UQVJ1eXRPNkxmWkdBOFN5dC0wc1dyVnY2eHV3bXg0bUNYbkJldERFVGNoU29seFl3?oc=5",
-   "published_utc": "2026-12-04T11:32:53+00:00",
-   "title_original": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9065c17aefebbac4"
   },
   {
    "source_id": "manual_ia",
