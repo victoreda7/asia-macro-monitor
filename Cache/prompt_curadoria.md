@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T23:22:49.158419+00:00
+Última coleta: 2026-12-26T23:32:50.085954+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
-  🇨🇳 China          947
+  🇨🇳 China          945
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  648
+  🇰🇷 Coreia do Sul  650
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix Completes Development and Begins Mass Production of 'HBM4E'
+  - [korea] SK hynix Inc. Begins Mass Production of HBM4E
   - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
   - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
   - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike
   - [japan] Budget for next year decided; effectiveness focused on whether growth can be achieved
   - [japan] Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch
-  - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
-  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T23:22:49+00:00",
+      "published_utc": "2026-12-26T23:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
