@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-26T07:52:51.798658+00:00",
- "collected_at_utc": "2026-12-26T07:52:51.798658+00:00",
+ "generated_at_utc": "2026-12-26T08:02:50.764190+00:00",
+ "collected_at_utc": "2026-12-26T08:02:50.764190+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
+  "japan": 1090,
   "china": 944,
-  "taiwan": 319,
+  "taiwan": 318,
   "korea": 648
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "error": "",
    "newest": "2026-12-26T06:57:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T07:41:44+00:00"
+   "newest": "2026-12-26T08:00:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:06:01+00:00"
+   "newest": "2026-12-26T06:55:41+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 739
+  "ked_global": 740
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits",
+   "url": "https://www.tradingview.com/news/tradingview:35c857a0de0fd:0-key-facts-asml-sales-abroad-may-be-affected-by-chip-export-bill-fears-china-service-limits/",
+   "published_utc": "2026-12-26T08:00:00+00:00",
+   "title_original": "Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5fc012462b4e485c"
+  },
   {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
@@ -2786,6 +2804,24 @@
    "id": "8b3fdeab57ac40e7"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Japan's FY 2027 draft defense budget surges to record 13 tril. yen",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wX284NkNCampadHZjSzhsaTVNNlhMMjZKdDg2RE14NTNjTzd1b0ZYcDl4MXpHeXM1S1daa3hETTEyZjZkemlSWDBGMzFCUGQzR1drVW52Yml0Zw?oc=5",
+   "published_utc": "2026-12-25T00:31:00+00:00",
+   "title_original": "BREAKING NEWS: Japan's FY 2027 draft defense budget surges to record 13 tril. yen",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a43e804ff6cb792"
+  },
+  {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
    "title_en": "Interest Rate (December 24 2026)",
@@ -4424,23 +4460,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6494a3074de263f1"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Jiemian.com",
-   "title_en": "The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the second quarter of 2027 | Macro 6 p.m.",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYVo0NG11UUhXdFNiNC1pQ0Rla2JxN3MzUjhJQ0pTWVZ4ZEEzQXNDY2t3MklFdG9FRnhqR3BzdjcydE1FUzEwbDJwMzF1UUoxTlo5Zkdtdjk?oc=5",
-   "published_utc": "2026-12-24T10:05:43+00:00",
-   "title_original": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e31a29b44e217d3b"
   },
   {
    "source_id": "gn_jp_investing",
@@ -6698,6 +6717,23 @@
    "id": "efbdad605aa818c0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the second quarter of 2027 | Macro 6 p.m.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91WDZ1a0VOQTFPUWY2T1UyRXY1YXU2aFBQR1RkTE1DTWtsSmtsNFk3NzNvVDJJSkYtY2FDb09lX3QxbUZUaDY4M3ZpNzdVMllwUFNUREVn?oc=5",
+   "published_utc": "2026-12-23T18:00:00+00:00",
+   "title_original": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3dca3b207dc8e6d9"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
    "title_en": "US-China Chip Fight Spills Into Rare Earths — Why USAR Stock Is Surging",
@@ -8620,6 +8656,24 @@
    "live_wire": false,
    "manual": false,
    "id": "6f6a2f09ce1a529f"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Japan's new debt issuance in FY 2027 budget to total 39.5 tril. yen: PM",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZ3NtVkVKdGtaaGhzWDZCc3NhcTBydWc0ZmNRZEs5RTNlRm9KWjBQVzJzMmdVNVlWWXNhbVdMcUFFa3NXVDYzVlJPRDN5TnJiN0JKSUZ6OFlBQQ?oc=5",
+   "published_utc": "2026-12-23T04:14:00+00:00",
+   "title_original": "BREAKING NEWS: Japan's new debt issuance in FY 2027 budget to total 39.5 tril. yen: PM",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "85a898befe1c095b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52072,58 +52126,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d989e88fc9cae8d3"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant",
-   "url": "https://focustaiwan.tw/society/202612040015",
-   "published_utc": "2026-12-04T09:00:22+00:00",
-   "title_original": "Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e87c0c77119b0e8f"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "US tightens AI chip controls, pushing China's CSPs toward domestic sourcing",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObE1zUHNjdzhKcHVIQ0dDWEpTOTd5NmM5X2g1cFRMR3ZFNUE1Y09GcUFxcXlIb2IxQWgwUUVJR2tHX19Kdlh5OFBqcnR4cWR1MXFFYjRFQnFqbG5sbDcwdTl0ZDZKZVVtck1nQnNubFNQZ3h2TGRCNE1RdVBMX0ZDVlE5cmRvbW9h?oc=5",
-   "published_utc": "2026-12-04T08:55:52+00:00",
-   "title_original": "US tightens AI chip controls, pushing China's CSPs toward domestic sourcing",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "903086f673299c0a"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Kioxia to buy more land for NAND expansion in Japan",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE44MXRWNmFKNFNJT2lzbmlSMndKTGZzem9iVVJBakJFWi16cEw0N0RFejFrWVIyaWxGek51a0o1cW9pRE5YTVJUVC1IaWpTeXpRUjF0TTJsNWpMSy11Mm9rWXhVUEFKbWcxQ1pMTUhQaktfUHhkaGI1NFJSWGU0NkwtRHRCSGFDQWVIUVRkN1pyc3cyMGJv?oc=5",
-   "published_utc": "2026-12-04T08:45:00+00:00",
-   "title_original": "Kioxia to buy more land for NAND expansion in Japan",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b33763e830794dde"
   },
   {
    "source_id": "manual_ia",

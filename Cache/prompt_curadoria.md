@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T07:52:51.798658+00:00
+Última coleta: 2026-12-26T08:02:50.764190+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
+  🇯🇵 Japão          1090
   🇨🇳 China          944
-  🇹🇼 Taiwan         319
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
   - [japan] Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets
   - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
   - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
   - [china] The People's Bank of China continues to push for moderately loose monetary policy, evaluates the bond market, 
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
-  - [japan] Prime Minister Takaichi's budget proposal of 151 trillion yen, the largest ever, ``increases quality employmen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T07:52:52+00:00",
+      "published_utc": "2026-12-26T08:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
