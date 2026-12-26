@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T07:02:51.085778+00:00",
- "collected_at_utc": "2026-12-26T07:02:51.085778+00:00",
+ "generated_at_utc": "2026-12-26T07:12:51.189997+00:00",
+ "collected_at_utc": "2026-12-26T07:12:51.189997+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 648
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -65,17 +65,17 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
-   "newest": "2026-12-26T04:50:00+00:00"
+   "newest": "2026-12-26T06:57:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 33,
+   "count": 34,
    "error": "",
-   "newest": "2026-12-26T13:05:32+08:00"
+   "newest": "2026-12-26T14:24:35+08:00"
   },
   {
    "source_id": "investing_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T07:00:00+00:00"
+   "newest": "2026-12-26T07:07:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T23:34:48+00:00"
+   "newest": "2026-12-26T05:36:07+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T05:03:00+00:00"
+   "newest": "2026-12-26T07:00:38+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-26T06:44:26+00:00"
+   "newest": "2026-12-26T07:09:05+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T06:55:41+00:00"
+   "newest": "2026-12-25T13:06:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 733
+  "ked_global": 734
  },
  "items": [
   {
@@ -381,6 +381,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b6c0d42386b8561b"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Taiwan manufacturing business sentiment edges up in November: Think tank",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JRjdHZm1VREk2aWg5T3ZUUGZ3T0haSVdpSTU2YzZXbDVvdjR5Q0QtcGxfN0k5aFlNWExtM3M1R0ZYQjlDd2JQZklOVmQwWXBEb1FROWtqQQ?oc=5",
+   "published_utc": "2026-12-26T06:57:00+00:00",
+   "title_original": "Taiwan manufacturing business sentiment edges up in November: Think tank",
+   "region": "taiwan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "459c142b38c0b2ab"
   },
   {
    "source_id": "yahoo_business",
@@ -52106,23 +52124,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c3b52f671af3892f"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
-   "url": "https://focustaiwan.tw/business/202612040013",
-   "published_utc": "2026-12-04T08:19:17+00:00",
-   "title_original": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b6f867ceadc97904"
   },
   {
    "source_id": "manual_ia",

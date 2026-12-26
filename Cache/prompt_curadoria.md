@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T07:02:51.085778+00:00
+Última coleta: 2026-12-26T07:12:51.189997+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
   - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
+  - [taiwan] Taiwan manufacturing business sentiment edges up in November: Think tank
   - [japan] Rising interest rates, increasing number of consultations regarding relocation?
   - [korea] Bank of Korea relocation to regional areas, what are the economic benefits? Test bed for monetary policy indep
   - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [japan] Prime Minister Takaichi's budget proposal of 151 trillion yen, the largest ever, ``increases quality employmen
   - [japan] Record-high budget proposal of 151 trillion yen: Prime Minister Koichi "to increase quality employment and wag
-  - [china] China warns of global supply chain chaos if Trump implements chip export control bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T07:02:51+00:00",
+      "published_utc": "2026-12-26T07:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
