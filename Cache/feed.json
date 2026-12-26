@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T04:03:02.053878+00:00",
- "collected_at_utc": "2026-12-26T04:03:02.053878+00:00",
+ "generated_at_utc": "2026-12-26T04:12:48.896762+00:00",
+ "collected_at_utc": "2026-12-26T04:12:48.896762+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 319,
   "korea": 646
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-26T02:33:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T02:04:58+00:00"
+   "newest": "2026-12-26T03:52:46+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T04:00:21+00:00"
+   "newest": "2026-12-26T04:12:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T03:46:00+00:00"
+   "newest": "2026-12-26T04:09:43+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 715
+  "ked_global": 716
  },
  "items": [
   {
@@ -3989,6 +3989,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
@@ -5886,24 +5904,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -22811,6 +22811,23 @@
    "id": "41456a56b55f7c3e"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTHc3OFFObWdqTXpsVWI2eHhaZ3NDcmk3c3lfUVZscXp1ZHlzNWpoZFFOVU9oNHhkb09JUEhNVHo5RGdBNXYtYlJob0lJQkRtNW5ZMDFMM3FlVUI4UHR0UkFkUE1XMmly?oc=5",
+   "published_utc": "2026-12-17T08:00:00+00:00",
+   "title_original": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a0f0cb47559b4333"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale",
@@ -24013,23 +24030,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6e45a3cd90914699"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTHc3OFFObWdqTXpsVWI2eHhaZ3NDcmk3c3lfUVZscXp1ZHlzNWpoZFFOVU9oNHhkb09JUEhNVHo5RGdBNXYtYlJob0lJQkRtNW5ZMDFMM3FlVUI4UHR0UkFkUE1XMmly?oc=5",
-   "published_utc": "2026-12-17T00:00:00+00:00",
-   "title_original": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a0f0cb47559b4333"
   },
   {
    "source_id": "gn_tw_digitimes",
