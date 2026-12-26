@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T10:52:54.116223+00:00",
- "collected_at_utc": "2026-12-26T10:52:54.116223+00:00",
+ "generated_at_utc": "2026-12-26T11:02:51.353131+00:00",
+ "collected_at_utc": "2026-12-26T11:02:51.353131+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 319,
   "korea": 647
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T23:58:31+00:00"
+   "newest": "2026-12-25T15:27:07+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T10:46:09+00:00"
+   "newest": "2026-12-26T11:00:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T08:58:30+00:00"
+   "newest": "2026-12-26T10:44:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:06:01+00:00"
+   "newest": "2026-12-26T10:47:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 757
+  "ked_global": 758
  },
  "items": [
   {
@@ -698,23 +698,6 @@
    "id": "86193e77ed8bb55c"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ3o3c1JqWTFLU0QyLXZyOTl2WE5VQmxMa2w2WGVRNGtiT1RJLTVJOEtXd2tBT3g5ZFphNElXampjWlB6ZWl4VzZfUk4xRi1KVUE?oc=5",
-   "published_utc": "2026-12-25T23:58:31+00:00",
-   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "da454d42288c0736"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Bloomingbit",
    "title_en": "Japan's SBI to Launch Yen-Based Tokenized MMF",
@@ -1027,6 +1010,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4fdb3db4ebb856c4"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "第一财经",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kREg3WEdrLW1tREJjMFBQT1lpRGpXUXMwWm9rS1d4S2N3YWdVOTZDeTBRYWFwUHpiQ3pfYjUzTzlndlJpOUFCTzNWZm9fRW1R?oc=5",
+   "published_utc": "2026-12-25T15:27:07+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ad325f4adbdbfc56"
   },
   {
    "source_id": "tradingview_live",
@@ -9392,7 +9392,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -9404,7 +9404,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
