@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T23:52:48.709024+00:00
+Última coleta: 2026-12-26T00:03:40.824316+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1083
@@ -49,6 +49,7 @@ Total: 3000 manchetes
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
+  - [korea] South Korea’s 3.8% Growth Forecast Masks Eight-Year Low in Job Creation
   - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
   - [japan] Electricity charges for January usage fall at all 10 major companies
   - [china] Chinese yuan weakens as U.S. chip restrictions spur trade war fears
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Environmental assessment costs for the Nishi-Kyushu Shinkansen in the 2017 budget proposal for Shin-Tosu-Takeo
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [korea] (LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site
-  - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T23:52:49+00:00",
+      "published_utc": "2026-12-26T00:03:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
