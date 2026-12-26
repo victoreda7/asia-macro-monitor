@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T04:32:51.571157+00:00
+Última coleta: 2026-12-26T04:42:53.536938+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
-  🇨🇳 China          947
+  🇨🇳 China          946
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  645
+  🇰🇷 Coreia do Sul  646
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea relocation to regional areas, what are the economic benefits? Test bed for monetary policy indep
   - [china] China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions
   - [china] Trump plans to sign new law to tighten chip exports China’s Ministry of Commerce: Seriously disrupting interna
   - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen
   - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
   - [china] China’s central bank vows to maintain financial market stability
-  - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T04:32:51+00:00",
+      "published_utc": "2026-12-26T04:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
