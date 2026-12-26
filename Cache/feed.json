@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-26T15:02:52.847647+00:00",
- "collected_at_utc": "2026-12-26T15:02:52.847647+00:00",
+ "generated_at_utc": "2026-12-26T15:12:51.534089+00:00",
+ "collected_at_utc": "2026-12-26T15:12:51.534089+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
-  "china": 946,
+  "japan": 1091,
+  "china": 945,
   "taiwan": 318,
   "korea": 646
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-26T14:18:19+00:00"
+   "newest": "2026-12-26T15:00:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T23:58:31+00:00"
+   "newest": "2026-12-25T15:27:07+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T15:00:00+00:00"
+   "newest": "2026-12-26T15:00:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 783
+  "ked_global": 784
  },
  "items": [
   {
@@ -732,23 +732,6 @@
    "id": "86193e77ed8bb55c"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ3o3c1JqWTFLU0QyLXZyOTl2WE5VQmxMa2w2WGVRNGtiT1RJLTVJOEtXd2tBT3g5ZFphNElXampjWlB6ZWl4VzZfUk4xRi1KVUE?oc=5",
-   "published_utc": "2026-12-25T23:58:31+00:00",
-   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "da454d42288c0736"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Bloomingbit",
    "title_en": "Japan's SBI to Launch Yen-Based Tokenized MMF",
@@ -855,8 +838,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -869,7 +852,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -890,8 +873,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -904,7 +887,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -1063,6 +1046,23 @@
    "id": "4fdb3db4ebb856c4"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "第一财经",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kREg3WEdrLW1tREJjMFBQT1lpRGpXUXMwWm9rS1d4S2N3YWdVOTZDeTBRYWFwUHpiQ3pfYjUzTzlndlJpOUFCTzNWZm9fRW1R?oc=5",
+   "published_utc": "2026-12-25T15:27:07+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ad325f4adbdbfc56"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Binance News",
    "title_en": "Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy",
@@ -1191,8 +1191,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -1207,7 +1207,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1331,8 +1331,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -1346,7 +1346,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -1581,8 +1581,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -1596,7 +1596,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1633,8 +1633,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -1648,7 +1648,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -3527,8 +3527,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -3542,7 +3542,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3749,23 +3749,6 @@
    "id": "0cc7484c2d6b38ff"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "published_utc": "2026-12-24T17:56:00+00:00",
-   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f2f7e522044ddd6"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
@@ -3781,24 +3764,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f19bb9c244173d6d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "每日经济新闻",
-   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBranljVzA1QldOVGh0QUFJbWx4S2sxal9wMGc4ajc3S2piWWhZeGdUTzN3RjEtaFF4MmNtM18yMHAwREtPUVl3dXhmRVNIaTFRSjdHYkxxcWdYSFBhZVNMSlZ1OTJrUQ?oc=5",
-   "published_utc": "2026-12-24T16:48:00+00:00",
-   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "49e8a57dffe266cf"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4355,6 +4320,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "huacheng.gz-cmc.com",
+   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTGdJOVBJeUJhemJQN3l0a01zN0VPZjQzNkFUZWVPTDZPcHEyX1hXYm1PSkl1UXJHeFYyOFBiNDZsRXRGSWQ3UmR6czhvYk9kMExSWWFscURfUW1yWEd6M2VlTmtZWjhTNVZoSm8zMUlYTUdsNmdvVngxSF83UDJ1LXNxbUk0MldVWEE?oc=5",
+   "published_utc": "2026-12-24T12:05:42+00:00",
+   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "23475072a2ed12ee"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
@@ -4545,8 +4528,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -4561,7 +4544,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6751,8 +6734,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -6765,7 +6748,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -22742,23 +22725,6 @@
    "id": "c5628f0e12b83a43"
   },
   {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUxqRXFkZ1RnSHZMenhmNjRpQWdXWHF2WTc1MHZ2UmpNZHdSRzRDR2hBWnJULTgySm9ORWpDU1M4NmhYRnAyZmZUdTJlTWpuSTBzNnRJZWVMU1B2Y2dLdk9WR05uWFkzb3Z1dkFKejV4SjUzWng4aFBoYlY1LXpCRURjTW5VT3hMYkhIblQ1X29yUTBiVExvVG9CR0dLdlVrdzI4OXlURDRkcXJBbE1IVzByTmNoMW9LYWlVTC1NOTNHUWZ1SXNtVw?oc=5",
-   "published_utc": "2026-12-17T10:19:00+00:00",
-   "title_original": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "35e94a0b7dcafb02"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung to Pour 180 Trillion Won Into U.S. Ahead of South Korea–U.S. Summit, Add Three More Foundries",
@@ -23209,6 +23175,23 @@
    "live_wire": false,
    "manual": false,
    "id": "41456a56b55f7c3e"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUxqRXFkZ1RnSHZMenhmNjRpQWdXWHF2WTc1MHZ2UmpNZHdSRzRDR2hBWnJULTgySm9ORWpDU1M4NmhYRnAyZmZUdTJlTWpuSTBzNnRJZWVMU1B2Y2dLdk9WR05uWFkzb3Z1dkFKejV4SjUzWng4aFBoYlY1LXpCRURjTW5VT3hMYkhIblQ1X29yUTBiVExvVG9CR0dLdlVrdzI4OXlURDRkcXJBbE1IVzByTmNoMW9LYWlVTC1NOTNHUWZ1SXNtVw?oc=5",
+   "published_utc": "2026-12-17T08:00:00+00:00",
+   "title_original": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "35e94a0b7dcafb02"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52125,6 +52108,23 @@
    "live_wire": false,
    "manual": false,
    "id": "adf4d1faab8cf425"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "published_utc": "2026-12-04T07:00:00+00:00",
+   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",
