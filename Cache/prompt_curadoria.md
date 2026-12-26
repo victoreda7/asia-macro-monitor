@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T07:32:49.850106+00:00
+Última coleta: 2026-12-26T07:43:07.221144+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
-  🇨🇳 China          945
+  🇯🇵 Japão          1089
+  🇨🇳 China          944
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [japan] Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets
   - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
   - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
   - [taiwan] Taiwan manufacturing business sentiment edges up in November: Think tank
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The People's Bank of China continues to push for moderately loose monetary policy, evaluates the bond market, 
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [japan] Prime Minister Takaichi's budget proposal of 151 trillion yen, the largest ever, ``increases quality employmen
-  - [japan] Record-high budget proposal of 151 trillion yen: Prime Minister Koichi "to increase quality employment and wag
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T07:32:50+00:00",
+      "published_utc": "2026-12-26T07:43:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
