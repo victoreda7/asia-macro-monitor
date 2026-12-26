@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-26T15:12:51.534089+00:00",
- "collected_at_utc": "2026-12-26T15:12:51.534089+00:00",
+ "generated_at_utc": "2026-12-26T15:22:54.168469+00:00",
+ "collected_at_utc": "2026-12-26T15:22:54.168469+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 945,
-  "taiwan": 318,
+  "japan": 1090,
+  "china": 947,
+  "taiwan": 317,
   "korea": 646
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T06:47:18+00:00"
+   "newest": "2026-12-25T17:37:45+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T15:00:33+00:00"
+   "newest": "2026-12-26T15:16:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T10:57:30+00:00"
+   "newest": "2026-12-26T10:44:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 784
+  "ked_global": 785
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Valor Economico",
+   "title_en": "With falling sales, Japanese automakers invest less in China and repatriate more money",
+   "url": "https://www.tradingview.com/news/moodys:67726d6506321:0/",
+   "published_utc": "2026-12-26T15:16:24+00:00",
+   "title_original": "Com vendas em queda, montadoras do Japão investem menos na China e repatriam mais dinheiro",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "7cd6d5a15bf7a15d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China pledges retaliatory measures if U.S. enacts chip export bill",
+   "url": "https://www.tradingview.com/news/seekingalpha:dbc266e57094b:0-china-pledges-retaliatory-measures-if-u-s-enacts-chip-export-bill/",
+   "published_utc": "2026-12-26T15:14:15+00:00",
+   "title_original": "China pledges retaliatory measures if U.S. enacts chip export bill",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3781cbe352ac1b07"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -52090,41 +52126,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7352f765d3ba0f24"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign exchange deposits. Foreign exchange deposits dropped for three consecutive months in November.",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DdDBwY0JIQ241OEhwWnNLaU81dzA0Ym5xZWZkNlYxR0o0c3RwZE9FX085YlVWendxQnp2SWowcWpKUzNDQTk0ZzhtWVZUVUVNYTJaUm83VE92TXBhN3c?oc=5",
-   "published_utc": "2026-12-04T10:20:00+00:00",
-   "title_original": "股災引爆外資匯出創紀錄 央行穩匯11月外匯存底連3降",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "adf4d1faab8cf425"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "published_utc": "2026-12-04T07:00:00+00:00",
-   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",

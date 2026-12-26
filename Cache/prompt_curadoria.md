@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T15:12:51.534089+00:00
+Última coleta: 2026-12-26T15:22:54.168469+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          945
-  🇹🇼 Taiwan         318
+  🇯🇵 Japão          1090
+  🇨🇳 China          947
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  646
 
 ## O que já está no feed (não repita)
 
+  - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
+  - [china] China pledges retaliatory measures if U.S. enacts chip export bill
   - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
   - [china] China supplies 94% of Ukraine's circuit board imports as drone output booms - KSE Institute
   - [japan] Interested in AI semiconductor related business, double the performance! What's the background? [Editor-in-chi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [japan] Japanese Cabinet approves record US$937bn budget
-  - [taiwan] Taiwan bars China drones from its supply chain
-  - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T15:12:51+00:00",
+      "published_utc": "2026-12-26T15:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
