@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T03:22:50.176055+00:00
+Última coleta: 2026-12-26T03:32:50.496992+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -25,7 +25,6 @@ Total: 3000 manchetes
   - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
-  - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
   - [japan] Budget proposal for fiscal year 2027: Aggressive fiscal policy ``high city color'' front, budget expansion aim
@@ -42,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [taiwan] Taiwan bars China drones from its supply chain
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
+  - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
   - [china] The People's Bank of China continues to push for moderately loose monetary policy, evaluates the bond market, 
@@ -56,7 +56,7 @@ Total: 3000 manchetes
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
-  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
+  - [korea] South Korea customs says suspected AI hack leaked personal data
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T03:22:50+00:00",
+      "published_utc": "2026-12-26T03:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
