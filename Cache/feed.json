@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-26T14:52:51.901596+00:00",
- "collected_at_utc": "2026-12-26T14:52:51.901596+00:00",
+ "generated_at_utc": "2026-12-26T15:02:52.847647+00:00",
+ "collected_at_utc": "2026-12-26T15:02:52.847647+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 944,
+  "japan": 1090,
+  "china": 946,
   "taiwan": 318,
-  "korea": 647
+  "korea": 646
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-26T14:48:23+00:00"
+   "newest": "2026-12-26T14:18:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T14:05:45+00:00"
+   "newest": "2026-12-26T15:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-26T14:38:49+00:00"
+   "newest": "2026-12-26T14:54:02+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T06:26:00+00:00"
+   "newest": "2026-12-26T14:45:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 782
+  "ked_global": 783
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness depends on fund size and fundamentals | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4td3R5Zk91TGRVSjFNSi1UZ3NtbVcyVlBBT19QMVB2eWg2a1BFeXBqWXJpVFotSnJXYlhhRVNDaE04dl9KUUpXX1AzVF9MNUhTenpfNGRqSDhlTS02cWc?oc=5",
+   "published_utc": "2026-12-26T14:45:00+00:00",
+   "title_original": "中國證監會央行聯手穩市研究：成效取決於資金規模及基本面| 兩岸",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab97f01cbfdd5ae2"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "bne Intellinews",
@@ -3732,6 +3749,23 @@
    "id": "0cc7484c2d6b38ff"
   },
   {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published_utc": "2026-12-24T17:56:00+00:00",
+   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f2f7e522044ddd6"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
@@ -4197,6 +4231,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d492b169177485f1"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社",
+   "title_en": "After shrinking for three consecutive months, the central bank will carry out a 200 billion yuan MLF operation. How will the capital situation be performed during the New Year?",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1abHFSdUZ2UGZqNDNMellXdU5VM2dZblhnSnpwaVpBelcwLXVXZzBGODdkeVpDY3ZSWTdYQXNHeGZlOWtDcFE5bQ?oc=5",
+   "published_utc": "2026-12-24T13:03:00+00:00",
+   "title_original": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "27566ea64400f302"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -7893,24 +7945,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a2a12fc518d2d3e4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社",
-   "title_en": "After shrinking for three consecutive months, the central bank will carry out a 200 billion yuan MLF operation. How will the capital situation be performed during the New Year?",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1abHFSdUZ2UGZqNDNMellXdU5VM2dZblhnSnpwaVpBelcwLXVXZzBGODdkeVpDY3ZSWTdYQXNHeGZlOWtDcFE5bQ?oc=5",
-   "published_utc": "2026-12-23T08:11:00+00:00",
-   "title_original": "连续三个月缩量续作 央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "27566ea64400f302"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -22708,6 +22742,23 @@
    "id": "c5628f0e12b83a43"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUxqRXFkZ1RnSHZMenhmNjRpQWdXWHF2WTc1MHZ2UmpNZHdSRzRDR2hBWnJULTgySm9ORWpDU1M4NmhYRnAyZmZUdTJlTWpuSTBzNnRJZWVMU1B2Y2dLdk9WR05uWFkzb3Z1dkFKejV4SjUzWng4aFBoYlY1LXpCRURjTW5VT3hMYkhIblQ1X29yUTBiVExvVG9CR0dLdlVrdzI4OXlURDRkcXJBbE1IVzByTmNoMW9LYWlVTC1NOTNHUWZ1SXNtVw?oc=5",
+   "published_utc": "2026-12-17T10:19:00+00:00",
+   "title_original": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "35e94a0b7dcafb02"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung to Pour 180 Trillion Won Into U.S. Ahead of South Korea–U.S. Summit, Add Three More Foundries",
@@ -23158,23 +23209,6 @@
    "live_wire": false,
    "manual": false,
    "id": "41456a56b55f7c3e"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUxqRXFkZ1RnSHZMenhmNjRpQWdXWHF2WTc1MHZ2UmpNZHdSRzRDR2hBWnJULTgySm9ORWpDU1M4NmhYRnAyZmZUdTJlTWpuSTBzNnRJZWVMU1B2Y2dLdk9WR05uWFkzb3Z1dkFKejV4SjUzWng4aFBoYlY1LXpCRURjTW5VT3hMYkhIblQ1X29yUTBiVExvVG9CR0dLdlVrdzI4OXlURDRkcXJBbE1IVzByTmNoMW9LYWlVTC1NOTNHUWZ1SXNtVw?oc=5",
-   "published_utc": "2026-12-17T08:00:00+00:00",
-   "title_original": "Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "35e94a0b7dcafb02"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52091,40 +52125,6 @@
    "live_wire": false,
    "manual": false,
    "id": "adf4d1faab8cf425"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46J053:0-sk-on-to-sell-49-stake-in-beijing-besk-technology-to-beijing-automotive-group-for-336-million-yuan-yonhap/",
-   "published_utc": "2026-12-04T10:15:06+00:00",
-   "title_original": "Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3e8a55314f076373"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "published_utc": "2026-12-04T07:00:00+00:00",
-   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T14:52:51.901596+00:00
+Última coleta: 2026-12-26T15:02:52.847647+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          944
+  🇯🇵 Japão          1090
+  🇨🇳 China          946
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  647
+  🇰🇷 Coreia do Sul  646
 
 ## O que já está no feed (não repita)
 
+  - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
   - [china] China supplies 94% of Ukraine's circuit board imports as drone output booms - KSE Institute
   - [japan] Interested in AI semiconductor related business, double the performance! What's the background? [Editor-in-chi
   - [japan] [What to buy with NISA? ] 2027 market themes and noteworthy stocks chosen by professionals / Which "semiconduc
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [japan] Japanese Cabinet approves record US$937bn budget
   - [taiwan] Taiwan bars China drones from its supply chain
-  - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T14:52:52+00:00",
+      "published_utc": "2026-12-26T15:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
