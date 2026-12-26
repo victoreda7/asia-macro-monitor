@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T02:42:51.436601+00:00
+Última coleta: 2026-12-26T02:52:50.825787+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1088
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [china] Trump plans to sign new law to tighten chip exports China’s Ministry of Commerce: Seriously disrupting interna
   - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
   - [japan] Japan Health Insurance Association to keep national average insurance premium rate unchanged at 9.9% next year
+  - [japan] [Editorial] FY2017 budget proposal: active fiscal policy with endless concerns (Nishinippon Shimbun me)
   - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
-  - [china] China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T02:42:51+00:00",
+      "published_utc": "2026-12-26T02:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
