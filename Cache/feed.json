@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-26T21:02:51.954304+00:00",
- "collected_at_utc": "2026-12-26T21:02:51.954304+00:00",
+ "generated_at_utc": "2026-12-26T21:12:52.806162+00:00",
+ "collected_at_utc": "2026-12-26T21:12:52.806162+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
+  "japan": 1091,
   "china": 946,
   "taiwan": 315,
-  "korea": 647
+  "korea": 648
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:55:19+00:00"
+   "newest": "2026-12-26T05:15:06+00:00"
   },
   {
    "source_id": "ft",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-26T20:48:22+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-26T10:59:46+09:00"
+   "newest": "2026-12-27T06:06:03+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:58:00+00:00"
+   "newest": "2026-12-25T10:00:59+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-27T05:50:00+09:00"
+   "newest": "2026-12-27T06:05:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 821
+  "ked_global": 822
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia semiconductors | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968592?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-26T21:00:00+00:00",
+   "title_original": "イーロン･マスクがジェンスン･フアンを露骨に擁護した背景 スペースXは40兆円分のエヌビディア製半導体を購入へ | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bd871f7de23b0367"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -608,6 +626,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e51daa7961bda804"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW01Z25XODRzRER2SHhkam82X29pVVhNc2h0TlFxYzhUbHhSUktyd1dCM3hsTWNsZk1JZ0dQaVdkNnRpMWwyUk5HVFRTX3U3VEJEMlF0aV9oZmdVazUtbmZpSEV5OHZuQ202ZWljZWFkVmkyZWVFaDlzd0pGYlYwd3VnSnhGOGwwUjMxdGxQYjg4UmMz?oc=5",
+   "published_utc": "2026-12-26T05:15:06+00:00",
+   "title_original": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2970bec7cc48bee4"
   },
   {
    "source_id": "gn_kr_bok",
@@ -3801,6 +3836,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published_utc": "2026-12-24T17:56:00+00:00",
+   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -52075,57 +52127,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9065c17aefebbac4"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen Risks Further Slide After US-Japan Talks as Jobs Loom",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnlteWlFcTdDZXpFZXZGc2lZSE5tOGRNbjBkcWVHU0VweDdxdEVDLUZnTnRaYTNTYzhCN0dMLTZrbWlBTGk5NTVJT2dWRUQwRG14VWlBdVJhQnZXQ2duQ1A1dGgwc1hKMkJONE9mMm43U0RSTVo5TTVSb085bDdqZi1UQVJ1eXRPNkxmWkdBOFN5dC0wc1dyVnY2eHV3bXg0bUNYbkJldERFVGNoU29seFl3?oc=5",
-   "published_utc": "2026-12-04T11:32:53+00:00",
-   "title_original": "Yen Risks Further Slide After US-Japan Talks as Jobs Loom",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "042d33acd600e721"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F0RO:0-china-merchants-bank-plans-2026-interim-cash-dividend-of-1-043-yuan-per-share/",
-   "published_utc": "2026-12-04T11:32:31+00:00",
-   "title_original": "China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1528f828380df7e5"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "published_utc": "2026-12-04T07:00:00+00:00",
-   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",

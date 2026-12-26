@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T21:02:51.954304+00:00
+Última coleta: 2026-12-26T21:12:52.806162+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
+  🇯🇵 Japão          1091
   🇨🇳 China          946
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  647
+  🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
   - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
   - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
   - [china] China pledges retaliatory measures if U.S. enacts chip export bill
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
   - [taiwan] Taiwan manufacturing business sentiment edges up in November: Think tank
   - [japan] Rising interest rates, increasing number of consultations regarding relocation?
+  - [korea] Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory
   - [korea] Bank of Korea relocation to regional areas, what are the economic benefits? Test bed for monetary policy indep
   - [china] China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions
   - [china] Trump plans to sign new law to tighten chip exports China’s Ministry of Commerce: Seriously disrupting interna
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
   - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] Japan greenlights draft budget with record spending hikes
-  - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
-  - [japan] Japan automakers log record China investment deficit as sales drop
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T21:02:52+00:00",
+      "published_utc": "2026-12-26T21:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
