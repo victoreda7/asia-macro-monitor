@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T01:32:31.904735+00:00
+Última coleta: 2026-12-26T01:33:33.494906+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1087
@@ -25,7 +25,6 @@ Total: 3000 manchetes
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
   - [japan] Budget proposal for fiscal year 2027: Aggressive fiscal policy ``high city color'' front, budget expansion aim
   - [china] The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. De
-  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] "Best economic books 2026" selected by experts [1st place] A great book that allows you to systematically lear
   - [japan] Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”
   - [japan] Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike
@@ -34,6 +33,7 @@ Total: 3000 manchetes
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
   - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
+  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
@@ -49,7 +49,6 @@ Total: 3000 manchetes
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
-  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
+  - [korea] South Korea’s 3.8% Growth Forecast Masks Eight-Year Low in Job Creation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T01:32:32+00:00",
+      "published_utc": "2026-12-26T01:33:33+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
