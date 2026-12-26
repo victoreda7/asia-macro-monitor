@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-26T00:03:40.824316+00:00",
- "collected_at_utc": "2026-12-26T00:03:40.824316+00:00",
+ "generated_at_utc": "2026-12-26T00:12:52.444633+00:00",
+ "collected_at_utc": "2026-12-26T00:12:52.444633+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1083,
-  "china": 948,
+  "japan": 1084,
+  "china": 949,
   "taiwan": 317,
-  "korea": 652
+  "korea": 650
  },
- "elapsed_s": 83.7,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:03:00+00:00"
+   "newest": "2026-12-25T12:01:01+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-25T23:16:52+00:00"
+   "newest": "2026-12-26T00:04:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T14:46:00+00:00"
+   "newest": "2026-12-25T23:58:31+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-25T23:40:11+00:00"
+   "newest": "2026-12-26T00:09:57+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-26T08:45:00+09:00"
+   "newest": "2026-12-26T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 690
+  "ked_global": 691
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XWkNYV3ozR0NXZjRuWWxQY2s5Z0JxNkZKNTFZWmJBRWZPbEdsNXdJZF9FeXJXcDdRbUdKaFpPNm1pd01LWXY3aW04VTU1dmRyUnlUSVEyTQ?oc=5",
+   "published_utc": "2026-12-25T23:58:31+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1094322aac08c80c"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -418,8 +435,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -432,11 +449,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -449,7 +466,24 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "U.Today",
+   "title_en": "Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch",
+   "url": "https://www.tradingview.com/news/u_today:3bb27e7c8094b:0-ripple-partner-sbi-sets-date-for-landmark-yen-stablecoin-launch/",
+   "published_utc": "2026-12-25T19:16:26+00:00",
+   "title_original": "Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "29db7cb27fc0a057"
   },
   {
    "source_id": "ft",
@@ -647,8 +681,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -663,7 +697,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -822,8 +856,8 @@
    "id": "9b83a4ddccb50c4b"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -837,7 +871,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1020,8 +1054,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -1035,7 +1069,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1072,8 +1106,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -1087,7 +1121,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -2931,8 +2965,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2946,7 +2980,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3914,8 +3948,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3930,7 +3964,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -5120,7 +5154,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -5131,7 +5165,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d532505e37ec2b6b"
+   "id": "e26f246f7156e821"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6068,8 +6102,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -6082,7 +6116,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -52079,42 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc5db5dbcd384ce3"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Bank of Korea Governor Shin Hyun-song \"Climate risk is directly linked to prices and financial stability responsibilities.\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YdGh6Y3huM1ZpS0xqem1pWkF2V1dkcGIxa3E2NDVCUjVhV0E3TmlUVkIwWlE4czhqNURvUkhNMzgtSXlxYk1uZVpyREhrRTF3TjZGRWQ1QUlwTjhK?oc=5",
-   "published_utc": "2026-12-04T05:21:00+00:00",
-   "title_original": "신현송 한은 총재 \"기후리스크, 물가·금융안정 책무에 직결\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4d1b0f3ef30eb305"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "동아일보",
-   "title_en": "Shin Hyun-song “Climate risk is not just over the horizon…it also affects monetary policy”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTFhTUXpHdXlnNXZwcExGajRxem1RYXBkb0RVMHB6Y09JdEk2UUxYeUtuakhhV2RTcjRMNmZGZnBRX2l0T2ZyMDZBbFhaendIQ1Bucmcyam5YbkVIWlVQWDczelplZ1ZiSGc1WVg4YVhheDlJM2fSAWZBVV95cUxOOC1Qb2ZqOFN4d29Bcm1uNkVraWJ0dEtiTEZhTGg3bXAzeUJFWmJHUHdVcXVEOGxsc3Y5TmJCVkwwZTBtUk5oaVhLZWZHQ2RVcEZoOE1TTWgxRk1qbkEtQkJod200Wmc?oc=5",
-   "published_utc": "2026-12-04T05:16:47+00:00",
-   "title_original": "신현송 “기후 위험, 지평선 너머 일 아냐…통화정책에도 영향”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd1c438dfad62485"
   },
   {
    "source_id": "manual_ia",
