@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-26T04:12:48.896762+00:00",
- "collected_at_utc": "2026-12-26T04:12:48.896762+00:00",
+ "generated_at_utc": "2026-12-26T04:22:49.233687+00:00",
+ "collected_at_utc": "2026-12-26T04:22:49.233687+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1088,
+  "japan": 1089,
   "china": 947,
   "taiwan": 319,
-  "korea": 646
+  "korea": 645
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 25,
+   "count": 27,
    "error": "",
    "newest": "2026-12-26T02:33:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-26T03:54:36+00:00"
+   "newest": "2026-12-26T04:09:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-26T03:20:09+00:00"
+   "newest": "2026-12-26T04:15:07+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T04:12:17+00:00"
+   "newest": "2026-12-26T04:15:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 716
+  "ked_global": 717
  },
  "items": [
   {
@@ -468,6 +468,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d9564fa1fc501269"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Bloomingbit",
+   "title_en": "JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen",
+   "url": "https://www.tradingview.com/news/bloomingbit:d42263708094b:0-jpyc-raises-additional-series-b-funding-from-us-vc-total-reaches-6-6-billion-yen/",
+   "published_utc": "2026-12-26T00:16:06+00:00",
+   "title_original": "JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1ee3964b7f045d1c"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -22811,23 +22828,6 @@
    "id": "41456a56b55f7c3e"
   },
   {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTHc3OFFObWdqTXpsVWI2eHhaZ3NDcmk3c3lfUVZscXp1ZHlzNWpoZFFOVU9oNHhkb09JUEhNVHo5RGdBNXYtYlJob0lJQkRtNW5ZMDFMM3FlVUI4UHR0UkFkUE1XMmly?oc=5",
-   "published_utc": "2026-12-17T08:00:00+00:00",
-   "title_original": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a0f0cb47559b4333"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale",
@@ -24030,6 +24030,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6e45a3cd90914699"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTHc3OFFObWdqTXpsVWI2eHhaZ3NDcmk3c3lfUVZscXp1ZHlzNWpoZFFOVU9oNHhkb09JUEhNVHo5RGdBNXYtYlJob0lJQkRtNW5ZMDFMM3FlVUI4UHR0UkFkUE1XMmly?oc=5",
+   "published_utc": "2026-12-17T00:00:00+00:00",
+   "title_original": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a0f0cb47559b4333"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52103,23 +52120,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5a89fd3d073c83a9"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOSVgyWHozME1UU1ZaYVc4bnNWREc4VFRPa2RNc2MycGJkbWc2RkduRHA1VFVBTzZhVkowd0YzbG44M29URDhWYWV2a3hPdjVKenc?oc=5",
-   "published_utc": "2026-12-04T07:23:53+00:00",
-   "title_original": "500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "21de07dcfda73d3b"
   },
   {
    "source_id": "manual_ia",

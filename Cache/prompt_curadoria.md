@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T04:12:48.896762+00:00
+Última coleta: 2026-12-26T04:22:49.233687+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
+  🇯🇵 Japão          1089
   🇨🇳 China          947
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  646
+  🇰🇷 Coreia do Sul  645
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [japan] [Editorial] FY2017 budget proposal: active fiscal policy with endless concerns (Nishinippon Shimbun me)
   - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
+  - [japan] JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
   - [japan] Japan's SBI to Launch Yen-Based Tokenized MMF
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
-  - [china] Trump Retreats on China Chip Bill Veto Threat
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T04:12:49+00:00",
+      "published_utc": "2026-12-26T04:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
