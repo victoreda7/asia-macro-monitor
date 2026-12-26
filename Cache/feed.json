@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-26T21:12:52.806162+00:00",
- "collected_at_utc": "2026-12-26T21:12:52.806162+00:00",
+ "generated_at_utc": "2026-12-26T21:22:52.289338+00:00",
+ "collected_at_utc": "2026-12-26T21:22:52.289338+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 946,
+  "japan": 1092,
+  "china": 945,
   "taiwan": 315,
   "korea": 648
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-26T20:48:22+00:00"
+   "newest": "2026-12-26T21:06:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 822
+  "ked_global": 823
  },
  "items": [
   {
@@ -3836,23 +3836,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "published_utc": "2026-12-24T17:56:00+00:00",
-   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -52127,6 +52110,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9065c17aefebbac4"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "published_utc": "2026-12-04T07:00:00+00:00",
+   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",
