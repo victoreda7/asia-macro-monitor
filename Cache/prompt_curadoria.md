@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T10:03:44.045892+00:00
+Última coleta: 2026-12-26T10:12:49.819073+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          945
+  🇯🇵 Japão          1090
+  🇨🇳 China          944
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [japan] [What to buy with NISA? ] 2027 market themes and noteworthy stocks chosen by professionals / Which "semiconduc
   - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
   - [china] Paul Krugman Says Trump Left Congress No Choice On China Chip Exports — ‘Can’t Be Trusted’
   - [taiwan] Unauthorized drone flights near Taoyuan airport risk NT$1.5 million fine
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy
-  - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T10:03:44+00:00",
+      "published_utc": "2026-12-26T10:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
