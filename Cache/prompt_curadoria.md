@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T03:12:51.635378+00:00
+Última coleta: 2026-12-26T03:22:50.176055+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
-  🇨🇳 China          947
-  🇹🇼 Taiwan         318
+  🇯🇵 Japão          1086
+  🇨🇳 China          948
+  🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [china] China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions
   - [china] Trump plans to sign new law to tighten chip exports China’s Ministry of Commerce: Seriously disrupting interna
   - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
   - [japan] Japan Health Insurance Association to keep national average insurance premium rate unchanged at 9.9% next year
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
   - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] Japan automakers log record China investment deficit as sales drop
+  - [taiwan] Taiwan bars China drones from its supply chain
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [japan] Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
@@ -54,9 +56,7 @@ Total: 3000 manchetes
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
-  - [korea] South Korea customs says suspected AI hack leaked personal data
-  - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
-  - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
+  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T03:12:52+00:00",
+      "published_utc": "2026-12-26T03:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

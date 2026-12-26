@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-26T03:12:51.635378+00:00",
- "collected_at_utc": "2026-12-26T03:12:51.635378+00:00",
+ "generated_at_utc": "2026-12-26T03:22:50.176055+00:00",
+ "collected_at_utc": "2026-12-26T03:22:50.176055+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1088,
-  "china": 947,
-  "taiwan": 318,
+  "japan": 1086,
+  "china": 948,
+  "taiwan": 319,
   "korea": 647
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-26T02:00:36+00:00"
+   "newest": "2026-12-26T03:20:09+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T02:56:52+00:00"
+   "newest": "2026-12-26T03:17:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T20:35:31+00:00"
+   "newest": "2026-12-25T23:34:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 710
+  "ked_global": 711
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions",
+   "url": "https://www.tradingview.com/news/benzinga:d2a95eb51094b:0-china-warns-us-of-supply-chain-chaos-as-trump-backs-chip-bill-says-washington-must-take-blame-for-disruptions/",
+   "published_utc": "2026-12-26T02:17:43+00:00",
+   "title_original": "China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d24d50826e2c6d91"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -733,6 +751,23 @@
    "id": "021da9ca216c766e"
   },
   {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Taiwan bars China drones from its supply chain",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nb1p2WGdERVhaQXplQ1NKVHlsbjB2YUpTempUU0QwNHlPNl92OFhaLWM1b1U1SlVhQWprN29CdlpiM0VFdEV3ZVJRRUhfZEl4TlNfN0J2RmZwNV9yTF92Zjcxa1V5UUt0Q1lOR3BJQTAweTAyX093bw?oc=5",
+   "published_utc": "2026-12-25T16:00:00+00:00",
+   "title_original": "Taiwan bars China drones from its supply chain",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9804aa07c19f80c3"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the summit meeting”",
@@ -999,6 +1034,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2fd02a69b5a9eaef"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR3FTQjJMaVZPZTdxVXU2ZURfeVBBamJmZ0paMG91UXo2ajhGcVdMQkhqQkRSLVJXNDg1SEQ3YWtZMVN5X09rM2tLeVBsd3pORl9IOHZn?oc=5",
+   "published_utc": "2026-12-25T10:50:06+00:00",
+   "title_original": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c7bf92c5c0dac12f"
   },
   {
    "source_id": "investing_econ",
@@ -3937,6 +3990,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
@@ -4691,24 +4762,6 @@
    "id": "0b9e932143322056"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Jiemian.com",
-   "title_en": "Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR3FTQjJMaVZPZTdxVXU2ZURfeVBBamJmZ0paMG91UXo2ajhGcVdMQkhqQkRSLVJXNDg1SEQ3YWtZMVN5X09rM2tLeVBsd3pORl9IOHZn?oc=5",
-   "published_utc": "2026-12-24T07:21:00+00:00",
-   "title_original": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c7bf92c5c0dac12f"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends",
@@ -5351,7 +5404,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -5362,7 +5415,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d532505e37ec2b6b"
+   "id": "e26f246f7156e821"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5834,24 +5887,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -52085,41 +52120,6 @@
    "live_wire": false,
    "manual": false,
    "id": "73f70a3d0e85d5c4"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock price below 60,000 yen Sell orders centered on AI/semiconductor related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86181",
-   "published_utc": "2026-12-04T07:03:16+00:00",
-   "title_original": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a427c6b464476f4"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "published_utc": "2026-12-04T07:00:00+00:00",
-   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",
