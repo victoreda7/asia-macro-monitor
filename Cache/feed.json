@@ -1,31 +1,31 @@
 {
- "generated_at_utc": "2026-12-26T23:42:52.327192+00:00",
- "collected_at_utc": "2026-12-26T23:42:52.327192+00:00",
+ "generated_at_utc": "2026-12-26T23:52:49.480272+00:00",
+ "collected_at_utc": "2026-12-26T23:52:49.480272+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1090,
-  "china": 946,
+  "china": 945,
   "taiwan": 314,
-  "korea": 650
+  "korea": 651
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 52,
+   "count": 50,
    "error": "",
    "newest": "2026-12-25T17:00:00+09:00"
   },
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-26T23:30:24+00:00"
+   "newest": "2026-12-26T23:42:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T23:31:00+00:00"
+   "newest": "2026-12-26T23:44:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T17:41:42+00:00"
+   "newest": "2026-12-26T20:44:04+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-27T08:30:00+09:00"
+   "newest": "2026-12-27T08:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 838
+  "ked_global": 839
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix to Start Production of 8-Layer HBM4E to Proactively Meet Changing Customer Demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104E:0/",
+   "published_utc": "2026-12-26T23:44:26+00:00",
+   "title_original": "SK Hynix iniciará a produção de HBM4E de 8 camadas para atender de forma proativa às mudanças na demanda dos clientes",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "53595d49c4a01724"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix to start on 8-high HBM4E to proactively address shifting customer demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N42A073:0-sk-hynix-to-start-on-8-high-hbm4e-to-proactively-address-shifting-customer-demand/",
+   "published_utc": "2026-12-26T23:34:59+00:00",
+   "title_original": "SK Hynix to start on 8-high HBM4E to proactively address shifting customer demand",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c46db97ea36418ef"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "PR Newswire",
@@ -3957,23 +3991,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "published_utc": "2026-12-24T17:56:00+00:00",
-   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -52111,23 +52128,6 @@
    "live_wire": true,
    "manual": false,
    "id": "acf4759f91566255"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters",
-   "url": "https://www.investing.com/news/pro/sk-hynixs-solidigm-drops-45b-nand-factory-plan-in-upstate-new-york--reuters-432SI-5067277",
-   "published_utc": "2026-12-04T13:01:01+00:00",
-   "title_original": "SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c31cce6ec162040d"
   },
   {
    "source_id": "manual_ia",

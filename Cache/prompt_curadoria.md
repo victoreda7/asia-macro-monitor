@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T23:42:52.327192+00:00
+Última coleta: 2026-12-26T23:52:49.480272+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          946
+  🇨🇳 China          945
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  650
+  🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix to Start Production of 8-Layer HBM4E to Proactively Meet Changing Customer Demand
+  - [korea] SK Hynix to start on 8-high HBM4E to proactively address shifting customer demand
   - [korea] SK hynix Completes Development and Begins Mass Production of 'HBM4E'
   - [korea] SK hynix Inc. Begins Mass Production of HBM4E
   - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] "Best economic books 2026" selected by experts [1st place] A great book that allows you to systematically lear
   - [japan] Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”
   - [japan] Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike
-  - [japan] Budget for next year decided; effectiveness focused on whether growth can be achieved
-  - [japan] Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T23:42:52+00:00",
+      "published_utc": "2026-12-26T23:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
