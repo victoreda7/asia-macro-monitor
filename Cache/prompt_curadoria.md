@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T00:22:51.566147+00:00
+Última coleta: 2026-12-26T00:32:51.077936+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
-  🇨🇳 China          949
-  🇹🇼 Taiwan         317
+  🇯🇵 Japão          1087
+  🇨🇳 China          947
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  650
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
   - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
   - [china] The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. De
+  - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] "Best economic books 2026" selected by experts [1st place] A great book that allows you to systematically lear
   - [japan] Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”
+  - [japan] Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike
   - [japan] Budget for next year decided; effectiveness focused on whether growth can be achieved
   - [japan] Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea’s 3.8% Growth Forecast Masks Eight-Year Low in Job Creation
   - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
   - [japan] Electricity charges for January usage fall at all 10 major companies
-  - [china] Chinese yuan weakens as U.S. chip restrictions spur trade war fears
-  - [china] Trump agrees to sign chip export control bill, Beijing reiterates that it will counterattack | Cross-Strait
-  - [japan] Environmental assessment costs for the Nishi-Kyushu Shinkansen in the 2017 budget proposal for Shin-Tosu-Takeo
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T00:22:51+00:00",
+      "published_utc": "2026-12-26T00:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

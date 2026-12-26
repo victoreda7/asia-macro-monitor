@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-26T00:22:51.566147+00:00",
- "collected_at_utc": "2026-12-26T00:22:51.566147+00:00",
+ "generated_at_utc": "2026-12-26T00:32:51.077936+00:00",
+ "collected_at_utc": "2026-12-26T00:32:51.077936+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1084,
-  "china": 949,
-  "taiwan": 317,
+  "japan": 1087,
+  "china": 947,
+  "taiwan": 316,
   "korea": 650
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T20:14:45+00:00"
+   "newest": "2026-12-25T20:56:55+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T23:17:46+00:00"
+   "newest": "2026-12-26T00:15:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 692
+  "ked_global": 693
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ha3JydmVDQkpCVnlYakFCell0c1dHWDExLUVJNjRVX2REU1BGbDBtZG5fTENNSWlfQWxDNjYzSFM1WFpQdlNka3dCZE02Vkl4MUV0YnNyUS00ci1kME5MOEttcXlSVE14dU1FYmhmRHhVa0NDM3Fldk11UEstTjg?oc=5",
+   "published_utc": "2026-12-26T00:00:00+00:00",
+   "title_original": "【社説】27年度予算案 懸念が尽きない積極財政（西日本新聞me）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "86193e77ed8bb55c"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
@@ -417,6 +435,25 @@
    "id": "74063569a7c7681f"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkN2hYMWx0RmRWWUxwb0xNam50TDEyNE4zUWgzMTN6d3ptSF83TDhWcENsenlGUHVGM25kSHN3WkhsVDBlWmJ3LXpHeXRlMzRwbl9wQUY5eWJtSklOV09CYWozVQ?oc=5",
+   "published_utc": "2026-12-25T20:56:55+00:00",
+   "title_original": "Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "185bb1a5530e769a"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "\"Best economic books 2026\" selected by experts [1st place] A great book that allows you to systematically learn about monetary policy and central banks | Business | Toyo Keizai Online",
@@ -450,6 +487,24 @@
    "live_wire": false,
    "manual": false,
    "id": "740ca1efdbfb690b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Bloomingbit",
+   "title_en": "Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike",
+   "url": "https://www.tradingview.com/news/bloomingbit:28b183014094b:0-tokyo-core-cpi-rises-3-1-highest-in-18-months-raising-odds-of-another-boj-rate-hike/",
+   "published_utc": "2026-12-25T20:23:20+00:00",
+   "title_original": "Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1de1c52abe518457"
   },
   {
    "source_id": "nhk_politics",
@@ -8793,7 +8848,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -8805,7 +8860,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52061,58 +52116,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cedb05ca8fa86d07"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase today, and the medium-term liquidity tools are expected to be increased overall and continued.",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYamRWdUc5VkhCMlc0MWRtRUpienhiRTJJRVZUOVJ1ZzYxXzJvS3NhbmhKSnJ1NmpOYUJsb01BVFcyZ2swR255Q25odnZmdVpvOHJFWUhxRnR4X0poX2pNbg?oc=5",
-   "published_utc": "2026-12-04T05:50:53+00:00",
-   "title_original": "央行今日开展8000亿元买断式逆回购，中期流动性工具有望总体加量续作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9052d39c1a022c0f"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2xhUThicGY0b3RIeXFGa3JIak5HMUluZWVxN0RZeThKUnlEYVhsZldwVkwtVjZsMUVUMlMtV0c2TEt4M2tuNmhWLWxCRzZpRzdIUlAtVDYwSTVkWnVuemNuT096QV9aMURUSE5vcDhoVEZTbTlpMlZzVWlROUg1d2x4TmdJS0R3eW9F?oc=5",
-   "published_utc": "2026-12-04T05:45:30+00:00",
-   "title_original": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2e4d172d9e6af9a9"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
-   "published_utc": "2026-12-04T05:35:53+00:00",
-   "title_original": "エヌビディア フアンCEO 中国へう回輸出 可能性認める【解説】",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fc5db5dbcd384ce3"
   },
   {
    "source_id": "manual_ia",
