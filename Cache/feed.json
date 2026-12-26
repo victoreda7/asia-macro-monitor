@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-26T18:42:50.909014+00:00",
- "collected_at_utc": "2026-12-26T18:42:50.909014+00:00",
+ "generated_at_utc": "2026-12-26T18:52:49.423224+00:00",
+ "collected_at_utc": "2026-12-26T18:52:49.423224+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 947,
+  "japan": 1090,
+  "china": 948,
   "taiwan": 316,
   "korea": 646
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-26T17:36:23+00:00"
+   "newest": "2026-12-26T17:30:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:37:03+00:00"
+   "newest": "2026-12-26T14:06:11+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T15:27:07+00:00"
+   "newest": "2026-12-25T23:58:31+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T07:27:46+00:00"
+   "newest": "2026-12-26T09:26:18+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 806
+  "ked_global": 807
  },
  "items": [
   {
@@ -768,6 +768,23 @@
    "id": "86193e77ed8bb55c"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ3o3c1JqWTFLU0QyLXZyOTl2WE5VQmxMa2w2WGVRNGtiT1RJLTVJOEtXd2tBT3g5ZFphNElXampjWlB6ZWl4VzZfUk4xRi1KVUE?oc=5",
+   "published_utc": "2026-12-25T23:58:31+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da454d42288c0736"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Bloomingbit",
    "title_en": "Japan's SBI to Launch Yen-Based Tokenized MMF",
@@ -1080,23 +1097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4fdb3db4ebb856c4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "第一财经",
-   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kREg3WEdrLW1tREJjMFBQT1lpRGpXUXMwWm9rS1d4S2N3YWdVOTZDeTBRYWFwUHpiQ3pfYjUzTzlndlJpOUFCTzNWZm9fRW1R?oc=5",
-   "published_utc": "2026-12-25T15:27:07+00:00",
-   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad325f4adbdbfc56"
   },
   {
    "source_id": "tradingview_live",
@@ -3783,6 +3783,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published_utc": "2026-12-24T17:56:00+00:00",
+   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -52108,23 +52125,6 @@
    "live_wire": true,
    "manual": false,
    "id": "de878899c04ed94c"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "published_utc": "2026-12-04T07:00:00+00:00",
-   "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "manual_ia",
