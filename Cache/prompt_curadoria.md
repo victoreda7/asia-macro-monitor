@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T00:52:50.322416+00:00
+Última coleta: 2026-12-26T01:02:51.296953+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1087
   🇨🇳 China          947
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  650
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
   - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
+  - [japan] Budget proposal for fiscal year 2027: Aggressive fiscal policy ``high city color'' front, budget expansion aim
   - [china] The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. De
   - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] "Best economic books 2026" selected by experts [1st place] A great book that allows you to systematically lear
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
   - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
-  - [korea] South Korea’s 3.8% Growth Forecast Masks Eight-Year Low in Job Creation
-  - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T00:52:50+00:00",
+      "published_utc": "2026-12-26T01:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
