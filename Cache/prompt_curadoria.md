@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T20:32:49.822221+00:00
+Última coleta: 2026-12-26T20:43:11.397197+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          947
+  🇯🇵 Japão          1091
+  🇨🇳 China          946
   🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
   - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
   - [china] China pledges retaliatory measures if U.S. enacts chip export bill
   - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
   - [japan] Japan automakers log record China investment deficit as sales drop
-  - [japan] Japanese Cabinet approves record US$937bn budget
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T20:32:50+00:00",
+      "published_utc": "2026-12-26T20:43:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
