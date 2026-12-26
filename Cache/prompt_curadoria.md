@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T06:52:51.258459+00:00
+Última coleta: 2026-12-26T07:02:51.085778+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
+  - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
   - [japan] Rising interest rates, increasing number of consultations regarding relocation?
   - [korea] Bank of Korea relocation to regional areas, what are the economic benefits? Test bed for monetary policy indep
   - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
@@ -44,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
   - [japan] Japan automakers log record China investment deficit as sales drop
+  - [japan] Japanese Cabinet approves record US$937bn budget
   - [taiwan] Taiwan bars China drones from its supply chain
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi's budget proposal of 151 trillion yen, the largest ever, ``increases quality employmen
   - [japan] Record-high budget proposal of 151 trillion yen: Prime Minister Koichi "to increase quality employment and wag
   - [china] China warns of global supply chain chaos if Trump implements chip export control bill
-  - [japan] Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever
-  - [china] China’s Central Bank Makes Market Support Pledge More Explicit
-  - [japan] The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T06:52:51+00:00",
+      "published_utc": "2026-12-26T07:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

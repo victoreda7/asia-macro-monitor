@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T06:52:51.258459+00:00",
- "collected_at_utc": "2026-12-26T06:52:51.258459+00:00",
+ "generated_at_utc": "2026-12-26T07:02:51.085778+00:00",
+ "collected_at_utc": "2026-12-26T07:02:51.085778+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 648
  },
- "elapsed_s": 35.0,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T06:33:33+00:00"
+   "newest": "2026-12-26T07:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T05:36:07+00:00"
+   "newest": "2026-12-25T23:34:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-26T14:00:00+09:00"
+   "newest": "2026-12-26T16:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:06:01+00:00"
+   "newest": "2026-12-26T06:55:41+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 732
+  "ked_global": 733
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves vague timing of achievement Path to 2% price target ③ | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968452?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-26T07:00:00+00:00",
+   "title_original": "｢僕は辞めようと思う｣…白川日銀総裁､辞任覚悟で巻き返し､達成時期はあいまいに 2％物価目標への道③ | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6dd19ee26fb0aced"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' of excesses.Read Toyoo Gyoten's ``Rise and Fall of the Yen'' (Part 2) | Life | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968449?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-26T07:00:00+00:00",
+   "title_original": "為替相場の行きすぎ是正は可能だが､行きすぎの｢発生｣は防止できない 行天豊雄『円の興亡』を読む（下） | ライフ | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b6c0d42386b8561b"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -663,8 +699,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -677,7 +713,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -698,8 +734,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -712,7 +748,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -818,6 +854,23 @@
    "live_wire": false,
    "manual": false,
    "id": "021da9ca216c766e"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Japanese Cabinet approves record US$937bn budget",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyX2hFeEZ0eS1OUWd1SUh4UURfV05tM29ZcllpWGVoa2lzejA0d3VIaVB6VHJrNmthcGhodC1VcWYySDNVd2hJc3Z1MkhrZFVTUWdMbUpVZTIzVW9yaG5qekx3ZXhqaWRSdGVRdE11c3B3elNsTWVCOQ?oc=5",
+   "published_utc": "2026-12-25T16:00:00+00:00",
+   "title_original": "Japanese Cabinet approves record US$937bn budget",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab2c76b27179edf4"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -999,8 +1052,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -1015,7 +1068,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1139,8 +1192,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -1154,7 +1207,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1262,6 +1315,24 @@
    "id": "ebed1aaaf4ec113e"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "U.S.-China Trade Truce Frays a Day After Extension as Chip Controls Loom",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ycHdhODFRMVVKS29JZ1hFTzBIc2tVUzdNSC14NENpNW5mdEhZNW5XQ3R0bVgzM2JfS1l1M1BDT0xMOFJZOHg0akNzTGMyVU0?oc=5",
+   "published_utc": "2026-12-25T08:34:00+00:00",
+   "title_original": "U.S.-China Trade Truce Frays a Day After Extension as Chip Controls Loom",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3844de76b99930fb"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "\"Responsible and proactive fiscal policy\" exceeds 151 trillion yen, the highest ever; next year's budget bill approved by cabinet. \"Tax revenue\" supporting the budget is expected to be the highest ever...Ministry of Finance official points out that it is due to the AI ​​semiconductor boom (TBS NEWS DIG Powered by JNN)",
@@ -1354,8 +1425,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -1369,7 +1440,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1406,8 +1477,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -1421,7 +1492,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -3282,8 +3353,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -3297,7 +3368,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -4265,8 +4336,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -4281,7 +4352,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6454,8 +6525,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -6468,7 +6539,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -52052,74 +52123,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b6f867ceadc97904"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan futures dip on falling oil prices; log second weekly gain on yen slump",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F06C:0-japan-futures-dip-on-falling-oil-prices-log-second-weekly-gain-on-yen-slump/",
-   "published_utc": "2026-12-04T08:03:11+00:00",
-   "title_original": "Japan futures dip on falling oil prices; log second weekly gain on yen slump",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "db9e15725ffae0d5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast",
-   "url": "https://www.tradingview.com/news/tradingview:6db34f3e5cdce:0-key-facts-nvidia-probes-diversions-china-export-curbs-130b-forecast/",
-   "published_utc": "2026-12-04T08:00:00+00:00",
-   "title_original": "Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0c60b31d438c2e0c"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEVrSmFvMmVtYkdMcThWeHdfNXBWM2NnNUxOdUZSUmQxMmRGWnRFclVEMDY2MWI2QjFndTJleWxPZmwycHNMMUJJT0R6ZjVsWHhLdnlHTVFXeWd5UzBFdzFFV2sxNVBrcnRtUHN5VXdwZjE2V2QzU3l5MWxxQ0owaUwzQVl4WENkcVMxUmFhNVg0NjFrQktRX0xTS0gwUWVWbHZB?oc=5",
-   "published_utc": "2026-12-04T08:00:00+00:00",
-   "title_original": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "618276883042faab"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan approves fiscal 2027 budget policy",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdXp1WWR6TDdrTUpDS2R3X0M3S2M1Y1ZPd3E0d0xWS2R2al83U2lnWWpvcXItMVZNWTIxcmoxUXpaLTFkdmNkcHJ2VjhPVmJaY3pIR2J0WEVmUDU1cktuZHl5Zw?oc=5",
-   "published_utc": "2026-12-04T08:00:00+00:00",
-   "title_original": "Japan approves fiscal 2027 budget policy",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6b80da440efa2f39"
   },
   {
    "source_id": "manual_ia",
