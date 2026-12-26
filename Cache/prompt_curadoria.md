@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-26T02:03:13.015900+00:00
+Última coleta: 2026-12-26T02:12:50.926355+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
+  🇯🇵 Japão          1089
   🇨🇳 China          946
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  649
+  🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
   - [japan] Japan Health Insurance Association to keep national average insurance premium rate unchanged at 9.9% next year
   - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [japan] Trump to sign bill tightening chip export controls | NHK WORLD-JAPAN News
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
+  - [japan] Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
   - [china] The People's Bank of China continues to push for moderately loose monetary policy, evaluates the bond market, 
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
@@ -50,13 +52,11 @@ Total: 3000 manchetes
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
-  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Japan residents sue GLP to halt data centre project, first suit against developer
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
   - [china] China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
-  - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-26T02:03:13+00:00",
+      "published_utc": "2026-12-26T02:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
