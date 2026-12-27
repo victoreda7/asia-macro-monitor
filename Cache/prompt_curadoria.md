@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T21:42:57.353561+00:00
+Última coleta: 2026-12-27T21:52:58.978791+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
-  🇨🇳 China          955
+  🇨🇳 China          957
   🇹🇼 Taiwan         287
-  🇰🇷 Coreia do Sul  672
+  🇰🇷 Coreia do Sul  670
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ
   - [japan] Shinkin banks and credit unions "Core OHR" ranking, expense ratios range from 13% to 192%...Why the management
   - [china] Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report
   - [korea] “The Bank of Korea raises the base interest rate by 0.75%p... Annual interest for self-employed people increas
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi's budget proposal for next year exceeds 150 trillion yen, the largest ever, with his "
   - [japan] Prime Minister Takaichi's budget plan for next year exceeds 150 trillion yen, the largest ever, with his "inte
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
-  - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T21:42:57+00:00",
+      "published_utc": "2026-12-27T21:52:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
