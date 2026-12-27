@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T06:52:49.166635+00:00
+Última coleta: 2026-12-27T07:02:49.810253+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
+  🇯🇵 Japão          1089
   🇨🇳 China          951
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  663
+  🇰🇷 Coreia do Sul  664
 
 ## O que já está no feed (não repita)
 
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
   - [korea] Han said, “Next year we will also focus on inflation”… The direction of the base interest rate was left open.
   - [korea] Bank of Korea: “Next year’s monetary policy will focus on price stability”
+  - [korea] BOK Drops Reference to Rate Direction in Annual Statement
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix Completes Development and Begins Mass Production of 'HBM4E'
   - [korea] SK hynix Inc. Begins Mass Production of HBM4E
   - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
-  - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T06:52:49+00:00",
+      "published_utc": "2026-12-27T07:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
