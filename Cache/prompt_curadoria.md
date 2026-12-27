@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T01:53:06.345329+00:00
+Última coleta: 2026-12-27T02:02:49.303310+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -17,7 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [china] China's industrial profits rise 14.8% in January-November
+  - [china] China’s industrial profits rise 14.8% in January-November
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
   - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T01:53:06+00:00",
+      "published_utc": "2026-12-27T02:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
