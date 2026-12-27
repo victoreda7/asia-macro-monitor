@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-27T19:12:53.581602+00:00",
- "collected_at_utc": "2026-12-27T19:12:53.581602+00:00",
+ "generated_at_utc": "2026-12-27T19:22:57.560543+00:00",
+ "collected_at_utc": "2026-12-27T19:22:57.560543+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1087,
+  "japan": 1086,
   "china": 954,
   "taiwan": 287,
-  "korea": 672
+  "korea": 673
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:58:00+00:00"
+   "newest": "2026-12-27T14:18:05+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T19:00:00+00:00"
+   "newest": "2026-12-27T19:10:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 958
+  "ked_global": 959
  },
  "items": [
   {
@@ -6343,6 +6343,23 @@
    "live_wire": false,
    "manual": false,
    "id": "cab74217a7cc1e4c"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR05fTzh6dkFWcktWT2ZhWkxsSWFNb2trbjREbXd4VnJ6S2gtVGNfVThSTXRJVXc3Z1dSSUVIOFBLeFhEMmRHdXlvTVdEZ0piOXF0bEJ6M0tjZEdVdTd2MVJ0eTRQNHE4clBvd0UzeXVza0ZHRjZYRFc0RDZvVzRtYlNpekcwc0tQa2g1blA1ZHc?oc=5",
+   "published_utc": "2026-12-24T08:20:00+00:00",
+   "title_original": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3abc0162779b46a4"
   },
   {
    "source_id": "gn_kr_mk",
@@ -52115,23 +52132,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e1a89de4d7888f81"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Local governments struggling with real estate advertisements that violate ordinances",
-   "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
-   "published_utc": "2026-12-05T23:19:37+00:00",
-   "title_original": "条例違反の不動産広告 悩む自治体",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c3822c89b0c33c2e"
   },
   {
    "source_id": "manual_ia",
