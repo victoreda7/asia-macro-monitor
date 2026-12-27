@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T06:42:50.708302+00:00
+Última coleta: 2026-12-27T06:52:49.166635+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
   🇨🇳 China          951
-  🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  662
+  🇹🇼 Taiwan         296
+  🇰🇷 Coreia do Sul  663
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [korea] SK hynix starts HBM4E mass production early in race with Samsung
   - [korea] The Bank of Korea “decides the base interest rate considering next year’s prices and financial stability”
   - [korea] Cho Kuk: BOK Is Not a ‘Seoul’ Bank... Proposes Public Rental Housing and More for Sites Vacated by Public Agen
+  - [korea] The Bank of Korea did not specify a further interest rate increase next year... Prices are expected to remain 
   - [japan] Prime Minister Takaichi's budget proposal for next year exceeds 150 trillion yen, the largest ever, with his "
   - [japan] Prime Minister Takaichi's budget plan for next year exceeds 150 trillion yen, the largest ever, with his "inte
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix Inc. Begins Mass Production of HBM4E
   - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
   - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
-  - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T06:42:51+00:00",
+      "published_utc": "2026-12-27T06:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
