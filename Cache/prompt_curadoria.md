@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T09:23:05.975336+00:00
+Última coleta: 2026-12-27T09:32:49.384718+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
   🇨🇳 China          950
-  🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  668
+  🇹🇼 Taiwan         292
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [korea] President Lee: “Government Won’t Intervene Until Home Prices Fall to Their Real Value or Lower ... Ruinous Rea
   - [taiwan] U.S. imports from Taiwan top China's for 1st time in 34 years
   - [korea] The Bank of Korea considers comprehensive prices, growth, and financial stability in next year's base interest
   - [korea] Seoul's Seocho District Wins Top Fiscal Honors, 500 Million Won in Incentives
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's industrial profits rise 14.8% in January-November
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
-  - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T09:23:06+00:00",
+      "published_utc": "2026-12-27T09:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
