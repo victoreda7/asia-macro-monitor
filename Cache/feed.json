@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-27T17:03:48.215153+00:00",
- "collected_at_utc": "2026-12-27T17:03:48.215153+00:00",
+ "generated_at_utc": "2026-12-27T17:12:55.245810+00:00",
+ "collected_at_utc": "2026-12-27T17:12:55.245810+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 287,
   "korea": 672
  },
- "elapsed_s": 87.4,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -73,7 +73,7 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 38,
+   "count": 28,
    "error": "",
    "newest": "2026-12-27T18:56:53+08:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T16:35:15+00:00"
+   "newest": "2026-12-27T16:48:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-27T14:48:39+00:00"
+   "newest": "2026-12-27T16:48:17+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-27T16:50:39+00:00"
+   "newest": "2026-12-27T17:10:11+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 945
+  "ked_global": 946
  },
  "items": [
   {
@@ -1288,6 +1288,23 @@
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
+   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "published_utc": "2026-12-27T00:42:15+00:00",
+   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "05d19c90af937725"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "SK Hynix begins mass production of next-generation HBM4E chips",
    "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
    "published_utc": "2026-12-27T00:25:33+00:00",
@@ -1318,23 +1335,6 @@
    "live_wire": true,
    "manual": false,
    "id": "979b6a4087c233b4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-   "published_utc": "2026-12-26T23:59:16+00:00",
-   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7239084b4b9c8f31"
   },
   {
    "source_id": "tradingview_live",
@@ -4763,23 +4763,6 @@
    "id": "4e165730076f5317"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to raise Coast Guard budget amid security tension | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
-   "published_utc": "2026-12-24T21:46:24+00:00",
-   "title_original": "Japan to raise Coast Guard budget amid security tension | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "86f4f7ded840fd79"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures By Reuters",
@@ -7153,6 +7136,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7850a482b485cbf3"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to raise Coast Guard budget amid security tension | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
+   "published_utc": "2026-12-24T03:42:00+00:00",
+   "title_original": "Japan to raise Coast Guard budget amid security tension | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "86f4f7ded840fd79"
   },
   {
    "source_id": "investing_econ",
