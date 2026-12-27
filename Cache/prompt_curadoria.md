@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T09:32:49.384718+00:00
+Última coleta: 2026-12-27T09:42:48.713529+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -53,10 +53,10 @@ Total: 3000 manchetes
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
   - [china] China’s Industrial Profits Rise 14.8% on Continued Demand for AI
   - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
-  - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
   - [china] China's industrial profits rise 14.8% in January-November
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
+  - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T09:32:49+00:00",
+      "published_utc": "2026-12-27T09:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
