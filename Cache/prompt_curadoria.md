@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T13:22:51.575752+00:00
+Última coleta: 2026-12-27T13:32:49.056031+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          951
+  🇨🇳 China          950
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  669
+  🇰🇷 Coreia do Sul  670
 
 ## O que já está no feed (não repita)
 
+  - [korea] Real Estate Assets: 3.4 Billion Won for the Top 1% vs. 170 Million Won for the Median... Gap Widens to a Stagg
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK Drops Reference to Rate Direction in Annual Statement
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
-  - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T13:22:51+00:00",
+      "published_utc": "2026-12-27T13:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
