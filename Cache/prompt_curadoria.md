@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T23:42:50.446214+00:00
+Última coleta: 2026-12-27T23:52:50.596164+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
-  🇨🇳 China          962
-  🇹🇼 Taiwan         287
-  🇰🇷 Coreia do Sul  667
+  🇯🇵 Japão          1085
+  🇨🇳 China          964
+  🇹🇼 Taiwan         288
+  🇰🇷 Coreia do Sul  663
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump won't sign Chinese AI chip bill, but will allow it to become law
+  - [japan] Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026
+  - [china] U.S. stock futures dip as Trump lets China AI chip bill become law
   - [china] Trump says China export controls bill will become law without his signature
   - [china] Trump won’t sign China AI chip bill but will let it become law
   - [china] Weekly Recap: Wen's Foodstuff plans 3–5 billion yuan spend and names Vietnam first foreign market
@@ -33,6 +36,7 @@ Total: 3000 manchetes
   - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
+  - [taiwan] US imports from Taiwan top China’s decades later
   - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
   - [korea] [Major news from the financial sector of the year ①] Entering the period of interest rate hike, increasing int
   - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Seoul's Seocho District Wins Top Fiscal Honors, 500 Million Won in Incentives
   - [korea] SK Hynix Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
   - [china] China National Chemical Engineering's January-November Contracts Totalled 374.2 Billion Yuan
-  - [japan] “New construction is not being built” due to Middle East risks x Bank of Japan’s “interest rate hike”…Why “use
-  - [japan] Opposition unity key to KMT's return to power: Lu Shiow-yen
-  - [korea] Bank of Korea's interest rate next year will be adjusted to inflation... Raised three times this year
-  - [korea] BOK employees oppose headquarters relocation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T23:42:50+00:00",
+      "published_utc": "2026-12-27T23:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
