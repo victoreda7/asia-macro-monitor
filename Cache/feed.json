@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-27T17:33:07.446831+00:00",
- "collected_at_utc": "2026-12-27T17:33:07.446831+00:00",
+ "generated_at_utc": "2026-12-27T17:43:10.926406+00:00",
+ "collected_at_utc": "2026-12-27T17:43:10.926406+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 287,
   "korea": 672
  },
- "elapsed_s": 50.5,
+ "elapsed_s": 52.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T16:48:17+00:00"
+   "newest": "2026-12-27T17:34:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T17:12:18+00:00"
+   "newest": "2026-12-27T17:37:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 948
+  "ked_global": 949
  },
  "items": [
   {
@@ -2989,24 +2989,6 @@
    "id": "0d067e5182fb3988"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQTFYMFNVU2dPNHFJYldjcEVGSkEzRFprZ2JjdnpyQ2V1SWhHRkhaMU9FTmtFc0t5MmF4RTNGOGtWeS15MDdLa2J0QTJJbDFiVFdSVTVB?oc=5",
-   "published_utc": "2026-12-25T07:29:09+00:00",
-   "title_original": "央行今日开展2000亿元中期借贷便利操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74611291fb96a618"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
@@ -3560,6 +3542,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c68b767257c2127f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR05nbXU0Sklqc2s1WTJtSGtDTUc0NXN6R3I5bTFVRll4bFdZdXVOTVNvTXd4VTVZR3A2cENzMm1McnZiZDhlTlZkSjFHeHh2bFZrcVR3?oc=5",
+   "published_utc": "2026-12-25T03:52:24+00:00",
+   "title_original": "央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb7cfd315d0bcb75"
   },
   {
    "source_id": "nhk_politics",
