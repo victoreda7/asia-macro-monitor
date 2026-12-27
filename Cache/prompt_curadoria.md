@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T05:12:48.117432+00:00
+Última coleta: 2026-12-27T05:22:49.701136+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
-  🇨🇳 China          950
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  657
+  🇨🇳 China          951
+  🇹🇼 Taiwan         302
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [korea] Cho Kuk: BOK Is Not a ‘Seoul’ Bank... Proposes Public Rental Housing and More for Sites Vacated by Public Agen
   - [japan] Prime Minister Takaichi's budget plan for next year exceeds 150 trillion yen, the largest ever, with his "inte
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest
   - [japan] Interested in AI semiconductor related business, double the performance! What's the background? [Editor-in-chi
   - [japan] [What to buy with NISA? ] 2027 market themes and noteworthy stocks chosen by professionals / Which "semiconduc
-  - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T05:12:48+00:00",
+      "published_utc": "2026-12-27T05:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
