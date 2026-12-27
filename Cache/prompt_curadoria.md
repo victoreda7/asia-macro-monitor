@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T00:32:50.738425+00:00
+Última coleta: 2026-12-27T00:42:52.748272+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          946
+  🇯🇵 Japão          1088
+  🇨🇳 China          947
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  651
 
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [china] China pledges retaliatory measures if U.S. enacts chip export bill
   - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
   - [china] China supplies 94% of Ukraine's circuit board imports as drone output booms - KSE Institute
+  - [china] The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest
   - [japan] Interested in AI semiconductor related business, double the performance! What's the background? [Editor-in-chi
   - [japan] [What to buy with NISA? ] 2027 market themes and noteworthy stocks chosen by professionals / Which "semiconduc
   - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
@@ -52,11 +53,10 @@ Total: 3000 manchetes
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
+  - [china] The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational tr
   - [japan] Japan's SBI to Launch Yen-Based Tokenized MMF
   - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
-  - [japan] Budget proposal for fiscal year 2027: Aggressive fiscal policy ``high city color'' front, budget expansion aim
-  - [china] The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. De
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T00:32:51+00:00",
+      "published_utc": "2026-12-27T00:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
