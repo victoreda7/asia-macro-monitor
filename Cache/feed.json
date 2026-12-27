@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-27T21:33:03.262902+00:00",
- "collected_at_utc": "2026-12-27T21:33:03.262902+00:00",
+ "generated_at_utc": "2026-12-27T21:42:57.353561+00:00",
+ "collected_at_utc": "2026-12-27T21:42:57.353561+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1087,
+  "japan": 1086,
   "china": 955,
   "taiwan": 287,
-  "korea": 671
+  "korea": 672
  },
  "elapsed_s": 33.0,
  "sources": [
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -97,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-27T21:20:04+00:00"
   },
@@ -190,6 +174,22 @@
    "newest": "2026-12-27T14:23:57+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-28T05:02:00+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-28T05:16:00+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T21:20:35+00:00"
+   "newest": "2026-12-27T21:34:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T12:03:01+00:00"
+   "newest": "2026-12-27T21:41:34+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T06:15:00+09:00"
+   "newest": "2026-12-28T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 973,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 974
  },
  "items": [
   {
@@ -3112,24 +3110,6 @@
    "id": "0d067e5182fb3988"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQTFYMFNVU2dPNHFJYldjcEVGSkEzRFprZ2JjdnpyQ2V1SWhHRkhaMU9FTmtFc0t5MmF4RTNGOGtWeS15MDdLa2J0QTJJbDFiVFdSVTVB?oc=5",
-   "published_utc": "2026-12-25T07:29:09+00:00",
-   "title_original": "央行今日开展2000亿元中期借贷便利操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74611291fb96a618"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
@@ -3683,6 +3663,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c68b767257c2127f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR05nbXU0Sklqc2s1WTJtSGtDTUc0NXN6R3I5bTFVRll4bFdZdXVOTVNvTXd4VTVZR3A2cENzMm1McnZiZDhlTlZkSjFHeHh2bFZrcVR3?oc=5",
+   "published_utc": "2026-12-25T03:52:24+00:00",
+   "title_original": "央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb7cfd315d0bcb75"
   },
   {
    "source_id": "nhk_politics",
@@ -7502,6 +7500,23 @@
    "id": "ed33c01c6728ca18"
   },
   {
+   "source_id": "gn_kr_herald",
+   "source_name": "The Korea Herald",
+   "title_en": "Trump turns Korea’s chip boom into a bargaining chip",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QcW51bDRQQUhxaVpocUl3NzIyU21OZ084NlBoYTFBRHFGemdCakx4YWJMMUoyZEFyY04yZGJ1UnJaS2V5dG1EMWtZZElXaE9OZmZmdk5jQQ?oc=5",
+   "published_utc": "2026-12-24T01:53:04+00:00",
+   "title_original": "Trump turns Korea’s chip boom into a bargaining chip",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8c30d5134e5e8ee"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "36Kr",
    "title_en": "The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market",
@@ -11092,7 +11107,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -11104,7 +11119,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -14277,7 +14292,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Protest against reported BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBROVZVblc5bVJSRC1MMWN1NHg0d2lVSzRINjRId3hTM0pFNF9uckQ1OTBoS1hYcks5VVNUSzRJajNGRnhuUHZQeW1ra1N5UXc5WlNYeFZCbkxUN0hXS0ZqY0tkT2ltVF82V0dYQWdZNlh3TlR2bFZV?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZeHNTRlVKbmtCM1FFbm1hVTNkZ1pZVExWbUJQdmh1V2NjS29xcUdfa1FTenE2VURPM1pUNEpacVktbFVtM3FZSmNLM3hrMXFXSDNSNmNPNy03UQ?oc=5",
    "published_utc": "2026-12-22T00:59:12+00:00",
    "title_original": "Protest against reported BOK relocation",
    "region": "korea",
@@ -14288,7 +14303,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4182893d8c333464"
+   "id": "34abd19d386963c2"
   },
   {
    "source_id": "ft",
@@ -52113,24 +52128,6 @@
    "live_wire": false,
    "manual": false,
    "id": "781b4e3e938e9061"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Marvell Technology, a semiconductor company for data centers, raises its sales forecast for next fiscal year again, dismissing concerns about an AI bubble | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966547?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-06T02:30:00+00:00",
-   "title_original": "データセンター向け半導体のマーベル･テクノロジーが来期の売り上げ見通しを再引き上げ AIバブル懸念を一蹴 | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7d9819101bb0099d"
   },
   {
    "source_id": "manual_ia",
