@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T17:22:52.903630+00:00
+Última coleta: 2026-12-27T17:33:07.446831+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          952
+  🇯🇵 Japão          1088
+  🇨🇳 China          953
   🇹🇼 Taiwan         287
   🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
   - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
   - [korea] [Major news from the financial sector of the year ①] Entering the period of interest rate hike, increasing int
@@ -25,7 +26,6 @@ Total: 3000 manchetes
   - [china] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
-  - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [japan] Japan's Smfg Set To Acquire India's Yes Bank in an 1.3 trillion yen deal - Nikkei
   - [china] Genertec Universal Medical's Units Cancel Bond Issuance Plans In China Due To Market Volatility
   - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T17:22:53+00:00",
+      "published_utc": "2026-12-27T17:33:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-27T17:22:52.903630+00:00",
- "collected_at_utc": "2026-12-27T17:22:52.903630+00:00",
+ "generated_at_utc": "2026-12-27T17:33:07.446831+00:00",
+ "collected_at_utc": "2026-12-27T17:33:07.446831+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
-  "china": 952,
+  "japan": 1088,
+  "china": 953,
   "taiwan": 287,
   "korea": 672
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 50.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T03:11:00+00:00"
+   "newest": "2026-12-26T05:15:06+00:00"
   },
   {
    "source_id": "ft",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2026-12-27T16:48:17+00:00"
   },
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T11:46:00+00:00"
+   "newest": "2026-12-27T17:29:55+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T13:53:07+00:00"
+   "newest": "2026-12-27T12:03:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 947
+  "ked_global": 948
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyOWVBZUVhamxyT3dITFViV05tWUstMm05cUNfaDhLZ1liNE8tVUdCZ2RpQmFtQmk5MjAydV81Z0ZYVTU1dWxLeFlvWUVMSl9FNnRhV0ttTmp3a2VQQnNZLVZfOE5MblRqZ2RGQjMzaXRkeW1oME93?oc=5",
+   "published_utc": "2026-12-27T17:29:55+00:00",
+   "title_original": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c2ea88b02c3825b3"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -481,23 +498,6 @@
    "live_wire": false,
    "manual": false,
    "id": "25fbc9bfef5161cc"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyOWVBZUVhamxyT3dITFViV05tWUstMm05cUNfaDhLZ1liNE8tVUdCZ2RpQmFtQmk5MjAydV81Z0ZYVTU1dWxLeFlvWUVMSl9FNnRhV0ttTmp3a2VQQnNZLVZfOE5MblRqZ2RGQjMzaXRkeW1oME93?oc=5",
-   "published_utc": "2026-12-27T11:29:55+00:00",
-   "title_original": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2ea88b02c3825b3"
   },
   {
    "source_id": "tradingview_live",
@@ -1288,6 +1288,23 @@
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
+   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "published_utc": "2026-12-27T00:42:15+00:00",
+   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "05d19c90af937725"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "SK Hynix begins mass production of next-generation HBM4E chips",
    "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
    "published_utc": "2026-12-27T00:25:33+00:00",
@@ -1318,23 +1335,6 @@
    "live_wire": true,
    "manual": false,
    "id": "979b6a4087c233b4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-   "published_utc": "2026-12-26T23:59:16+00:00",
-   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7239084b4b9c8f31"
   },
   {
    "source_id": "tradingview_live",
@@ -7032,6 +7032,23 @@
    "id": "74f1b6c07d233f49"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "China tightens its rare earth paper trail from mine to port",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52R25mc25IMmNLeTVmS3B0VzZQLUxCMDU3Sm9JVXUzbGw5Tlk5RzZJWjNqNVRKS1RvQk5GZlJJdTBxd1JyRlkzTFJTd0tyeTRJTDZRWlA0Q1N2YXUwOTc1T0V5RzQwNWlsTUZ5YUdaRFV2LVE2VzZDZ2JsRQ?oc=5",
+   "published_utc": "2026-12-24T04:25:00+00:00",
+   "title_original": "China tightens its rare earth paper trail from mine to port",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4f17822311d59369"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: AI-driven productivity increase may boost growth, curb inflation: BOJ chief",
@@ -9514,7 +9531,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Protest against BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yYlo4SnJrU09jcVlFZnd6UXpKMlgtSjlEZ29lTF9YaVZxY1F6Vl83VUtlOTFiZXZtWjg2ZnVRMm1YN2Y0YnRkandvRjgtcC1pQ3FiMnJLN3NrZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWVXOEpaemczaTZGRTlYT1Z6QWNKMzdxUWRWVWpaYnR6NDdBNVBWQkV4c2syY0RyTTNZNFBNUmprTENrZk5fRUh2QjBHblhMMUlWWXI3c0dZSkVpVHp5S1kwbnkwZ2taOE1qNlZqUmRUOUR5clpB?oc=5",
    "published_utc": "2026-12-23T06:51:54+00:00",
    "title_original": "Protest against BOK relocation",
    "region": "korea",
@@ -9525,7 +9542,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9119e973648f1d0d"
+   "id": "0902495d4dc56369"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10935,7 +10952,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -10947,7 +10964,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52115,23 +52132,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d87239ad85dcf1a0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Demand",
-   "url": "https://www.tradingview.com/news/macenews:251bff6ba094b:0-japan-data-preview-forecasters-see-another-weak-household-spending-report-as-inflation-dampens-consumer-demand/",
-   "published_utc": "2026-12-05T19:36:00+00:00",
-   "title_original": "Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Demand",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fede010b33d7c964"
   },
   {
    "source_id": "manual_ia",
