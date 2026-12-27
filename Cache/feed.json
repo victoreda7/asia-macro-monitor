@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T07:42:50.540579+00:00",
- "collected_at_utc": "2026-12-27T07:42:50.540579+00:00",
+ "generated_at_utc": "2026-12-27T07:52:52.463473+00:00",
+ "collected_at_utc": "2026-12-27T07:52:52.463473+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1091,
-  "china": 950,
+  "china": 949,
   "taiwan": 295,
-  "korea": 664
+  "korea": 665
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T06:39:59+00:00"
+   "newest": "2026-12-27T07:48:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T07:30:25+00:00"
+   "newest": "2026-12-27T07:48:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T23:44:27+00:00"
+   "newest": "2026-12-27T05:46:18+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T06:39:02+00:00"
+   "newest": "2026-12-27T07:34:37+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 887
+  "ked_global": 888
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "SK Hynix Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wbTlELVhNU1A5NVJNRVFtRTg2OHFKcnV6RllyV2VvRmk5VzdOeVhMc19sR1M1VnF2Z0ItTTBsTWJRQ2xVTE94MUJvUmpkTXBDRV8xRnhSMTc3Vl9TT0tTa0ZYcnVyZ3huM1M0Vy15T1Zkc3JhZDVz?oc=5",
+   "published_utc": "2026-12-27T07:48:00+00:00",
+   "title_original": "SK Hynix Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc3dbfda5434fe00"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -52133,23 +52150,6 @@
    "live_wire": true,
    "manual": false,
    "id": "daafb2a8f2013a68"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-   "url": "https://www.tradingview.com/news/stocktwits:6e719fbb9094b:0-jensen-huang-reveals-nvidia-s-new-chip-tracking-technology-is-monitoring-100k-gpus-amid-china-smuggling-concerns/",
-   "published_utc": "2026-12-05T04:55:39+00:00",
-   "title_original": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d07c684c8aea624b"
   },
   {
    "source_id": "manual_ia",
