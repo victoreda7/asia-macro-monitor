@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T14:02:55.843298+00:00
+Última coleta: 2026-12-27T14:12:49.678737+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
   🇨🇳 China          949
-  🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  672
+  🇹🇼 Taiwan         288
+  🇰🇷 Coreia do Sul  673
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
   - [japan] [What will happen to the semiconductor industry] Will explosive growth continue in 2027? /What is the “post-pr
   - [korea] SK Hynix's Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
+  - [korea] “If the base interest rate rises by 0.75% point, the annual interest of self-employed people increases by 5.8 
   - [korea] President Lee: “Government Won’t Intervene Until Home Prices Fall to Their Real Value or Lower ... Ruinous Rea
   - [taiwan] U.S. imports from Taiwan top China's for 1st time in 34 years
   - [korea] The Bank of Korea considers comprehensive prices, growth, and financial stability in next year's base interest
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
   - [korea] Han said, “Next year we will also focus on inflation”… The direction of the base interest rate was left open.
   - [korea] Bank of Korea: “Next year’s monetary policy will focus on price stability”
-  - [korea] BOK Drops Reference to Rate Direction in Annual Statement
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T14:02:56+00:00",
+      "published_utc": "2026-12-27T14:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
