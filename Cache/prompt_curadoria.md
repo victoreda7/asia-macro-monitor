@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T00:52:50.501569+00:00
+Última coleta: 2026-12-27T01:02:49.146994+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1088
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [korea] SK Hynix begins mass production of next-generation HBM4E chips
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
+  - [korea] SK Hynix begins mass production of next-generation HBM4E chips
   - [korea] SK Hynix begins production of HBM4E chips as rivalry with Samsung intensifies
   - [korea] SK Hynix to Start Production of 8-Layer HBM4E to Proactively Meet Changing Customer Demand
   - [korea] SK Hynix to start on 8-high HBM4E to proactively address shifting customer demand
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T00:52:50+00:00",
+      "published_utc": "2026-12-27T01:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
