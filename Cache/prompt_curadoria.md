@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T11:22:51.381839+00:00
+Última coleta: 2026-12-27T11:33:07.783766+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
+  🇯🇵 Japão          1092
   🇨🇳 China          949
-  🇹🇼 Taiwan         291
+  🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
+  - [japan] Japan's Smfg Set To Acquire India's Yes Bank in an 1.3 trillion yen deal - Nikkei
   - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [china] Genertec Universal Medical's Units Cancel Bond Issuance Plans In China Due To Market Volatility
   - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
@@ -28,7 +30,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
   - [china] China National Chemical Engineering's January-November Contracts Totalled 374.2 Billion Yuan
   - [japan] “New construction is not being built” due to Middle East risks x Bank of Japan’s “interest rate hike”…Why “use
-  - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [japan] Opposition unity key to KMT's return to power: Lu Shiow-yen
   - [korea] Bank of Korea's interest rate next year will be adjusted to inflation... Raised three times this year
   - [korea] Bank of Korea rallies task force to fend off Sejong relocation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
   - [china] China’s Industrial Profits Rise 14.8% on Continued Demand for AI
-  - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T11:22:51+00:00",
+      "published_utc": "2026-12-27T11:33:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
