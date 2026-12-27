@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T02:12:50.763668+00:00
+Última coleta: 2026-12-27T02:22:51.990254+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
-  🇨🇳 China          949
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  649
+  🇨🇳 China          951
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
   - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
   - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
+  - [china] The central bank launches 200 billion yuan MLF operation
   - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
   - [china] China pledges retaliatory measures if U.S. enacts chip export bill
   - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen
-  - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T02:12:51+00:00",
+      "published_utc": "2026-12-27T02:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
