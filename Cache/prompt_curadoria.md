@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T00:22:51.089182+00:00
+Última coleta: 2026-12-27T00:32:50.738425+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          945
+  🇯🇵 Japão          1089
+  🇨🇳 China          946
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
-  - [korea] SK Hynix begins production of HBM4E chips as rivalry with Samsung intensifies
+  - [korea] SK Hynix begins mass production of next-generation HBM4E chips
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
+  - [korea] SK Hynix begins production of HBM4E chips as rivalry with Samsung intensifies
   - [korea] SK Hynix to Start Production of 8-Layer HBM4E to Proactively Meet Changing Customer Demand
   - [korea] SK Hynix to start on 8-high HBM4E to proactively address shifting customer demand
   - [korea] SK hynix Completes Development and Begins Mass Production of 'HBM4E'
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
   - [japan] Budget proposal for fiscal year 2027: Aggressive fiscal policy ``high city color'' front, budget expansion aim
   - [china] The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. De
-  - [japan] "Best economic books 2026" selected by experts [1st place] A great book that allows you to systematically lear
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T00:22:51+00:00",
+      "published_utc": "2026-12-27T00:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

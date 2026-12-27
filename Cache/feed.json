@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T00:22:51.089182+00:00",
- "collected_at_utc": "2026-12-27T00:22:51.089182+00:00",
+ "generated_at_utc": "2026-12-27T00:32:50.738425+00:00",
+ "collected_at_utc": "2026-12-27T00:32:50.738425+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
-  "china": 945,
+  "japan": 1089,
+  "china": 946,
   "taiwan": 314,
   "korea": 651
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T00:00:18+00:00"
+   "newest": "2026-12-27T00:25:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-27T09:15:00+09:00"
+   "newest": "2026-12-27T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 842
+  "ked_global": 843
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "SK Hynix begins mass production of next-generation HBM4E chips",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+   "published_utc": "2026-12-27T00:25:33+00:00",
+   "title_original": "SK Hynix begins mass production of next-generation HBM4E chips",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ff5d551a7ab364eb"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "published_utc": "2026-12-27T00:18:23+00:00",
+   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "05d19c90af937725"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,23 +396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "979b6a4087c233b4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-   "published_utc": "2026-12-26T23:59:16+00:00",
-   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7239084b4b9c8f31"
   },
   {
    "source_id": "tradingview_live",
@@ -4025,6 +4042,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published_utc": "2026-12-24T17:56:00+00:00",
+   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -52094,40 +52128,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b5528eb7adddca47"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:ee50847d4ae53:0-tokyo-electron-ltd-stock-12-month-price-target-cut-to-jpy-15-085-71-implies-65-upside/",
-   "published_utc": "2026-12-04T13:20:00+00:00",
-   "title_original": "Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "77d25baad41d9021"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix desiste de fábrica de chips em Nova York avaliada em mais de US$ 45 bilhões, segundo fontes",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F0DN:0/",
-   "published_utc": "2026-12-04T13:13:25+00:00",
-   "title_original": "SK Hynix desiste de fábrica de chips em Nova York avaliada em mais de US$ 45 bilhões, segundo fontes",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bbe58dc937f9287c"
   },
   {
    "source_id": "manual_ia",
