@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T07:12:52.077128+00:00",
- "collected_at_utc": "2026-12-27T07:12:52.077128+00:00",
+ "generated_at_utc": "2026-12-27T07:22:50.605264+00:00",
+ "collected_at_utc": "2026-12-27T07:22:50.605264+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
+  "japan": 1090,
   "china": 951,
-  "taiwan": 296,
+  "taiwan": 295,
   "korea": 664
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 26,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-26T20:25:02+08:00"
+   "newest": "2026-12-27T14:56:33+08:00"
   },
   {
    "source_id": "investing_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T07:10:01+00:00"
+   "newest": "2026-12-27T07:13:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-27T05:52:44+00:00"
+   "newest": "2026-12-27T07:18:14+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 884
+  "ked_global": 885
  },
  "items": [
   {
@@ -362,6 +362,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c2ea88b02c3825b3"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Opposition unity key to KMT's return to power: Lu Shiow-yen",
+   "url": "https://focustaiwan.tw/politics/202612270003",
+   "published_utc": "2026-12-27T06:15:28+00:00",
+   "title_original": "Opposition unity key to KMT's return to power: Lu Shiow-yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b066b5b88de89ba4"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1574,6 +1591,23 @@
    "id": "86193e77ed8bb55c"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ3o3c1JqWTFLU0QyLXZyOTl2WE5VQmxMa2w2WGVRNGtiT1RJLTVJOEtXd2tBT3g5ZFphNElXampjWlB6ZWl4VzZfUk4xRi1KVUE?oc=5",
+   "published_utc": "2026-12-25T23:58:31+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da454d42288c0736"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Bloomingbit",
    "title_en": "Japan's SBI to Launch Yen-Based Tokenized MMF",
@@ -1886,23 +1920,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4fdb3db4ebb856c4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "第一财经",
-   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kREg3WEdrLW1tREJjMFBQT1lpRGpXUXMwWm9rS1d4S2N3YWdVOTZDeTBRYWFwUHpiQ3pfYjUzTzlndlJpOUFCTzNWZm9fRW1R?oc=5",
-   "published_utc": "2026-12-25T15:27:07+00:00",
-   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad325f4adbdbfc56"
   },
   {
    "source_id": "tradingview_live",
@@ -5268,8 +5285,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
-   "published_utc": "2026-12-24T12:04:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
+   "published_utc": "2026-12-24T12:04:00+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -5280,7 +5297,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9dd55c64555eef41"
+   "id": "9466ee67b42dea88"
   },
   {
    "source_id": "gn_kr_ked",
@@ -10440,7 +10457,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -10452,7 +10469,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52132,23 +52149,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4b8f014d705b8063"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Groundbreaking Ceremony for New Arizona Facility",
-   "url": "https://www.tradingview.com/news/benzinga:fd94c4594094b:0-trump-claims-tsmc-pledged-365-billion-in-us-but-chipmaker-insists-investment-remains-265-billion-after-groundbreaking-ceremony-for-new-arizona-facility/",
-   "published_utc": "2026-12-05T03:28:06+00:00",
-   "title_original": "Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Groundbreaking Ceremony for New Arizona Facility",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ab20d8a8747f32d1"
   },
   {
    "source_id": "manual_ia",

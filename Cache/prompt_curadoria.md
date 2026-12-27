@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T07:12:52.077128+00:00
+Última coleta: 2026-12-27T07:22:50.605264+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
+  🇯🇵 Japão          1090
   🇨🇳 China          951
-  🇹🇼 Taiwan         296
+  🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  664
 
 ## O que já está no feed (não repita)
 
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
+  - [japan] Opposition unity key to KMT's return to power: Lu Shiow-yen
   - [korea] Bank of Korea's interest rate next year will be adjusted to inflation... Raised three times this year
   - [korea] Bank of Korea rallies task force to fend off Sejong relocation
   - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix to start on 8-high HBM4E to proactively address shifting customer demand
   - [korea] SK hynix Completes Development and Begins Mass Production of 'HBM4E'
   - [korea] SK hynix Inc. Begins Mass Production of HBM4E
-  - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T07:12:52+00:00",
+      "published_utc": "2026-12-27T07:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
