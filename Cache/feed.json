@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T20:12:56.497523+00:00",
- "collected_at_utc": "2026-12-27T20:12:56.497523+00:00",
+ "generated_at_utc": "2026-12-27T20:22:52.520196+00:00",
+ "collected_at_utc": "2026-12-27T20:22:52.520196+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 287,
   "korea": 673
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,14 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -187,7 +195,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-26T20:41:45+09:00"
+   "newest": "2026-12-28T05:16:40+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +275,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T20:00:53+00:00"
+   "newest": "2026-12-27T20:22:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -310,14 +318,6 @@
    "newest": "2026-12-27T06:05:44+00:00"
   },
   {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-27T15:43:00+00:00"
-  },
-  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
@@ -339,13 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T15:00:00+00:00"
+   "newest": "2026-12-27T19:30:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 964
+  "ked_global": 965,
+  "gn_tw_cna": 1
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "동아일보",
+   "title_en": "“The Bank of Korea raises the base interest rate by 0.75%p... Annual interest for self-employed people increases by 5.8 trillion won.”",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuYy1JbUloaVVsMWlHZjdkUnpCWWJVX3FtVVpyME9ZMW5XLUtnY192Wnl1YzdHUVdKZ0Ric3ppSlo3aGVYdHduOGdIRWRlUkJiV2N4MEhROHd3empXOFhTRXk5ZHBmTmIxV0hrN1RtbjRKUGU2UmfSAWZBVV95cUxNUXVNdEllNDZpWkoxT1VkakljSDMteFlUQ0pBWExsMVBMY0hYdGd6MjMxWkw5VnhGcTVGQmZ4MFptMjV0d1A2MXBRT3B6OWZnR2NNYlZIOTNhZ1F0Z1prc1J1aFRELWc?oc=5",
+   "published_utc": "2026-12-27T19:30:00+00:00",
+   "title_original": "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가”",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "99ea30b4a323a1db"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -11039,7 +11057,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -11051,7 +11069,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52114,24 +52132,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1867c845976a4563"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "산경투데이",
-   "title_en": "Despite the Bank of Korea’s forecast of growth in the 4% range, global IB perspectives differ... Semiconductor domestic ripple effect variables",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1adVNfZFpxNUpFek5JdVdWX2xwZ1J4dXVUa2JxTmRpTXhHbXJ2SzNnbHNaaDljSjVDR21JNXh0RW41b1lOX05JYk5BSWlpUkRndmhGU0dWeHdXanFzSTVDQVQ4d3BtZExWWFZyOFdwNHPSAXRBVV95cUxOVTlZQ1J0cXkwaXdDVk02T09odlE3TlBlM1dFUHVIcHdPRDBJVkEtMnozRVlqaV9CREVRQ196amtGQ0wxSmRHMjFMVzhVdFhfWmV5OTh0UHowSldXOUxSV1hmWGRXZmthQS0yczA1UmE3VjFsNA?oc=5",
-   "published_utc": "2026-12-06T01:08:12+00:00",
-   "title_original": "한은 ‘4%대 성장’ 전망에도 글로벌 IB 시각차…반도체 내수 파급 효과 변수",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4f81409223496499"
   },
   {
    "source_id": "manual_ia",

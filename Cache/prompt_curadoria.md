@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T20:12:56.497523+00:00
+Última coleta: 2026-12-27T20:22:52.520196+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] “The Bank of Korea raises the base interest rate by 0.75%p... Annual interest for self-employed people increas
   - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
   - [korea] SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges
   - [taiwan] PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities
-  - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T20:12:56+00:00",
+      "published_utc": "2026-12-27T20:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
