@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T05:42:50.350270+00:00
+Última coleta: 2026-12-27T05:52:52.183136+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [korea] SK hynix starts HBM4E mass production early in race with Samsung
   - [korea] The Bank of Korea “decides the base interest rate considering next year’s prices and financial stability”
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launches 200 billion yuan MLF operation
   - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
   - [china] China pledges retaliatory measures if U.S. enacts chip export bill
-  - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T05:42:50+00:00",
+      "published_utc": "2026-12-27T05:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

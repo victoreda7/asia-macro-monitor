@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-27T05:42:50.350270+00:00",
- "collected_at_utc": "2026-12-27T05:42:50.350270+00:00",
+ "generated_at_utc": "2026-12-27T05:52:52.183136+00:00",
+ "collected_at_utc": "2026-12-27T05:52:52.183136+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 299,
   "korea": 660
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T04:49:26+00:00"
+   "newest": "2026-12-27T05:51:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T04:41:00+00:00"
+   "newest": "2026-12-27T05:37:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 875
+  "ked_global": 876
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for 2027 | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pbms3VWlfM2RrQzh6REZXcmFUUUpxMDQtMDg4dHRRWDlpczNaU2p6MkpxRnZJTHk5aE1lQmtvZWk0dXF4ZzZ3eWh1bVY0Ymh2UWpVN2tSd0FaLXpSQk9V?oc=5",
+   "published_utc": "2026-12-27T05:37:00+00:00",
+   "title_original": "AI攻擊央行、減重藥衝擊食品業Syz列2027年意外情境| 國際",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "08cf85673d60e817"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -6816,9 +6833,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlhMSjNHS1BPYVVzMVhuMGtDNk5nMFhJdk52bFFfZVZmWUxiYzFNNnNqZTRTYmYySXdGZnZJZzAxTjBxUUc1NkZBcjBmN3V0TlFWcWRDVTRlNkx3dTM2T3pDVW5HQkI2cnk4MU0zd1FhRlpraFRfQ3ZacWN0bk9RQkxySU9ibk1Q?oc=5",
    "published_utc": "2026-12-24T01:37:50+00:00",
    "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
    "region": "china",
@@ -6830,7 +6847,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "38c66652b4b24171"
+   "id": "1e9a1f4ff48a21f7"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52130,23 +52147,6 @@
    "live_wire": true,
    "manual": false,
    "id": "93c7eff39cd3d9d2"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Nvidia probes Taiwan shipments, delays earnings filing",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
-   "published_utc": "2026-12-04T23:42:57.422089+00:00",
-   "title_original": "Nvidia probes Taiwan shipments, delays earnings filing",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ca1732cb28fb08c1"
   },
   {
    "source_id": "manual_ia",
