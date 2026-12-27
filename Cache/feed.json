@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-27T15:03:17.271315+00:00",
- "collected_at_utc": "2026-12-27T15:03:17.271315+00:00",
+ "generated_at_utc": "2026-12-27T15:13:39.794808+00:00",
+ "collected_at_utc": "2026-12-27T15:13:39.794808+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 288,
   "korea": 673
  },
- "elapsed_s": 60.0,
+ "elapsed_s": 81.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-27T14:30:54+00:00"
+   "newest": "2026-12-27T14:48:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-27T13:42:19+00:00"
+   "newest": "2026-12-27T14:48:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T14:57:38+00:00"
+   "newest": "2026-12-27T15:08:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T11:48:00+00:00"
+   "newest": "2026-12-27T08:48:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T12:03:01+00:00"
+   "newest": "2026-12-27T13:53:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 932
+  "ked_global": 933
  },
  "items": [
   {
@@ -1237,6 +1237,23 @@
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
+   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "published_utc": "2026-12-27T00:42:15+00:00",
+   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "05d19c90af937725"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "SK Hynix begins mass production of next-generation HBM4E chips",
    "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
    "published_utc": "2026-12-27T00:25:33+00:00",
@@ -1267,23 +1284,6 @@
    "live_wire": true,
    "manual": false,
    "id": "979b6a4087c233b4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-   "published_utc": "2026-12-26T23:59:16+00:00",
-   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7239084b4b9c8f31"
   },
   {
    "source_id": "tradingview_live",
@@ -5608,6 +5608,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
@@ -7039,7 +7057,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -7050,7 +7068,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d532505e37ec2b6b"
+   "id": "e26f246f7156e821"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -7522,24 +7540,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -15937,6 +15937,23 @@
    "id": "de193e80cc5d07c6"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "LPR has remained unchanged for the 19th consecutive month. Is there more room for RRR cuts in 2027 than room for interest rate cuts? #LPR #central bank #requirement reduction #interest rate cut #economy",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FZnlaZHVtSm4xdnoyTWg0eTJpOTNPMnBSR3VfNGdkUWVvWTZCNDcwVUhPVzJjUWdHVUUySDNzUHNVM2o2OGR3NlYtN0xrS2J0LS12LWdVTk9CaHR0UUtuNEgyQVRaZFljX0pj?oc=5",
+   "published_utc": "2026-12-21T02:59:08+00:00",
+   "title_original": "LPR连续第19个月维持不变， 2027年降准空间大于降息空间？ #LPR #央行 #降准 #降息 #经济",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "224ac90a484cd20f"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
@@ -15987,23 +16004,6 @@
    "live_wire": false,
    "manual": false,
    "id": "026e72d56237d720"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "LPR has remained unchanged for the 19th consecutive month. Is there more room for RRR cuts in 2027 than room for interest rate cuts? #LPR #central bank #requirement reduction #interest rate cut #economy",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2dtdlN5RW5CeGlxOC1URzhIenBTVkZVMk5rTHJuQmxjYnJqOEs5eXZwXzRNa25DcDh2elJWSUxVZWdOUV95djBLcXc3VWJqQXdjRE9YYS1vakJKRExGNHF5ekdJTHdZODNpYWd3OEJ3NUJnM3pZb09fMHRYWWpMNkEwYUktWlFfOHlFaQ?oc=5",
-   "published_utc": "2026-12-21T02:29:22+00:00",
-   "title_original": "LPR连续第19个月维持不变， 2027年降准空间大于降息空间？ #LPR #央行 #降准 #降息 #经济",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd386f1bf4b731ef"
   },
   {
    "source_id": "gn_asia_bloomberg",
