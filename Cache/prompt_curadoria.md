@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T20:02:49.523187+00:00
+Última coleta: 2026-12-27T20:12:56.497523+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix's Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
   - [korea] “If the base interest rate rises by 0.75% point, the annual interest of self-employed people increases by 5.8 
   - [korea] President Lee: “Government Won’t Intervene Until Home Prices Fall to Their Real Value or Lower ... Ruinous Rea
+  - [korea] AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early
   - [taiwan] U.S. imports from Taiwan top China's for 1st time in 34 years
   - [korea] The Bank of Korea considers comprehensive prices, growth, and financial stability in next year's base interest
   - [korea] Seoul's Seocho District Wins Top Fiscal Honors, 500 Million Won in Incentives
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges
   - [taiwan] PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
-  - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T20:02:49+00:00",
+      "published_utc": "2026-12-27T20:12:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
