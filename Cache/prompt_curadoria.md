@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T04:22:51.443944+00:00
+Última coleta: 2026-12-27T04:32:51.215206+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
   🇨🇳 China          950
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  655
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
   - [japan] Prime Minister Takaichi's budget plan for next year exceeds 150 trillion yen, the largest ever, with his "inte
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
+  - [korea] SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
   - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
   - [korea] The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [What to buy with NISA? ] 2027 market themes and noteworthy stocks chosen by professionals / Which "semiconduc
   - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
   - [china] Paul Krugman Says Trump Left Congress No Choice On China Chip Exports — ‘Can’t Be Trusted’
-  - [taiwan] Unauthorized drone flights near Taoyuan airport risk NT$1.5 million fine
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T04:22:51+00:00",
+      "published_utc": "2026-12-27T04:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
