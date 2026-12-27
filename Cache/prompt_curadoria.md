@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T16:13:03.563950+00:00
+Última coleta: 2026-12-27T16:23:06.603867+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
-  🇨🇳 China          951
-  🇹🇼 Taiwan         288
+  🇨🇳 China          952
+  🇹🇼 Taiwan         287
   🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
   - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
   - [korea] [Major news from the financial sector of the year ①] Entering the period of interest rate hike, increasing int
   - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
   - [korea] The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management
   - [korea] The Bank of Korea "decides the base interest rate considering next year's prices, growth, and financial stabil
-  - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T16:13:03+00:00",
+      "published_utc": "2026-12-27T16:23:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,14 +1,14 @@
 {
- "generated_at_utc": "2026-12-27T16:13:03.563950+00:00",
- "collected_at_utc": "2026-12-27T16:13:03.563950+00:00",
+ "generated_at_utc": "2026-12-27T16:23:06.603867+00:00",
+ "collected_at_utc": "2026-12-27T16:23:06.603867+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1089,
-  "china": 951,
-  "taiwan": 288,
+  "china": 952,
+  "taiwan": 287,
   "korea": 672
  },
  "elapsed_s": 33.0,
@@ -18,7 +18,23 @@
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -65,7 +81,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -174,22 +190,6 @@
    "newest": "2026-12-26T03:17:02+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T01:01:45+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-26T20:41:45+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T12:03:01+00:00"
+   "newest": "2026-12-27T13:53:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,28 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 939
+  "ked_global": 940,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+   "published_utc": "2026-12-27T16:23:05.859731+00:00",
+   "title_original": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1013365f0c6aad22"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -2972,24 +2991,6 @@
    "id": "0d067e5182fb3988"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQTFYMFNVU2dPNHFJYldjcEVGSkEzRFprZ2JjdnpyQ2V1SWhHRkhaMU9FTmtFc0t5MmF4RTNGOGtWeS15MDdLa2J0QTJJbDFiVFdSVTVB?oc=5",
-   "published_utc": "2026-12-25T07:29:09+00:00",
-   "title_original": "央行今日开展2000亿元中期借贷便利操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74611291fb96a618"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
@@ -3543,6 +3544,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c68b767257c2127f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR05nbXU0Sklqc2s1WTJtSGtDTUc0NXN6R3I5bTFVRll4bFdZdXVOTVNvTXd4VTVZR3A2cENzMm1McnZiZDhlTlZkSjFHeHh2bFZrcVR3?oc=5",
+   "published_utc": "2026-12-25T03:52:24+00:00",
+   "title_original": "央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb7cfd315d0bcb75"
   },
   {
    "source_id": "nhk_politics",
@@ -9463,7 +9482,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Protest against BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yYlo4SnJrU09jcVlFZnd6UXpKMlgtSjlEZ29lTF9YaVZxY1F6Vl83VUtlOTFiZXZtWjg2ZnVRMm1YN2Y0YnRkandvRjgtcC1pQ3FiMnJLN3NrZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VRWVXOEpaemczaTZGRTlYT1Z6QWNKMzdxUWRWVWpaYnR6NDdBNVBWQkV4c2syY0RyTTNZNFBNUmprTENrZk5fRUh2QjBHblhMMUlWWXI3c0dZSkVpVHp5S1kwbnkwZ2taOE1qNlZqUmRUOUR5clpB?oc=5",
    "published_utc": "2026-12-23T06:51:54+00:00",
    "title_original": "Protest against BOK relocation",
    "region": "korea",
@@ -9474,7 +9493,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9119e973648f1d0d"
+   "id": "0902495d4dc56369"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52115,24 +52134,6 @@
    "live_wire": false,
    "manual": false,
    "id": "418e51c08b052c8f"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Nvidia flags Taiwan chip shipments in compliance review",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZlNSYmdoY01DNkRpTEJubVFCb29CQUxoRFZCbWdmd1dtb1lyVFpvcHhmQ1hHLW02bVRjbUh1dEpveGc2TkNXamVHWnM1R09fc2NYb1JYd1AwUHY0V2w1WDlLUzhfalZYNGY5TExfZmJQSkVaUnA4cw?oc=5",
-   "published_utc": "2026-12-05T16:00:00+00:00",
-   "title_original": "Nvidia flags Taiwan chip shipments in compliance review",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fb13da9f47bc576f"
   },
   {
    "source_id": "manual_ia",
