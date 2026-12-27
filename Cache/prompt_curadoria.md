@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T14:12:49.678737+00:00
+Última coleta: 2026-12-27T14:22:58.916223+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          949
+  🇯🇵 Japão          1089
+  🇨🇳 China          950
   🇹🇼 Taiwan         288
   🇰🇷 Coreia do Sul  673
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
   - [korea] Real Estate Assets: 3.4 Billion Won for the Top 1% vs. 170 Million Won for the Median... Gap Widens to a Stagg
+  - [china] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
   - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
   - [korea] Han said, “Next year we will also focus on inflation”… The direction of the base interest rate was left open.
-  - [korea] Bank of Korea: “Next year’s monetary policy will focus on price stability”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T14:12:49+00:00",
+      "published_utc": "2026-12-27T14:22:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
