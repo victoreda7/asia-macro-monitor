@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-27T05:32:51.137224+00:00",
- "collected_at_utc": "2026-12-27T05:32:51.137224+00:00",
+ "generated_at_utc": "2026-12-27T05:42:50.350270+00:00",
+ "collected_at_utc": "2026-12-27T05:42:50.350270+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
+  "japan": 1090,
   "china": 951,
-  "taiwan": 300,
+  "taiwan": 299,
   "korea": 660
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 205,
    "error": "",
-   "newest": "2026-12-27T02:00:10+00:00"
+   "newest": "2026-12-27T05:00:20+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T04:20:41+00:00"
+   "newest": "2026-12-27T05:28:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-27T03:25:32+00:00"
+   "newest": "2026-12-27T05:38:12+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T05:13:23+00:00"
+   "newest": "2026-12-27T05:27:02+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T03:34:52+00:00"
+   "newest": "2026-12-27T05:14:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 874
+  "ked_global": 875
  },
  "items": [
   {
@@ -381,6 +381,24 @@
    "id": "d156d8c417898c4d"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "대전일보",
+   "title_en": "The Bank of Korea “decides the base interest rate considering next year’s prices and financial stability”",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnVmtNMng0bEVnelgwNkZXaHRPWFV3czJzSlhkX3JpMWxodXVPVTFDcHpoZ2RKN0IybHVSYkZjcVhWQWJ1cmZCNGhMRk1LekVpemVjMlFCM1BxT1VIWl92MEUyOFY4WVhlUjdxUk1uRQ?oc=5",
+   "published_utc": "2026-12-27T05:14:00+00:00",
+   "title_original": "한은 \"내년 물가·금융안정 고려해 기준금리 결정\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3c38f8a0cd3f071"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Cho Kuk: BOK Is Not a ‘Seoul’ Bank... Proposes Public Rental Housing and More for Sites Vacated by Public Agencies",
@@ -397,6 +415,25 @@
    "live_wire": false,
    "manual": false,
    "id": "61649f8cd4dbd221"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prime Minister Takaichi's budget proposal for next year exceeds 150 trillion yen, the largest ever, with his \"intense\" and \"proactive fiscal policy\"... Defense spending exceeds 13 trillion yen New \"investment quota\" also includes 13 trillion yen Food tax cut will be the source of funding [Sunday Morning] (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTAtR2ROaThDVGEwVHdaQjZKc3RjZGNNdm5YU2JBY19EMmNlYm53a1NkSVduYmVqUERIM2ozQldhNG53OWZjSXY4WUlFd09zVEdiU3Z1NjhlMlVaMzNoTi1TTEpyVkRJU1l1cG0yYjNzZlVZM2MxaVRsUEdqQU5Ia0RTbW1iZXRQNnNLX1ln?oc=5",
+   "published_utc": "2026-12-27T04:06:17+00:00",
+   "title_original": "高市総理“肝いり”「積極財政」で過去最大150兆円超の来年度予算案…防衛費は13兆円突破 新たな「投資枠」にも13兆円 食料品の減税財源は【サンデーモーニング】 (TBS NEWS DIG Powered by JNN)",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bd897646b3132065"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6779,9 +6816,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "中国新闻网",
    "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlhMSjNHS1BPYVVzMVhuMGtDNk5nMFhJdk52bFFfZVZmWUxiYzFNNnNqZTRTYmYySXdGZnZJZzAxTjBxUUc1NkZBcjBmN3V0TlFWcWRDVTRlNkx3dTM2T3pDVW5HQkI2cnk4MU0zd1FhRlpraFRfQ3ZacWN0bk9RQkxySU9ibk1Q?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
    "published_utc": "2026-12-24T01:37:50+00:00",
    "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
    "region": "china",
@@ -6793,7 +6830,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1e9a1f4ff48a21f7"
+   "id": "38c66652b4b24171"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -29711,23 +29748,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "953e92676e46077c"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -30846,6 +30866,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52110,40 +52147,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ca1732cb28fb08c1"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Trump, tech giants turn out for TSMC's Arizona expansion",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmNJUUxJT1M3bUxMdGFLU0hkVmZaRnJPbEpiWWZEME9MUENYT1h1TThBcVU4VWFHazJ1REkzRzFQVGszUkhKOWJlWXpsMzNqOVBqZnJZMUlkdEZwbUF1dV9IbDFORC01RGJsWExSY1dBUmNvZDJjX2xUNnVzT1V0bGd4b3dEU0pfajJn?oc=5",
-   "published_utc": "2026-12-04T23:23:31+00:00",
-   "title_original": "Trump, tech giants turn out for TSMC's Arizona expansion",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6aea10e8cfb88d61"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix drops plans for $45 billion chip factory in New York",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
-   "published_utc": "2026-12-04T23:18:50+00:00",
-   "title_original": "SK Hynix drops plans for $45 billion chip factory in New York",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6589e5fdad98a277"
   },
   {
    "source_id": "manual_ia",

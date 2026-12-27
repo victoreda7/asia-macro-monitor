@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T05:32:51.137224+00:00
+Última coleta: 2026-12-27T05:42:50.350270+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
+  🇯🇵 Japão          1090
   🇨🇳 China          951
-  🇹🇼 Taiwan         300
+  🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [korea] SK hynix starts HBM4E mass production early in race with Samsung
+  - [korea] The Bank of Korea “decides the base interest rate considering next year’s prices and financial stability”
   - [korea] Cho Kuk: BOK Is Not a ‘Seoul’ Bank... Proposes Public Rental Housing and More for Sites Vacated by Public Agen
+  - [japan] Prime Minister Takaichi's budget proposal for next year exceeds 150 trillion yen, the largest ever, with his "
   - [japan] Prime Minister Takaichi's budget plan for next year exceeds 150 trillion yen, the largest ever, with his "inte
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
   - [china] China pledges retaliatory measures if U.S. enacts chip export bill
   - [china] China Securities Regulatory Commission, central bank joins forces to stabilize market research: effectiveness 
-  - [china] China supplies 94% of Ukraine's circuit board imports as drone output booms - KSE Institute
-  - [china] The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T05:32:51+00:00",
+      "published_utc": "2026-12-27T05:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
