@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-27T02:42:51.327709+00:00",
- "collected_at_utc": "2026-12-27T02:42:51.327709+00:00",
+ "generated_at_utc": "2026-12-27T02:52:50.196350+00:00",
+ "collected_at_utc": "2026-12-27T02:52:50.196350+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1090,
   "china": 950,
-  "taiwan": 312,
-  "korea": 648
+  "taiwan": 311,
+  "korea": 649
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 34.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 206,
+   "count": 205,
    "error": "",
-   "newest": "2026-12-26T14:00:09+00:00"
+   "newest": "2026-12-27T02:00:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T02:33:06+00:00"
+   "newest": "2026-12-27T02:42:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T01:54:32+00:00"
+   "newest": "2026-12-27T01:47:32+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 857
+  "ked_global": 858
  },
  "items": [
   {
@@ -415,25 +415,6 @@
    "id": "c0804f110917e13d"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing \"digital assets\" [Editor's Column] (NADA NEWS)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOG5QbEIzcnVLR3h3UVhkQlRBNENKUjYwYTVLZ0JDekhMd2VuUlJTU0tqNVlNSTFRTkE0WFdJMVk3UFBicjNWczZPY3pyUm5lQm9GZWxhRHlkd3FoSWJFVzFNWTk0V2J0U3NNUDFqSXU3Q2RhN09TemRvdTBHS3hPNjBweHU1VnB3OTcyZ3lB?oc=5",
-   "published_utc": "2026-12-27T01:54:32+00:00",
-   "title_original": "ステーブルコインから国債、日銀当座預金へ──「デジタルアセット」を追いかけた1年【編集長コラム】 (NADA NEWS)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a17dc94f4b5acefb"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "China’s industrial profits rise 14.8% in January-November",
@@ -483,6 +464,25 @@
    "live_wire": false,
    "manual": false,
    "id": "4d6f6e2fde45d667"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing \"digital assets\" [Editor's Column] (NADA NEWS)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rcjR1Z1lnMmg0ZkJ4eVFVSnFKTzItQVk5ZHNSTXhXRm5qWEtxcUtmcWRWdVlwWnhSXzV0RkZVcnVrTHdZZXZTYzVhVjBkLTFlZG5qa0ZyNlpNVWxmaTMtaGgyLVFfLTBiMlhiMGlqVUpvdXZaUk9USDVaVXlBdEU?oc=5",
+   "published_utc": "2026-12-27T01:00:00+00:00",
+   "title_original": "ステーブルコインから国債、日銀当座預金へ──「デジタルアセット」を追いかけた1年【編集長コラム】（NADA NEWS）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0b3d266806eb5a20"
   },
   {
    "source_id": "investing_live",
@@ -10376,6 +10376,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b4504b6304a5cd10"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스로드",
+   "title_en": "[Roadview] Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52MDZUT01xSUhLYUt5WlU4VjJvSm9zM3d2ZUJqU2Z3WmlkR2I5NVhLSmRjNVlRalZRZkdubGZUZW5KX09yQ2VLcTBRQ2ZreUdjUnRQZHpUVmVVNEVyTzkxVVFBc2dIRXFIcFh30gFvQVVfeXFMTjEtS0hnVFRVY2pnTEItVFEzOElLbWo0VEx2WW8wMHk0QmNZZWd4OUF4emI3cVBsQnVCQURoRjFvNXZ0b2FDeHc3b0tMVG45SHVRZ3ljM21JQlNqUnpkaElnSXBLNUhPblZHcFNCN204?oc=5",
+   "published_utc": "2026-12-22T22:27:27+00:00",
+   "title_original": "[로드뷰] 한국은행 금리전망 21개 점… 6개월 뒤 달라진 기준금리",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fa8c4502a7e38ca4"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52114,23 +52131,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f1258192c7ffe22c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC's massive $265 billion U.S. bet reaches a major milestone",
-   "url": "https://www.tradingview.com/news/gurufocus:4b68c2f2e094b:0-tsmc-s-massive-265-billion-u-s-bet-reaches-a-major-milestone/",
-   "published_utc": "2026-12-04T15:53:41+00:00",
-   "title_original": "TSMC's massive $265 billion U.S. bet reaches a major milestone",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "56464044b44833dd"
   },
   {
    "source_id": "manual_ia",
