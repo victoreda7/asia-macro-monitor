@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T06:12:48.289027+00:00
+Última coleta: 2026-12-27T06:22:51.360399+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
   🇨🇳 China          951
-  🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  661
+  🇹🇼 Taiwan         297
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea's interest rate next year will be adjusted to inflation... Raised three times this year
   - [korea] Bank of Korea rallies task force to fend off Sejong relocation
   - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] He was supposed to build a mansion for his retirement, but he didn't like it so he sold it... "The millionaire
   - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
   - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
-  - [china] The central bank launches 200 billion yuan MLF operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T06:12:48+00:00",
+      "published_utc": "2026-12-27T06:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
