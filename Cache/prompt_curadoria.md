@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T23:32:56.178755+00:00
+Última coleta: 2026-12-27T23:42:50.446214+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1084
@@ -17,13 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump says China export controls bill will become law without his signature
   - [china] Trump won’t sign China AI chip bill but will let it become law
   - [china] Weekly Recap: Wen's Foodstuff plans 3–5 billion yuan spend and names Vietnam first foreign market
   - [taiwan] Weekly Recap: TSMC forecasts fourth-quarter revenue and schedules January results
   - [japan] Japan Industrial Production Data Due On Monday
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
-  - [china] Trump says China export controls bill will become law without his signature
   - [china] Trump says he won’t sign China chip bill but will let it become law
   - [china] Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ
   - [china] Trump Signals He’ll Allow China Chip Restrictions to Take Effect
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T23:32:56+00:00",
+      "published_utc": "2026-12-27T23:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
