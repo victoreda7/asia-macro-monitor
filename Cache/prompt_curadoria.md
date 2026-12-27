@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T20:32:51.036056+00:00
+Última coleta: 2026-12-27T20:43:03.379585+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
-  🇨🇳 China          954
+  🇨🇳 China          955
   🇹🇼 Taiwan         287
-  🇰🇷 Coreia do Sul  673
+  🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report
   - [korea] “The Bank of Korea raises the base interest rate by 0.75%p... Annual interest for self-employed people increas
   - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
   - [korea] SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges
-  - [taiwan] PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T20:32:51+00:00",
+      "published_utc": "2026-12-27T20:43:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
