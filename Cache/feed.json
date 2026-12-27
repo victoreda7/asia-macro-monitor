@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T03:43:02.007791+00:00",
- "collected_at_utc": "2026-12-27T03:43:02.007791+00:00",
+ "generated_at_utc": "2026-12-27T03:52:48.167913+00:00",
+ "collected_at_utc": "2026-12-27T03:52:48.167913+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1090,
-  "china": 950,
+  "china": 949,
   "taiwan": 306,
-  "korea": 654
+  "korea": 655
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-26T08:55:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T03:09:24+00:00"
+   "newest": "2026-12-27T03:42:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T20:44:04+00:00"
+   "newest": "2026-12-26T23:44:27+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T03:01:00+00:00"
+   "newest": "2026-12-27T03:38:58+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 863
+  "ked_global": 864
  },
  "items": [
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEejlXenBqZnpXYWlrNDAxOU9vVFc2aW84WFVnWmhpWTBhcHprRDN6M3AzWkxyc2x0UmxPME5Ob2NBNEJPODJNNHJWZ2QwSFZILXNr?oc=5",
+   "published_utc": "2026-12-27T03:38:58+00:00",
+   "title_original": "South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c52c49b31080304"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "매일일보",
@@ -1293,6 +1310,23 @@
    "id": "86193e77ed8bb55c"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ3o3c1JqWTFLU0QyLXZyOTl2WE5VQmxMa2w2WGVRNGtiT1RJLTVJOEtXd2tBT3g5ZFphNElXampjWlB6ZWl4VzZfUk4xRi1KVUE?oc=5",
+   "published_utc": "2026-12-25T23:58:31+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da454d42288c0736"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Bloomingbit",
    "title_en": "Japan's SBI to Launch Yen-Based Tokenized MMF",
@@ -1605,23 +1639,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4fdb3db4ebb856c4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "第一财经",
-   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kREg3WEdrLW1tREJjMFBQT1lpRGpXUXMwWm9rS1d4S2N3YWdVOTZDeTBRYWFwUHpiQ3pfYjUzTzlndlJpOUFCTzNWZm9fRW1R?oc=5",
-   "published_utc": "2026-12-25T15:27:07+00:00",
-   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad325f4adbdbfc56"
   },
   {
    "source_id": "tradingview_live",
@@ -52123,23 +52140,6 @@
    "live_wire": false,
    "manual": false,
    "id": "60bb4cfbcf8327d7"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China AI companies scramble for domestic chips as US clamps down",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
-   "published_utc": "2026-12-04T21:22:41.437988+00:00",
-   "title_original": "China AI companies scramble for domestic chips as US clamps down",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17c01fd7d441960b"
   },
   {
    "source_id": "manual_ia",

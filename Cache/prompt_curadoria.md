@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T03:43:02.007791+00:00
+Última coleta: 2026-12-27T03:52:48.167913+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          950
+  🇨🇳 China          949
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  654
+  🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
   - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Unauthorized drone flights near Taoyuan airport risk NT$1.5 million fine
   - [japan] Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets
   - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
-  - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T03:43:02+00:00",
+      "published_utc": "2026-12-27T03:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
