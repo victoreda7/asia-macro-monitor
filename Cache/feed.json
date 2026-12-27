@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T08:32:51.512579+00:00",
- "collected_at_utc": "2026-12-27T08:32:51.512579+00:00",
+ "generated_at_utc": "2026-12-27T08:42:48.964042+00:00",
+ "collected_at_utc": "2026-12-27T08:42:48.964042+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
+  "japan": 1089,
   "china": 950,
-  "taiwan": 294,
-  "korea": 666
+  "taiwan": 293,
+  "korea": 668
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 30,
+   "count": 33,
    "error": "",
-   "newest": "2026-12-27T14:56:33+08:00"
+   "newest": "2026-12-27T16:23:40+08:00"
   },
   {
    "source_id": "investing_live",
@@ -339,19 +339,19 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T06:10:00+00:00"
+   "newest": "2026-12-27T08:15:04+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 892
+  "ked_global": 893
  },
  "items": [
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "U.S. imports from Taiwan top China's for 1st time in 34 years",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mZ2lBT3QzeUZXNUg4Ri1QNlZSeE1fOWFYMzdsaVpuU1A5Y1h1ZHc0Z1ZOVXRGT19iYzhJRGwzLS0ySzg5dFhlcE85TTEwSnhhYUwwX3JkWQ?oc=5",
-   "published_utc": "2026-12-27T08:23:00+00:00",
+   "url": "https://focustaiwan.tw/business/202612270008",
+   "published_utc": "2026-12-27T08:23:40+00:00",
    "title_original": "U.S. imports from Taiwan top China's for 1st time in 34 years",
    "region": "taiwan",
    "topics": [
@@ -361,7 +361,25 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "45cd2c0f0f774c15"
+   "id": "867604379f09341c"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "전자신문",
+   "title_en": "The Bank of Korea considers comprehensive prices, growth, and financial stability in next year's base interest rate.",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
+   "published_utc": "2026-12-27T08:15:04+00:00",
+   "title_original": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ac15a471f215f6d2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1677,23 +1695,6 @@
    "id": "86193e77ed8bb55c"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ3o3c1JqWTFLU0QyLXZyOTl2WE5VQmxMa2w2WGVRNGtiT1RJLTVJOEtXd2tBT3g5ZFphNElXampjWlB6ZWl4VzZfUk4xRi1KVUE?oc=5",
-   "published_utc": "2026-12-25T23:58:31+00:00",
-   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "da454d42288c0736"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Bloomingbit",
    "title_en": "Japan's SBI to Launch Yen-Based Tokenized MMF",
@@ -2006,6 +2007,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4fdb3db4ebb856c4"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "第一财经",
+   "title_en": "The central bank's regular meeting has prompted expectations of RRR cuts, keeping a close eye on irrational trading in the bond market and improving the capital market stabilization mechanism for the first time.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kREg3WEdrLW1tREJjMFBQT1lpRGpXUXMwWm9rS1d4S2N3YWdVOTZDeTBRYWFwUHpiQ3pfYjUzTzlndlJpOUFCTzNWZm9fRW1R?oc=5",
+   "published_utc": "2026-12-25T15:27:07+00:00",
+   "title_original": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ad325f4adbdbfc56"
   },
   {
    "source_id": "tradingview_live",
@@ -6800,7 +6818,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -6811,7 +6829,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e26f246f7156e821"
+   "id": "d532505e37ec2b6b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -9011,6 +9029,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27566ea64400f302"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeDctNnRJaS1STHhJMTdrdjFJVlNtR0xXR3JMMmExV0xmZFpKbkhUYVV0cDdaa2tfeG1JaDc2ZTJfdHExSkJQUjdoeHpzU0tnczBNekZJRmo2Q2VOZjVnQTh4SGtVajJTNC1uQ3RRdDc0UmlLVXR6WWdQRlFDdWRtc3hwWnJUc1NP?oc=5",
+   "published_utc": "2026-12-23T08:00:00+00:00",
+   "title_original": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e52d2728a7aa65a0"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52112,43 +52147,6 @@
    "live_wire": false,
    "manual": false,
    "id": "702195d05ae12fc5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
-   "url": "https://www.tradingview.com/news/stocktwits:324cefc27094b:0-trump-admin-reportedly-insists-tsmc-s-arizona-investment-is-now-at-365b-despite-denial-from-chipmaker/",
-   "published_utc": "2026-12-05T07:22:22+00:00",
-   "title_original": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b15fccd41d4264f6"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Consumption tax cut and accelerating inflation are also factors for interest rate hikes, former Bank of Japan Governor Kuroda says (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zTk9DQ3U3WkhleUJHSnBwenhVTlE0RlhpYlpSWE42b0ItdnVjTk4tMF9XWUlnejMtb1NERmVjdXNYNnhXZmw0cVd2ZlFuZ2N3Wkhjd1V6bEhEMzV4VnZJeW4wTXR2S2Y4X3hEbmJMUFMxREtWUy04MmZUYUpBR1k?oc=5",
-   "published_utc": "2026-12-05T07:15:17+00:00",
-   "title_original": "消費減税、インフレ加速も 黒田日銀前総裁、利上げ要因に（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4d8c0f9e09a4939"
   },
   {
    "source_id": "manual_ia",

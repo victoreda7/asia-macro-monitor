@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T08:32:51.512579+00:00
+Última coleta: 2026-12-27T08:42:48.964042+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
+  🇯🇵 Japão          1089
   🇨🇳 China          950
-  🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  666
+  🇹🇼 Taiwan         293
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
   - [taiwan] U.S. imports from Taiwan top China's for 1st time in 34 years
+  - [korea] The Bank of Korea considers comprehensive prices, growth, and financial stability in next year's base interest
   - [korea] Seoul's Seocho District Wins Top Fiscal Honors, 500 Million Won in Incentives
   - [korea] SK Hynix Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
   - [china] China National Chemical Engineering's January-November Contracts Totalled 374.2 Billion Yuan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
-  - [korea] SK Hynix begins mass production of next-generation HBM4E chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T08:32:51+00:00",
+      "published_utc": "2026-12-27T08:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
