@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T17:43:10.926406+00:00
+Última coleta: 2026-12-27T17:52:52.847261+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
-  🇨🇳 China          953
+  🇯🇵 Japão          1087
+  🇨🇳 China          954
   🇹🇼 Taiwan         287
   🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
   - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
@@ -41,6 +42,7 @@ Total: 3000 manchetes
   - [japan] “New construction is not being built” due to Middle East risks x Bank of Japan’s “interest rate hike”…Why “use
   - [japan] Opposition unity key to KMT's return to power: Lu Shiow-yen
   - [korea] Bank of Korea's interest rate next year will be adjusted to inflation... Raised three times this year
+  - [korea] BOK employees oppose headquarters relocation
   - [korea] Bank of Korea rallies task force to fend off Sejong relocation
   - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
   - [korea] SK hynix starts HBM4E mass production early in race with Samsung
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
   - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
-  - [korea] The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management
-  - [korea] The Bank of Korea "decides the base interest rate considering next year's prices, growth, and financial stabil
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T17:43:11+00:00",
+      "published_utc": "2026-12-27T17:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
