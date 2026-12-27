@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T15:56:37.518615+00:00
+Última coleta: 2026-12-27T16:02:50.851969+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
   🇨🇳 China          950
-  🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  673
+  🇹🇼 Taiwan         289
+  🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
+  - [korea] [Major news from the financial sector of the year ①] Entering the period of interest rate hike, increasing int
   - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
   - [korea] Real Estate Assets: 3.4 Billion Won for the Top 1% vs. 170 Million Won for the Median... Gap Widens to a Stagg
   - [china] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management
   - [korea] The Bank of Korea "decides the base interest rate considering next year's prices, growth, and financial stabil
   - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
-  - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
-  - [korea] Han said, “Next year we will also focus on inflation”… The direction of the base interest rate was left open.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T15:56:37+00:00",
+      "published_utc": "2026-12-27T16:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
