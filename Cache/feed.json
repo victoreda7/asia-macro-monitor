@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T11:42:51.340860+00:00",
- "collected_at_utc": "2026-12-27T11:42:51.340860+00:00",
+ "generated_at_utc": "2026-12-27T11:53:14.267569+00:00",
+ "collected_at_utc": "2026-12-27T11:53:14.267569+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 949,
+  "japan": 1091,
+  "china": 950,
   "taiwan": 290,
   "korea": 669
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 55.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-27T20:00:00+09:00"
+   "newest": "2026-12-27T20:46:45+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T05:46:18+00:00"
+   "newest": "2026-12-27T08:48:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 912
+  "ked_global": 913
  },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "[Breaking news] Miyazaki prefecture gubernatorial election exit poll results",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
+   "published_utc": "2026-12-27T11:46:45+00:00",
+   "title_original": "【速報】宮崎県知事選挙 出口調査の結果は",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "25fbc9bfef5161cc"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -379,23 +396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2501095483ded9d5"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "[Breaking news] Miyazaki prefecture gubernatorial election exit poll results",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
-   "published_utc": "2026-12-27T11:00:00+00:00",
-   "title_original": "【速報】宮崎県知事選挙 出口調査の結果は",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "25fbc9bfef5161cc"
   },
   {
    "source_id": "tradingview_live",
@@ -1817,7 +1817,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of the list for 13 consecutive years at 104.2, and Gunma is at 96.2. Actual regional differences in terms of expenses such as housing and food (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWWFOb3BlWHZ0SlI5dE55VmhSYWFRZXFoTDRKOEppLV85bF9Rd3VIX21fbmpWZ1htajlhaWphQno4cWFVUHFGM3JRRnFmTlRIcjRkLUx2emdDa0hqLUlyLXhybTZ1cUZBLXpDOEJkeFR6MU1pbno5NkcwTmhXRl9HbDlOVHlBY1BG?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xOHVzZXpKNzQwcGJfNnp5ZDhuRW53WVp3YTRGR09QX1JwZmdEazI2MXdtb2lXSURqbDhSRGZlS2hoQVNDVV85STFBRkE2TG1Dcl92N2sxQU55cGFyX2FnMmF2X1QxLVVmcldMOVdTbXVQTUUwZWQ1eG1JbGtIeDg?oc=5",
    "published_utc": "2026-12-25T23:05:00+00:00",
    "title_original": "【全国47都道府県の物価水準】全国平均100に対し東京都「104.2」13年連続トップ、群馬県「96.2」住居・食料など費目別に見る地域差の実態（LIMO）",
    "region": "japan",
@@ -1829,7 +1829,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22e41038525a4fc3"
+   "id": "7ac313544c6ecf40"
   },
   {
    "source_id": "toyo_keizai",
@@ -2092,6 +2092,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9804aa07c19f80c3"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "China vows to counter US chip curbs",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50UmVkR0NjOWg3aHhEVngwdl9fbE5aVldZb0U2cmlYc0RGVFZ0dWxTSU92MUFJOWlEQ2szcDFmUHFtWmtYYzVWcWtmak5zYnJpbUkya016bEFXUVZnYU54TzloYUlTc2ZaZ19SZEVNTDc2ZHZJcEE?oc=5",
+   "published_utc": "2026-12-25T16:00:00+00:00",
+   "title_original": "China vows to counter US chip curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a461c38b9492582"
   },
   {
    "source_id": "nhk_politics",
@@ -7145,7 +7162,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rbk1oQUNxcG9zbjVrX3U5eHBieTNEOUU5RU9ROGhiQzVmMmZ0TksxMEZ5dVhPNmhId1EwX2ZsQVZGTWtMTlMwX3k4dVpVVDRyS3UtWE5OMTJVTjJsRndKV2RJRWk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
    "published_utc": "2026-12-24T01:37:50+00:00",
    "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
    "region": "china",
@@ -7157,7 +7174,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b316c7b236d2bb2c"
+   "id": "38c66652b4b24171"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52124,26 +52141,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc36b0af50b90855"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zTk9DQ3U3WkhleUJHSnBwenhVTlE0RlhpYlpSWE42b0ItdnVjTk4tMF9XWUlnejMtb1NERmVjdXNYNnhXZmw0cVd2ZlFuZ2N3Wkhjd1V6bEhEMzV4VnZJeW4wTXR2S2Y4X3hEbmJMUFMxREtWUy04MmZUYUpBR1k?oc=5",
-   "published_utc": "2026-12-05T08:20:28+00:00",
-   "title_original": "消費減税、インフレ加速の恐れ 日銀前総裁、利上げ要因に（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8be8a5665d386440"
   },
   {
    "source_id": "manual_ia",

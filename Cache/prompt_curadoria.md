@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T11:42:51.340860+00:00
+Última coleta: 2026-12-27T11:53:14.267569+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          949
+  🇯🇵 Japão          1091
+  🇨🇳 China          950
   🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [japan] Japan's Smfg Set To Acquire India's Yes Bank in an 1.3 trillion yen deal - Nikkei
-  - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [china] Genertec Universal Medical's Units Cancel Bond Issuance Plans In China Due To Market Volatility
   - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
   - [japan] [What will happen to the semiconductor industry] Will explosive growth continue in 2027? /What is the “post-pr
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T11:42:51+00:00",
+      "published_utc": "2026-12-27T11:53:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
