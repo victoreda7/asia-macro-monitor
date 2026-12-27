@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T06:02:49.302958+00:00
+Última coleta: 2026-12-27T06:12:48.289027+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
   🇨🇳 China          951
-  🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  660
+  🇹🇼 Taiwan         298
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea rallies task force to fend off Sejong relocation
   - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [korea] SK hynix starts HBM4E mass production early in race with Samsung
@@ -27,6 +28,7 @@ Total: 3000 manchetes
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
   - [korea] SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges
+  - [taiwan] PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
   - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
   - [korea] The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Background of Elon Musk's blatant defense of Jensen Huang SpaceX will purchase 40 trillion yen worth of Nvidia
   - [japan] "Best Economic Books 2026" selected by experts [5th place] Memoirs of former Bank of Japan Governor, Foreign E
   - [china] The central bank launches 200 billion yuan MLF operation
-  - [china] With falling sales, Japanese automakers invest less in China and repatriate more money
-  - [china] China pledges retaliatory measures if U.S. enacts chip export bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T06:02:49+00:00",
+      "published_utc": "2026-12-27T06:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
