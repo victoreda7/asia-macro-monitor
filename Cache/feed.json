@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T16:42:49.561140+00:00",
- "collected_at_utc": "2026-12-27T16:42:49.561140+00:00",
+ "generated_at_utc": "2026-12-27T16:53:01.369853+00:00",
+ "collected_at_utc": "2026-12-27T16:53:01.369853+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,14 +11,30 @@
   "taiwan": 287,
   "korea": 672
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -65,7 +81,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -81,9 +97,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-27T15:42:23+00:00"
+   "newest": "2026-12-27T16:35:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-26T03:17:02+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T01:01:45+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-26T20:41:45+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T13:33:26+00:00"
+   "newest": "2026-12-27T15:35:44+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-27T15:52:04+00:00"
+   "newest": "2026-12-27T16:50:39+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 943
+  "ked_global": 944,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -5777,6 +5779,23 @@
    "live_wire": true,
    "manual": false,
    "id": "9e5e74e64aa56ee8"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWlfV1lrR0RzcEF2RG9Rc3Jac2cyU05sZjQtc3pNMFRBaHhGWXk3VlM2RE53eXdfUml0eEJFMDRyUmJyWW5fanMyN1oxeHdVUHZDZE1DSFhoT3VQMnI5bDBFWnJOMGlfdlJjSUlJS3d6UlRqT05VZnBGN1ZnZ2VvSUlxckZJN3dYLWNubWFCMUt0dExDaDF2UEFOMkIxay1wVXpaY0RQZXZMaVZUZUVoamwxd0JWNDEtc2FIYVNLdGhBb1A4eVE?oc=5",
+   "published_utc": "2026-12-24T11:11:05+00:00",
+   "title_original": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue By Reuters",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "43b77011a9953c03"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52115,23 +52134,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fede010b33d7c964"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Data Preview: Forecasters See Slight Downward Revision in Q3 GDP Report",
-   "url": "https://www.tradingview.com/news/macenews:9585c5299094b:0-japan-data-preview-forecasters-see-slight-downward-revision-in-q3-gdp-report/",
-   "published_utc": "2026-12-05T19:19:00+00:00",
-   "title_original": "Japan Data Preview: Forecasters See Slight Downward Revision in Q3 GDP Report",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "23dcd369abb4297e"
   },
   {
    "source_id": "manual_ia",
