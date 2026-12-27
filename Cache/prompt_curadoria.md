@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T02:23:39.891613+00:00
+Última coleta: 2026-12-27T02:32:51.324823+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          951
+  🇯🇵 Japão          1091
+  🇨🇳 China          950
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  648
+  🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
+  - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
+  - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
   - [china] China’s industrial profits rise 14.8% in January-November
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
   - [japan] Japan Health Insurance Association to keep national average insurance premium rate unchanged at 9.9% next year
   - [japan] [Editorial] FY2017 budget proposal: active fiscal policy with endless concerns (Nishinippon Shimbun me)
-  - [taiwan] Key facts: TSMC plans 2027 price hikes; utilization hits 97%, 2nm and 3nm booked through 2027
-  - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
-  - [japan] JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T02:23:40+00:00",
+      "published_utc": "2026-12-27T02:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
