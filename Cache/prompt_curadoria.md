@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T04:02:49.604280+00:00
+Última coleta: 2026-12-27T04:12:51.652392+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          949
+  🇯🇵 Japão          1089
+  🇨🇳 China          950
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi's budget plan for next year exceeds 150 trillion yen, the largest ever, with his "inte
   - [korea] South Korea's Q1 2027 Export Index Hits 101.7, Above Benchmark for Sixth Straight Quarter
   - [korea] The Bank of Korea hints at the possibility of raising the base interest rate next year... Strengthening commun
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
@@ -29,6 +30,7 @@ Total: 3000 manchetes
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
+  - [china] China’s Industrial Profits Rise 14.8% on Continued Demand for AI
   - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
   - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
   - [china] China's industrial profits rise 14.8% in January-November
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
   - [china] Paul Krugman Says Trump Left Congress No Choice On China Chip Exports — ‘Can’t Be Trusted’
   - [taiwan] Unauthorized drone flights near Taoyuan airport risk NT$1.5 million fine
-  - [japan] Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets
-  - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T04:02:49+00:00",
+      "published_utc": "2026-12-27T04:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
