@@ -7,29 +7,31 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T03:22:51.179315+00:00
+Última coleta: 2026-12-27T03:33:01.782428+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
   🇨🇳 China          951
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  651
+  🇹🇼 Taiwan         306
+  🇰🇷 Coreia do Sul  653
 
 ## O que já está no feed (não repita)
 
   - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
   - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
+  - [korea] The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management
   - [korea] The Bank of Korea "decides the base interest rate considering next year's prices, growth, and financial stabil
   - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
   - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
+  - [korea] Bank of Korea: “Next year’s monetary policy will focus on price stability”
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
   - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
+  - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
   - [china] China's industrial profits rise 14.8% in January-November
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
-  - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
   - [korea] SK Hynix begins mass production of next-generation HBM4E chips
   - [korea] SK Hynix begins production of HBM4E chips as rivalry with Samsung intensifies
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] ``I'm thinking of quitting''...Bank of Japan Governor Shirakawa prepares to resign, makes a comeback, leaves v
   - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
   - [taiwan] Taiwan manufacturing business sentiment edges up in November: Think tank
-  - [japan] Rising interest rates, increasing number of consultations regarding relocation?
-  - [china] The central bank's medium-term lending facility has shrunk for three consecutive months, with a net withdrawal
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T03:22:51+00:00",
+      "published_utc": "2026-12-27T03:33:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

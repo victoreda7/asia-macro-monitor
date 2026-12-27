@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-27T03:22:51.179315+00:00",
- "collected_at_utc": "2026-12-27T03:22:51.179315+00:00",
+ "generated_at_utc": "2026-12-27T03:33:01.782428+00:00",
+ "collected_at_utc": "2026-12-27T03:33:01.782428+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1090,
   "china": 951,
-  "taiwan": 308,
-  "korea": 651
+  "taiwan": 306,
+  "korea": 653
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 22,
+   "count": 20,
    "error": "",
    "newest": "2026-12-26T08:55:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T03:19:10+00:00"
+   "newest": "2026-12-27T03:29:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T20:44:04+00:00"
+   "newest": "2026-12-26T23:44:27+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T01:55:07+00:00"
+   "newest": "2026-12-27T01:54:32+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-27T00:37:59+00:00"
+   "newest": "2026-12-27T03:25:32+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 861
+  "ked_global": 862
  },
  "items": [
   {
@@ -381,6 +381,24 @@
    "live_wire": false,
    "manual": false,
    "id": "14eada20c74c9442"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "마켓인",
+   "title_en": "The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management direction.",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93MUZBM2c0VXJ2ZlFNOWk3a2FWOWlBU01oRTlDdEJLclV1c0hpZk5NUXJVbGM0c0twcDNqNWlGOTVDWm0xTmVBSHpxcUIwYWkzQm1Ga2tRS2tjZHA1VDFlcEdidG8xQUdhS3FLbWt5QngtUHc?oc=5",
+   "published_utc": "2026-12-27T03:00:05+00:00",
+   "title_original": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6e8f9965b7a23f47"
   },
   {
    "source_id": "gn_kr_bok",
@@ -435,6 +453,25 @@
    "live_wire": false,
    "manual": false,
    "id": "7f1ee4f625091a27"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "서울파이낸스",
+   "title_en": "Bank of Korea: “Next year’s monetary policy will focus on price stability”",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11Vko3WUJINVMyNzVSVXhxVGwwWFZJS2pUWUxuaTFxVS16V2lxNVUzdlkwMWEtQVFtaUUxeVVaTmlneUZ5NGNsYkdTNHN2WXdzZy1FeW03Njc3ckFUMGM2bnRzVTlUYnNUU2c?oc=5",
+   "published_utc": "2026-12-27T03:00:00+00:00",
+   "title_original": "한은 \"내년 통화정책, 물가안정에 방점\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "687302f29a4f3d7c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -505,6 +542,25 @@
    "id": "c0804f110917e13d"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing \"digital assets\" [Editor's Column] (NADA NEWS)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOG5QbEIzcnVLR3h3UVhkQlRBNENKUjYwYTVLZ0JDekhMd2VuUlJTU0tqNVlNSTFRTkE0WFdJMVk3UFBicjNWczZPY3pyUm5lQm9GZWxhRHlkd3FoSWJFVzFNWTk0V2J0U3NNUDFqSXU3Q2RhN09TemRvdTBHS3hPNjBweHU1VnB3OTcyZ3lB?oc=5",
+   "published_utc": "2026-12-27T01:54:32+00:00",
+   "title_original": "ステーブルコインから国債、日銀当座預金へ──「デジタルアセット」を追いかけた1年【編集長コラム】 (NADA NEWS)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a17dc94f4b5acefb"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's industrial profits rise 14.8% in January-November",
@@ -525,7 +581,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets the profit data of industrial enterprises from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SSEdkSTl5N2gwU2sxWDRCZTNKOWNsWWMzajFiQ0JqVHl0WXhaVXB3ZHlRQVhEckMzal9BTWNNU2tEaXBIb0taaDdvVjF1ZUhpc3lITFowSHJRR3FaeWl1TGhhUE1JeTRZY2J1N29NMmFEYlU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb0JiLVVqeDJoS0pzaXJ6UmNJUXFuR1U4NzktQkl2bWxBc3hWUzdBVWFSblU1TEZ4ZUp6OENEN2l4WnFmdHdNZFNWYXJnQzk4elB6V2xfejF4c2dKSDZuV0RNS2pselgtWG04bE16SQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据",
    "region": "china",
@@ -536,13 +592,13 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be83e9c8e00a82c3"
+   "id": "242cf9045e06b757"
   },
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -553,26 +609,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bd7d1e1b0a893c50"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing \"digital assets\" [Editor's Column] (NADA NEWS)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rcjR1Z1lnMmg0ZkJ4eVFVSnFKTzItQVk5ZHNSTXhXRm5qWEtxcUtmcWRWdVlwWnhSXzV0RkZVcnVrTHdZZXZTYzVhVjBkLTFlZG5qa0ZyNlpNVWxmaTMtaGgyLVFfLTBiMlhiMGlqVUpvdXZaUk9USDVaVXlBdEU?oc=5",
-   "published_utc": "2026-12-27T01:00:00+00:00",
-   "title_original": "ステーブルコインから国債、日銀当座預金へ──「デジタルアセット」を追いかけた1年【編集長コラム】（NADA NEWS）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0b3d266806eb5a20"
+   "id": "4d6f6e2fde45d667"
   },
   {
    "source_id": "investing_live",
@@ -52103,40 +52140,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ec4dfa677178c407"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-   "published_utc": "2026-12-04T20:24:56+00:00",
-   "title_original": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0a1f8ef7c889b3e"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "TSMC to invest additional $100 billion in US",
-   "url": "https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918",
-   "published_utc": "2026-12-04T20:24:20+00:00",
-   "title_original": "TSMC to invest additional $100 billion in US",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b1a207d35b7a1dbe"
   },
   {
    "source_id": "manual_ia",
