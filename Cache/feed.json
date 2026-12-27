@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T23:52:49.480272+00:00",
- "collected_at_utc": "2026-12-26T23:52:49.480272+00:00",
+ "generated_at_utc": "2026-12-27T00:03:06.737735+00:00",
+ "collected_at_utc": "2026-12-27T00:03:06.737735+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 314,
   "korea": 651
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 49.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-26T23:44:26+00:00"
+   "newest": "2026-12-26T23:59:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T14:45:00+00:00"
+   "newest": "2026-12-26T23:43:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-27T08:45:00+09:00"
+   "newest": "2026-12-27T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 839
+  "ked_global": 840
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix begins production of HBM4E chips as rivalry with Samsung intensifies",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104R:0/",
+   "published_utc": "2026-12-26T23:59:37+00:00",
+   "title_original": "SK Hynix inicia produção de chips HBM4E enquanto rivalidade com Samsung se intensifica",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "979b6a4087c233b4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
+   "published_utc": "2026-12-26T23:59:16+00:00",
+   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7239084b4b9c8f31"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -52094,40 +52128,6 @@
    "live_wire": true,
    "manual": false,
    "id": "bbe58dc937f9287c"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "SK Hynix’s Solidigm drops $45B New York chip factory plan",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynixs-solidigm-drops-45b-new-york-chip-factory-plan-5067349",
-   "published_utc": "2026-12-04T13:10:57+00:00",
-   "title_original": "SK Hynix’s Solidigm drops $45B New York chip factory plan",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bf98fe5a033f8c60"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix drops plan to build $45 billion NAND fab in upstate New York — sources",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F0DD:0/",
-   "published_utc": "2026-12-04T13:02:53+00:00",
-   "title_original": "SK Hynix desiste do plano de construir uma fábrica de NAND de US$ 45 bilhões no interior do estado de Nova York — fontes",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "acf4759f91566255"
   },
   {
    "source_id": "manual_ia",
