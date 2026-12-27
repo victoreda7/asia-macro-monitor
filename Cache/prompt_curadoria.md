@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T23:13:06.577207+00:00
+Última coleta: 2026-12-27T23:22:50.484384+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1085
-  🇨🇳 China          960
+  🇨🇳 China          961
   🇹🇼 Taiwan         287
-  🇰🇷 Coreia do Sul  668
+  🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
   - [china] Trump won’t sign China AI chip bill but will let it become law
   - [japan] Japan Industrial Production Data Due On Monday
+  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
   - [china] Trump says China export controls bill will become law without his signature
   - [china] Trump says he won’t sign China chip bill but will let it become law
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK employees oppose headquarters relocation
   - [korea] Bank of Korea rallies task force to fend off Sejong relocation
   - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
-  - [korea] SK hynix starts HBM4E mass production early in race with Samsung
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T23:13:06+00:00",
+      "published_utc": "2026-12-27T23:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
