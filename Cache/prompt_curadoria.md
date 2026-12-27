@@ -7,21 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T02:52:50.196350+00:00
+Última coleta: 2026-12-27T03:03:03.690859+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
   🇨🇳 China          950
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  649
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  650
 
 ## O que já está no feed (não repita)
 
+  - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
   - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
-  - [china] China’s industrial profits rise 14.8% in January-November
+  - [china] China's industrial profits rise 14.8% in January-November
   - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
   - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
   - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions
   - [china] Trump plans to sign new law to tighten chip exports China’s Ministry of Commerce: Seriously disrupting interna
   - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
-  - [japan] Japan Health Insurance Association to keep national average insurance premium rate unchanged at 9.9% next year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T02:52:50+00:00",
+      "published_utc": "2026-12-27T03:03:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
