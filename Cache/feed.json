@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-27T01:32:48.569589+00:00",
- "collected_at_utc": "2026-12-27T01:32:48.569589+00:00",
+ "generated_at_utc": "2026-12-27T01:42:54.308991+00:00",
+ "collected_at_utc": "2026-12-27T01:42:54.308991+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1089,
-  "china": 946,
-  "taiwan": 314,
-  "korea": 651
+  "china": 949,
+  "taiwan": 313,
+  "korea": 649
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 35.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T07:00:00+00:00"
+   "newest": "2026-12-27T01:30:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T00:38:15+00:00"
+   "newest": "2026-12-27T01:34:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-27T10:15:00+09:00"
+   "newest": "2026-12-27T10:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 849
+  "ked_global": 850
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's industrial profits rise 14.8% in January-November",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4U2CWH:0-china-s-industrial-profits-rise-14-8-in-january-november/",
+   "published_utc": "2026-12-27T01:34:59+00:00",
+   "title_original": "China's industrial profits rise 14.8% in January-November",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cca7e5347548390b"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets the profit data of industrial enterprises from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SSEdkSTl5N2gwU2sxWDRCZTNKOWNsWWMzajFiQ0JqVHl0WXhaVXB3ZHlRQVhEckMzal9BTWNNU2tEaXBIb0taaDdvVjF1ZUhpc3lITFowSHJRR3FaeWl1TGhhUE1JeTRZY2J1N29NMmFEYlU?oc=5",
+   "published_utc": "2026-12-27T01:30:00+00:00",
+   "title_original": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "be83e9c8e00a82c3"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
+   "published_utc": "2026-12-27T01:30:00+00:00",
+   "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4d6f6e2fde45d667"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -52080,57 +52131,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ba21141c320fb10"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "A TSMC afirma que aumentará seus investimentos nos EUA em US$ 100 bilhões, enquanto Trump dá início às obras de expansão no Arizona",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F0H7:0/",
-   "published_utc": "2026-12-04T14:11:56+00:00",
-   "title_original": "A TSMC afirma que aumentará seus investimentos nos EUA em US$ 100 bilhões, enquanto Trump dá início às obras de expansão no Arizona",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8ffd5f62a2b58e8d"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332",
-   "published_utc": "2026-12-04T14:00:46+00:00",
-   "title_original": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "685d351c82878301"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "SK hynix Withdraws Plan to Build 59 Trillion Won NAND Plants in New York State: Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0eDQ1Y0FLeURQWDYydnFQUDdvWU9HMFdjdnJMcEMwUUs1TDJldXVKOWJJUUlidUhOSmFUa1FPYlFwdzVJbkd0OFh5Q0JTQXM?oc=5",
-   "published_utc": "2026-12-04T13:40:11+00:00",
-   "title_original": "SK hynix Withdraws Plan to Build 59 Trillion Won NAND Plants in New York State: Reuters",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bb9d43861d0ffc0a"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T01:32:48.569589+00:00
+Última coleta: 2026-12-27T01:42:54.308991+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
-  🇨🇳 China          946
-  🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  651
+  🇨🇳 China          949
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [china] China's industrial profits rise 14.8% in January-November
+  - [china] Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets t
+  - [china] From January to November 2026, profits of industrial enterprises above designated size nationwide increased by
   - [japan] From stable coins to government bonds and current account deposits at the Bank of Japan - A year of chasing "d
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
   - [korea] SK Hynix begins mass production of next-generation HBM4E chips
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] December meeting of the Bank of Japan Committee members Asada and Sato vote against again (TBS CROSS DIG with 
   - [japan] JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen
   - [japan] [Editorial] FY2017 Budget Proposal: Proactive fiscal policy with endless concerns (Nishinippon Shimbun me)
-  - [japan] Japan's SBI to Launch Yen-Based Tokenized MMF
-  - [japan] [Price levels in 47 prefectures nationwide] Compared to the national average of 100, Tokyo is at the top of th
-  - [japan] Is the "5-year rule" for mortgages really necessary? The "too heavy price" of postponing the burden verified b
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T01:32:48+00:00",
+      "published_utc": "2026-12-27T01:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
