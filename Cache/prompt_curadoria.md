@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T03:03:03.690859+00:00
+Última coleta: 2026-12-27T03:12:51.557693+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          950
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  650
+  🇨🇳 China          951
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Keizai Club Lecture Recorded Video] Former Bank of Japan Director Hideo Hayakawa "Economic Outlook for 2027 -
+  - [korea] A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy re
+  - [korea] The Bank of Korea "decides the base interest rate considering next year's prices, growth, and financial stabil
   - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
+  - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
@@ -52,11 +56,7 @@ Total: 3000 manchetes
   - [japan] It is possible to correct excesses in the exchange rate, but it is not possible to prevent the ``occurrence'' 
   - [taiwan] Taiwan manufacturing business sentiment edges up in November: Think tank
   - [japan] Rising interest rates, increasing number of consultations regarding relocation?
-  - [korea] Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory
-  - [korea] Bank of Korea relocation to regional areas, what are the economic benefits? Test bed for monetary policy indep
-  - [china] China Warns US of Supply Chain Chaos as Trump Backs Chip Bill, Says Washington Must Take Blame for Disruptions
-  - [china] Trump plans to sign new law to tighten chip exports China’s Ministry of Commerce: Seriously disrupting interna
-  - [japan] 〈Book review〉 “Shiranuma Machine” “Are women a “deficit” in society? ” “Document Pension Reform” | Life | Toyo
+  - [china] The central bank's medium-term lending facility has shrunk for three consecutive months, with a net withdrawal
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T03:03:04+00:00",
+      "published_utc": "2026-12-27T03:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
