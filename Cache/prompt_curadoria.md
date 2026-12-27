@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T12:22:51.805213+00:00
+Última coleta: 2026-12-27T12:32:49.924400+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [japan] Japan's Smfg Set To Acquire India's Yes Bank in an 1.3 trillion yen deal - Nikkei
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
-  - [china] China’s Industrial Profits Rise 14.8% on Continued Demand for AI
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T12:22:52+00:00",
+      "published_utc": "2026-12-27T12:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
