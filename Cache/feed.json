@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T16:23:06.603867+00:00",
- "collected_at_utc": "2026-12-27T16:23:06.603867+00:00",
+ "generated_at_utc": "2026-12-27T16:30:23.784906+00:00",
+ "collected_at_utc": "2026-12-27T16:30:23.784906+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 287,
   "korea": 672
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -81,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-26T03:17:02+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-28T01:01:45+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-26T20:41:45+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -343,9 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 940,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 941
  },
  "items": [
   {
@@ -2991,6 +2989,24 @@
    "id": "0d067e5182fb3988"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQTFYMFNVU2dPNHFJYldjcEVGSkEzRFprZ2JjdnpyQ2V1SWhHRkhaMU9FTmtFc0t5MmF4RTNGOGtWeS15MDdLa2J0QTJJbDFiVFdSVTVB?oc=5",
+   "published_utc": "2026-12-25T07:29:09+00:00",
+   "title_original": "央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74611291fb96a618"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
@@ -3544,24 +3560,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c68b767257c2127f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "QQ News",
-   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR05nbXU0Sklqc2s1WTJtSGtDTUc0NXN6R3I5bTFVRll4bFdZdXVOTVNvTXd4VTVZR3A2cENzMm1McnZiZDhlTlZkSjFHeHh2bFZrcVR3?oc=5",
-   "published_utc": "2026-12-25T03:52:24+00:00",
-   "title_original": "央行今日开展2000亿元中期借贷便利操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bb7cfd315d0bcb75"
   },
   {
    "source_id": "nhk_politics",
