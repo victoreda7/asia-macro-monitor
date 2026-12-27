@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T22:42:50.290997+00:00
+Última coleta: 2026-12-27T22:52:48.598906+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1085
-  🇨🇳 China          959
+  🇨🇳 China          960
   🇹🇼 Taiwan         287
-  🇰🇷 Coreia do Sul  669
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Industrial Production Data Due On Monday
+  - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
   - [china] Trump says China export controls bill will become law without his signature
   - [china] Trump says he won’t sign China chip bill but will let it become law
+  - [china] Trump won't sign China AI chip bill but will let it become law
   - [china] Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ
   - [china] Trump Signals He’ll Allow China Chip Restrictions to Take Effect
   - [japan] Shinkin banks and credit unions "Core OHR" ranking, expense ratios range from 13% to 192%...Why the management
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea rallies task force to fend off Sejong relocation
   - [taiwan] AI attacks the central bank and weight loss drugs impact the food industry. Syz lists unexpected scenarios for
   - [korea] SK hynix starts HBM4E mass production early in race with Samsung
-  - [korea] The Bank of Korea “decides the base interest rate considering next year’s prices and financial stability”
-  - [korea] Cho Kuk: BOK Is Not a ‘Seoul’ Bank... Proposes Public Rental Housing and More for Sites Vacated by Public Agen
-  - [korea] The Bank of Korea did not specify a further interest rate increase next year... Prices are expected to remain 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T22:42:50+00:00",
+      "published_utc": "2026-12-27T22:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
