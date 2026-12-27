@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T13:42:48.234945+00:00
+Última coleta: 2026-12-27T13:52:50.655149+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          950
-  🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  670
+  🇨🇳 China          949
+  🇹🇼 Taiwan         289
+  🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
   - [korea] Real Estate Assets: 3.4 Billion Won for the Top 1% vs. 170 Million Won for the Median... Gap Widens to a Stagg
   - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
   - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [china] Genertec Universal Medical's Units Cancel Bond Issuance Plans In China Due To Market Volatility
   - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
   - [japan] [What will happen to the semiconductor industry] Will explosive growth continue in 2027? /What is the “post-pr
+  - [korea] SK Hynix's Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
   - [korea] President Lee: “Government Won’t Intervene Until Home Prices Fall to Their Real Value or Lower ... Ruinous Rea
   - [taiwan] U.S. imports from Taiwan top China's for 1st time in 34 years
   - [korea] The Bank of Korea considers comprehensive prices, growth, and financial stability in next year's base interest
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Han said, “Next year we will also focus on inflation”… The direction of the base interest rate was left open.
   - [korea] Bank of Korea: “Next year’s monetary policy will focus on price stability”
   - [korea] BOK Drops Reference to Rate Direction in Annual Statement
-  - [korea] SK hynix begins mass production of HBM4E
-  - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T13:42:48+00:00",
+      "published_utc": "2026-12-27T13:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
