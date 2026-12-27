@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T04:43:03.204058+00:00
+Última coleta: 2026-12-27T04:52:50.945068+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
   🇨🇳 China          950
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  656
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea "decides the base interest rate considering next year's prices, growth, and financial stabil
   - [korea] The Bank of Korea intends to tighten monetary policy in the new year... Interest rate hikes likely to continue
   - [korea] Bank of Korea operates base interest rate considering price and growth trends... Strengthening financial stabi
+  - [korea] Han said, “Next year we will also focus on inflation”… The direction of the base interest rate was left open.
   - [korea] Bank of Korea: “Next year’s monetary policy will focus on price stability”
   - [korea] SK hynix begins mass production of HBM4E
   - [japan] Semiconductor giant Micron Technology, with a gross profit margin of 87%, faces "tight demand until 2028" desp
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Interested in AI semiconductor related business, double the performance! What's the background? [Editor-in-chi
   - [japan] [What to buy with NISA? ] 2027 market themes and noteworthy stocks chosen by professionals / Which "semiconduc
   - [china] Key facts: ASML sales abroad may be affected by chip export bill; fears China service limits
-  - [china] Paul Krugman Says Trump Left Congress No Choice On China Chip Exports — ‘Can’t Be Trusted’
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T04:43:03+00:00",
+      "published_utc": "2026-12-27T04:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
