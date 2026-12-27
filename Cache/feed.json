@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T21:22:49.267279+00:00",
- "collected_at_utc": "2026-12-27T21:22:49.267279+00:00",
+ "generated_at_utc": "2026-12-27T21:33:03.262902+00:00",
+ "collected_at_utc": "2026-12-27T21:33:03.262902+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 287,
   "korea": 671
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T20:54:20+00:00"
+   "newest": "2026-12-27T21:20:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-27T14:23:57+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T05:02:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T05:16:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-27T21:14:30+00:00"
+   "newest": "2026-12-27T21:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-27T21:07:54+00:00"
+   "newest": "2026-12-27T21:20:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T06:05:00+09:00"
+   "newest": "2026-12-28T06:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 972
+  "ked_global": 973,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
