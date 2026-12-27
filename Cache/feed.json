@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T01:42:54.308991+00:00",
- "collected_at_utc": "2026-12-27T01:42:54.308991+00:00",
+ "generated_at_utc": "2026-12-27T01:53:06.345329+00:00",
+ "collected_at_utc": "2026-12-27T01:53:06.345329+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,14 +11,30 @@
   "taiwan": 313,
   "korea": 649
  },
- "elapsed_s": 35.6,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -174,22 +190,6 @@
    "newest": "2026-12-26T09:32:14+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-27T06:06:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-26T20:41:45+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T01:00:00+00:00"
+   "newest": "2026-12-27T01:47:32+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 850
+  "ked_global": 851,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -367,7 +369,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets the profit data of industrial enterprises from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SSEdkSTl5N2gwU2sxWDRCZTNKOWNsWWMzajFiQ0JqVHl0WXhaVXB3ZHlRQVhEckMzal9BTWNNU2tEaXBIb0taaDdvVjF1ZUhpc3lITFowSHJRR3FaeWl1TGhhUE1JeTRZY2J1N29NMmFEYlU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb0JiLVVqeDJoS0pzaXJ6UmNJUXFuR1U4NzktQkl2bWxBc3hWUzdBVWFSblU1TEZ4ZUp6OENEN2l4WnFmdHdNZFNWYXJnQzk4elB6V2xfejF4c2dKSDZuV0RNS2pselgtWG04bE16SQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据",
    "region": "china",
@@ -378,13 +380,13 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be83e9c8e00a82c3"
+   "id": "242cf9045e06b757"
   },
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -395,7 +397,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4d6f6e2fde45d667"
+   "id": "bd7d1e1b0a893c50"
   },
   {
    "source_id": "gn_jp_yahoo",
