@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-27T10:52:50.477339+00:00
+Última coleta: 2026-12-27T11:02:52.521373+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
+  🇯🇵 Japão          1091
   🇨🇳 China          949
-  🇹🇼 Taiwan         292
+  🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
   - [china] Genertec Universal Medical's Units Cancel Bond Issuance Plans In China Due To Market Volatility
   - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
   - [japan] [What will happen to the semiconductor industry] Will explosive growth continue in 2027? /What is the “post-pr
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korean retail margin debt rises yet again despite foreign chip selloff
   - [china] China’s Industrial Profits Rise 14.8% on Continued Demand for AI
   - [japan] Forget humanoids for routine factory work, says Japanese robotics boss
-  - [china] China's industrial profits rise 14.8% in January-November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-27T10:52:50+00:00",
+      "published_utc": "2026-12-27T11:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
