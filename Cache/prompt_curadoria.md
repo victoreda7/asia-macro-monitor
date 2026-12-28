@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T10:22:54.578656+00:00
+Última coleta: 2026-12-28T10:32:51.991934+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1099
-  🇨🇳 China          971
-  🇹🇼 Taiwan         281
+  🇨🇳 China          972
+  🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
   - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [taiwan] Taoyuan Airport to test broader eligibility for priority security lanes
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
-  - [japan] Japan's Nikkei closes lower on chip sector concerns
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T10:22:55+00:00",
+      "published_utc": "2026-12-28T10:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
