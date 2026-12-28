@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T10:02:53.856555+00:00
+Última coleta: 2026-12-28T10:12:54.466268+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
+  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
   - [china] Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows
@@ -55,7 +56,6 @@ Total: 3000 manchetes
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
-  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [japan] BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T10:02:54+00:00",
+      "published_utc": "2026-12-28T10:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
