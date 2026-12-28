@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T01:52:52.787553+00:00",
- "collected_at_utc": "2026-12-28T01:52:52.787553+00:00",
+ "generated_at_utc": "2026-12-28T02:02:53.233298+00:00",
+ "collected_at_utc": "2026-12-28T02:02:53.233298+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1095,
-  "china": 964,
-  "taiwan": 285,
-  "korea": 656
+  "japan": 1098,
+  "china": 962,
+  "taiwan": 283,
+  "korea": 657
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:20:00+00:00"
+   "newest": "2026-12-28T01:18:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T01:38:58+00:00"
+   "newest": "2026-12-28T02:00:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T10:50:29+09:00"
+   "newest": "2026-12-28T10:58:50+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T01:50:19+00:00"
+   "newest": "2026-12-28T02:01:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T23:59:19+00:00"
+   "newest": "2026-12-27T20:58:05+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,15 +343,32 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1000
+  "ked_global": 1001
  },
  "items": [
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
+   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48300M:0-hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says/",
+   "published_utc": "2026-12-28T02:01:17+00:00",
+   "title_original": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "adc34cadd33b082c"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "Euro set for worst year since 2015; yen on intervention watch",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48300K:0-euro-set-for-worst-year-since-2015-yen-on-intervention-watch/",
-   "published_utc": "2026-12-28T01:50:19+00:00",
+   "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+   "published_utc": "2026-12-28T02:00:36+00:00",
    "title_original": "Euro set for worst year since 2015; yen on intervention watch",
    "region": "japan",
    "topics": [
@@ -361,7 +378,24 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "86224ed45bae6ec5"
+   "id": "6af5d398dd80e65a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Japan’s factory output ekes out gains as AI concerns gather",
+   "url": "https://www.tradingview.com/news/cnbctv:b07fa5fe9094b:0/",
+   "published_utc": "2026-12-28T01:47:33+00:00",
+   "title_original": "Japan’s factory output ekes out gains as AI concerns gather",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "78c638eb0e4965ee"
   },
   {
    "source_id": "tradingview_live",
@@ -675,6 +709,23 @@
    "id": "0a0008640ebf491a"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Monetary tightening: “Still a long way off” Bank of Japan members, opinions from December meeting (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wa0gxbl8ycFpFdlpjejBydXMycEcxbzZKNEp2djlkaENqcjBwMTFwRW1UTVVzQmhGZEtQZ1M1aU9fUDFXbnpPajlEOTR6bDRuMHlqVGNKLVdiM2V4MjY3S2k4Nl8yX01UbDVhSlRkenp0U0RtcDBTOWREZmdnTFE?oc=5",
+   "published_utc": "2026-12-28T00:46:27+00:00",
+   "title_original": "金融引き締め「まだ距離」 日銀委員、12月会合意見（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3096ac7740672161"
+  },
+  {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "Trump won't sign China AI chip bill but will let it become law",
@@ -851,6 +902,25 @@
    "live_wire": false,
    "manual": false,
    "id": "81b4961bb1d0bffb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483002:0-bank-of-japan-debated-inflationary-impact-of-weak-yen-december-summary-shows/",
+   "published_utc": "2026-12-28T00:17:48+00:00",
+   "title_original": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2984fc87e6db6a79"
   },
   {
    "source_id": "tradingview_live",
@@ -2949,7 +3019,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
+   "source_name": "QQ News",
    "title_en": "The central bank's medium-term lending facility has shrunk for three consecutive months, with a net withdrawal of 200 billion yuan in a single month",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyT2VsWjluUW5FZXNXeWxMMi0tTUZkcTU0YW1vaVNHQ0hfOEQyQXppdTNOTjUtQ3VPei00WmZYcG42WUpVbTRySUV6V0Y3U1Z0Y1Q1SUJR?oc=5",
    "published_utc": "2026-12-26T05:24:22+00:00",
@@ -3265,8 +3335,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -3279,7 +3349,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -3300,8 +3370,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -3314,7 +3384,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -3635,8 +3705,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -3651,7 +3721,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -3775,8 +3845,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -3790,7 +3860,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -4094,8 +4164,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -4109,7 +4179,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -4146,8 +4216,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -4161,7 +4231,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -6042,8 +6112,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -6057,7 +6127,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -7077,8 +7147,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -7093,7 +7163,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12196,7 +12266,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -12208,7 +12278,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52064,76 +52134,6 @@
    "live_wire": false,
    "manual": false,
    "id": "030779cb219d68be"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCZVFQdnc3NVNnZTJwYlJ2cFhWcUJaYU9GYTFueXpjUTd6R1ctNGpGYmxjUlhZQjVFV0Qxd1JZZEY3OW1Hb3l0VjNiRGFrcWU4MTRtV2lSRXh1bUdrQ1hONA?oc=5",
-   "published_utc": "2026-12-07T01:26:04+00:00",
-   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed33add6e6b4827c"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkY2bVVFNTRtRTVfTF9UZktZN0FrRk5uQ0M4MWdyTXp2Y0JHd253VkhpTWxLNmNleXpMNEY4VGpORkdDZWdPQ08xUHhVTklrWjIwX3A4WksxZk5pcS02OHlyR2QxaGJXamtyaWlsaWdhOE1uYXVWWkVJbHpLN1JJYkRHc0Vua2NuckRJZUZXb2tfelo2MWd3NUhwSjJTOVU?oc=5",
-   "published_utc": "2026-12-07T00:59:41+00:00",
-   "title_original": "Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1c87067c1cf8b4e"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Weekly news roundup: AI demand reshapes chip design, memory supply chains and manufacturing as US-China tech tensions deepen",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYy1yNkZTYjJoRk9sbGZKOEhzRmpuamtQRGRsenpaS19JcWlZWURDU2NjaHd4S3hJR1I0b3YwSTdGdXBRZE9FOWJBM2VXallqT2JxWDFla2YwRFpjZlFKdkVPU0ZuRG5YeWN1UDE2Yk11VUI0eGh1aXpDR2tuN25pLVR5c1RoS3hiZWZOZUwxUVB0dw?oc=5",
-   "published_utc": "2026-12-07T00:49:08+00:00",
-   "title_original": "Weekly news roundup: AI demand reshapes chip design, memory supply chains and manufacturing as US-China tech tensions deepen",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5f21ff8c29646ed"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Compal and ASUS deny report that Nvidia halted their AI server shipments",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWQ5bkV4MG05NHg0RVczeXphNGZSaHlCRzRWbkFtYjUySGZjX0VjaVBESEhpb2tmLUliT1NLQUt6ckFpLVFmbWkzbDNQOE5jaWUyQkswM3BVQ0p3UE4ycEtIQThDNDF0WjVleEdTelY5UHJqNkVNMzlVM3JZLWk3ZVJTemxqbW8wc0NaVmZHcGRKVjBIakE?oc=5",
-   "published_utc": "2026-12-07T00:47:20+00:00",
-   "title_original": "Compal and ASUS deny report that Nvidia halted their AI server shipments",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "840083098be7baf9"
   },
   {
    "source_id": "manual_ia",

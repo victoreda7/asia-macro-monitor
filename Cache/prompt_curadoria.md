@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T01:52:52.787553+00:00
+Última coleta: 2026-12-28T02:02:53.233298+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          964
-  🇹🇼 Taiwan         285
-  🇰🇷 Coreia do Sul  656
+  🇯🇵 Japão          1098
+  🇨🇳 China          962
+  🇹🇼 Taiwan         283
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
   - [japan] Euro set for worst year since 2015; yen on intervention watch
+  - [japan] Japan’s factory output ekes out gains as AI concerns gather
   - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
   - [china] Asian markets fall as US tightens chip export curbs on China
@@ -36,6 +38,7 @@ Total: 3000 manchetes
   - [korea] [Exclusive] No Care Facilities, and 175 Million Won in Budget Returned ... Has Jangheung County Given Up on We
   - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
   - [china] CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
+  - [japan] Monetary tightening: “Still a long way off” Bank of Japan members, opinions from December meeting (Kyodo News)
   - [china] Trump won't sign China AI chip bill but will let it become law
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
@@ -46,6 +49,7 @@ Total: 3000 manchetes
   - [japan] Japan factory output, retail sales miss forecasts in Nov
   - [japan] Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk
   - [japan] BOJ debated inflationary impact of weak yen, December meeting summary shows
+  - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
   - [japan] Japan Retail Sales Climb 2.2% On Year In November
   - [japan] JAPAN NOV RETAIL SALES Y/Y RISE LED BY AUTOS, FUELS, CLOTHING, FOOD/BEVERAGES, COSMETICS
   - [japan] Bank of Japan member says there is a “considerable distance” from monetary tightening (Kyodo News)
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Industrial Output Expands 0.2% In November
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN
   - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES
-  - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT
-  - [japan] Industrial production index for November was 0.2% higher than the previous month
-  - [japan] JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%
-  - [korea] Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T01:52:53+00:00",
+      "published_utc": "2026-12-28T02:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
