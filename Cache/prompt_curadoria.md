@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T08:02:51.172900+00:00
+Última coleta: 2026-12-28T08:12:55.409980+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1103
-  🇨🇳 China          966
+  🇯🇵 Japão          1101
+  🇨🇳 China          968
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  652
 
 ## O que já está no feed (não repita)
 
+  - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
   - [korea] South Korea shares slip on chip export curbs
   - [korea] Why is Samsung Electronics stock sliding today?
   - [japan] Stock price decline Sell orders for semiconductor-related stocks
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [korea] Seoul shares fall over 2% on chip export curb woes
   - [japan] Japan's November oil imports rise 5.3% y/y as US shipments surge
   - [china] U.S. stock futures fall as Trump lets China AI chip bill become law
+  - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules
   - [china] China and Hong Kong stocks drop on US chip curb jitters
   - [korea] Seoul's housing market cools under Lee's crackdown, but only at top
-  - [korea] Gov't dismisses allegations over motives behind BOK relocation
-  - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T08:02:51+00:00",
+      "published_utc": "2026-12-28T08:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

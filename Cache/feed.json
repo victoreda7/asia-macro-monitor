@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T08:02:51.172900+00:00",
- "collected_at_utc": "2026-12-28T08:02:51.172900+00:00",
+ "generated_at_utc": "2026-12-28T08:12:55.409980+00:00",
+ "collected_at_utc": "2026-12-28T08:12:55.409980+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1103,
-  "china": 966,
+  "japan": 1101,
+  "china": 968,
   "taiwan": 279,
   "korea": 652
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T07:52:59+00:00"
+   "newest": "2026-12-28T08:08:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T07:06:39+00:00"
+   "newest": "2026-12-28T07:39:59+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T16:00:00+00:00"
+   "newest": "2026-12-28T07:40:05+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T07:51:51+00:00"
+   "newest": "2026-12-28T08:10:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-28T06:48:03+00:00"
+   "newest": "2026-12-28T08:03:01+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1038
+  "ked_global": 1039
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill",
+   "url": "https://www.tradingview.com/news/tradingview:addb60735f8b3:0-key-facts-nvidia-china-licenses-barred-jan-1-revenue-up-103-house-passed-export-bill/",
+   "published_utc": "2026-12-28T08:00:00+00:00",
+   "title_original": "Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ed2e61ae345f4d5b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -485,6 +502,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4cc6d789b10d5906"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tesla: ‘Tariff Protection Will Never Make You Strong’",
+   "url": "https://www.tradingview.com/news/benzinga:c5573812b094b:0-byd-s-stella-li-challenges-trump-on-chinese-evs-says-us-automakers-can-t-compete-globally-takes-swipe-at-tesla-tariff-protection-will-never-make-you-strong/",
+   "published_utc": "2026-12-28T07:09:11+00:00",
+   "title_original": "BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tesla: ‘Tariff Protection Will Never Make You Strong’",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b56a04752cd82cea"
   },
   {
    "source_id": "investing_econ",
@@ -1788,23 +1822,6 @@
    "id": "06175936a74faf70"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan MOF To Auction Y3.1T Of TD-Bills Jan 8",
-   "url": "https://www.tradingview.com/news/DJN_DN20261227000413:0-japan-mof-to-auction-y3-1t-of-td-bills-jan-8/",
-   "published_utc": "2026-12-28T01:20:00+00:00",
-   "title_original": "Japan MOF To Auction Y3.1T Of TD-Bills Jan 8",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eb0bbc675fe02291"
-  },
-  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Trump says he will let China chip curb bill become law without signing it",
@@ -1854,23 +1871,6 @@
    "live_wire": false,
    "manual": false,
    "id": "67d07a78e1934e77"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261227000386:0-yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-market-talk/",
-   "published_utc": "2026-12-28T01:01:00+00:00",
-   "title_original": "Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cf85ec4d92253750"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4469,7 +4469,7 @@
    "source_name": "NHK 政治",
    "title_en": "Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the summit meeting”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97916",
-   "published_utc": "2026-12-25T15:57:07+00:00",
+   "published_utc": "2026-12-25T15:57:00+00:00",
    "title_original": "茂木外相 韓国外相と電話会談“首脳会談で具体的成果を”",
    "region": "korea",
    "topics": [
@@ -6168,7 +6168,7 @@
    "source_name": "NHK 政治",
    "title_en": "Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97315",
-   "published_utc": "2026-12-25T01:55:04+00:00",
+   "published_utc": "2026-12-25T01:55:00+00:00",
    "title_original": "今年度の第2次補正予算案を閣議決定 総額14兆1055億円",
    "region": "japan",
    "topics": [
