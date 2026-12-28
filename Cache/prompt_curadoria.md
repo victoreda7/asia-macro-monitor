@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T04:57:09.336807+00:00
+Última coleta: 2026-12-28T05:03:02.111519+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1106
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul's housing market cools under Lee's crackdown, but only at top
   - [korea] Gov't dismisses allegations over motives behind BOK relocation
   - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
   - [korea] Why is SK Hynix stock sliding today?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Asian markets fall as US tightens chip export curbs on China
   - [japan] Risk of yen depreciation if interest rate hike is postponed; concerns about upward movement in prices; Bank of
   - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net injection of 38 billi
-  - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T04:57:09+00:00",
+      "published_utc": "2026-12-28T05:03:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
