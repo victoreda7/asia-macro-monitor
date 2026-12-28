@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T10:52:54.328263+00:00",
- "collected_at_utc": "2026-12-28T10:52:54.328263+00:00",
+ "generated_at_utc": "2026-12-28T11:03:37.541033+00:00",
+ "collected_at_utc": "2026-12-28T11:03:37.541033+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1100,
-  "china": 972,
+  "japan": 1099,
+  "china": 973,
   "taiwan": 280,
   "korea": 648
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 79.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T10:42:42+00:00"
+   "newest": "2026-12-28T10:54:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:00:07+00:00"
+   "newest": "2026-12-28T07:00:13+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T10:50:38+00:00"
+   "newest": "2026-12-28T11:02:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:01:12+00:00"
+   "newest": "2026-12-28T06:00:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1055
+  "ked_global": 1056
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount",
+   "url": "https://www.tradingview.com/news/seekingalpha:db2e30816094b:0-china-s-top-state-banks-to-boost-2027-cybersecurity-budgets-by-up-to-15-as-ai-hacking-fears-mount/",
+   "published_utc": "2026-12-28T10:54:04+00:00",
+   "title_original": "China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "65b60b709aa51d77"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+   "published_utc": "2026-12-28T10:53:52+00:00",
+   "title_original": "U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2769af92b8bab494"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -518,6 +552,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b4e97f5fc07cdc48"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Tightens Corporate Payment Controls Following Cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1pQb2VNRE42RVpOQ0F0a0dTbTZONDJzakFnZTRNMXVsOTMzek80MzhlcjJHa2hpTGhBY1VNNzFHZkdvS09RcC1yellYUlAySzFtTXc4ajhZY3d6VkxTMkY2NXJyc3VvWkZfZnN4OFA4XzBWSzkwQXJHWTBwMXlCSkJyb0dUSjlFdkdKVzZjWTNEUVM3WFV3Mjdpb0thc0JzZWZMZHBjY0JfTFlqS2ZzMHFnNnNNUQ?oc=5",
+   "published_utc": "2026-12-28T09:07:24+00:00",
+   "title_original": "China Tightens Corporate Payment Controls Following Cyberattacks",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7a4d71151e7a53e1"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -966,23 +1017,6 @@
    "live_wire": true,
    "manual": false,
    "id": "210e73cf201e0739"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "U.S. stock futures fall as Trump lets China AI chip bill become law",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
-   "published_utc": "2026-12-28T07:09:37+00:00",
-   "title_original": "U.S. stock futures fall as Trump lets China AI chip bill become law",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4cc6d789b10d5906"
   },
   {
    "source_id": "tradingview_live",
@@ -2094,23 +2128,6 @@
    "live_wire": true,
    "manual": false,
    "id": "159398c3c7e387ea"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004",
-   "url": "https://www.tradingview.com/news/dpa_afx:0dc57ec8ac3ea:0-china-sets-yuan-central-parity-at-6-7017-mon-vs-6-7004/",
-   "published_utc": "2026-12-28T01:38:30+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "330fda2eff082b63"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4058,7 +4075,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国经营网",
    "title_en": "The central bank launches 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YmtZd2pZMmVhOUdKUTR0dUllQjc4MExRYzBlbWdJcFRoY0xjMkNRZVdjT1FTQ1h5S0ItVVpUUUFaTldCTXVNUzJpZzZ6dmpkbzlDZ0FFZ210T2R5eWw0VVV3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ec0NndGVlU012UE5ZSHlDMzZlZUtLSzB4NFNObVdiZE1WREdPZmhsMU5oLWJfQTNhWWdGVEtTdkRxQUlDUnZSLUFqSThFTUZkazIwODdGc3BkaFMtaUtNZ2VR?oc=5",
    "published_utc": "2026-12-26T15:36:00+00:00",
    "title_original": "央行开展2000亿元MLF操作",
    "region": "china",
@@ -4070,7 +4087,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ed0ffd819b80b734"
+   "id": "73568df55f008753"
   },
   {
    "source_id": "tradingview_live",
@@ -4671,8 +4688,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -4685,7 +4702,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -4706,8 +4723,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -4720,7 +4737,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -5041,8 +5058,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -5057,7 +5074,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5181,8 +5198,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -5196,7 +5213,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -5500,8 +5517,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -5515,7 +5532,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5552,8 +5569,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -5567,7 +5584,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -7448,8 +7465,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -7463,7 +7480,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8483,8 +8500,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -8499,7 +8516,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52098,23 +52115,6 @@
    "live_wire": false,
    "manual": false,
    "id": "63e8bf5a43824a0e"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-   "url": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070",
-   "published_utc": "2026-12-07T08:07:04+00:00",
-   "title_original": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6fb3aac88ad55d3e"
   },
   {
    "source_id": "manual_ia",

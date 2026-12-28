@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T10:52:54.328263+00:00
+Última coleta: 2026-12-28T11:03:37.541033+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1100
-  🇨🇳 China          972
+  🇯🇵 Japão          1099
+  🇨🇳 China          973
   🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [china] China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount
+  - [china] U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs
   - [japan] Japan-Korea summit meeting to be held at Awara Onsen in Fukui Prefecture on the 8th of next month
   - [japan] Food prices will rise for more than 20,000 items in 2026 for the second consecutive year, with price hikes occ
   - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
@@ -27,6 +29,7 @@ Total: 3000 manchetes
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
+  - [china] China Tightens Corporate Payment Controls Following Cyberattacks
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [japan] Prime Minister Takaichi held a press conference regarding the U.S. attack on Cuba, etc.
@@ -53,10 +56,7 @@ Total: 3000 manchetes
   - [japan] Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency
   - [korea] Seoul shares fall over 2% on chip export curb woes
   - [japan] Japan's November oil imports rise 5.3% y/y as US shipments surge
-  - [china] U.S. stock futures fall as Trump lets China AI chip bill become law
   - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
-  - [japan] Stocks falter on chip worries; yen hits five-month low By Reuters
-  - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T10:52:54+00:00",
+      "published_utc": "2026-12-28T11:03:38+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
