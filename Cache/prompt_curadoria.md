@@ -7,18 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T02:02:53.233298+00:00
+Última coleta: 2026-12-28T02:13:12.205668+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1098
-  🇨🇳 China          962
+  🇯🇵 Japão          1099
+  🇨🇳 China          959
   🇹🇼 Taiwan         283
-  🇰🇷 Coreia do Sul  657
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward
+  - [china] On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.
+  - [korea] Most Asian currencies tread water, South Korean won weakens most
+  - [korea] SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule
+  - [japan] ``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to th
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
   - [japan] Euro set for worst year since 2015; yen on intervention watch
+  - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
   - [japan] Japan’s factory output ekes out gains as AI concerns gather
   - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
@@ -30,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y2.6T Of 10-year Govt Bonds Jan 5
   - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net investment of 38 bill
   - [china] Announcement of the National Bureau of Statistics on the final verification of GDP in 2025
+  - [japan] Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Jan 7
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 5
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 8
@@ -48,15 +55,8 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV RETAIL SALES Y/Y GAINS WEIGHED BY FALLS IN DEPARTMENT STORE, MACHINERY EQUIPMENT
   - [japan] Japan factory output, retail sales miss forecasts in Nov
   - [japan] Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk
-  - [japan] BOJ debated inflationary impact of weak yen, December meeting summary shows
-  - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
   - [japan] Japan Retail Sales Climb 2.2% On Year In November
   - [japan] JAPAN NOV RETAIL SALES Y/Y RISE LED BY AUTOS, FUELS, CLOTHING, FOOD/BEVERAGES, COSMETICS
-  - [japan] Bank of Japan member says there is a “considerable distance” from monetary tightening (Kyodo News)
-  - [japan] JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK
-  - [japan] Japan Industrial Output Expands 0.2% In November
-  - [japan] JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN
-  - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T02:02:53+00:00",
+      "published_utc": "2026-12-28T02:13:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

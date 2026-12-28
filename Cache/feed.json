@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-28T02:02:53.233298+00:00",
- "collected_at_utc": "2026-12-28T02:02:53.233298+00:00",
+ "generated_at_utc": "2026-12-28T02:13:12.205668+00:00",
+ "collected_at_utc": "2026-12-28T02:13:12.205668+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1098,
-  "china": 962,
+  "japan": 1099,
+  "china": 959,
   "taiwan": 283,
-  "korea": 657
+  "korea": 659
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 54.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:18:00+00:00"
+   "newest": "2026-12-28T01:25:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T02:00:36+00:00"
+   "newest": "2026-12-28T02:06:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T01:30:25+00:00"
+   "newest": "2026-12-28T02:00:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:34:13+00:00"
+   "newest": "2026-12-28T02:00:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T10:58:50+09:00"
+   "newest": "2026-12-28T10:58:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T09:02:00+09:00"
+   "newest": "2026-12-28T11:10:41+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:30:00+00:00"
+   "newest": "2026-12-28T02:09:09+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T02:01:17+00:00"
+   "newest": "2026-12-28T02:09:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:32:05+00:00"
+   "newest": "2026-12-28T02:04:15+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T10:30:00+09:00"
+   "newest": "2026-12-28T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,96 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1001
+  "ked_global": 1002
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
+   "published_utc": "2026-12-28T02:10:41+00:00",
+   "title_original": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e2b5531f4997be61"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPMGR1cVhHeWJXWEFXd3RrRHNoTU1UaUppNllwM3Q2Rm9nWXpTbnRQX0U0VlF0SzM0NE4yNnR1WWlqdHZBRWFjODVUazVpTmliYmFWNFV3TUJJRjdZV0JLcW43V1RGY3M5?oc=5",
+   "published_utc": "2026-12-28T02:09:09+00:00",
+   "title_original": "12月28日央行开展560亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b372e0381fb985d3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Most Asian currencies tread water, South Korean won weakens most",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483011:0-most-asian-currencies-tread-water-south-korean-won-weakens-most/",
+   "published_utc": "2026-12-28T02:08:35+00:00",
+   "title_original": "Most Asian currencies tread water, South Korean won weakens most",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "01470c610b829477"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+   "url": "https://www.tradingview.com/news/stocktwits:a5697c7fb094b:0-skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/",
+   "published_utc": "2026-12-28T02:05:09+00:00",
+   "title_original": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5077e6160e3b36b4"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to the tightening zone'' (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBneHloaVl0S0hNWVJ6R3NCaGZqY1EtYXhfWndrZXk3TmtweEVGem11SmlCaUw5TGlKVXoxMWZfMzlzSC01UFBEYmdQR1Joa2c1UDJIV0hHZ0RjTjhCUlpBcFFMMTVqRVJWZkxweFBRbXJRYVJzZDVCbzlyX284T0k?oc=5",
+   "published_utc": "2026-12-28T02:04:15+00:00",
+   "title_original": "日銀１２月会合「主な意見」公表、「引き締めゾーンまでまだ相当な距離がある」（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0d20c94c7a56e99e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -364,8 +451,8 @@
    "id": "adc34cadd33b082c"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Euro set for worst year since 2015; yen on intervention watch",
    "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
    "published_utc": "2026-12-28T02:00:36+00:00",
@@ -376,9 +463,28 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "6af5d398dd80e65a"
+   "id": "66c9a4939e8e7a08"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+   "published_utc": "2026-12-28T02:00:23+00:00",
+   "title_original": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "02400a628a9dabe8"
   },
   {
    "source_id": "tradingview_live",
@@ -571,6 +677,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3119d84f9a742817"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXFDVHQwWHdWbFJ2Q1REb3lmSmUzQVZodU0xQXJZc0lrZVA1bFhRa2FTWUZHeF9wdUpYWjNZZ09KRDF2VHlhSl9HeFJreVdkRDhLQzJDN1pwbXpNLVhzU21rM0JQUjNCTzlwWTFHQWYtbldWNTVNQ1ZEYWtNSmlZLTV5a1BIOUx2SXdaTGxRWlVrRUVlOHBlX0N2d1JHUFNSTExhZEVVSlZLcVVYZHdKbkFWNA?oc=5",
+   "published_utc": "2026-12-28T01:25:00+00:00",
+   "title_original": "Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4eaff294026b8318"
   },
   {
    "source_id": "tradingview_live",
@@ -883,44 +1006,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3a677349e9d17816"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-   "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-   "published_utc": "2026-12-28T00:18:20+00:00",
-   "title_original": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "81b4961bb1d0bffb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483002:0-bank-of-japan-debated-inflationary-impact-of-weak-yen-december-summary-shows/",
-   "published_utc": "2026-12-28T00:17:48+00:00",
-   "title_original": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2984fc87e6db6a79"
   },
   {
    "source_id": "tradingview_live",
@@ -8714,7 +8799,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rbk1oQUNxcG9zbjVrX3U5eHBieTNEOUU5RU9ROGhiQzVmMmZ0TksxMEZ5dVhPNmhId1EwX2ZsQVZGTWtMTlMwX3k4dVpVVDRyS3UtWE5OMTJVTjJsRndKV2RJRWk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
    "published_utc": "2026-12-24T01:37:50+00:00",
    "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
    "region": "china",
@@ -8726,7 +8811,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b316c7b236d2bb2c"
+   "id": "38c66652b4b24171"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52045,95 +52130,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8934655ee3ff6f2f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 7, it launched a 304.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZl9XbG0zVG5KdWlKTC1QTTZrTDlNaXFNV1IyOHBIbGFlNmQtT0xaRWVVdlMtSERDMExxR0pqS1pVVFo4a2puZXctZEZJZDBUaWhrdTRPWVotY3Q0Nmc?oc=5",
-   "published_utc": "2026-12-07T01:38:57+00:00",
-   "title_original": "央行：12月7日开展了3045亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "76032265f6f1be4d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "同花顺",
-   "title_en": "Central Bank: On December 7, it launched a 340.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZl9XbG0zVG5KdWlKTC1QTTZrTDlNaXFNV1IyOHBIbGFlNmQtT0xaRWVVdlMtSERDMExxR0pqS1pVVFo4a2puZXctZEZJZDBUaWhrdTRPWVotY3Q0Nmc?oc=5",
-   "published_utc": "2026-12-07T01:38:57+00:00",
-   "title_original": "央行：12月7日开展了3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9e27ac39b3fac63e"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
-   "url": "https://asia.nikkei.com/business/retail/japan-s-don-quijote-owner-pushes-low-priced-food-as-inflation-hits-shoppers",
-   "published_utc": "2026-12-07T01:35:00.845992+00:00",
-   "title_original": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fd92bff225664ebd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launched a 304.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aTEFTclc5dllEQ0sxZzd4ZXdyY0FFOU5MWkt0a0w2aXhxVV9CZEUtaUlzeVQ1WTFLWkNreUxkWWQ5cWN5bWRfSUwxdlpoQjlLNWlBYW53?oc=5",
-   "published_utc": "2026-12-07T01:33:13+00:00",
-   "title_original": "央行今日开展3045亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fbdc100392841d8e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪网",
-   "title_en": "The central bank's reverse repurchase operation achieved a net withdrawal of 382.5 billion yuan on the same day",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTkF1XzNEOFhsVFhEd1lsakp0endMSlJOcXhpT0lWNjNFc012NlJfcWdiUlVKWUJELVU0NzRNc041SUVVS3pkaEVjOA?oc=5",
-   "published_utc": "2026-12-07T01:28:09+00:00",
-   "title_original": "中国央行逆回购操作当日实现净回笼3825亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "030779cb219d68be"
   },
   {
    "source_id": "manual_ia",
