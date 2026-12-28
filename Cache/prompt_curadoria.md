@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T05:13:08.517044+00:00
+Última coleta: 2026-12-28T05:22:52.353736+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1106
@@ -18,11 +18,12 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, S
-  - [china] 景気減速下の中国で｢税収が急増｣する…富裕層の｢海外信託｣まで狙い撃ちする衝撃の徴税強化の背景 | 政治・経済・投資 | 東洋経済オンライン
+  - [china] ``Tax revenues are rapidly increasing'' in China amid economic slowdown... Background to the shocking tighteni
   - [china] China and Hong Kong stocks drop on US chip curb jitters
   - [korea] Seoul's housing market cools under Lee's crackdown, but only at top
   - [korea] Gov't dismisses allegations over motives behind BOK relocation
   - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
+  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] Why is SK Hynix stock sliding today?
   - [japan] Why is Japanese Yen US Dollar stock sliding today?
   - [china] China's yuan dips as US chip export bill weighs on sentiment
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea raises the base interest rate, encouraging banks to lower interest rates on medium-term loan
   - [japan] Japan’s factory output ekes out gains as AI concerns gather
   - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T05:13:15+00:00",
+      "published_utc": "2026-12-28T05:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
