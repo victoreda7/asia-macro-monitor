@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T11:22:53.756860+00:00",
- "collected_at_utc": "2026-12-28T11:22:53.756860+00:00",
+ "generated_at_utc": "2026-12-28T11:32:49.630960+00:00",
+ "collected_at_utc": "2026-12-28T11:32:49.630960+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1099,
-  "china": 972,
+  "japan": 1097,
+  "china": 976,
   "taiwan": 280,
-  "korea": 649
+  "korea": 647
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,9 +65,9 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 21,
+   "count": 25,
    "error": "",
-   "newest": "2026-12-28T11:10:00+00:00"
+   "newest": "2026-12-28T11:18:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T11:04:32+00:00"
+   "newest": "2026-12-28T11:29:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T11:03:39+00:00"
+   "newest": "2026-12-28T11:05:56+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T20:10:32+09:00"
+   "newest": "2026-12-28T20:10:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T11:19:16+00:00"
+   "newest": "2026-12-28T11:31:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:01:12+00:00"
+   "newest": "2026-12-28T06:00:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,13 +339,81 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:59:39+00:00"
+   "newest": "2026-12-28T05:39:20+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1058
+  "ked_global": 1059
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Yen Falls Against Majors",
+   "url": "https://www.tradingview.com/news/dpa_afx:0ae61a2624e6d:0-yen-falls-against-majors/",
+   "published_utc": "2026-12-28T11:30:20+00:00",
+   "title_original": "Yen Falls Against Majors",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "651f718dd51c0ebe"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shares of rare earths companies rise after Trump allows China's AI chip bill to become law",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483086:0/",
+   "published_utc": "2026-12-28T11:28:53+00:00",
+   "title_original": "Ações de empresas do setor de terras raras sobem após Trump permitir que projeto de lei sobre chips de IA da China se torne lei",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "1ecc40600338aa92"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Rare earth stocks climb after Trump lets China AI chip bill become law",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830D8:0-rare-earth-stocks-climb-after-trump-lets-china-ai-chip-bill-become-law/",
+   "published_utc": "2026-12-28T11:28:33+00:00",
+   "title_original": "Rare earth stocks climb after Trump lets China AI chip bill become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "84a9890167f48a3f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Soybeans fall as Trump warns chip law to harm US-China relations",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830AM:0-soybeans-fall-as-trump-warns-chip-law-to-harm-us-china-relations/",
+   "published_utc": "2026-12-28T11:23:52+00:00",
+   "title_original": "Soybeans fall as Trump warns chip law to harm US-China relations",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c9e87e44d0221f6f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -396,6 +464,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a150154a871a9406"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Weekly Recap: AMD posts record Q3 revenue and export act would bar its China processor sales",
+   "url": "https://www.tradingview.com/news/tradingview:65849a8942300:0-weekly-recap-amd-posts-record-q3-revenue-and-export-act-would-bar-its-china-processor-sales/",
+   "published_utc": "2026-12-28T11:00:00+00:00",
+   "title_original": "Weekly Recap: AMD posts record Q3 revenue and export act would bar its China processor sales",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e5d8030822dcfa8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1435,6 +1520,25 @@
    "id": "fd6f03d0d4ba6563"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "중기이코노미",
+   "title_en": "Bank of Korea focuses next year's monetary policy on prices and financial stability",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04bXRZSlNYSkNGYUNmeVllbmVxMXNxYmRGd2l3T25tREhKTlR6Z1J5ZnlQVkYtdC1jcVpRSDZVT2pTdTB4MEhSNEUwRzA4QlhsbmpGWWxyeWE0bnhCVDFYOXhTWGE0UzRwZHc?oc=5",
+   "published_utc": "2026-12-28T05:39:20+00:00",
+   "title_original": "한은, 내년 통화정책 물가·금융 안정에 초점 맞춘다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "11431a0b459495d4"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
@@ -1798,23 +1902,6 @@
    "id": "2147102b27ed00aa"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261227000517:0-boj-s-summary-of-opinions-supports-continued-rate-increases-market-talk/",
-   "published_utc": "2026-12-28T02:37:00+00:00",
-   "title_original": "BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e3128f6e9553b59b"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long way from the tightening zone.'' (TV Asahi (ANN))",
@@ -2011,40 +2098,6 @@
    "id": "f9c1c48fa045ba8c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Most Asian currencies tread water, South Korean won weakens most",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483011:0-most-asian-currencies-tread-water-south-korean-won-weakens-most/",
-   "published_utc": "2026-12-28T02:08:35+00:00",
-   "title_original": "Most Asian currencies tread water, South Korean won weakens most",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "01470c610b829477"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-   "url": "https://www.tradingview.com/news/stocktwits:a5697c7fb094b:0-skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/",
-   "published_utc": "2026-12-28T02:05:09+00:00",
-   "title_original": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5077e6160e3b36b4"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung Elec, SK hynix start week lower on U.S. chip curbs",
@@ -2096,23 +2149,6 @@
    "id": "0d20c94c7a56e99e"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48300M:0-hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says/",
-   "published_utc": "2026-12-28T02:01:17+00:00",
-   "title_original": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "adc34cadd33b082c"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "뉴데일리 경제",
    "title_en": "The Bank of Korea raises the base interest rate, encouraging banks to lower interest rates on medium-term loans... Banking sector deepens concerns",
@@ -2145,23 +2181,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f10e8f69bc62977a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Japan’s factory output ekes out gains as AI concerns gather",
-   "url": "https://www.tradingview.com/news/cnbctv:b07fa5fe9094b:0/",
-   "published_utc": "2026-12-28T01:47:33+00:00",
-   "title_original": "Japan’s factory output ekes out gains as AI concerns gather",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "78c638eb0e4965ee"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4722,8 +4741,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -4736,7 +4755,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -4757,8 +4776,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -4771,7 +4790,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -5092,8 +5111,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -5108,7 +5127,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5232,8 +5251,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -5247,7 +5266,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -5551,8 +5570,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -5566,7 +5585,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5603,8 +5622,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -5618,7 +5637,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -7499,8 +7518,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -7514,7 +7533,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8534,8 +8553,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -8550,7 +8569,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -46251,23 +46270,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b9d87234d2129281"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Falls Against Majors",
-   "url": "https://www.tradingview.com/news/dpa_afx:854fb2b0e599d:0-yen-falls-against-majors/",
-   "published_utc": "2026-12-09T11:46:45+00:00",
-   "title_original": "Yen Falls Against Majors",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0e008f8597422400"
   },
   {
    "source_id": "gn_kr_ked",
