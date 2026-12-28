@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T07:12:51.072756+00:00
+Última coleta: 2026-12-28T07:22:48.889726+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1104
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul shares fall over 2% on chip export curb woes
+  - [japan] Japan's November oil imports rise 5.3% y/y as US shipments surge
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
@@ -36,7 +38,6 @@ Total: 3000 manchetes
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
   - [korea] Incheon Handball Veteran Shim Jae-bok Starts Coaching, Calls Star a Guide
-  - [korea] Protest against BOK relocation
   - [taiwan] The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal t
   - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
   - [china] Trump will not sign China AI chip bill but will let it become law
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea shares slip on chip export curbs
   - [japan] Stock prices fall, sell orders for semiconductor-related stocks
   - [china] The central bank launches 56 billion yuan overnight reverse repurchase operation
-  - [japan] Will the Bank of Japan's rate hike continue in 2027? Prime Minister Takaichi's ``true intentions'' are questio
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T07:12:51+00:00",
+      "published_utc": "2026-12-28T07:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
