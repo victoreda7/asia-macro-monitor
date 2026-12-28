@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T12:22:52.599374+00:00",
- "collected_at_utc": "2026-12-28T12:22:52.599374+00:00",
+ "generated_at_utc": "2026-12-28T12:33:08.251794+00:00",
+ "collected_at_utc": "2026-12-28T12:33:08.251794+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1101,
-  "china": 971,
+  "japan": 1100,
+  "china": 972,
   "taiwan": 281,
   "korea": 647
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 52.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-28T12:04:45+00:00"
+   "newest": "2026-12-28T12:27:29+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T11:52:03+00:00"
+   "newest": "2026-12-28T12:07:11+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:56:26+00:00"
+   "newest": "2026-12-28T11:46:14+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T08:36:47+00:00"
+   "newest": "2026-12-28T09:40:02+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T06:58:06+00:00"
+   "newest": "2026-12-28T12:30:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T12:21:00+00:00"
+   "newest": "2026-12-28T12:31:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:01:15+00:00"
+   "newest": "2026-12-28T12:20:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-28T11:53:24+00:00"
+   "newest": "2026-12-28T12:22:01+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1064
+  "ked_global": 1065
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Wall Street futures fall as restrictions on China chips and attacks on Cuba",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830EZ:0/",
+   "published_utc": "2026-12-28T12:26:56+00:00",
+   "title_original": "Futuros de Wall Street caem com restrições a chips da China e ataques a Cuba",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "92b9f6624902fcbf"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China to adjust import tariff rates and tariff lines from 2027",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKa2lpTS1UdzY1azVTX3ZWdk42S0FnRFBXbmEzNld5VDFkM2ZUVmJjQnJzcHZvcW1NVzZxQTVVVk1ZeTBtTDFFbk01ZW01RjBpMklGUmdpWlFzUGY5Ykl4Y0xFQ293dDByUE1OMHBZdUk5VDlnZmFBMC16QS0?oc=5",
+   "published_utc": "2026-12-28T12:20:30+00:00",
+   "title_original": "China to adjust import tariff rates and tariff lines from 2027",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "460dc9bbd1374ac4"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -398,11 +432,11 @@
    "id": "eeeed57c1a685573"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830JA:0-us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh/",
-   "published_utc": "2026-12-28T12:01:07+00:00",
+   "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+   "published_utc": "2026-12-28T12:07:11+00:00",
    "title_original": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
    "region": "china",
    "topics": [
@@ -410,9 +444,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "985933c24fd79ebe"
+   "id": "9d95f640881f6662"
   },
   {
    "source_id": "tradingview_live",
@@ -430,23 +464,6 @@
    "live_wire": true,
    "manual": false,
    "id": "faff89d437ae54cb"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5",
-   "published_utc": "2026-12-28T11:47:24+00:00",
-   "title_original": "Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cf5521c57049fc6a"
   },
   {
    "source_id": "tradingview_live",
@@ -704,23 +721,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cc84715288042d13"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-   "published_utc": "2026-12-28T09:33:55+00:00",
-   "title_original": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d8820c2880b17d3d"
   },
   {
    "source_id": "gn_jp_investing",
@@ -4823,8 +4823,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -4837,7 +4837,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -4858,8 +4858,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -4872,7 +4872,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -5193,8 +5193,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -5209,7 +5209,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5333,8 +5333,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -5348,7 +5348,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -5652,8 +5652,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -5667,7 +5667,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5704,8 +5704,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -5719,7 +5719,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -7600,8 +7600,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -7615,7 +7615,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8635,8 +8635,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -8651,7 +8651,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
