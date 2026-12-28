@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T02:13:12.205668+00:00
+Última coleta: 2026-12-28T02:22:52.854011+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1099
-  🇨🇳 China          959
+  🇯🇵 Japão          1100
+  🇨🇳 China          958
   🇹🇼 Taiwan         283
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [japan] Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward
   - [china] On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.
   - [korea] Most Asian currencies tread water, South Korean won weakens most
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan factory output, retail sales miss forecasts in Nov
   - [japan] Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk
   - [japan] Japan Retail Sales Climb 2.2% On Year In November
-  - [japan] JAPAN NOV RETAIL SALES Y/Y RISE LED BY AUTOS, FUELS, CLOTHING, FOOD/BEVERAGES, COSMETICS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T02:13:12+00:00",
+      "published_utc": "2026-12-28T02:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

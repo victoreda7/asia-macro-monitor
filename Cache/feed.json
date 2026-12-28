@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-28T02:13:12.205668+00:00",
- "collected_at_utc": "2026-12-28T02:13:12.205668+00:00",
+ "generated_at_utc": "2026-12-28T02:22:52.854011+00:00",
+ "collected_at_utc": "2026-12-28T02:22:52.854011+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1099,
-  "china": 959,
+  "japan": 1100,
+  "china": 958,
   "taiwan": 283,
   "korea": 659
  },
- "elapsed_s": 54.3,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T02:06:37+00:00"
+   "newest": "2026-12-28T02:18:54+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:44:40+00:00"
+   "newest": "2026-12-28T02:19:49+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:09:39+00:00"
+   "newest": "2026-12-28T01:19:47+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:43:58+00:00"
+   "newest": "2026-12-28T01:19:47+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:34:46+00:00"
+   "newest": "2026-12-28T01:19:47+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T02:09:09+00:00"
+   "newest": "2026-12-28T02:19:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1002
+  "ked_global": 1003
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Korean battery, solar firms stand to benefit as China tightens screws on excess capacity",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uaE9tVmxxbjFISnR5LWtnbFFUY0lUemM0clFubXBPM1RnbHBuTHZNQmdsNXBCYzRtTUluV19RSXdrTzJkVXBxUDdKZzdXdTQ0bEduMlI3bHJpdy1sS2hfMmRzc0xJVTg2U2puag?oc=5",
+   "published_utc": "2026-12-28T02:19:49+00:00",
+   "title_original": "Korean battery, solar firms stand to benefit as China tightens screws on excess capacity",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "48a25d583c422c08"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1228,6 +1245,25 @@
    "live_wire": true,
    "manual": false,
    "id": "62b1bd9c3e2bebf9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46G03X:0-boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/",
+   "published_utc": "2026-12-27T23:56:13+00:00",
+   "title_original": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "074da37eed02f24c"
   },
   {
    "source_id": "tradingview_live",
@@ -2635,7 +2671,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWG04cU1KVzU5LVp6Y1Bnb0Zvbld5ZllSYUNoM01seEdidENZU0tVSTVxWWtFb2RFS3RMaU8xWXQwTnNlRVNJNnVkSWZDVjBSNmZTbzlGaUdYSW8tY0tkbk1kbmJ4NkIwdTllYmhuTDRiaHYwSExaQmhUS2U5Tjh2ZG1MNklJSHFCUWRr?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -2646,7 +2682,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4d6f6e2fde45d667"
+   "id": "b1a8eade1c41bda9"
   },
   {
    "source_id": "investing_live",
@@ -12351,7 +12387,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -12363,7 +12399,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52095,41 +52131,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2d40fc827d05f824"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company News",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEOHdsNWc5LWRoZzBING93M01zank2YkVtYU9FOEQ2Ujk0WUdPbTlHYVF1VlhSRG9pLU5XV0FnczFBRjFPUzl0emRHUGdSdGFmSzQ2Z1hwdjFpQk1JYk02SXlUSWk?oc=5",
-   "published_utc": "2026-12-07T01:46:00+00:00",
-   "title_original": "央行12月7日开展3405亿元人民币隔夜逆回购操作_公司新闻",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dcbcf96e2e9521a5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스투데이",
-   "title_en": "In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% deposit era",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01WUhmYVQ2VGk5VUt1QjJkazdaT0NHTGxkOWlZX2hwUDE0UWV5SUxHWGdjcmtkMUFjWUd0aERzalpVVE1pUFB6a1hrX3gyU2lfRWR1bWgyWWZic3NNSlE?oc=5",
-   "published_utc": "2026-12-07T01:42:00+00:00",
-   "title_original": "기준금리 인상 여파에 은행 수신금리 '들썩'…예금 4% 시대 재진입",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8934655ee3ff6f2f"
   },
   {
    "source_id": "manual_ia",
