@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T03:23:09.576484+00:00
+Última coleta: 2026-12-28T03:32:51.470270+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1104
+  🇯🇵 Japão          1105
   🇨🇳 China          959
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  656
+  🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock prices fall, sell orders for semiconductor-related stocks
   - [japan] Will the Bank of Japan's rate hike continue in 2027? Prime Minister Takaichi's ``true intentions'' are questio
   - [china] China is no longer a "rule receiver"...The goal of Xi Jinping's "great power diplomacy" as seen in the China-R
   - [japan] Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Trump says he will let China chip curb bill become law without signing it
   - [china] Stocks hesitant as US bill to curb China’s chip access casts shadow
   - [korea] [Exclusive] No Care Facilities, and 175 Million Won in Budget Returned ... Has Jangheung County Given Up on We
-  - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T03:23:10+00:00",
+      "published_utc": "2026-12-28T03:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
