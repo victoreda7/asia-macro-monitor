@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T04:42:53.890487+00:00
+Última coleta: 2026-12-28T04:57:09.336807+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1107
-  🇨🇳 China          959
+  🇯🇵 Japão          1106
+  🇨🇳 China          960
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  655
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [korea] Why is SK Hynix stock sliding today?
   - [japan] Why is Japanese Yen US Dollar stock sliding today?
   - [china] China's yuan dips as US chip export bill weighs on sentiment
+  - [china] Trump Reportedly Warns China Chip Export Legislation Risks World War III as Crypto Bettors Wager on Bill’s Fat
   - [korea] South Korea shares slip on chip export curbs
   - [japan] Stock prices fall, sell orders for semiconductor-related stocks
   - [china] The central bank launches 56 billion yuan overnight reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Risk of yen depreciation if interest rate hike is postponed; concerns about upward movement in prices; Bank of
   - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net injection of 38 billi
   - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
-  - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T04:42:54+00:00",
+      "published_utc": "2026-12-28T04:57:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
