@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T05:22:52.353736+00:00",
- "collected_at_utc": "2026-12-28T05:22:52.353736+00:00",
+ "generated_at_utc": "2026-12-28T05:32:52.109612+00:00",
+ "collected_at_utc": "2026-12-28T05:32:52.109612+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1106,
-  "china": 961,
+  "china": 962,
   "taiwan": 279,
-  "korea": 654
+  "korea": 653
  },
- "elapsed_s": 35.8,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T05:01:02+00:00"
+   "newest": "2026-12-28T05:18:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T05:21:24+00:00"
+   "newest": "2026-12-28T05:30:35+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T12:36:00+09:00"
+   "newest": "2026-12-28T14:22:55+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T03:56:10+00:00"
+   "newest": "2026-12-28T04:23:51+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T05:20:00+00:00"
+   "newest": "2026-12-28T05:30:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-27T23:48:13+00:00"
+   "newest": "2026-12-28T05:29:55+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:09:52+00:00"
+   "newest": "2026-12-28T05:26:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:43:00+00:00"
+   "newest": "2026-12-28T05:20:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:31:54+00:00"
+   "newest": "2026-12-28T04:46:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:40:56+00:00"
+   "newest": "2026-12-28T01:59:39+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1021
+  "ked_global": 1022
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5%",
+   "url": "https://www.tradingview.com/news/seekingalpha:5f9322a8a094b:0-boj-december-summary-signals-backing-for-further-rate-hikes-while-urging-caution-above-1-5/",
+   "published_utc": "2026-12-28T05:21:50+00:00",
+   "title_original": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5%",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bfd5e4eb8721c873"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump will not sign China AI chip bill but will let it become law",
+   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+   "published_utc": "2026-12-28T05:18:19+00:00",
+   "title_original": "Trump will not sign China AI chip bill but will let it become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "65470a4fa1937cd6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
@@ -380,6 +414,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5c721450225626de"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules",
+   "url": "https://www.tradingview.com/news/tradingview:12d53484c2dd1:0-weekly-recap-asml-s-china-service-and-ip-may-face-risk-and-trump-backs-tighter-export-rules/",
+   "published_utc": "2026-12-28T05:00:00+00:00",
+   "title_original": "Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5d8099bf0b71bede"
   },
   {
    "source_id": "tradingview_live",
@@ -1706,40 +1757,6 @@
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
-   "title_en": "JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%",
-   "url": "https://www.tradingview.com/news/macenews:f97929d58094b:0-japan-meti-forecast-index-dec-industrial-output-1-8-m-m-adjusted-for-upward-bias-jan-13-6/",
-   "published_utc": "2026-12-28T00:02:00+00:00",
-   "title_original": "JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b2eeb5ab902e9748"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027",
-   "url": "https://www.tradingview.com/news/tradingview:0cf37c491731f:0-key-facts-sk-hynix-starts-hbm4e-early-mass-produces-8-layer-chips-plans-fund-in-2027/",
-   "published_utc": "2026-12-28T00:00:00+00:00",
-   "title_original": "Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "33c70e3f7432afdb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
    "title_en": "JAPAN NOV RETAIL SALES +2.2% Y/Y (OCT REVISED TO +3.7% FROM +3.6%); 9TH STRAIGHT RISE; MEDIAN FORECAST +1.9% (RANGE: +1.5% TO +2.4%)",
    "url": "https://www.tradingview.com/news/macenews:2c5bfb919094b:0-japan-nov-retail-sales-2-2-y-y-oct-revised-to-3-7-from-3-6-9th-straight-rise-median-forecast-1-9-range-1-5-to-2-4/",
    "published_utc": "2026-12-27T23:59:00+00:00",
@@ -2046,23 +2063,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2de793da1e129993"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Trump will not sign China AI chip bill but will let it become law",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48205X:0-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
-   "published_utc": "2026-12-27T21:53:08+00:00",
-   "title_original": "Trump will not sign China AI chip bill but will let it become law",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8cfe65a464e09600"
   },
   {
    "source_id": "tradingview_live",
@@ -12913,7 +12913,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -12925,7 +12925,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
