@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T14:22:53.838728+00:00",
- "collected_at_utc": "2026-12-28T14:22:53.838728+00:00",
+ "generated_at_utc": "2026-12-28T14:32:50.019378+00:00",
+ "collected_at_utc": "2026-12-28T14:32:50.019378+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1100,
-  "china": 974,
+  "japan": 1099,
+  "china": 975,
   "taiwan": 281,
   "korea": 645
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:33:00+00:00"
+   "newest": "2026-12-28T14:25:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:18:35+00:00"
+   "newest": "2026-12-28T06:01:03+00:00"
   },
   {
    "source_id": "ft",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-28T14:17:02+00:00"
+   "newest": "2026-12-28T14:24:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T13:48:41+00:00"
+   "newest": "2026-12-28T14:24:48+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T13:06:53+00:00"
+   "newest": "2026-12-28T14:10:16+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1076
+  "ked_global": 1077
  },
  "items": [
   {
@@ -362,6 +362,23 @@
    "live_wire": false,
    "manual": false,
    "id": "48a25d583c422c08"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+   "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+   "published_utc": "2026-12-28T14:12:24+00:00",
+   "title_original": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "aa9b59a9fe9d693f"
   },
   {
    "source_id": "tradingview_live",
@@ -398,23 +415,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5b178a636ae4a6ef"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-   "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-   "published_utc": "2026-12-28T13:31:00+00:00",
-   "title_original": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa9b59a9fe9d693f"
   },
   {
    "source_id": "tradingview_live",
@@ -1793,6 +1793,23 @@
    "live_wire": false,
    "manual": false,
    "id": "be1a9e8db114562b"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnZWckFER0FXMVZOTXdUb3F0U3RCRU45clJMNDJQNWJKVWZYd0VXWXh5SWNYMEFIWU95RTJwOEYyQmJOaV9Gal9raDdlMjlpNjl6VVU5MENZeXAtMVJERDN3NnZIaHZIUHZIY1pQdElZUzQ5aWJMQlRLWHJHbXVraWNTVS1GUFU1bWJnZDZRMGRqMXJYV1NSN3NQN2pnWFVpYXdBc0p5eVhnUlBCdFpj?oc=5",
+   "published_utc": "2026-12-28T05:14:00+00:00",
+   "title_original": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fb6bc9d9f7da1ce1"
   },
   {
    "source_id": "ft",
@@ -52096,24 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4834d7e72a3fad0c"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
-   "published_utc": "2026-12-07T08:55:58+00:00",
-   "title_original": "消費税減税法案 9日の質疑で合意 参院 自民・立民 国対委員長",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8687651e325c0864"
   },
   {
    "source_id": "manual_ia",
