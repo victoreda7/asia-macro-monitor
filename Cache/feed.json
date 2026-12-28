@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T12:02:51.271641+00:00",
- "collected_at_utc": "2026-12-28T12:02:51.271641+00:00",
+ "generated_at_utc": "2026-12-28T12:12:51.897669+00:00",
+ "collected_at_utc": "2026-12-28T12:12:51.897669+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 280,
   "korea": 647
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:46:54+00:00"
+   "newest": "2026-12-28T12:01:03+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-28T11:42:41+00:00"
+   "newest": "2026-12-28T12:09:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T11:42:20+00:00"
+   "newest": "2026-12-28T11:52:03+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:27:24+00:00"
+   "newest": "2026-12-28T11:47:24+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T08:33:00+00:00"
+   "newest": "2026-12-28T12:05:36+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T12:01:10+00:00"
+   "newest": "2026-12-28T12:11:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,15 +343,15 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1062
+  "ked_global": 1063
  },
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830JA:0-us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh/",
-   "published_utc": "2026-12-28T12:01:07+00:00",
+   "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+   "published_utc": "2026-12-28T12:07:11+00:00",
    "title_original": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
    "region": "china",
    "topics": [
@@ -361,7 +361,24 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "985933c24fd79ebe"
+   "id": "b862b6347aa48632"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CoinMarketCal",
+   "title_en": "Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027",
+   "url": "https://www.tradingview.com/news/coinmarketcal:ee5f07b5f094b:0-ethereum-jpysc-yen-stablecoin-enters-public-circulation-06-jan-2027/",
+   "published_utc": "2026-12-28T12:00:08+00:00",
+   "title_original": "Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "faff89d437ae54cb"
   },
   {
    "source_id": "tradingview_live",
@@ -52095,23 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b29b9e0199549612"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2hMcGFZejNvU3VHeTQxSFRrWWUzMWE5VGpoTU5ROF9ieDBkdm12S0xWWUhQaG5tWkVkTEN1V2lfUVhBcFRtYnFJc3NFM1JZNG9hbmhZTUczeFkwbVE0VU1kQ3Yxa0l2OTBtU2pIWkh6RWtkaUdKTklRM0lubFJXdFNXNVZheTMtVGRQQmFZODU2ZEVUN0RDZWZZMl8xVWZyNG9tUmctczN0MHVwUnJKWEhqTEMwLUhKZEViRGJMUzlMTWs4dGFz?oc=5",
-   "published_utc": "2026-12-07T08:21:46+00:00",
-   "title_original": "BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "09a82cca2f46fb1c"
   },
   {
    "source_id": "manual_ia",
