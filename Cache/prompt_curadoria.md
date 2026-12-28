@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T16:22:53.200814+00:00
+Última coleta: 2026-12-28T16:32:50.509401+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1097
-  🇨🇳 China          979
+  🇯🇵 Japão          1096
+  🇨🇳 China          980
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  643
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] Bloom Energy May Be an Unlikely Winner in the U.S.-China Chip War — Barrons.com
   - [china] 1st LD-Writethru-Economic Watch: China to adjust import tariff rates and tariff lines from 2027
+  - [china] Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh
   - [korea] Why is SK hynix stock sliding today?
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [china] Wall Street opens lower under weight of Chinese chip bill and attacks on Cuba
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
   - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
+  - [china] Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
-  - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch
-  - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T16:22:53+00:00",
+      "published_utc": "2026-12-28T16:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
