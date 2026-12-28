@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T01:23:08.076162+00:00
+Última coleta: 2026-12-28T01:32:51.557113+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1097
-  🇨🇳 China          962
+  🇯🇵 Japão          1098
+  🇨🇳 China          961
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
+  - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
+  - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Jan 7
+  - [japan] Japan MOF To Auction Y2.6T Of 10-year Govt Bonds Jan 5
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Jan 7
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 5
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 8
@@ -26,6 +30,7 @@ Total: 3000 manchetes
   - [korea] [Exclusive] No Care Facilities, and 175 Million Won in Budget Returned ... Has Jangheung County Given Up on We
   - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
   - [china] CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
+  - [china] Trump won't sign China AI chip bill but will let it become law
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN METI KEEPS VIEW: INDUSTRIAL OUTPUT TAKING ONE STEP FORWARD AND ONE STEP BACK
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT +0.2% M/M (OCT REVISED TO -1.4% FROM -1.6%); 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
   - [japan] Japan Nov Inventory-Shipments Ratio -3.4% on Month
-  - [japan] Japan Nov Shipments +0.5% on Month
-  - [china] Trump won't sign China's AI chip bill, but will allow it to take effect
-  - [japan] Japan November factory output edges up 0.2% month-on-month
-  - [japan] Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026
-  - [china] U.S. stock futures dip as Trump lets China AI chip bill become law
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T01:23:08+00:00",
+      "published_utc": "2026-12-28T01:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
