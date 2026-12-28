@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T21:12:54.713592+00:00
+Última coleta: 2026-12-28T21:22:49.959884+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
-  🇨🇳 China          985
+  🇯🇵 Japão          1092
+  🇨🇳 China          986
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  641
 
@@ -41,6 +41,7 @@ Total: 3000 manchetes
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
   - [china] Bloom Energy May Be an Unlikely Winner in the U.S.-China Chip War — Barrons.com
   - [china] 1st LD-Writethru-Economic Watch: China to adjust import tariff rates and tariff lines from 2027
+  - [china] Economic Watch: China to adjust import tariff rates and tariff lines from 2027
   - [china] Wall St drops on China bill jitters, Cuba strikes; chipmakers fall
   - [china] Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh
   - [korea] Why is SK hynix stock sliding today?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] China to adjust import tariff rates and tariff lines from 2027
   - [japan] Dollar strengthens amid shaky sentiment, yen on intervention watch
-  - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T21:12:55+00:00",
+      "published_utc": "2026-12-28T21:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
