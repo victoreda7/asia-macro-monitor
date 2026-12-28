@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T01:02:50.299602+00:00",
- "collected_at_utc": "2026-12-28T01:02:50.299602+00:00",
+ "generated_at_utc": "2026-12-28T01:12:49.811315+00:00",
+ "collected_at_utc": "2026-12-28T01:12:49.811315+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1095,
-  "china": 961,
-  "taiwan": 287,
+  "japan": 1094,
+  "china": 964,
+  "taiwan": 285,
   "korea": 657
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:03:00+00:00"
+   "newest": "2026-12-28T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 16,
+   "count": 18,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T00:54:35+00:00"
+   "newest": "2026-12-28T01:10:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T00:18:20+00:00"
+   "newest": "2026-12-28T00:48:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:43:58+00:00"
+   "newest": "2026-12-28T00:47:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T14:18:05+00:00"
+   "newest": "2026-12-28T00:57:51+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T00:42:33+00:00"
+   "newest": "2026-12-28T00:34:46+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T01:01:31+00:00"
+   "newest": "2026-12-28T01:09:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:38:51+00:00"
+   "newest": "2026-12-28T01:00:29+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T08:08:00+00:00"
+   "newest": "2026-12-27T08:54:38+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T09:45:00+09:00"
+   "newest": "2026-12-28T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 995
+  "ked_global": 996
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Trump says he will let China chip curb bill become law without signing it",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
+   "published_utc": "2026-12-28T01:12:49.085523+00:00",
+   "title_original": "Trump says he will let China chip curb bill become law without signing it",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d9032da576efa92"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump won’t sign China AI chip bill but will let it become law",
+   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+   "published_utc": "2026-12-28T01:06:44+00:00",
+   "title_original": "Trump won’t sign China AI chip bill but will let it become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "18609b2487850f93"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -364,6 +398,23 @@
    "id": "cf85ec4d92253750"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWNPNHFEb2hfYUxLdGZ6QW1WTG9Ub3VHU1RPNGJmMnFXVHhMeTZnTFQzOHJ0alBSRHF2QTh1WGdpeWFlNUNpOVgzb0RfMDB0bWNiVVp1UE9ia2piMjEyNU91aUtwRko0UHNhdThUbTREX2NKdHN4eG1ZdldyRFhndkdhaEFhamtkcFZMRkFKWWNFZGJmNHYtdl9ITzlybVVrU21RVVR4V0ZTR1VISlJqWV9vWjFoelZiV3BSeUw5Vm9maDViMzRtQ3ZQRkI?oc=5",
+   "published_utc": "2026-12-28T01:00:00+00:00",
+   "title_original": "CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0a0008640ebf491a"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
@@ -379,23 +430,6 @@
    "live_wire": true,
    "manual": false,
    "id": "649be18d9d9ef19a"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Trump won’t sign China AI chip bill but will let it become law",
-   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
-   "published_utc": "2026-12-28T00:48:43+00:00",
-   "title_original": "Trump won’t sign China AI chip bill but will let it become law",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "18609b2487850f93"
   },
   {
    "source_id": "gn_kr_bok",
@@ -696,23 +730,6 @@
    "id": "f0c26ebbd59cfc34"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan November factory output edges up 0.2% month-on-month",
-   "url": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
-   "published_utc": "2026-12-28T00:06:24+00:00",
-   "title_original": "Japan November factory output edges up 0.2% month-on-month",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e0e4814f7571515d"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Industrial production index for November was 0.2% higher than the previous month",
@@ -900,6 +917,23 @@
    "id": "e3413d7c7f9948c6"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan November factory output edges up 0.2% month-on-month",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47806F:0-japan-november-factory-output-edges-up-0-2-month-on-month/",
+   "published_utc": "2026-12-27T23:50:15+00:00",
+   "title_original": "Japan November factory output edges up 0.2% month-on-month",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "95d5ee84c98a5101"
+  },
+  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
@@ -1053,6 +1087,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2de793da1e129993"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Trump will not sign China AI chip bill but will let it become law",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48205X:0-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
+   "published_utc": "2026-12-27T21:53:08+00:00",
+   "title_original": "Trump will not sign China AI chip bill but will let it become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8cfe65a464e09600"
   },
   {
    "source_id": "tradingview_live",
@@ -2169,7 +2220,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWG04cU1KVzU5LVp6Y1Bnb0Zvbld5ZllSYUNoM01seEdidENZU0tVSTVxWWtFb2RFS3RMaU8xWXQwTnNlRVNJNnVkSWZDVjBSNmZTbzlGaUdYSW8tY0tkbk1kbmJ4NkIwdTllYmhuTDRiaHYwSExaQmhUS2U5Tjh2ZG1MNklJSHFCUWRr?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -2180,7 +2231,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bd7d1e1b0a893c50"
+   "id": "b1a8eade1c41bda9"
   },
   {
    "source_id": "investing_live",
@@ -52080,58 +52131,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c333ca4d296ef804"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil",
-   "url": "https://www.tradingview.com/news/macenews:dec2599e5094b:0-japan-data-preview-forecasters-see-another-hot-producer-price-inflation-report-despite-lower-oil/",
-   "published_utc": "2026-12-06T16:51:00+00:00",
-   "title_original": "Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "26c68bbabb0872db"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "TSMC expansion would not ease the US’ reliance on Taiwan: academic",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05UERNenlUejBJcFk0Sno0SU1TaUplWHdfcGIxbW9TUmZsOEctdVZFZS1jcF8xQklmOThzb3Z6dGp1dTVBMXlSc19tZUEwX21UU3h5YlpPaXN0QTdaYzJua0NFTUVkVU9yb2kxU3NLcDhOMmNybXc?oc=5",
-   "published_utc": "2026-12-06T16:00:00+00:00",
-   "title_original": "TSMC expansion would not ease the US’ reliance on Taiwan: academic",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff2405f175d575f6"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Taiwan mulling tighter export controls for chips",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
-   "published_utc": "2026-12-06T16:00:00+00:00",
-   "title_original": "Taiwan mulling tighter export controls for chips",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f5b87345c19071cc"
   },
   {
    "source_id": "manual_ia",

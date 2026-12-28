@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T01:02:50.299602+00:00
+Última coleta: 2026-12-28T01:12:49.811315+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          961
-  🇹🇼 Taiwan         287
+  🇯🇵 Japão          1094
+  🇨🇳 China          964
+  🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
-  - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
-  - [china] Stocks hesitant as US bill to curb China's chip access casts shadow
+  - [china] Trump says he will let China chip curb bill become law without signing it
   - [china] Trump won’t sign China AI chip bill but will let it become law
+  - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
+  - [china] CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
+  - [china] Stocks hesitant as US bill to curb China's chip access casts shadow
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
@@ -37,7 +39,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN
   - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES
   - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT
-  - [japan] Japan November factory output edges up 0.2% month-on-month
   - [japan] Industrial production index for November was 0.2% higher than the previous month
   - [japan] JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%
   - [korea] Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027
@@ -49,14 +50,13 @@ Total: 3000 manchetes
   - [japan] Japan Nov Inventory-Shipments Ratio -3.4% on Month
   - [japan] Japan Nov Shipments +0.5% on Month
   - [china] Trump won't sign Chinese AI chip bill, but will allow it to become law
+  - [japan] Japan November factory output edges up 0.2% month-on-month
   - [japan] Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026
   - [china] U.S. stock futures dip as Trump lets China AI chip bill become law
   - [china] Trump says China export controls bill will become law without his signature
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [china] Weekly Recap: Wen's Foodstuff plans 3–5 billion yuan spend and names Vietnam first foreign market
   - [taiwan] Weekly Recap: TSMC forecasts fourth-quarter revenue and schedules January results
-  - [japan] Japan Industrial Production Data Due On Monday
-  - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T01:02:50+00:00",
+      "published_utc": "2026-12-28T01:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
