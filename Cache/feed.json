@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T16:52:53.308513+00:00",
- "collected_at_utc": "2026-12-28T16:52:53.308513+00:00",
+ "generated_at_utc": "2026-12-28T17:02:55.168209+00:00",
+ "collected_at_utc": "2026-12-28T17:02:55.168209+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1096,
-  "china": 982,
+  "japan": 1094,
+  "china": 985,
   "taiwan": 280,
-  "korea": 642
+  "korea": 641
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 35.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T15:30:18+00:00"
+   "newest": "2026-12-28T16:54:02+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-28T16:49:43+00:00"
+   "newest": "2026-12-28T16:48:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T15:34:40+00:00"
+   "newest": "2026-12-28T16:06:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T13:06:53+00:00"
+   "newest": "2026-12-28T16:06:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T16:46:51+00:00"
+   "newest": "2026-12-28T17:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1091
+  "ked_global": 1092
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4830I7:0/",
+   "published_utc": "2026-12-28T17:00:12+00:00",
+   "title_original": "Wall Street recua com projeto de lei sobre chips para a China e ataques a Cuba abalando mercados",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "8083e7e2047e354f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Wall St falls as China chip bill, Cuba strikes rattle markets",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830Q4:0-wall-st-falls-as-china-chip-bill-cuba-strikes-rattle-markets/",
+   "published_utc": "2026-12-28T16:59:34+00:00",
+   "title_original": "Wall St falls as China chip bill, Cuba strikes rattle markets",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "682ccbd688e7b664"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Yen Slides to Weakest Since July in Thin Holiday Trading",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5",
+   "published_utc": "2026-12-28T16:54:02+00:00",
+   "title_original": "Yen Slides to Weakest Since July in Thin Holiday Trading",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "60e2f13faba48977"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1151,6 +1202,23 @@
    "id": "b88e412637082df1"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Trump will not sign China AI chip bill but will let it become law By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS21Jb1gxNG11OTJ5MzRpV0NWUGlZajdQdzZtTkFPM0VoLVdtNHIwRUZTVHBoUDZOVTFDR2pEV3pJWGJMLUtNLXhhMDdqSDQ5cWpwVG85WXJOVTM2MWlPSnlPWEJqQW45RWJzTENVNEJfNlFnRGVKd3EzQWFETnZzeUJTY3ZPbGUyZVI1VXd6Rm1Xa3dUc3B2SF8taTlNbXlBY184VmJaY3EwVjU0UVI3bk1qc2RwQUVOTUtIbmVZelpnYXpOQVE?oc=5",
+   "published_utc": "2026-12-28T09:12:05+00:00",
+   "title_original": "Trump will not sign China AI chip bill but will let it become law By Reuters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "836e355574092fb8"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.",
@@ -1441,23 +1509,6 @@
    "id": "ed2e61ae345f4d5b"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen Slides to Weakest Since July in Thin Holiday Trading",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5",
-   "published_utc": "2026-12-28T07:59:00+00:00",
-   "title_original": "Yen Slides to Weakest Since July in Thin Holiday Trading",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "60e2f13faba48977"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Risk-sensitive currencies slide on chip worries; yen on intervention watch By Reuters",
@@ -1474,24 +1525,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc00cd7d212943fe"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea shares slip on chip export curbs",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483053:0-south-korea-shares-slip-on-chip-export-curbs/",
-   "published_utc": "2026-12-28T07:47:35+00:00",
-   "title_original": "South Korea shares slip on chip export curbs",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6616353fd18a10b4"
   },
   {
    "source_id": "investing_live",
@@ -1633,23 +1666,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ac0c7ee3a96fec93"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's Nikkei closes lower on chip sector concerns",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48304G:0/",
-   "published_utc": "2026-12-28T06:58:29+00:00",
-   "title_original": "Nikkei do Japão fecha em baixa com preocupações sobre o setor de chips",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "9710a7f1aef42b95"
   },
   {
    "source_id": "gn_kr_mk",
@@ -7134,24 +7150,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
-   "published_utc": "2026-12-25T01:16:45+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f547044cbbb3568c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "中华网新闻",
    "title_en": "The central bank will carry out 200 billion yuan of MLF operations to maintain sufficient liquidity",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdkRZOV9lTVpQR2tsVHlWSVU2amlWME90LUlXUUM4NENDQTMwQmpaeV8xMjFZYW1lbkl6VzBDcTRFVG13alpOaFlHbXBqRnpEMG5xV2xIcXVFNHJEcmR0eGZIQUhpVWJiWWNqZnEtSV8?oc=5",
@@ -9122,6 +9120,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EWDJLV3lpaGtxemhlREhCTTMxTmd1czlPbGpKeVc3a01pRWpXdGFCYzY5RFN0bnk0QmtCZmVDOE4tMHM3MS1KYUJPejJOYnFOb1M0b1RxT05hb0lVeGd5UEQ2NVI4dktTSEw3WnBHZC1Vdw?oc=5",
+   "published_utc": "2026-12-24T09:26:00+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c5e1fd5f5538ee1"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52094,23 +52110,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c7523d629eae4b97"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0AQ:0-japan-s-fy-lng-handling-volume-rises-3-on-higher-imports-external-trade-jogmec-says/",
-   "published_utc": "2026-12-07T09:49:29+00:00",
-   "title_original": "Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a95fbe8b2b648fc2"
   },
   {
    "source_id": "manual_ia",
