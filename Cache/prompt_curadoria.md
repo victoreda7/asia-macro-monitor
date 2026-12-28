@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T08:12:55.409980+00:00
+Última coleta: 2026-12-28T08:22:53.533701+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1101
-  🇨🇳 China          968
+  🇯🇵 Japão          1102
+  🇨🇳 China          966
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  652
+  🇰🇷 Coreia do Sul  653
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
+  - [china] Trump will not sign China AI chip bill but will let it become law
+  - [korea] Construction, manufacturing jobs shrink amid automation, weak domestic demand
+  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
   - [korea] South Korea shares slip on chip export curbs
   - [korea] Why is Samsung Electronics stock sliding today?
@@ -28,7 +32,7 @@ Total: 3000 manchetes
   - [china] U.S. stock futures fall as Trump lets China AI chip bill become law
   - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
-  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
+  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
@@ -49,14 +53,10 @@ Total: 3000 manchetes
   - [korea] Incheon Handball Veteran Shim Jae-bok Starts Coaching, Calls Star a Guide
   - [taiwan] The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal t
   - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
-  - [china] Trump will not sign China AI chip bill but will let it become law
   - [china] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, S
   - [china] Rising Chinese import prices threaten Europe’s cheap goods dividend
   - [china] China puts brakes on infrastructure spending splurge
   - [china] ``Tax revenues are rapidly increasing'' in China amid economic slowdown... Background to the shocking tighteni
-  - [china] Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules
-  - [china] China and Hong Kong stocks drop on US chip curb jitters
-  - [korea] Seoul's housing market cools under Lee's crackdown, but only at top
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T08:12:55+00:00",
+      "published_utc": "2026-12-28T08:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
