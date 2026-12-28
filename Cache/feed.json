@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T21:32:51.563704+00:00",
- "collected_at_utc": "2026-12-28T21:32:51.563704+00:00",
+ "generated_at_utc": "2026-12-28T21:43:06.724928+00:00",
+ "collected_at_utc": "2026-12-28T21:43:06.724928+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 986,
+  "japan": 1091,
+  "china": 987,
   "taiwan": 281,
   "korea": 641
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-28T21:27:03+00:00"
+   "newest": "2026-12-28T21:39:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-28T06:19:21+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-29T05:11:29+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-29T05:13:40+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T21:24:13+00:00"
+   "newest": "2026-12-28T21:29:40+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T21:32:00+00:00"
+   "newest": "2026-12-28T21:40:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T06:15:00+09:00"
+   "newest": "2026-12-29T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1119
+  "ked_global": 1120,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -6342,6 +6344,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f49a8e8d4bcedbe2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CCTV节目官网",
+   "title_en": "[Zhengdian Finance] The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xUEhMSW1DNGIyS1U2cXNiWWdSYS1FY1pTOWZZOFBtTWhxT0tJVjNIVnNyTk1qUS15M1kxZGdMQ0l4RTZ6aEhrdWxwcjh3MTF3ZjJrRTV5ZXV5NncxczVpYzdmUVlrTWdiZm9xQ1llZ3ZiYm1QX0E?oc=5",
+   "published_utc": "2026-12-25T06:17:00+00:00",
+   "title_original": "[正点财经]央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0ebea593abaab821"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52091,23 +52111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "39cc1d4cfd3cd852"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "685A Share Price & One Yen Corporate Bond ETF Live Chart",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94MWZnOW5KNktmRU5aWjNNT2Q3TThkNkk4WDdHVGFrbGltYTZsNno0cERlUWZEQ0sxb1RreFF5aUltaTBVd2FJM2x3?oc=5",
-   "published_utc": "2026-12-07T11:41:58+00:00",
-   "title_original": "685A Share Price & One Yen Corporate Bond ETF Live Chart",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b1056daa57845c7"
   },
   {
    "source_id": "manual_ia",
