@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T00:53:04.770675+00:00
+Última coleta: 2026-12-28T01:02:50.299602+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
-  🇨🇳 China          960
+  🇨🇳 China          961
   🇹🇼 Taiwan         287
-  🇰🇷 Coreia do Sul  658
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
+  - [china] Stocks hesitant as US bill to curb China's chip access casts shadow
   - [china] Trump won’t sign China AI chip bill but will let it become law
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Weekly Recap: TSMC forecasts fourth-quarter revenue and schedules January results
   - [japan] Japan Industrial Production Data Due On Monday
   - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
-  - [china] Trump says he won’t sign China chip bill but will let it become law
-  - [china] Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T00:53:05+00:00",
+      "published_utc": "2026-12-28T01:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
