@@ -7,18 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T07:22:48.889726+00:00
+Última coleta: 2026-12-28T07:33:21.246751+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1104
+  🇯🇵 Japão          1103
   🇨🇳 China          966
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  651
+  🇰🇷 Coreia do Sul  652
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock price decline Sell orders for semiconductor-related stocks
+  - [korea] SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule
+  - [japan] Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency
   - [korea] Seoul shares fall over 2% on chip export curb woes
   - [japan] Japan's November oil imports rise 5.3% y/y as US shipments surge
+  - [china] U.S. stock futures fall as Trump lets China AI chip bill become law
+  - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
@@ -35,7 +40,6 @@ Total: 3000 manchetes
   - [korea] Why US investors are paying 40% more for SK hynix shares
   - [china] Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
   - [korea] SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds
-  - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
   - [korea] Incheon Handball Veteran Shim Jae-bok Starts Coaching, Calls Star a Guide
   - [taiwan] The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal t
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Why is SK Hynix stock sliding today?
   - [japan] Why is Japanese Yen US Dollar stock sliding today?
   - [china] China's yuan dips as US chip export bill weighs on sentiment
-  - [china] Trump Reportedly Warns China Chip Export Legislation Risks World War III as Crypto Bettors Wager on Bill’s Fat
-  - [korea] South Korea shares slip on chip export curbs
-  - [japan] Stock prices fall, sell orders for semiconductor-related stocks
-  - [china] The central bank launches 56 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T07:22:49+00:00",
+      "published_utc": "2026-12-28T07:33:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
