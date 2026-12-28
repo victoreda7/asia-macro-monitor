@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T15:02:51.215480+00:00
+Última coleta: 2026-12-28T15:12:50.031474+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1098
+  🇯🇵 Japão          1099
   🇨🇳 China          976
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  645
+  🇰🇷 Coreia do Sul  644
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Yen Falls Amid Rising Fx Intervention Signals
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] China to adjust import tariff rates and tariff lines from 2027
+  - [japan] Dollar strengthens amid shaky sentiment, yen on intervention watch
   - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
   - [japan] Battered yen draws record deposits in South Korea
   - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [china] China Tightens Corporate Payment Controls Following Cyberattacks
-  - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T15:02:51+00:00",
+      "published_utc": "2026-12-28T15:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
