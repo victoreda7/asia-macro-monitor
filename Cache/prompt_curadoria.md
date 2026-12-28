@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T02:42:50.488823+00:00
+Última coleta: 2026-12-28T02:52:51.564422+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1103
+  🇯🇵 Japão          1104
   🇨🇳 China          957
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  659
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk
   - [japan] ``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long wa
   - [korea] Six Institutions, Including the BOK and KDIC, to Join Forces Against Relocation to Regional Areas
   - [japan] “There is a big risk of not raising interest rates” Bank of Japan releases “main opinions” from December monet
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
-  - [japan] Additional interest rate hikes by the Bank of Japan, reduction in the consumption tax rate on food items...Eco
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T02:42:50+00:00",
+      "published_utc": "2026-12-28T02:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
