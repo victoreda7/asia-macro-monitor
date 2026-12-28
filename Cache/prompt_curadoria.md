@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T11:52:49.820842+00:00
+Última coleta: 2026-12-28T12:02:51.271641+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1097
-  🇨🇳 China          976
+  🇯🇵 Japão          1098
+  🇨🇳 China          975
   🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [china] US stock futures dip as China chip curbs, strikes on Cuba weigh
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
   - [china] Soybeans fall as Trump warns chip law to harm US-China relations
+  - [japan] Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close
   - [china] Hong Kong stocks fall, China retreats slightly as US restrictions on chips weigh
   - [japan] Main opinions from the Bank of Japan's December meeting: "We are not prejudged on the pace of interest rate hi
   - [korea] SK hynix starts mass production of HBM4E memory chip
@@ -35,11 +37,11 @@ Total: 3000 manchetes
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
+  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [china] China Tightens Corporate Payment Controls Following Cyberattacks
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
-  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [japan] Prime Minister Takaichi held a press conference regarding the U.S. attack on Cuba, etc.
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] “Impact of Cuba Airstrikes”... Won-Dollar Exchange Rate Tops 1,340 Won
   - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
-  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
-  - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T11:52:50+00:00",
+      "published_utc": "2026-12-28T12:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

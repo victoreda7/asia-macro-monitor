@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T11:52:49.820842+00:00",
- "collected_at_utc": "2026-12-28T11:52:49.820842+00:00",
+ "generated_at_utc": "2026-12-28T12:02:51.271641+00:00",
+ "collected_at_utc": "2026-12-28T12:02:51.271641+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1097,
-  "china": 976,
+  "japan": 1098,
+  "china": 975,
   "taiwan": 280,
   "korea": 647
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 208,
    "error": "",
-   "newest": "2026-12-28T08:27:54+00:00"
+   "newest": "2026-12-28T11:58:30+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T11:43:00+00:00"
+   "newest": "2026-12-28T11:35:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-28T11:52:03+00:00"
+   "newest": "2026-12-28T11:42:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T11:50:29+00:00"
+   "newest": "2026-12-28T12:01:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-28T08:03:01+00:00"
+   "newest": "2026-12-28T11:53:24+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:21:30+00:00"
+   "newest": "2026-12-28T11:43:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:39:20+00:00"
+   "newest": "2026-12-28T01:59:39+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1061
+  "ked_global": 1062
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830JA:0-us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh/",
+   "published_utc": "2026-12-28T12:01:07+00:00",
+   "title_original": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "985933c24fd79ebe"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -413,6 +430,23 @@
    "live_wire": true,
    "manual": false,
    "id": "c9e87e44d0221f6f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Beincrypto",
+   "title_en": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
+   "url": "https://www.tradingview.com/news/beincrypto:174d17017094b:0-bitcoin-fell-nearly-4-last-time-america-rescued-the-yen-and-that-level-is-close/",
+   "published_utc": "2026-12-28T11:21:08+00:00",
+   "title_original": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b7ad0eaaa83bba8d"
   },
   {
    "source_id": "tradingview_live",
@@ -655,6 +689,24 @@
    "id": "311de4865f2c2e82"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByeXVxZVhlUUV6dlN6RjFOMEFEU1lWXzFtZDJnYVc4a284UUNrV0o5SkVnZGtYaTJVXzM3Q3NESF9xbGl1amxMZVZSYV9fU0MyZ21QeGVCM3V5aWJCSjZXNndTUEh2dw?oc=5",
+   "published_utc": "2026-12-28T09:18:19+00:00",
+   "title_original": "央行将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b88e412637082df1"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.",
@@ -721,24 +773,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8896b49f8b2fe902"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdlJlV3FrTFd2MTB1V0ppWlJ6NGhWbUpDUHAwMkpoYzBpOWhTU1BVSU1QWUVPU2FkV21zSk5HUWJBNzJHdFNDRGRmSVJfN000YWtN?oc=5",
-   "published_utc": "2026-12-28T09:02:30+00:00",
-   "title_original": "央行将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ef5e13eeb580364"
   },
   {
    "source_id": "kantei_jnews",
@@ -1811,43 +1845,6 @@
    "live_wire": true,
    "manual": false,
    "id": "377cdcef194b2bfb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan dips as US chip export bill weighs on sentiment",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48304Q:0-china-s-yuan-dips-as-us-chip-export-bill-weighs-on-sentiment/",
-   "published_utc": "2026-12-28T03:47:14+00:00",
-   "title_original": "China's yuan dips as US chip export bill weighs on sentiment",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fec15d5cb30351a6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Trump Reportedly Warns China Chip Export Legislation Risks World War III as Crypto Bettors Wager on Bill’s Fate",
-   "url": "https://www.tradingview.com/news/benzinga:ca2df4279094b:0-trump-reportedly-warns-china-chip-export-legislation-risks-world-war-iii-as-crypto-bettors-wager-on-bill-s-fate/",
-   "published_utc": "2026-12-28T03:43:32+00:00",
-   "title_original": "Trump Reportedly Warns China Chip Export Legislation Risks World War III as Crypto Bettors Wager on Bill’s Fate",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "145c8b8f3f836447"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -8380,24 +8377,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
-   "published_utc": "2026-12-24T12:05:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0545a219481f8b6e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
@@ -10448,6 +10427,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
