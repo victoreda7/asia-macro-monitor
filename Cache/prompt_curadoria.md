@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T17:52:51.748713+00:00
+Última coleta: 2026-12-28T18:02:51.197280+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1094
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
@@ -28,7 +29,6 @@ Total: 3000 manchetes
   - [china] Wall St drops on China bill jitters, Cuba strikes; chipmakers fall
   - [china] Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh
   - [korea] Why is SK hynix stock sliding today?
-  - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [china] Wall Street opens lower under weight of Chinese chip bill and attacks on Cuba
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [china] Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T17:52:52+00:00",
+      "published_utc": "2026-12-28T18:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
