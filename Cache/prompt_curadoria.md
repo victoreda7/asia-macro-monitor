@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T03:02:53.324442+00:00
+Última coleta: 2026-12-28T03:12:54.789847+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1104
-  🇨🇳 China          958
+  🇯🇵 Japão          1103
+  🇨🇳 China          959
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [china] China is no longer a "rule receiver"...The goal of Xi Jinping's "great power diplomacy" as seen in the China-R
   - [japan] Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness
   - [japan] BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk
   - [japan] ``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long wa
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
   - [japan] Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward
   - [china] On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.
+  - [china] Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s shor
   - [korea] Most Asian currencies tread water, South Korean won weakens most
   - [korea] SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule
   - [japan] ``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to th
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
   - [china] CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
   - [japan] Monetary tightening: “Still a long way off” Bank of Japan members, opinions from December meeting (Kyodo News)
-  - [china] Trump won't sign China AI chip bill but will let it become law
-  - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T03:02:53+00:00",
+      "published_utc": "2026-12-28T03:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

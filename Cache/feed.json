@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T03:02:53.324442+00:00",
- "collected_at_utc": "2026-12-28T03:02:53.324442+00:00",
+ "generated_at_utc": "2026-12-28T03:12:54.789847+00:00",
+ "collected_at_utc": "2026-12-28T03:12:54.789847+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1104,
-  "china": 958,
+  "japan": 1103,
+  "china": 959,
   "taiwan": 281,
   "korea": 657
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 34.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T02:58:11+00:00"
+   "newest": "2026-12-28T03:12:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T02:21:22+00:00"
+   "newest": "2026-12-28T02:58:11+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T11:10:41+09:00"
+   "newest": "2026-12-28T12:01:05+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:19:47+00:00"
+   "newest": "2026-12-28T02:10:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T03:01:47+00:00"
+   "newest": "2026-12-28T03:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T11:30:00+09:00"
+   "newest": "2026-12-28T12:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,12 +343,29 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1007
+  "ked_global": 1008
  },
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "China is no longer a \"rule receiver\"...The goal of Xi Jinping's \"great power diplomacy\" as seen in the China-Russia-US summit held in Shenzhen | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/965684?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-28T03:00:00+00:00",
+   "title_original": "中国はもう｢ルールの受け手｣ではない…深圳で実現した中ロ米首脳会談に見る習近平\"大国外交\"の到達点 | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2147102b27ed00aa"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
    "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
    "published_utc": "2026-12-28T02:58:11+00:00",
@@ -361,9 +378,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "7b0cd93ae0cdaf88"
+   "id": "ece77ef3e64026f0"
   },
   {
    "source_id": "tradingview_live",
@@ -542,6 +559,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b372e0381fb985d3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s short-term investment scale. Funding is expected to be stable and worry-free.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJBckVRWGNGT3FwRTJMQ3gzMUE3NzA3Tjl6SHlFcWMyUUZ6NG1tN2J4NTAxc1BRS2xHMTNrVUt2V2JEZEZuYmlDVUNLSFdZSFYzNnF5aE90OFpJbDlUX0tHbnVSVjFBVFFlZlZYTWZtQjBKYkFCdkJ5N1VaRlhaX1hYZlVfMXdodG5Kcw?oc=5",
+   "published_utc": "2026-12-28T02:09:00+00:00",
+   "title_original": "一周流动性观察 | 跨年临近关注央行短端投放规模 资金面预计平稳无忧",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f9c1c48fa045ba8c"
   },
   {
    "source_id": "tradingview_live",
@@ -3599,8 +3633,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -3613,7 +3647,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -3634,8 +3668,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -3648,7 +3682,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -3969,8 +4003,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -3985,7 +4019,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4109,8 +4143,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -4124,7 +4158,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -4428,8 +4462,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -4443,7 +4477,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -4480,8 +4514,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -4495,7 +4529,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -6376,8 +6410,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -6391,7 +6425,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -7411,8 +7445,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -7427,7 +7461,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52097,41 +52131,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5334475ad312a77"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Original] Bank of Japan to raise interest rate to 1.5% this month, curbing prices three times a year for the first time in 37 years (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdVl5YTJzOEVBQTNJMk9YcW9sdk1DbFFobmswcVFzWlhVNlhhZUFiVWszbmNyaTFocEhxTzNiTGVZMmNtcVRfb2hqLXY3RDdJZ05ZMTh4ZERkNnBMN0d3Si15dVFodTJtZzNvODZXVHVaR0JOSlVuN2dtQ1R2LU0?oc=5",
-   "published_utc": "2026-12-07T03:17:00+00:00",
-   "title_original": "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "55bb8ea8751bf399"
-  },
-  {
-   "source_id": "scmp_business",
-   "source_name": "SCMP Business",
-   "title_en": "Ex-Merkel adviser on how to avoid an EU-China trade war",
-   "url": "https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war",
-   "published_utc": "2026-12-07T02:35:49+00:00",
-   "title_original": "Ex-Merkel adviser on how to avoid an EU-China trade war",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2ba1b3c9a76e88d0"
   },
   {
    "source_id": "manual_ia",
