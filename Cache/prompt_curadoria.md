@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T02:52:51.564422+00:00
+Última coleta: 2026-12-28T03:02:53.324442+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1104
-  🇨🇳 China          957
+  🇨🇳 China          958
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  658
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness
   - [japan] BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk
   - [japan] ``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long wa
   - [korea] Six Institutions, Including the BOK and KDIC, to Join Forces Against Relocation to Regional Areas
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
   - [china] Asian markets fall as US tightens chip export curbs on China
   - [japan] Risk of yen depreciation if interest rate hike is postponed; concerns about upward movement in prices; Bank of
+  - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net injection of 38 billi
   - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
   - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
   - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Jan 7
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Monetary tightening: “Still a long way off” Bank of Japan members, opinions from December meeting (Kyodo News)
   - [china] Trump won't sign China AI chip bill but will let it become law
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
-  - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
-  - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T02:52:52+00:00",
+      "published_utc": "2026-12-28T03:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
