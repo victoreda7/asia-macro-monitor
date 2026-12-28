@@ -7,18 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T16:42:52.604656+00:00
+Última coleta: 2026-12-28T16:52:53.308513+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
+  🇯🇵 Japão          1096
   🇨🇳 China          982
-  🇹🇼 Taiwan         281
+  🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  642
 
 ## O que já está no feed (não repita)
 
+  - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
   - [china] See what's in the bill that restricts China's access to chips and that Trump will let become law
-  - [china] Here's what's in the China chip curbs bill Trump will let become law
   - [china] Bloom Energy May Be an Unlikely Winner in the U.S.-China Chip War — Barrons.com
   - [china] 1st LD-Writethru-Economic Watch: China to adjust import tariff rates and tariff lines from 2027
   - [china] Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T16:42:53+00:00",
+      "published_utc": "2026-12-28T16:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
