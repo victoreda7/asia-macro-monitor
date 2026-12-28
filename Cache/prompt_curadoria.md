@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T19:32:51.351993+00:00
+Última coleta: 2026-12-28T19:42:55.887449+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
-  🇨🇳 China          984
-  🇹🇼 Taiwan         281
+  🇨🇳 China          985
+  🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  640
 
 ## O que já está no feed (não repita)
 
+  - [china] Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite
   - [china] Project reformulates the export of chips by the USA and restricts the sale of equipment to China
+  - [china] How China Can Hit Back at US Over New AI Chip Curbs
   - [china] How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com
   - [taiwan] Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia
   - [china] It's not just chips - how new controls on exports to China could hit the broader AI trade
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
-  - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
-  - [china] Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T19:32:51+00:00",
+      "published_utc": "2026-12-28T19:42:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T19:32:51.351993+00:00",
- "collected_at_utc": "2026-12-28T19:32:51.351993+00:00",
+ "generated_at_utc": "2026-12-28T19:42:55.887449+00:00",
+ "collected_at_utc": "2026-12-28T19:42:55.887449+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1095,
-  "china": 984,
-  "taiwan": 281,
+  "china": 985,
+  "taiwan": 280,
   "korea": 640
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 35.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T17:28:16+00:00"
+   "newest": "2026-12-28T18:44:05+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T16:06:43+00:00"
+   "newest": "2026-12-28T18:59:17+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T18:48:16+00:00"
+   "newest": "2026-12-28T19:32:19+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T18:34:03+00:00"
+   "newest": "2026-12-28T19:37:10+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T19:32:02+00:00"
+   "newest": "2026-12-28T19:40:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T22:52:00+09:00"
+   "newest": "2026-12-29T04:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1107
+  "ked_global": 1108
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4830KC:0/",
+   "published_utc": "2026-12-28T19:34:28+00:00",
+   "title_original": "Wall Street recua com restrições à exportação de chips para a China e ataque a Cuba reduzindo o apetite por risco",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "cea7133c666de0e6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -363,6 +381,23 @@
    "live_wire": true,
    "manual": false,
    "id": "150b61a1f5c1aa53"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "How China Can Hit Back at US Over New AI Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
+   "published_utc": "2026-12-28T18:44:05+00:00",
+   "title_original": "How China Can Hit Back at US Over New AI Chip Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e49ae8282540f9bb"
   },
   {
    "source_id": "tradingview_live",
@@ -1114,23 +1149,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b7ad0eaaa83bba8d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hong Kong stocks fall, China retreats slightly as US restrictions on chips weigh",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830CD:0/",
-   "published_utc": "2026-12-28T11:15:27+00:00",
-   "title_original": "Ações de Hong Kong caem, China recua levemente com peso das restrições dos EUA a chips",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "1b0d2cec0c56bca4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52093,23 +52111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b4163d85e35f1439"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism",
-   "url": "https://focustaiwan.tw/business/202612070017",
-   "published_utc": "2026-12-07T10:50:37+00:00",
-   "title_original": "TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "26c60bc0481e1b2f"
   },
   {
    "source_id": "manual_ia",
