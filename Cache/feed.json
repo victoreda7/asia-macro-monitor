@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T04:22:52.005493+00:00",
- "collected_at_utc": "2026-12-28T04:22:52.005493+00:00",
+ "generated_at_utc": "2026-12-28T04:32:52.942252+00:00",
+ "collected_at_utc": "2026-12-28T04:32:52.942252+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1106,
+  "japan": 1107,
   "china": 959,
-  "taiwan": 280,
+  "taiwan": 279,
   "korea": 655
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:08:00+00:00"
+   "newest": "2026-12-28T02:16:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T04:00:22+00:00"
+   "newest": "2026-12-28T04:18:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T04:16:25+00:00"
+   "newest": "2026-12-28T04:23:38+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T13:00:00+09:00"
+   "newest": "2026-12-28T10:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T01:21:00+00:00"
+   "newest": "2026-12-28T04:10:46+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T04:16:44+00:00"
+   "newest": "2026-12-28T04:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:14:54+00:00"
+   "newest": "2026-12-28T04:21:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:09:13+00:00"
+   "newest": "2026-12-28T04:31:54+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1015
+  "ked_global": 1016
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Gov't dismisses allegations over motives behind BOK relocation",
+   "url": "https://www.koreaherald.com/article/10981682",
+   "published_utc": "2026-12-28T04:23:38+00:00",
+   "title_original": "Gov't dismisses allegations over motives behind BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b360fe4bba898dfd"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -365,21 +382,38 @@
    "id": "9c423cff53e658a4"
   },
   {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Gov't dismisses allegations over motives behind BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XTGJGSGNwb3NjNThCYjVHTUtrZklTZTF3bUh6dm1HQ01zU2t2Y1hSZ2I3NlVmOEJEb3NsTUYwMFNoV05DbmNYYlFQSEhPbG94amw1d1NXcmI1dw?oc=5",
-   "published_utc": "2026-12-28T04:09:52+00:00",
-   "title_original": "Gov't dismisses allegations over motives behind BOK relocation",
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is SK Hynix stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104247",
+   "published_utc": "2026-12-28T04:06:30+00:00",
+   "title_original": "Why is SK Hynix stock sliding today?",
    "region": "korea",
    "topics": [
-    "monetary"
+    "industrial"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": false,
+   "live_wire": true,
    "manual": false,
-   "id": "1bea7df6f855232f"
+   "id": "bd9ec2b7bf0cedf0"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is Japanese Yen US Dollar stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-japanese-yen-us-dollar-stock-sliding-today-93CH-5104246",
+   "published_utc": "2026-12-28T04:05:14+00:00",
+   "title_original": "Why is Japanese Yen US Dollar stock sliding today?",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "377cdcef194b2bfb"
   },
   {
    "source_id": "tradingview_live",
@@ -664,6 +698,24 @@
    "live_wire": false,
    "manual": false,
    "id": "02400a628a9dabe8"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk0zZHRJcW5idENLcWxvR0NTMU1sRWx6NFpCRnBGZ1NkbW93eDVQYlRLejR4TENRVHlDampEVFdMam9zcDdPVGNYX1BrRzlRejFEWFVOemlDTEs5NEZCTDBwTWpWeGxnMEI3RndxUkRyaVNzcFRPSEwwdHMyMW92UGtaNXE5U0pLRkNuY2VKOW5EOC1icExlb2xoQlhzR3ZMSlJtQnFUS3hkQ043WEE?oc=5",
+   "published_utc": "2026-12-28T02:16:00+00:00",
+   "title_original": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1ca149ed843d9c46"
   },
   {
    "source_id": "nhk_economy",
@@ -21413,23 +21465,6 @@
    "live_wire": false,
    "manual": false,
    "id": "911e43183e8590f7"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is SK hynix stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5094659",
-   "published_utc": "2026-12-18T10:34:06+00:00",
-   "title_original": "Why is SK hynix stock sliding today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "40351f40d56e19a7"
   },
   {
    "source_id": "tradingview_live",
@@ -52092,41 +52127,6 @@
    "live_wire": false,
    "manual": false,
    "id": "da5087d255376fbb"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Consumption Activity Index",
-   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
-   "published_utc": "2026-12-07T05:00:00+00:00",
-   "title_original": "Consumption Activity Index",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "59b2bbbcbbf50853"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Jen-Hsun Huang’s key turning point? U.S. Attorney General: No evidence of criminal involvement | Chip smuggling spreads, Ministry of Economic Affairs plans to expand export controls | Israeli military night attack on Gaza! Killing of Hamas armed leader｜Russian army casualties exceed 600,000! It may be forced to the negotiating table next spring｜2026/12/07 Central News Agency Global Lunchtime Express",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wR0o1Vm16Tm1sc1ItVE5VX1pUczNBRWt1VkRzeWN1aG9QRWVTak1JSFRVMXE0c2dHUXBBXzZDMlp0c0N3ckstU1NtRzVhbmphNGc3LS1zbmlfLVU?oc=5",
-   "published_utc": "2026-12-07T04:58:00+00:00",
-   "title_original": "黃仁勳關鍵轉折？美司法部長：無證據顯示涉犯罪｜晶片走私延燒經濟部擬擴大出口管制｜以軍夜襲加薩！擊斃哈瑪斯武裝首腦｜俄軍陣亡破60萬人！明年春天恐逼上談判桌｜2026/12/07 中央社全球午間快報",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fe1c60862309c9a5"
   },
   {
    "source_id": "manual_ia",

@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T04:22:52.005493+00:00
+Última coleta: 2026-12-28T04:32:52.942252+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1106
+  🇯🇵 Japão          1107
   🇨🇳 China          959
-  🇹🇼 Taiwan         280
+  🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
-  - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
   - [korea] Gov't dismisses allegations over motives behind BOK relocation
+  - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
+  - [korea] Why is SK Hynix stock sliding today?
+  - [japan] Why is Japanese Yen US Dollar stock sliding today?
   - [china] China's yuan dips as US chip export bill weighs on sentiment
   - [korea] South Korea shares slip on chip export curbs
   - [japan] Stock prices fall, sell orders for semiconductor-related stocks
@@ -35,6 +37,7 @@ Total: 3000 manchetes
   - [japan] The summary of the opinions of the Bank of Japan's December meeting was released. Members are worried that the
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
+  - [japan] BOJ Flagged Concerns Over Weak Yen During December Meeting
   - [japan] Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward
   - [china] On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.
   - [china] Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s shor
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
   - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
   - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Jan 7
-  - [japan] Japan MOF To Auction Y2.6T Of 10-year Govt Bonds Jan 5
-  - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net investment of 38 bill
-  - [china] Announcement of the National Bureau of Statistics on the final verification of GDP in 2025
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T04:22:52+00:00",
+      "published_utc": "2026-12-28T04:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
