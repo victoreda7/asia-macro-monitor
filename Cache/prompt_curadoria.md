@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T08:32:53.931248+00:00
+Última coleta: 2026-12-28T08:43:07.508754+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1102
-  🇨🇳 China          966
+  🇯🇵 Japão          1101
+  🇨🇳 China          967
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  653
 
 ## O que já está no feed (não repita)
 
+  - [china] China warns of crypto mining malware targeting AI developers
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
   - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] “Impact of Cuba Airstrikes”... Won-Dollar Exchange Rate Tops 1,340 Won
   - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
+  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [korea] South Korea shares slip on chip export curbs
   - [korea] Why is Samsung Electronics stock sliding today?
   - [japan] Stock price decline Sell orders for semiconductor-related stocks
@@ -37,7 +39,6 @@ Total: 3000 manchetes
   - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
   - [japan] Stocks falter on chip worries; yen hits five-month low By Reuters
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
-  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Why US investors are paying 40% more for SK hynix shares
   - [china] Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
   - [korea] SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds
-  - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T08:32:54+00:00",
+      "published_utc": "2026-12-28T08:43:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
