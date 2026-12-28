@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T01:42:53.342266+00:00
+Última coleta: 2026-12-28T01:52:52.787553+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
-  🇨🇳 China          963
+  🇯🇵 Japão          1095
+  🇨🇳 China          964
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [japan] Euro set for worst year since 2015; yen on intervention watch
   - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
+  - [china] Asian markets fall as US tightens chip export curbs on China
+  - [japan] Risk of yen depreciation if interest rate hike is postponed; concerns about upward movement in prices; Bank of
   - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
   - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
   - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Jan 7
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Industrial production index for November was 0.2% higher than the previous month
   - [japan] JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%
   - [korea] Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027
-  - [japan] JAPAN NOV RETAIL SALES +2.2% Y/Y (OCT REVISED TO +3.7% FROM +3.6%); 9TH STRAIGHT RISE; MEDIAN FORECAST +1.9% (
-  - [japan] JAPAN NOV RETAIL SALES -0.9% M/M (OCT REVISED TO +1.9% FROM +1.8%); MEDIAN FORECAST -0.8% (RANGE: -0.3% TO -1.
-  - [japan] JAPAN NOV INDUSTRIAL OUTPUT +4.8% Y/Y (OCT REVISED TO -0.9% FROM -1.1%), 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T01:42:53+00:00",
+      "published_utc": "2026-12-28T01:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
