@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T11:12:52.231654+00:00",
- "collected_at_utc": "2026-12-28T11:12:52.231654+00:00",
+ "generated_at_utc": "2026-12-28T11:22:53.756860+00:00",
+ "collected_at_utc": "2026-12-28T11:22:53.756860+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 280,
   "korea": 649
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -65,9 +65,9 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 17,
+   "count": 21,
    "error": "",
-   "newest": "2026-12-28T09:45:00+00:00"
+   "newest": "2026-12-28T11:10:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T11:07:02+00:00"
+   "newest": "2026-12-28T11:04:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:33:45+00:00"
+   "newest": "2026-12-28T10:27:24+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T11:10:59+00:00"
+   "newest": "2026-12-28T11:19:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:00:14+00:00"
+   "newest": "2026-12-28T09:01:12+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1057
+  "ked_global": 1058
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Hong Kong stocks fall, China retreats slightly as US restrictions on chips weigh",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830CD:0/",
+   "published_utc": "2026-12-28T11:15:27+00:00",
+   "title_original": "Ações de Hong Kong caem, China recua levemente com peso das restrições dos EUA a chips",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "1b0d2cec0c56bca4"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -2145,23 +2162,6 @@
    "live_wire": true,
    "manual": false,
    "id": "78c638eb0e4965ee"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON",
-   "url": "https://www.tradingview.com/news/dpa_afx:3c2a90f5730b6:0-china-pboc-conducts-cny56-bln-via-o-n-reverse-repo-mon/",
-   "published_utc": "2026-12-28T01:40:47+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "159398c3c7e387ea"
   },
   {
    "source_id": "gn_jp_yahoo",

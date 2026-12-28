@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T11:12:52.231654+00:00
+Última coleta: 2026-12-28T11:22:53.756860+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1099
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Hong Kong stocks fall, China retreats slightly as US restrictions on chips weigh
   - [japan] Main opinions from the Bank of Japan's December meeting: "We are not prejudged on the pace of interest rate hi
   - [korea] SK hynix starts mass production of HBM4E memory chip
   - [china] China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Stock price decline Sell orders for semiconductor-related stocks
   - [korea] SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule
   - [japan] Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency
-  - [korea] Seoul shares fall over 2% on chip export curb woes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T11:12:53+00:00",
+      "published_utc": "2026-12-28T11:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
