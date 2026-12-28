@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T12:43:30.007284+00:00",
- "collected_at_utc": "2026-12-28T12:43:30.007284+00:00",
+ "generated_at_utc": "2026-12-28T12:53:06.319276+00:00",
+ "collected_at_utc": "2026-12-28T12:53:06.319276+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1101,
-  "china": 973,
+  "japan": 1102,
+  "china": 972,
   "taiwan": 281,
   "korea": 645
  },
- "elapsed_s": 74.4,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T11:35:00+00:00"
+   "newest": "2026-12-28T11:30:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-28T12:22:47+00:00"
+   "newest": "2026-12-28T12:42:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T12:42:41+00:00"
+   "newest": "2026-12-28T12:51:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1066
+  "ked_global": 1067
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Dollar strengthens amid shaky sentiment, yen on intervention watch",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830F1:0-dollar-strengthens-amid-shaky-sentiment-yen-on-intervention-watch/",
+   "published_utc": "2026-12-28T12:44:46+00:00",
+   "title_original": "Dollar strengthens amid shaky sentiment, yen on intervention watch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dee28c07914f9a24"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -464,23 +481,6 @@
    "live_wire": true,
    "manual": false,
    "id": "faff89d437ae54cb"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5",
-   "published_utc": "2026-12-28T11:47:24+00:00",
-   "title_original": "Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cf5521c57049fc6a"
   },
   {
    "source_id": "tradingview_live",
@@ -1775,23 +1775,6 @@
    "live_wire": false,
    "manual": false,
    "id": "be1a9e8db114562b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5%",
-   "url": "https://www.tradingview.com/news/seekingalpha:5f9322a8a094b:0-boj-december-summary-signals-backing-for-further-rate-hikes-while-urging-caution-above-1-5/",
-   "published_utc": "2026-12-28T05:21:50+00:00",
-   "title_original": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5%",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bfd5e4eb8721c873"
   },
   {
    "source_id": "ft",
@@ -52113,6 +52096,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ca77c2693ef80c69"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Consumption Activity Index",
+   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "published_utc": "2026-12-07T05:00:00+00:00",
+   "title_original": "Consumption Activity Index",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "59b2bbbcbbf50853"
   },
   {
    "source_id": "manual_ia",

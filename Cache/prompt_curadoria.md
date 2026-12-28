@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T12:43:30.007284+00:00
+Última coleta: 2026-12-28T12:53:06.319276+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1101
-  🇨🇳 China          973
+  🇯🇵 Japão          1102
+  🇨🇳 China          972
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  645
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar strengthens amid shaky sentiment, yen on intervention watch
   - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
   - [china] China to adjust import tariff rates and tariff lines from 2027
   - [japan] Battered yen draws record deposits in South Korea
@@ -24,7 +25,6 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [china] US stock futures dip as China chip curbs, strikes on Cuba weigh
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
-  - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T12:43:30+00:00",
+      "published_utc": "2026-12-28T12:53:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
