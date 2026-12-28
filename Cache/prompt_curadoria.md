@@ -7,19 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T00:02:52.547100+00:00
+Última coleta: 2026-12-28T00:12:52.308182+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1087
+  🇯🇵 Japão          1088
   🇨🇳 China          963
-  🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  662
+  🇹🇼 Taiwan         289
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Industrial Output Expands 0.2% In November
+  - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT
+  - [china] Trump won’t sign China AI chip bill but will let it become law
+  - [japan] Industrial production index for November was 0.2% higher than the previous month
+  - [japan] JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%
   - [korea] Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027
   - [japan] JAPAN NOV RETAIL SALES +2.2% Y/Y (OCT REVISED TO +3.7% FROM +3.6%); 9TH STRAIGHT RISE; MEDIAN FORECAST +1.9% (
-  - [china] Trump won’t sign China AI chip bill but will let it become law
+  - [japan] JAPAN NOV RETAIL SALES -0.9% M/M (OCT REVISED TO +1.9% FROM +1.8%); MEDIAN FORECAST -0.8% (RANGE: -0.3% TO -1.
+  - [japan] BOJ debated inflationary impact of weak yen, December meeting summary shows
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT +4.8% Y/Y (OCT REVISED TO -0.9% FROM -1.1%), 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
   - [japan] JAPAN METI KEEPS VIEW: INDUSTRIAL OUTPUT TAKING ONE STEP FORWARD AND ONE STEP BACK
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT +0.2% M/M (OCT REVISED TO -1.4% FROM -1.6%); 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
@@ -44,19 +50,13 @@ Total: 3000 manchetes
   - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
   - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
   - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
+  - [taiwan] 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
   - [taiwan] US imports from Taiwan top China’s decades later
   - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
   - [korea] [Major news from the financial sector of the year ①] Entering the period of interest rate hike, increasing int
   - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
   - [korea] Real Estate Assets: 3.4 Billion Won for the Top 1% vs. 170 Million Won for the Median... Gap Widens to a Stagg
   - [china] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech
-  - [japan] TOKYO MARKET CLOSE-FX market action subdued on Christmas
-  - [japan] [Breaking news] Miyazaki prefecture gubernatorial election exit poll results
-  - [japan] Japan's Smfg Set To Acquire India's Yes Bank in an 1.3 trillion yen deal - Nikkei
-  - [china] Genertec Universal Medical's Units Cancel Bond Issuance Plans In China Due To Market Volatility
-  - [japan] Click here for Miyazaki Prefecture gubernatorial election vote counting and exit poll election information [Br
-  - [japan] [What will happen to the semiconductor industry] Will explosive growth continue in 2027? /What is the “post-pr
-  - [korea] SK Hynix's Nasdaq ADRs trade at 41% premium to Seoul shares as conversion cap fuels gap
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T00:02:53+00:00",
+      "published_utc": "2026-12-28T00:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

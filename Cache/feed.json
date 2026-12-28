@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T00:02:52.547100+00:00",
- "collected_at_utc": "2026-12-28T00:02:52.547100+00:00",
+ "generated_at_utc": "2026-12-28T00:12:52.308182+00:00",
+ "collected_at_utc": "2026-12-28T00:12:52.308182+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1087,
+  "japan": 1088,
   "china": 963,
-  "taiwan": 288,
-  "korea": 662
+  "taiwan": 289,
+  "korea": 660
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T23:28:53+00:00"
+   "newest": "2026-12-27T22:38:43+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T03:11:39+00:00"
+   "newest": "2026-12-27T16:05:00+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-27T23:54:24+00:00"
+   "newest": "2026-12-28T00:06:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T06:53:35+09:00"
+   "newest": "2026-12-28T09:02:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T00:01:00+00:00"
+   "newest": "2026-12-28T00:11:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T08:45:00+09:00"
+   "newest": "2026-12-28T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,95 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 988
+  "ked_global": 989
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Industrial Output Expands 0.2% In November",
+   "url": "https://www.tradingview.com/news/dpa_afx:e7f10b8495747:0-japan-industrial-output-expands-0-2-in-november/",
+   "published_utc": "2026-12-28T00:11:28+00:00",
+   "title_original": "Japan Industrial Output Expands 0.2% In November",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ed438958fccd2eb0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT",
+   "url": "https://www.tradingview.com/news/macenews:437429523094b:0-japan-nov-m-m-industrial-output-rise-led-by-higher-production-of-chip-making-equipment-after-pullback-in-oct/",
+   "published_utc": "2026-12-28T00:07:00+00:00",
+   "title_original": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f0c26ebbd59cfc34"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump won’t sign China AI chip bill but will let it become law",
+   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+   "published_utc": "2026-12-28T00:06:36+00:00",
+   "title_original": "Trump won’t sign China AI chip bill but will let it become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "18609b2487850f93"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Industrial production index for November was 0.2% higher than the previous month",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98712",
+   "published_utc": "2026-12-28T00:02:00+00:00",
+   "title_original": "11月の鉱工業生産指数 前月を0.2％上回る",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f333605a98ad59f5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%",
+   "url": "https://www.tradingview.com/news/macenews:f97929d58094b:0-japan-meti-forecast-index-dec-industrial-output-1-8-m-m-adjusted-for-upward-bias-jan-13-6/",
+   "published_utc": "2026-12-28T00:02:00+00:00",
+   "title_original": "JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b2eeb5ab902e9748"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -381,21 +467,40 @@
    "id": "d9a7242729d00d69"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Trump won’t sign China AI chip bill but will let it become law",
-   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
-   "published_utc": "2026-12-27T23:54:24+00:00",
-   "title_original": "Trump won’t sign China AI chip bill but will let it become law",
-   "region": "china",
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV RETAIL SALES -0.9% M/M (OCT REVISED TO +1.9% FROM +1.8%); MEDIAN FORECAST -0.8% (RANGE: -0.3% TO -1.6%)",
+   "url": "https://www.tradingview.com/news/macenews:51692736c094b:0-japan-nov-retail-sales-0-9-m-m-oct-revised-to-1-9-from-1-8-median-forecast-0-8-range-0-3-to-1-6/",
+   "published_utc": "2026-12-27T23:59:00+00:00",
+   "title_original": "JAPAN NOV RETAIL SALES -0.9% M/M (OCT REVISED TO +1.9% FROM +1.8%); MEDIAN FORECAST -0.8% (RANGE: -0.3% TO -1.6%)",
+   "region": "japan",
    "topics": [
-    "industrial"
+    "activity"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "18609b2487850f93"
+   "id": "62b1bd9c3e2bebf9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46G03X:0-boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/",
+   "published_utc": "2026-12-27T23:56:13+00:00",
+   "title_original": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "074da37eed02f24c"
   },
   {
    "source_id": "tradingview_live",
@@ -806,6 +911,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1013365f0c6aad22"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREw4ZXhCQUxGb1JoS2xrdEZrc0Q3LXl1UUEtU0RSLWZBM25tNmRFeGxLZGI4XzlxWGpxTG8zYVd4SklCaTlLR0c0TERrQXBkcG1POEdBUEFnZlRSakVlT3ZrU0xsWXBBYnZZU1dfd1EzQXMxcXlsTWtwSUo5dF9IOHFMQ19tR282a3c?oc=5",
+   "published_utc": "2026-12-27T16:05:00+00:00",
+   "title_original": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "412075fce555ba0d"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -8672,8 +8794,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -8686,7 +8808,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -11501,7 +11623,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -11513,7 +11635,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52006,126 +52128,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3d90a6c8fa48be41"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-   "url": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
-   "published_utc": "2026-12-06T09:05:02+00:00",
-   "title_original": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6647f98c245bc5d0"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zNGgtRlJVYzQwY2YtZHhWWFpqcWZZSTJRQk1tTnRHX2ttWC14MFJvbWtodWdDQ042NmFLMXYybFNILXRiSjRCTTRYMXF0RmJtYkIw?oc=5",
-   "published_utc": "2026-12-06T08:19:09+00:00",
-   "title_original": "South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "60bacd1e1a785215"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korea's Science-Focused AI Faces Early Crisis on Meager Budget",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oLUZQTk54b3l1M21rQ1ZxSGZOM1UzOXZ1eUVYOXFXM2dBZE1STlo2VmFtOXBFbmJKNHdYOTZJSk9OU0hLdmdrXzF2aw?oc=5",
-   "published_utc": "2026-12-06T08:02:36+00:00",
-   "title_original": "South Korea's Science-Focused AI Faces Early Crisis on Meager Budget",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4d0b38633679ff10"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVg4SGlhWmt1ZjlXUmV4d1ZKWWc4eW1zOU1BM0laOFRuTFJ3c1dDbEJJMXRRUkM0LVYydWF3MXROdFhyWDJ1eEswSHZzbnhDbzhvblQ0Z3d2Zw?oc=5",
-   "published_utc": "2026-12-06T08:00:00+00:00",
-   "title_original": "FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dfd4703a07e1f595"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BOJ set for 3rd rate hike this year, to 1.5%: sources",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw?oc=5",
-   "published_utc": "2026-12-06T08:00:00+00:00",
-   "title_original": "BOJ set for 3rd rate hike this year, to 1.5%: sources",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6b71daf1aee00374"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "The plight of izakaya owners due to high prices and bankruptcy",
-   "url": "https://news.yahoo.co.jp/pickup/6605254?source=rss",
-   "published_utc": "2026-12-06T07:32:19+00:00",
-   "title_original": "「物価高倒産」居酒屋店主の苦境",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e455f701a2f1c684"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samyang Foods’ Buldak Curry in Japan, Mac and Cheese in the U.S. ... Country-Tailored Export Strategy Pays Off",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01dTJTRXV5VjhXTE4xclU4SHNNc05vd2lCSkJEQzBYMWVNNTI4U1ZqNTdHUTNna2pXUWg4R0NnUVkyUy1ZclpxZlRRM08wNUk2cTZJWDJBaWVTU0xr?oc=5",
-   "published_utc": "2026-12-06T07:14:01+00:00",
-   "title_original": "Samyang Foods’ Buldak Curry in Japan, Mac and Cheese in the U.S. ... Country-Tailored Export Strategy Pays Off",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "29da327ed59a7594"
   },
   {
    "source_id": "manual_ia",
