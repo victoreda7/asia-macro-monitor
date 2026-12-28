@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T06:42:50.771634+00:00
+Última coleta: 2026-12-28T06:52:50.573108+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1104
-  🇨🇳 China          965
+  🇨🇳 China          966
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  652
+  🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
@@ -32,6 +32,7 @@ Total: 3000 manchetes
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
   - [korea] Incheon Handball Veteran Shim Jae-bok Starts Coaching, Calls Star a Guide
+  - [korea] Protest against BOK relocation
   - [taiwan] The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal t
   - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
   - [china] Trump will not sign China AI chip bill but will let it become law
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China is no longer a "rule receiver"...The goal of Xi Jinping's "great power diplomacy" as seen in the China-R
   - [japan] Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness
   - [japan] BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk
-  - [japan] ``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long wa
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T06:42:51+00:00",
+      "published_utc": "2026-12-28T06:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
