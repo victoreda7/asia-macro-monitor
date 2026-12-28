@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T15:23:07.834847+00:00
+Última coleta: 2026-12-28T15:32:50.778103+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1098
-  🇨🇳 China          977
+  🇯🇵 Japão          1097
+  🇨🇳 China          978
   🇹🇼 Taiwan         282
   🇰🇷 Coreia do Sul  643
 
 ## O que já está no feed (não repita)
 
+  - [korea] Why is SK hynix stock sliding today?
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [china] Wall Street opens lower under weight of Chinese chip bill and attacks on Cuba
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [china] Wall Street set to open lower as US bill on AI chips for China and attacks on Cuba rattle investors
   - [china] Trump warns chip bill could make Chinese attack on Taiwan inevitable
   - [japan] Yen Falls Amid Rising Fx Intervention Signals
+  - [china] Beijing urged to rally universities, Europe against sweeping US AI chip curbs
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] China to adjust import tariff rates and tariff lines from 2027
   - [japan] Dollar strengthens amid shaky sentiment, yen on intervention watch
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
-  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
-  - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T15:23:08+00:00",
+      "published_utc": "2026-12-28T15:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T15:23:07.834847+00:00",
- "collected_at_utc": "2026-12-28T15:23:07.834847+00:00",
+ "generated_at_utc": "2026-12-28T15:32:50.778103+00:00",
+ "collected_at_utc": "2026-12-28T15:32:50.778103+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1098,
-  "china": 977,
+  "japan": 1097,
+  "china": 978,
   "taiwan": 282,
   "korea": 643
  },
- "elapsed_s": 48.7,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T15:12:15+00:00"
+   "newest": "2026-12-28T15:23:28+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T11:47:24+00:00"
+   "newest": "2026-12-28T11:52:45+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:56:43+00:00"
+   "newest": "2026-12-28T13:00:05+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T15:22:30+00:00"
+   "newest": "2026-12-28T15:31:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1082
+  "ked_global": 1083
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is SK hynix stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104802",
+   "published_utc": "2026-12-28T15:18:54+00:00",
+   "title_original": "Why is SK hynix stock sliding today?",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "315b1c3c8b9e72b8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -500,6 +517,23 @@
    "live_wire": true,
    "manual": false,
    "id": "7d95a7f60c062e4d"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Beijing urged to rally universities, Europe against sweeping US AI chip curbs",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXNlQTVJUDYwcHVEd2txRU0wVm9vTEY4Tk9felp5MENtMmcyOTZEMV9xemRNQkZkekozOEJZX2Q3T2Jya0M0bzdWcHpsekdCQldqRF90LV9VTTVPV2lzVDBtN21mTDBjUmZ0bGpIMi1NbGZmMlRNVVpINlVqVGREM0JrR3BlMUJKX0lXcTBVcHEyT3J5ZDl6SjFsNkNWdWdDVERPVjNLbjZHaGRuQ0MybVBPR21uUGwycFBxc0lVdWdZS0dvRW1vaEEyRlUyemh5Y0cwT2NR0gHWAUFVX3lxTE54XzR4NUNIZC1XOHNzd01yZkswNXdBeVVNVGcxMlJPYXJqZlNkTndaSXUxM0xvWVdaYW41QUk5SGtXNHp2R1RNVmMtaWRCakNVaEtkOGhYdllROGplUS1VNkNKdW42TFlpbEsxdmtKbGhxeFhoazc4NGluUnQxWDJ5ZzROb0FoLXhuZ3gycDQxUzhLYUxSOHRzUWtqbmJ4WVRQMEQ2Y0VtUWtGelFpNHd4TGNFRVZjRHcxV2gzUXYteG9kQ21wc0JkYnpTWjB0clFPSllkd3c?oc=5",
+   "published_utc": "2026-12-28T13:00:05+00:00",
+   "title_original": "Beijing urged to rally universities, Europe against sweeping US AI chip curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "23b902d5f92f4282"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1948,23 +1982,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c423cff53e658a4"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is SK Hynix stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104247",
-   "published_utc": "2026-12-28T04:06:30+00:00",
-   "title_original": "Why is SK Hynix stock sliding today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bd9ec2b7bf0cedf0"
   },
   {
    "source_id": "investing_live",
@@ -4998,8 +5015,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -5012,7 +5029,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -5033,8 +5050,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -5047,7 +5064,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -5368,8 +5385,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -5384,7 +5401,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5508,8 +5525,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -5523,7 +5540,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -5827,8 +5844,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -5842,7 +5859,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5879,8 +5896,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -5894,7 +5911,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -7775,8 +7792,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -7790,7 +7807,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8810,8 +8827,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -8826,7 +8843,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52095,24 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2342c57f0f4658af"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Yen market: Small price movements “Government/Bank of Japan intervention warning, buying and selling mix”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87915",
-   "published_utc": "2026-12-07T09:21:19+00:00",
-   "title_original": "円相場 小幅な値動き「政府・日銀の介入警戒 売り買い交錯」",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c151e594b47af138"
   },
   {
    "source_id": "manual_ia",
