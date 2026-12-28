@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T12:53:06.319276+00:00
+Última coleta: 2026-12-28T13:02:51.428118+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1102
@@ -17,9 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Dollar strengthens amid shaky sentiment, yen on intervention watch
-  - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
   - [china] China to adjust import tariff rates and tariff lines from 2027
+  - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
   - [japan] Battered yen draws record deposits in South Korea
   - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [korea] Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News
   - [china] China warns of crypto mining malware targeting AI developers
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
+  - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T12:53:06+00:00",
+      "published_utc": "2026-12-28T13:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
