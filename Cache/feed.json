@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-28T06:37:14.479121+00:00",
- "collected_at_utc": "2026-12-28T06:37:14.479121+00:00",
+ "generated_at_utc": "2026-12-28T06:42:50.771634+00:00",
+ "collected_at_utc": "2026-12-28T06:42:50.771634+00:00",
  "degraded": false,
- "sources_ok": 16,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,206 +11,14 @@
   "taiwan": 279,
   "korea": 652
  },
- "elapsed_s": 280.2,
+ "elapsed_s": 33.2,
  "sources": [
-  {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "name": "DIGITIMES",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_focus",
-   "name": "Focus Taiwan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "name": "Investing Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "name": "NHK World EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "name": "PBoC 中文",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "name": "Reuters China",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "name": "Reuters Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "name": "Reuters Taiwan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "name": "SCMP Economy",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "name": "Yonhap",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -222,12 +30,44 @@
    "newest": "2026-12-28T08:50:00+09:00"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T05:03:00+00:00"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T06:17:00+00:00"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "name": "DIGITIMES",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-27T16:05:00+00:00"
+  },
+  {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
    "count": 207,
    "error": "",
    "newest": "2026-12-28T05:54:20+00:00"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "name": "Focus Taiwan",
+   "ok": true,
+   "count": 15,
+   "error": "",
+   "newest": "2026-12-27T08:23:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -243,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T06:20:48+00:00"
+   "newest": "2026-12-28T06:24:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -262,6 +102,22 @@
    "newest": "2026-12-28T02:58:11+00:00"
   },
   {
+   "source_id": "gn_jp_investing",
+   "name": "Investing Japan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T06:11:15+00:00"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T06:05:36+00:00"
+  },
+  {
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
@@ -270,12 +126,28 @@
    "newest": "2026-12-28T14:00:00+09:00"
   },
   {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-27T09:00:49+00:00"
+  },
+  {
    "source_id": "korea_herald_biz",
    "name": "Korea Herald Business",
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T06:25:26+00:00"
+   "newest": "2026-12-28T06:34:10+00:00"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-27T09:50:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -284,6 +156,22 @@
    "count": 60,
    "error": "",
    "newest": "2026-12-28T10:30:00+09:00"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T03:38:48+00:00"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "name": "NHK World EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T04:10:46+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -310,6 +198,46 @@
    "newest": ""
   },
   {
+   "source_id": "gn_cn_pboc",
+   "name": "PBoC 中文",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T03:37:35+00:00"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "name": "Reuters China",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T05:34:04+00:00"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "name": "Reuters Japan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T05:34:04+00:00"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T03:53:17+00:00"
+  },
+  {
+   "source_id": "gn_tw_reuters",
+   "name": "Reuters Taiwan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T05:21:29+00:00"
+  },
+  {
    "source_id": "scmp_business",
    "name": "SCMP Business",
    "ok": true,
@@ -318,12 +246,52 @@
    "newest": "2026-12-28T04:15:06+00:00"
   },
   {
+   "source_id": "gn_cn_scmp",
+   "name": "SCMP Economy",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T01:00:07+00:00"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T04:16:55+00:00"
+  },
+  {
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T06:33:12+00:00"
+   "newest": "2026-12-28T06:40:27+00:00"
+  },
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T02:58:23+00:00"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T05:55:31+00:00"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T05:37:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -334,42 +302,86 @@
    "newest": "2026-12-28T06:25:29+00:00"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "name": "Yonhap",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T06:34:17+00:00"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T06:11:43+00:00"
+  },
+  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
    "count": 20,
    "error": "",
    "newest": "2026-12-28T14:00:00+09:00"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T06:14:03+00:00"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-28T01:59:39+00:00"
   }
  ],
  "falhas_seguidas": {
-  "gn_asia_bloomberg": 1,
-  "gn_cn_caixin": 1,
-  "gn_tw_digitimes": 1,
-  "gn_tw_focus": 1,
-  "gn_jp_investing": 1,
-  "ked_global": 1028,
-  "gn_kr_ked": 1,
-  "gn_kr_herald": 1,
-  "gn_jp_kyodo": 1,
-  "gn_cn_nbs": 1,
-  "gn_jp_nhkworld": 1,
-  "gn_cn_pboc": 1,
-  "gn_cn_reuters": 1,
-  "gn_jp_reuters": 1,
-  "gn_kr_reuters": 1,
-  "gn_tw_reuters": 1,
-  "gn_cn_scmp": 1,
-  "gn_tw_taipeitimes": 1,
-  "gn_tw_udn": 1,
-  "gn_cn_xinhua": 1,
-  "gn_jp_yahoo": 1,
-  "gn_kr_yonhap": 1,
-  "gn_tw_cna": 1,
-  "gn_kr_mk": 1,
-  "gn_kr_bok": 1
+  "ked_global": 1029
  },
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Seoul shares fall over 2 pct on chip export curb woes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjSnRlQkhhUW5hWFpyQlNwd0tiTHVWRXlPcXdOYlUxbnNRTUpVYnNwVzM4YlNzcm5UeTk1SWIyX0JCdTNEOWdoM1c1akUyRm1fcWhEWTFjOUhLQQ?oc=5",
+   "published_utc": "2026-12-28T06:34:17+00:00",
+   "title_original": "Seoul shares fall over 2 pct on chip export curb woes",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f45b95b6823939e8"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XZjQ1U0ZkM1NISEEwY0J1SHpWMC1JRzY5RkJiVWhYRmhnXy16VE1TaDJDQ1lzenkxX3JuSWc3WmVfZkRYakh1UkFaYUw4M09iQUExNFdpQjBQZw?oc=5",
+   "published_utc": "2026-12-28T06:32:26+00:00",
+   "title_original": "(URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1c6eefde35d29cd2"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -474,6 +486,23 @@
    "id": "f4d36a1b5cb8db1e"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics Co., Ltd. President Lee Won-jin: “TVs Will Go Beyond Simple Recommendations to Become Devices That Act on Users’ Behalf”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wVW1zdGhuWjR0TVVJc20zcXNHRWFsZDhlQl9aLXlSNXVFS3hiZVpSR3hsZEo0UzkzLTBMUEEwNjZDcVNaaVV5cGE1WURZUFVnTldR?oc=5",
+   "published_utc": "2026-12-28T06:14:03+00:00",
+   "title_original": "Samsung Electronics Co., Ltd. President Lee Won-jin: “TVs Will Go Beyond Simple Recommendations to Become Devices That Act on Users’ Behalf”",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ab081928bf64bc1"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Why US investors are paying 40% more for SK hynix shares",
@@ -575,23 +604,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad879fb75cb09fc2"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Protest against BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95QzEzdjgyTmkxR2hta0hSSUJUcGNja1otUW1vNWNFd0RqTGhzQXo0X1Vacmt1ZzJtTDRoUC1LNEhuejZSbktobXVpMFpXUW80VjgyaUJPeXVpTUQ3V196M2hJWFVpaU0yaFpnYXExbUxIMjcyT3pJ?oc=5",
-   "published_utc": "2026-12-28T05:27:32+00:00",
-   "title_original": "Protest against BOK relocation",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1307fe98d0e845b4"
   },
   {
    "source_id": "gn_tw_cna",
@@ -11682,6 +11694,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b3f65463f75f6a77"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Protest against BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yYlo4SnJrU09jcVlFZnd6UXpKMlgtSjlEZ29lTF9YaVZxY1F6Vl83VUtlOTFiZXZtWjg2ZnVRMm1YN2Y0YnRkandvRjgtcC1pQ3FiMnJLN3NrZw?oc=5",
+   "published_utc": "2026-12-23T06:51:54+00:00",
+   "title_original": "Protest against BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9119e973648f1d0d"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52094,61 +52123,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7bd916350b349daf"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea’s chip boom lifts growth outlook, but households feel little lift: KERI",
-   "url": "https://www.koreaherald.com/article/10961458",
-   "published_utc": "2026-12-07T06:05:40+00:00",
-   "title_original": "Korea’s chip boom lifts growth outlook, but households feel little lift: KERI",
-   "region": "korea",
-   "topics": [
-    "activity",
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "714a16688458c5ba"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "이뉴스투데이",
-   "title_en": "[On-site] Monetary Policy Committee member Kim Jin-il: “The interest rate outlook is a double-edged sword.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxMlRpM0VWbUszNG1kLUlmOHhKWVpxYTJKdDNKMTh6dXc2WkJTbFpHQ1dyRmJhMGVOTWt1a2VKc1BaNTJySjhwRHRxb3BTallWSTl1aEhfdVdIaV9TRm55R1R2dlZMeW8ya04xTUZEakY3cWlF0gF0QVVfeXFMUHEyVGkzRVZtSzM0bWQtSWY4eEpZWnFhMkp0M0oxOHp1dzZaQlNsWkdDV3JGYmEwZU5Na3VrZUpzUFo1MnJKOHBEdHFvcFNqWVZJOXVoSF91V0hpX1NGbnlHVHZ2Vkx5bzJrTjFNRkRqRjdxaUU?oc=5",
-   "published_utc": "2026-12-07T06:04:24+00:00",
-   "title_original": "[현장] 김진일 금통위원 “금리 전망은 양날의 검”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "22775d6d2d045bf8"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "신아일보",
-   "title_en": "Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emphasis on the need to improve the dot plot",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVkJTVjBJWDBfYkRmQ09aYzFEM3U0ZHZ5WWhJdnBzWmwzUmNhOFN5NTFPU084M29IZ3ZiOEpCazZEbFVUOVJkOHVobEVSdlpOOHR2TkRVWjJXUTZzS3c0OERsaTlNb3JoeWxvT0FEQkE?oc=5",
-   "published_utc": "2026-12-07T06:00:00+00:00",
-   "title_original": "김진일 금통위원 \"금리전망 양날의 검\"…점도표 개선 필요성 강조",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a453b1f75356ae47"
   },
   {
    "source_id": "manual_ia",
