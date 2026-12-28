@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T05:03:02.111519+00:00
+Última coleta: 2026-12-28T05:13:08.517044+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1106
-  🇨🇳 China          960
+  🇨🇳 China          961
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  655
+  🇰🇷 Coreia do Sul  654
 
 ## O que já está no feed (não repita)
 
+  - [china] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, S
+  - [china] 景気減速下の中国で｢税収が急増｣する…富裕層の｢海外信託｣まで狙い撃ちする衝撃の徴税強化の背景 | 政治・経済・投資 | 東洋経済オンライン
+  - [china] China and Hong Kong stocks drop on US chip curb jitters
   - [korea] Seoul's housing market cools under Lee's crackdown, but only at top
   - [korea] Gov't dismisses allegations over motives behind BOK relocation
   - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s factory output ekes out gains as AI concerns gather
   - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
-  - [china] Asian markets fall as US tightens chip export curbs on China
-  - [japan] Risk of yen depreciation if interest rate hike is postponed; concerns about upward movement in prices; Bank of
-  - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net injection of 38 billi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T05:03:02+00:00",
+      "published_utc": "2026-12-28T05:13:15+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

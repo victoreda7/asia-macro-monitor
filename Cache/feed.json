@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T05:03:02.111519+00:00",
- "collected_at_utc": "2026-12-28T05:03:02.111519+00:00",
+ "generated_at_utc": "2026-12-28T05:13:08.517044+00:00",
+ "collected_at_utc": "2026-12-28T05:13:08.517044+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1106,
-  "china": 960,
+  "china": 961,
   "taiwan": 279,
-  "korea": 655
+  "korea": 654
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T04:24:21+00:00"
+   "newest": "2026-12-28T05:01:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T05:48:50+00:00"
+   "newest": "2026-12-27T09:00:49+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +155,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T05:01:52+00:00"
+   "newest": "2026-12-28T05:12:10+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -163,7 +179,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:00:00+00:00"
+   "newest": "2026-12-28T03:38:48+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-28T04:10:46+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T12:36:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T12:37:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T04:54:38+00:00"
+   "newest": "2026-12-28T05:10:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T13:00:00+09:00"
+   "newest": "2026-12-28T14:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,62 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1019
+  "ked_global": 1020,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+   "url": "https://www.tradingview.com/news/stocktwits:2a2d90136094b:0-usar-mp-uuuu-stocks-jump-overnight-after-trump-s-china-chip-move-retail-traders-speculate-nvidia-micron-sandisk-broadcom-could-back-us-suppliers/",
+   "published_utc": "2026-12-28T05:02:27+00:00",
+   "title_original": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "450eac1c4b9c35eb"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "景気減速下の中国で｢税収が急増｣する…富裕層の｢海外信託｣まで狙い撃ちする衝撃の徴税強化の背景 | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966409?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-28T05:00:00+00:00",
+   "title_original": "景気減速下の中国で｢税収が急増｣する…富裕層の｢海外信託｣まで狙い撃ちする衝撃の徴税強化の背景 | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5c721450225626de"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China and Hong Kong stocks drop on US chip curb jitters",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N483070:0-china-and-hong-kong-stocks-drop-on-us-chip-curb-jitters/",
+   "published_utc": "2026-12-28T04:59:26+00:00",
+   "title_original": "China and Hong Kong stocks drop on US chip curb jitters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b59321bab6928284"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -52075,58 +52128,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1ffd4ce10e9f80b4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "Central Bank's move: 304.5 billion yuan, operating interest rate 1.25%",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWEZIQVNXczdTakh3eUNSc1ZMVzVpcm94WHFuSERkUmR1WnpDZHpiczItdXdUM2cxbjJDMmlWZ0tjakdBZTlmQXFhLWdvZTh0cDVtenRsRUJ0SzBCekZJazNrUzJjUzQ?oc=5",
-   "published_utc": "2026-12-07T05:16:00+00:00",
-   "title_original": "央行出手：3045亿元，操作利率1.25%",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "658c9f092125d36f"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5",
-   "published_utc": "2026-12-07T05:15:00+00:00",
-   "title_original": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d8a9295dfe561a1"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung, SK hynix to pay more for memory substrates as AI demand grows",
-   "url": "https://www.koreaherald.com/article/10961395",
-   "published_utc": "2026-12-07T05:12:36+00:00",
-   "title_original": "Samsung, SK hynix to pay more for memory substrates as AI demand grows",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6feb8fa08f99eea1"
   },
   {
    "source_id": "manual_ia",
