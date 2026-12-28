@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T12:12:51.897669+00:00
+Última coleta: 2026-12-28T12:22:52.599374+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1098
-  🇨🇳 China          975
-  🇹🇼 Taiwan         280
+  🇯🇵 Japão          1101
+  🇨🇳 China          971
+  🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [japan] Battered yen draws record deposits in South Korea
+  - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
+  - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [china] US stock futures dip as China chip curbs, strikes on Cuba weigh
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
+  - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
@@ -34,6 +38,7 @@ Total: 3000 manchetes
   - [japan] Food prices will rise for more than 20,000 items in 2026 for the second consecutive year, with price hikes occ
   - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
+  - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
   - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
-  - [china] Trump will not sign China AI chip bill but will let it become law
-  - [korea] Construction, manufacturing jobs shrink amid automation, weak domestic demand
-  - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
-  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
-  - [korea] “Impact of Cuba Airstrikes”... Won-Dollar Exchange Rate Tops 1,340 Won
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T12:12:52+00:00",
+      "published_utc": "2026-12-28T12:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

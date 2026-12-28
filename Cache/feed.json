@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-28T12:12:51.897669+00:00",
- "collected_at_utc": "2026-12-28T12:12:51.897669+00:00",
+ "generated_at_utc": "2026-12-28T12:22:52.599374+00:00",
+ "collected_at_utc": "2026-12-28T12:22:52.599374+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1098,
-  "china": 975,
-  "taiwan": 280,
+  "japan": 1101,
+  "china": 971,
+  "taiwan": 281,
   "korea": 647
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-28T12:09:02+00:00"
+   "newest": "2026-12-28T12:04:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T12:05:36+00:00"
+   "newest": "2026-12-28T12:17:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T12:11:31+00:00"
+   "newest": "2026-12-28T12:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,19 +339,70 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:59:39+00:00"
+   "newest": "2026-12-28T05:39:20+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1063
+  "ked_global": 1064
  },
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Battered yen draws record deposits in South Korea",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkaFlnU0ZPVkszQTAyUG94dmd6ZmJ1QTJObkdYa3ZQdFg0ODFDcHRFTTBLSGJVb1hwVU1yVDdla0xYOHhwejV2QVN4dER6b3otR091Q2NXSTZuRnIzWGRVUVAzWXRoeEdFajk0Ukg3UXhmRHRMWEE?oc=5",
+   "published_utc": "2026-12-28T12:17:00+00:00",
+   "title_original": "Battered yen draws record deposits in South Korea",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0b20318dd51573d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit",
+   "url": "https://www.tradingview.com/news/DJN_DN20261228001468:0-yomiuri-japan-to-revamp-retail-jgbs-with-new-products-lower-minimum-purchase-unit/",
+   "published_utc": "2026-12-28T12:14:00+00:00",
+   "title_original": "Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0fee4698c7becf32"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla",
+   "url": "https://www.tradingview.com/news/seekingalpha:fea816304094b:0-cathie-wood-s-weekly-trades-buys-9m-in-taiwan-semiconductor-trims-shopify-tesla/",
+   "published_utc": "2026-12-28T12:10:52+00:00",
+   "title_original": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eeeed57c1a685573"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
    "title_en": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
-   "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-   "published_utc": "2026-12-28T12:07:11+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830JA:0-us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh/",
+   "published_utc": "2026-12-28T12:01:07+00:00",
    "title_original": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
    "region": "china",
    "topics": [
@@ -361,7 +412,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "b862b6347aa48632"
+   "id": "985933c24fd79ebe"
   },
   {
    "source_id": "tradingview_live",
@@ -379,6 +430,23 @@
    "live_wire": true,
    "manual": false,
    "id": "faff89d437ae54cb"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5",
+   "published_utc": "2026-12-28T11:47:24+00:00",
+   "title_original": "Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cf5521c57049fc6a"
   },
   {
    "source_id": "tradingview_live",
@@ -636,6 +704,23 @@
    "live_wire": false,
    "manual": false,
    "id": "cc84715288042d13"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+   "published_utc": "2026-12-28T09:33:55+00:00",
+   "title_original": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d8820c2880b17d3d"
   },
   {
    "source_id": "gn_jp_investing",
@@ -1223,24 +1308,6 @@
    "id": "b56a04752cd82cea"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Stocks falter on chip worries; yen hits five-month low By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkNHOXBISHVHemdtbXNnZmJWMktMNVBjU3pqN2VCdzJYSTR5QzIyanlBeWd0TDR2bGs1emxOb0ptR0pQNS1GV3g2N3NEczhsY0FDSFBRbjlRaXM1TFNyWHZuV3RlNDk0MXZmakhNWDgta2VLenlyOGVCYzg5dzdyWVlSWk9wUkYxbnAteVlyWmg0VjUxaHByNkN3c25xZ3NxTURIQWVIdnpzRFpYS2x2ZkRObTlLN2V1amc?oc=5",
-   "published_utc": "2026-12-28T07:07:30+00:00",
-   "title_original": "Stocks falter on chip worries; yen hits five-month low By Reuters",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "804a67e5079b52fe"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
@@ -1343,6 +1410,24 @@
    "live_wire": false,
    "manual": false,
    "id": "195af0f02c168d51"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Stocks falter on chip worries; yen hits five-month low By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTRPTGJUMzhad3kzWkpVclNoeHNvTkF6R21PY21FVVg2SGp6aHpkeWVGZEkxX19vVWdzU2xoa0tGR2tac2poaThJVjd0MGZxdElTZV9oREJqUWN5MlN3Q2xRUXZXR2J4NEEtdHFoRlcxTDh0ZE91OWlBQ3B2blRWcHR6MDg0eFMySzlSem40Zl9hVkltT2h3LUJPSHdMR0JWbWNBTjln?oc=5",
+   "published_utc": "2026-12-28T06:43:36+00:00",
+   "title_original": "Stocks falter on chip worries; yen hits five-month low By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3a2b090f8f7dd36"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1675,23 +1760,6 @@
    "id": "bfd5e4eb8721c873"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-   "url": "https://www.tradingview.com/news/stocktwits:2a2d90136094b:0-usar-mp-uuuu-stocks-jump-overnight-after-trump-s-china-chip-move-retail-traders-speculate-nvidia-micron-sandisk-broadcom-could-back-us-suppliers/",
-   "published_utc": "2026-12-28T05:02:27+00:00",
-   "title_original": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "450eac1c4b9c35eb"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
@@ -1742,40 +1810,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5c721450225626de"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules",
-   "url": "https://www.tradingview.com/news/tradingview:12d53484c2dd1:0-weekly-recap-asml-s-china-service-and-ip-may-face-risk-and-trump-backs-tighter-export-rules/",
-   "published_utc": "2026-12-28T05:00:00+00:00",
-   "title_original": "Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5d8099bf0b71bede"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China and Hong Kong stocks drop on US chip curb jitters",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N483070:0-china-and-hong-kong-stocks-drop-on-us-chip-curb-jitters/",
-   "published_utc": "2026-12-28T04:59:26+00:00",
-   "title_original": "China and Hong Kong stocks drop on US chip curb jitters",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b59321bab6928284"
   },
   {
    "source_id": "korea_herald_biz",
@@ -52078,40 +52112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c2cd1c1b88871399"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China property stocks rally as Politburo pledges to stabilise market",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQmZoNGh2RU91VXFTME1iOUZNelpfemtXampNVnFzXzQ2WFRVYlF4MUx4a1IyUm9GRXlwRjBRSmZETkZUNElCQVpuVHZGbjlqeVJTNnNHcEFHamZRb1pTVEp0enNPWkZ6RGtDZ0NLbWFoeUEyTXE5ZDBMUjZGTkRCbHRnS3BvYm1fbDM0dVViR3RlSDVMY0N0X2lJTE1UQ1ZNZEl2Z0lFYV9xbXRlUzdYeGxVd3dqRWt6LVJ6ZWU2UUJVdjF5cWVIendn0gHKAUFVX3lxTE5yLW5PTFp3M0t6V3d6RDRfeG10Z0ZhVzNqei1XTzBjMVMxVE4wUlhVbXhvQkdVdm80RVNGVXFwYUhrMFBfSEFITm1wVC1ldmtPX3M2ZXQ0SUNWZkZLTzZHQ2s4WmMzbFBpb1FKV21wYS01U2o4Mk8wNkNIQkNvVUtzbXN4QndwMDVWNFAtSXhyV3A5dXRSRGJGeU9IdUpZV1hiVktSQW5jVEtsWTRrYnk2Wmg0clRYZVpncGNvZ3lCNHFKcXJaQ1pfS0E?oc=5",
-   "published_utc": "2026-12-07T08:33:10+00:00",
-   "title_original": "China property stocks rally as Politburo pledges to stabilise market",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "add1232a8f577a68"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China vows to push industrial upgrading as exports carry its economy",
-   "url": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078",
-   "published_utc": "2026-12-07T08:30:51+00:00",
-   "title_original": "China vows to push industrial upgrading as exports carry its economy",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b29b9e0199549612"
   },
   {
    "source_id": "manual_ia",
