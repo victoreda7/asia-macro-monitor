@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T18:42:52.529637+00:00",
- "collected_at_utc": "2026-12-28T18:42:52.529637+00:00",
+ "generated_at_utc": "2026-12-28T19:02:00.874046+00:00",
+ "collected_at_utc": "2026-12-28T19:02:00.874046+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1094,
+  "japan": 1095,
   "china": 984,
   "taiwan": 281,
-  "korea": 641
+  "korea": 640
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 75.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T16:54:02+00:00"
+   "newest": "2026-12-28T17:28:16+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-28T18:24:45+00:00"
+   "newest": "2026-12-28T18:50:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T17:22:46+00:00"
+   "newest": "2026-12-28T18:37:03+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T18:18:48+00:00"
+   "newest": "2026-12-28T18:48:16+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T18:37:00+00:00"
+   "newest": "2026-12-28T19:00:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1102
+  "ked_global": 1103
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Project reformulates the export of chips by the USA and restricts the sale of equipment to China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830OK:0/",
+   "published_utc": "2026-12-28T19:00:14+00:00",
+   "title_original": "Projeto reformula exportação de chips pelos EUA e restringe venda de equipamentos à China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "150b61a1f5c1aa53"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -448,6 +466,40 @@
    "live_wire": true,
    "manual": false,
    "id": "bb7ace611aba45d6"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "IonQ Stock Slides on China Chip Law Pressure",
+   "url": "https://www.tradingview.com/news/benzinga:15608e820094b:0-ionq-stock-slides-on-china-chip-law-pressure/",
+   "published_utc": "2026-12-28T17:41:32+00:00",
+   "title_original": "IonQ Stock Slides on China Chip Law Pressure",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b182b38bd8852dc8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
+   "url": "https://www.tradingview.com/news/benzinga:3b1f96156094b:0-tech-slips-on-cuba-strike-china-chip-curbs-natural-gas-sinks-15-stock-market-today/",
+   "published_utc": "2026-12-28T17:39:40+00:00",
+   "title_original": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "58df76619c0bd422"
   },
   {
    "source_id": "tradingview_live",
@@ -1133,40 +1185,6 @@
    "id": "a150154a871a9406"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Weekly Recap: AMD posts record Q3 revenue and export act would bar its China processor sales",
-   "url": "https://www.tradingview.com/news/tradingview:65849a8942300:0-weekly-recap-amd-posts-record-q3-revenue-and-export-act-would-bar-its-china-processor-sales/",
-   "published_utc": "2026-12-28T11:00:00+00:00",
-   "title_original": "Weekly Recap: AMD posts record Q3 revenue and export act would bar its China processor sales",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e5d8030822dcfa8c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount",
-   "url": "https://www.tradingview.com/news/seekingalpha:db2e30816094b:0-china-s-top-state-banks-to-boost-2027-cybersecurity-budgets-by-up-to-15-as-ai-hacking-fears-mount/",
-   "published_utc": "2026-12-28T10:54:04+00:00",
-   "title_original": "China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "65b60b709aa51d77"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs",
@@ -1217,6 +1235,23 @@
    "live_wire": false,
    "manual": false,
    "id": "80f6ab3bfd1a3c05"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "IRFC Gets Third Yen Loan This Year With $100 Million DBS Deal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhxT1k1Mk44ZEpQWGxlbzJkSTIzckF5UWhFcThidURZdVVQMU9YSS1uVmFqUHEwSGJ5c285MFY2em1WOFFzcTk2N1lTdEFYVzBSS3NDVm5rMGM2UmlkZXllWWFGb0FvUEFlbVFSTlNteWFSRk5lOUVKN0xEWXpfcThjTzhmbEdhWm5HeXBSdVMzVWRXSmMxQ0FpUnd5YzJ1VEplUjhjb21xMlVqZ0djcw?oc=5",
+   "published_utc": "2026-12-28T10:38:51+00:00",
+   "title_original": "IRFC Gets Third Yen Loan This Year With $100 Million DBS Deal",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "780dc807842cb14c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1286,23 +1321,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d8820c2880b17d3d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's November net gold imports via Hong Kong fall 17.8% m/m",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47F0B9:0-china-s-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/",
-   "published_utc": "2026-12-28T09:26:21+00:00",
-   "title_original": "China's November net gold imports via Hong Kong fall 17.8% m/m",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4d2b9ddc3b19c8e8"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1457,6 +1475,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8a4a2023a66e70e7"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5",
+   "published_utc": "2026-12-28T08:54:43+00:00",
+   "title_original": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e7709cfba8b285e7"
   },
   {
    "source_id": "investing_econ",
@@ -52076,41 +52111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "69a134cba97e764c"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares",
-   "url": "https://www.investing.com/news/stock-market-news/bernstein-cuts-price-targets-on-samsung-sk-hynix-and-cxmt-shares-93CH-5070303",
-   "published_utc": "2026-12-07T10:21:18+00:00",
-   "title_original": "Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "119823488192bc2d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China property shares soar after Politburo pledges support",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0IJ:0/",
-   "published_utc": "2026-12-07T10:03:28+00:00",
-   "title_original": "Ações do setor imobiliário da China soem após Politburo prometer apoio",
-   "region": "china",
-   "topics": [
-    "property",
-    "signaling"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "023a8283a397db24"
   },
   {
    "source_id": "manual_ia",

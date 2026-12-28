@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T18:42:52.529637+00:00
+Última coleta: 2026-12-28T19:02:00.874046+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
+  🇯🇵 Japão          1095
   🇨🇳 China          984
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  641
+  🇰🇷 Coreia do Sul  640
 
 ## O que já está no feed (não repita)
 
+  - [china] Project reformulates the export of chips by the USA and restricts the sale of equipment to China
   - [china] How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com
   - [taiwan] Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia
   - [china] It's not just chips - how new controls on exports to China could hit the broader AI trade
   - [china] China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [korea] SK hynix Stock Falls 3.7% With Its 20 Trillion Won Buyback Finished
+  - [china] IonQ Stock Slides on China Chip Law Pressure
+  - [china] Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today
   - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
   - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
-  - [china] Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - [japan] Yen Falls Against Majors
-  - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T18:42:52+00:00",
+      "published_utc": "2026-12-28T19:02:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
