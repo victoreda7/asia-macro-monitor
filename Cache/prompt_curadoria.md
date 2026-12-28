@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T15:42:52.810250+00:00
+Última coleta: 2026-12-28T15:52:51.744540+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1097
-  🇨🇳 China          978
-  🇹🇼 Taiwan         282
+  🇯🇵 Japão          1096
+  🇨🇳 China          980
+  🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  643
 
 ## O que já está no feed (não repita)
 
+  - [china] Bloom Energy May Be an Unlikely Winner in the U.S.-China Chip War — Barrons.com
+  - [china] 1st LD-Writethru-Economic Watch: China to adjust import tariff rates and tariff lines from 2027
   - [korea] Why is SK hynix stock sliding today?
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [china] Wall Street opens lower under weight of Chinese chip bill and attacks on Cuba
@@ -37,6 +39,7 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
   - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
+  - [china] Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch
-  - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
-  - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
-  - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T15:42:53+00:00",
+      "published_utc": "2026-12-28T15:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
