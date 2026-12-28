@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T06:02:54.325333+00:00
+Última coleta: 2026-12-28T06:12:52.557518+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1104
@@ -17,8 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Why US investors are paying 40% more for SK hynix shares
+  - [china] Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
+  - [korea] Incheon Handball Veteran Shim Jae-bok Starts Coaching, Calls Star a Guide
   - [korea] Protest against BOK relocation
   - [taiwan] The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal t
   - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
   - [japan] BOJ Flagged Concerns Over Weak Yen During December Meeting
   - [japan] Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward
-  - [china] On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.
-  - [china] Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s shor
-  - [korea] Most Asian currencies tread water, South Korean won weakens most
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T06:02:54+00:00",
+      "published_utc": "2026-12-28T06:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
