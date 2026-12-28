@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T09:02:48.771056+00:00
+Última coleta: 2026-12-28T09:12:49.139655+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
@@ -17,9 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
+  - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
+  - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
   - [china] Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows
   - [china] China warns of crypto mining malware targeting AI developers
-  - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
   - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JGB yield curve steepens in thin trade, market weighs BOJ's rate hike pace
   - [japan] Yen exchange rate 1 dollar = mid-162 yen level The weakest level of yen since the July intervention
   - [korea] Samsung Electronics Co., Ltd. President Lee Won-jin: “TVs Will Go Beyond Simple Recommendations to Become Devi
-  - [korea] Why US investors are paying 40% more for SK hynix shares
-  - [china] Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T09:02:49+00:00",
+      "published_utc": "2026-12-28T09:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

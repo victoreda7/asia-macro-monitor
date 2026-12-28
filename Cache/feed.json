@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T09:02:48.771056+00:00",
- "collected_at_utc": "2026-12-28T09:02:48.771056+00:00",
+ "generated_at_utc": "2026-12-28T09:12:49.139655+00:00",
+ "collected_at_utc": "2026-12-28T09:12:49.139655+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 279,
   "korea": 653
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:42:00+00:00"
+   "newest": "2026-12-28T09:05:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T08:42:46+00:00"
+   "newest": "2026-12-28T08:57:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T08:24:51+00:00"
+   "newest": "2026-12-28T08:52:45+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T09:00:49+00:00"
+   "newest": "2026-12-28T06:00:10+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T16:21:50+09:00"
+   "newest": "2026-12-28T16:21:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T17:39:43+09:00"
+   "newest": "2026-12-28T18:10:44+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T09:01:00+00:00"
+   "newest": "2026-12-28T09:11:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T16:00:00+09:00"
+   "newest": "2026-12-28T18:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1044
+  "ked_global": 1045
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
+   "published_utc": "2026-12-28T09:10:44+00:00",
+   "title_original": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b4e97f5fc07cdc48"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+   "published_utc": "2026-12-28T08:57:31+00:00",
+   "title_original": "Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8a4a2023a66e70e7"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "AI jitters, Trump escalates China chip curbs - What’s moving markets",
+   "url": "https://www.investing.com/news/economy-news/ai-jitters-trump-escalates-china-chip-curbs--whats-moving-markets-5104284",
+   "published_utc": "2026-12-28T08:52:45+00:00",
+   "title_original": "AI jitters, Trump escalates China chip curbs - What’s moving markets",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "232a101d9ff5cee4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -379,23 +430,6 @@
    "live_wire": true,
    "manual": false,
    "id": "34f790f58b032cf4"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
-   "published_utc": "2026-12-28T08:30:16+00:00",
-   "title_original": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4e97f5fc07cdc48"
   },
   {
    "source_id": "tradingview_live",
@@ -1018,23 +1052,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a03659b2ce84409f"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
-   "published_utc": "2026-12-28T06:00:59+00:00",
-   "title_original": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "16e54f005e1de192"
   },
   {
    "source_id": "tradingview_live",
@@ -52101,24 +52118,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5b85768fc9ea610d"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The Political Bureau of the Communist Party of China discussed the 2027 economy and emphasized expanding domestic demand and giving priority to employment | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQT0ZRSnZjaVUzQ1Ryc2hpaHZBVEthZVAyZXlMamN6dnl2X09OOHdPMUF1akxnaUhBUnJrQVRpV2pZalpFbVNMWWFVb0pGNmpoSXV2T1pKZmpnQmdEUVE?oc=5",
-   "published_utc": "2026-12-07T06:58:00+00:00",
-   "title_original": "中共政治局會議談2027經濟強調擴大內需、就業優先| 兩岸",
-   "region": "china",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "907f3d1de8d5d68e"
   },
   {
    "source_id": "manual_ia",
