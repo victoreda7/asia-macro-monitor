@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T03:52:53.504757+00:00
+Última coleta: 2026-12-28T04:02:49.306136+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1105
+  🇯🇵 Japão          1104
   🇨🇳 China          960
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  654
+  🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
@@ -37,6 +37,7 @@ Total: 3000 manchetes
   - [china] Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s shor
   - [korea] Most Asian currencies tread water, South Korean won weakens most
   - [korea] SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule
+  - [korea] Samsung Elec, SK hynix start week lower on U.S. chip curbs
   - [japan] ``Main opinions'' announced at the Bank of Japan's December meeting, ``There is still a considerable distance 
   - [japan] ``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to th
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Jan 7
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 5
-  - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 8
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T03:52:53+00:00",
+      "published_utc": "2026-12-28T04:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
