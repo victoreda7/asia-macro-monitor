@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T00:32:51.948973+00:00
+Última coleta: 2026-12-28T00:43:07.919874+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          959
-  🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  659
+  🇯🇵 Japão          1095
+  🇨🇳 China          960
+  🇹🇼 Taiwan         287
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
+  - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
+  - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
+  - [japan] Additional interest rate hikes by the Bank of Japan, reduction in the consumption tax rate on food items...Eco
   - [japan] Interest Rate (December 25 2026)
+  - [japan] JAPAN NOV RETAIL SALES Y/Y GAINS WEIGHED BY FALLS IN DEPARTMENT STORE, MACHINERY EQUIPMENT
   - [japan] Japan factory output, retail sales miss forecasts in Nov
   - [china] Trump won’t sign China AI chip bill but will let it become law
   - [japan] Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
   - [china] Trump says he won’t sign China chip bill but will let it become law
   - [china] Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ
-  - [china] Trump Signals He’ll Allow China Chip Restrictions to Take Effect
-  - [japan] Shinkin banks and credit unions "Core OHR" ranking, expense ratios range from 13% to 192%...Why the management
-  - [china] Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report
-  - [korea] “The Bank of Korea raises the base interest rate by 0.75%p... Annual interest for self-employed people increas
-  - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T00:32:52+00:00",
+      "published_utc": "2026-12-28T00:43:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T00:32:51.948973+00:00",
- "collected_at_utc": "2026-12-28T00:32:51.948973+00:00",
+ "generated_at_utc": "2026-12-28T00:43:07.919874+00:00",
+ "collected_at_utc": "2026-12-28T00:43:07.919874+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1094,
-  "china": 959,
-  "taiwan": 288,
-  "korea": 659
+  "japan": 1095,
+  "china": 960,
+  "taiwan": 287,
+  "korea": 658
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T00:27:01+00:00"
+   "newest": "2026-12-28T00:36:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:24:00+00:00"
+   "newest": "2026-12-28T00:36:31+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -139,7 +155,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-27T05:30:06+00:00"
+   "newest": "2026-12-28T00:35:58+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -171,23 +187,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T18:17:02+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T09:12:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T09:02:00+09:00"
+   "newest": "2026-12-26T01:21:00+00:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T00:24:15+00:00"
+   "newest": "2026-12-28T00:42:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T00:14:42+00:00"
+   "newest": "2026-12-28T00:38:51+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T09:15:00+09:00"
+   "newest": "2026-12-28T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,87 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T19:30:00+00:00"
+   "newest": "2026-12-28T00:40:56+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 991
+  "ked_global": 992,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일경제 마켓",
+   "title_en": "The Bank of Korea \"determines the timing and speed of base interest rate increase depending on internal and external conditions.\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWUpUdE1BT0wwRGs2YnZFcFI2d1JnZjZGZzRoZ01SNXdJSUhBb2dxYnNNYVd2Mml0aHdfc3VLOG13cWxwRnB2TW5STXJKQ2NnUGc?oc=5",
+   "published_utc": "2026-12-28T00:40:56+00:00",
+   "title_original": "한은 \"대내외 여건 따라 기준금리 인상 시기·속도 결정\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "357a6fbdcb7d4ebc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current events commentary by NRI researchers)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CZ2tKaU9BUjNMV09SVVNsaEhRWmNSM3ZkWURfTGN5Q1hhRl95eHVYYTZiRl84U3FyR1B5MGhLdEFUNWotaXlvSTRJbVhEYmMtSnk4NFIzOWpuNU52VWdqZDNfZGhORVVMYkEtTF9RSW5uTFpiN2xWRmpFRnM1Y1E?oc=5",
+   "published_utc": "2026-12-28T00:38:51+00:00",
+   "title_original": "為替の影響を引き続き受ける日銀・金融政策（主な意見）（NRI研究員の時事解説）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9f45a5abf8a76508"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "published_utc": "2026-12-28T00:36:38+00:00",
+   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "05d19c90af937725"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Additional interest rate hikes by the Bank of Japan, reduction in the consumption tax rate on food items...Economist Toshihiro Nagahama selects 10 important keywords for thinking about the \"economy\" after 2027 (AERA DIGITAL)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CMDlEMVN3MktQWWFiMUVrU3c2R0V5bWJ3dkQ2RzNrTDl1SG1KUjRjNFBNaFcyOU40U3VwR1BFRktjb1l0dnlZZXd2Z2F4WXpSU2Nfc1hxcWYtQll5MzlhZHgyNzlRTV81WmtidVZZdlVlR1U4ZnhadzMxRjBReGs?oc=5",
+   "published_utc": "2026-12-28T00:30:34+00:00",
+   "title_original": "日銀による追加利上げ、食料品の消費税率引き下げ……エコノミストの永濱利廣さんが選ぶ2027年以降の「経済」を考えるために重要な10のキーワード（AERA DIGITAL）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6c66efc3f9a2d2c0"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -362,6 +436,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9676e9db344b4735"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV RETAIL SALES Y/Y GAINS WEIGHED BY FALLS IN DEPARTMENT STORE, MACHINERY EQUIPMENT",
+   "url": "https://www.tradingview.com/news/macenews:9c58cf8a6094b:0-japan-nov-retail-sales-y-y-gains-weighed-by-falls-in-department-store-machinery-equipment/",
+   "published_utc": "2026-12-28T00:30:00+00:00",
+   "title_original": "JAPAN NOV RETAIL SALES Y/Y GAINS WEIGHED BY FALLS IN DEPARTMENT STORE, MACHINERY EQUIPMENT",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aac5603e733d8d04"
   },
   {
    "source_id": "investing_live",
@@ -2046,7 +2137,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -2057,24 +2148,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4d6f6e2fde45d667"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
-   "published_utc": "2026-12-27T00:42:15+00:00",
-   "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "05d19c90af937725"
+   "id": "bd7d1e1b0a893c50"
   },
   {
    "source_id": "investing_live",
@@ -3764,6 +3838,24 @@
    "id": "0d067e5182fb3988"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQTFYMFNVU2dPNHFJYldjcEVGSkEzRFprZ2JjdnpyQ2V1SWhHRkhaMU9FTmtFc0t5MmF4RTNGOGtWeS15MDdLa2J0QTJJbDFiVFdSVTVB?oc=5",
+   "published_utc": "2026-12-25T07:29:09+00:00",
+   "title_original": "央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74611291fb96a618"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
@@ -4317,24 +4409,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c68b767257c2127f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "QQ News",
-   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR05nbXU0Sklqc2s1WTJtSGtDTUc0NXN6R3I5bTFVRll4bFdZdXVOTVNvTXd4VTVZR3A2cENzMm1McnZiZDhlTlZkSjFHeHh2bFZrcVR3?oc=5",
-   "published_utc": "2026-12-25T03:52:24+00:00",
-   "title_original": "央行今日开展2000亿元中期借贷便利操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bb7cfd315d0bcb75"
   },
   {
    "source_id": "nhk_politics",
@@ -9418,6 +9492,24 @@
   {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
+   "title_en": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3dw?oc=5",
+   "published_utc": "2026-12-23T14:00:06+00:00",
+   "title_original": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "07c26214c6c574cc"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
    "title_en": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
    "published_utc": "2026-12-23T14:00:06+00:00",
@@ -11761,7 +11853,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -11773,7 +11865,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52042,94 +52134,6 @@
    "live_wire": false,
    "manual": false,
    "id": "386446410ebc520e"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXluZ2praDRiTU9XVktwRzVIVjFlOWFBaE9Udjh0MUk2UkN0RVU3UWRlUlFSUHkxZ2FiNEtCUXJmcVNiY3ZQN0FUWFhHUDdBS1R0bktDaHhRSEduRU5JNTZSLW15ajRIZkhMUFdER1hhOS1DdEQyOHJQcVN4MFVWOF9ydkNYSHJhU3FBdmtYbjc5dlR0ZGhoRUtBbnNja3RIRXJMNUU0MDhIRUFpT0UtejBfdF81bGlwWFJIUlota2t4eTZ5Sjc2dzFQdFBLdw?oc=5",
-   "published_utc": "2026-12-06T14:21:47+00:00",
-   "title_original": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3817a3025fdb9923"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MWEIwa2U3bTVFMkN3emtETGVSNFRkVjN3c00tZDlQbndFbWl6dFJ2RjJvNUd0YkVVNElyTVpBYUUyUEpSTm1ZTnJ2QlBvdFJmZV9RYW1ENm1KbTU4YWdTWllxMnQ0M0ljVWdzOFpCeGtEOGhuWjhF?oc=5",
-   "published_utc": "2026-12-06T13:40:00+00:00",
-   "title_original": "SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "99c4895971524996"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Ministry of Economic Affairs: Study on expanding supporting measures for export control of high-end chips and other products | Industry and Economics",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WckVrejRsVTVJU2luZ0x1VzhjTGtkRmhFeGxSem5haWxoNHNsR3Y5LWlYOGlkdFJfR3lvTGZJNVBXU0ZqWVdraDY5U2hUNzN3ai1JaFpYSFliU3VXVGc?oc=5",
-   "published_utc": "2026-12-06T12:36:00+00:00",
-   "title_original": "經濟部：研議擴大高階晶片等出口管制配套作法| 產經",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "658f8c3f40d743c9"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MWEIwa2U3bTVFMkN3emtETGVSNFRkVjN3c00tZDlQbndFbWl6dFJ2RjJvNUd0YkVVNElyTVpBYUUyUEpSTm1ZTnJ2QlBvdFJmZV9RYW1ENm1KbTU4YWdTWllxMnQ0M0ljVWdzOFpCeGtEOGhuWjhF?oc=5",
-   "published_utc": "2026-12-06T12:10:40+00:00",
-   "title_original": "SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "71d4698bfc20dd2a"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Pentagon told Japan defense spending plan insufficient in Nov.: sources",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5STUY2cDZMM05MZm51S2pObTY4TFpsU1c5SlRIMWlnTElaRkxKRWdMZDJxT3lYTGJVQjZwdnFHaV9pV0lub1FLVWZHRVRBQzZrano3VThBbDAtQQ?oc=5",
-   "published_utc": "2026-12-06T12:03:00+00:00",
-   "title_original": "Pentagon told Japan defense spending plan insufficient in Nov.: sources",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8e7c67c6031d3705"
   },
   {
    "source_id": "manual_ia",
