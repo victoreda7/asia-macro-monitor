@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T02:22:52.854011+00:00",
- "collected_at_utc": "2026-12-28T02:22:52.854011+00:00",
+ "generated_at_utc": "2026-12-28T02:32:52.033449+00:00",
+ "collected_at_utc": "2026-12-28T02:32:52.033449+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1100,
-  "china": 958,
-  "taiwan": 283,
+  "japan": 1102,
+  "china": 957,
+  "taiwan": 282,
   "korea": 659
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:25:00+00:00"
+   "newest": "2026-12-28T02:08:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-27T18:56:53+08:00"
+   "newest": "2026-12-28T10:10:13+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T02:18:54+00:00"
+   "newest": "2026-12-28T02:24:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T02:00:36+00:00"
+   "newest": "2026-12-28T02:18:54+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-26T07:33:52+00:00"
+   "newest": "2026-12-28T02:21:22+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T10:58:00+09:00"
+   "newest": "2026-12-28T11:24:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:09:09+00:00"
+   "newest": "2026-12-28T01:30:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T02:19:00+00:00"
+   "newest": "2026-12-28T02:30:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:04:15+00:00"
+   "newest": "2026-12-28T02:23:29+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1003
+  "ked_global": 1004
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "“There is a big risk of not raising interest rates” Bank of Japan releases “main opinions” from December monetary policy meeting (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16LWFvNXhVZElTZktGRlQxNXpSRGRrVzBfSXVuWkVlSm0tN2FWQkxtLXBpOVV3azA5RkRVSDFuQXVQZ01qTHRlOVVjbm82OC14c1JXN2dUVUtURUtxQmwyV0tUcjk4bDB0eXNVejlZc2wzNmZxTDMwejJyUl91c1E?oc=5",
+   "published_utc": "2026-12-28T02:23:29+00:00",
+   "title_original": "「利上げ見送るリスク大きい」 日銀 12月の金融政策決定会合の「主な意見」公表（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "369a27733bfd9955"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "Yen briefly hits 5-month low after BOJ policy signals",
+   "url": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+   "published_utc": "2026-12-28T02:21:22+00:00",
+   "title_original": "Yen briefly hits 5-month low after BOJ policy signals",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "12504ebc0f3e153c"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -362,6 +398,25 @@
    "live_wire": false,
    "manual": false,
    "id": "48a25d583c422c08"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+   "published_utc": "2026-12-28T02:18:54+00:00",
+   "title_original": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "02400a628a9dabe8"
   },
   {
    "source_id": "nhk_economy",
@@ -483,25 +538,6 @@
    "live_wire": false,
    "manual": false,
    "id": "66c9a4939e8e7a08"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-   "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-   "published_utc": "2026-12-28T02:00:23+00:00",
-   "title_original": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "02400a628a9dabe8"
   },
   {
    "source_id": "tradingview_live",
@@ -2671,7 +2707,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWG04cU1KVzU5LVp6Y1Bnb0Zvbld5ZllSYUNoM01seEdidENZU0tVSTVxWWtFb2RFS3RMaU8xWXQwTnNlRVNJNnVkSWZDVjBSNmZTbzlGaUdYSW8tY0tkbk1kbmJ4NkIwdTllYmhuTDRiaHYwSExaQmhUS2U5Tjh2ZG1MNklJSHFCUWRr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -2682,7 +2718,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b1a8eade1c41bda9"
+   "id": "4d6f6e2fde45d667"
   },
   {
    "source_id": "investing_live",
@@ -8835,7 +8871,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rbk1oQUNxcG9zbjVrX3U5eHBieTNEOUU5RU9ROGhiQzVmMmZ0TksxMEZ5dVhPNmhId1EwX2ZsQVZGTWtMTlMwX3k4dVpVVDRyS3UtWE5OMTJVTjJsRndKV2RJRWk?oc=5",
    "published_utc": "2026-12-24T01:37:50+00:00",
    "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
    "region": "china",
@@ -8847,7 +8883,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "38c66652b4b24171"
+   "id": "b316c7b236d2bb2c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52096,41 +52132,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6ac303b17efd163d"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkdQeHJueEVyQ1RQSWlQSllPOTJHQzB5T1ZMUVQwVEdkYy1xSENMN21Yb0ZjMW1neVEzcC1oOEVkS1g5NVpYc0ttZzlSc2o3aGJ0bmFuSGNGSDVBLXdXemxFQ0N1UXMtd2lwTFlpcVM3cXJvVV9GY3V3UGRYWDROdjJtRlZtUQ?oc=5",
-   "published_utc": "2026-12-07T01:50:55+00:00",
-   "title_original": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "be9f88858f5e85e0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company News_Finance",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9paVNtVnhtWWIxTUsydVJjdWcxMGFBTWpNejRhWVo0bTBoc0Q5UTJWbEc3ZENBMVEtUWVnQWc1b2FUTUNhQUQ0TGJPNFlHbjBBTmVScUhRT3BnYU40TElXZA?oc=5",
-   "published_utc": "2026-12-07T01:46:00+00:00",
-   "title_original": "央行12月7日开展3405亿元人民币隔夜逆回购操作_公司新闻_财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2d40fc827d05f824"
   },
   {
    "source_id": "manual_ia",
