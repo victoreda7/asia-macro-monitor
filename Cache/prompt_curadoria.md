@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T08:52:52.244105+00:00
+Última coleta: 2026-12-28T09:02:48.771056+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1101
-  🇨🇳 China          967
+  🇯🇵 Japão          1100
+  🇨🇳 China          968
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  653
 
 ## O que já está no feed (não repita)
 
+  - [china] Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows
   - [china] China warns of crypto mining malware targeting AI developers
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics Co., Ltd. President Lee Won-jin: “TVs Will Go Beyond Simple Recommendations to Become Devi
   - [korea] Why US investors are paying 40% more for SK hynix shares
   - [china] Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
-  - [korea] SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T08:52:52+00:00",
+      "published_utc": "2026-12-28T09:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
