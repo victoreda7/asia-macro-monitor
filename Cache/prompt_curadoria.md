@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T10:42:53.423016+00:00
+Última coleta: 2026-12-28T10:52:54.328263+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1099
+  🇯🇵 Japão          1100
   🇨🇳 China          972
   🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  649
+  🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan-Korea summit meeting to be held at Awara Onsen in Fukui Prefecture on the 8th of next month
+  - [japan] Food prices will rise for more than 20,000 items in 2026 for the second consecutive year, with price hikes occ
   - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
   - [japan] Stocks falter on chip worries; yen hits five-month low By Reuters
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
-  - [taiwan] Taoyuan Airport to test broader eligibility for priority security lanes
-  - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T10:42:54+00:00",
+      "published_utc": "2026-12-28T10:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
