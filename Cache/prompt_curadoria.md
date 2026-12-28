@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T15:12:50.031474+00:00
+Última coleta: 2026-12-28T15:23:07.834847+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1099
-  🇨🇳 China          976
-  🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  644
+  🇯🇵 Japão          1098
+  🇨🇳 China          977
+  🇹🇼 Taiwan         282
+  🇰🇷 Coreia do Sul  643
 
 ## O que já está no feed (não repita)
 
+  - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [china] Wall Street opens lower under weight of Chinese chip bill and attacks on Cuba
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [china] Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
   - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
-  - [china] China Tightens Corporate Payment Controls Following Cyberattacks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T15:12:50+00:00",
+      "published_utc": "2026-12-28T15:23:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

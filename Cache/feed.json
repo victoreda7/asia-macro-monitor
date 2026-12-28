@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T15:12:50.031474+00:00",
- "collected_at_utc": "2026-12-28T15:12:50.031474+00:00",
+ "generated_at_utc": "2026-12-28T15:23:07.834847+00:00",
+ "collected_at_utc": "2026-12-28T15:23:07.834847+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1099,
-  "china": 976,
-  "taiwan": 281,
-  "korea": 644
+  "japan": 1098,
+  "china": 977,
+  "taiwan": 282,
+  "korea": 643
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 48.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T14:25:00+00:00"
+   "newest": "2026-12-28T15:13:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:01:03+00:00"
+   "newest": "2026-12-28T07:26:00+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T15:08:02+00:00"
+   "newest": "2026-12-28T15:12:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T15:11:52+00:00"
+   "newest": "2026-12-28T15:22:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T11:42:04+00:00"
+   "newest": "2026-12-28T11:01:22+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1081
+  "ked_global": 1082
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "EU wheat tracks Chicago lower as US-China trade tensions weigh",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830JC:0-eu-wheat-tracks-chicago-lower-as-us-china-trade-tensions-weigh/",
+   "published_utc": "2026-12-28T15:18:29+00:00",
+   "title_original": "EU wheat tracks Chicago lower as US-China trade tensions weigh",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a4c179ad07751d72"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1392,6 +1409,23 @@
    "id": "85c4d9153a014a0d"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan expands trade show subsidies to help companies enter global markets",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlJyN0FzaG5TT1ByZk9UcFg2N0VLTFU4UjY1LVcyVFdQalZvUTVxbnhKdnFaVGp1OFc4YTFHU0JMcFF6TFVTSFE1bWFOaDltc29TaEl0RHBhdWtSMmlTS0dEckp4SnJPc2hjTmViR3F6V1hVSmpTTzItdllVZFY1aWZyLW1OR3FS?oc=5",
+   "published_utc": "2026-12-28T07:26:00+00:00",
+   "title_original": "Taiwan expands trade show subsidies to help companies enter global markets",
+   "region": "taiwan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "34ca41b3286e87c5"
+  },
+  {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
    "title_en": "Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency",
@@ -1636,23 +1670,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1c6eefde35d29cd2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Kusuri No Aoki Holdings Co Ltd - To Buy Back Up To 6.02% Of Own Shares Worth 28.5 Billion Yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48300A:0-kusuri-no-aoki-holdings-co-ltd-to-buy-back-up-to-6-02-of-own-shares-worth-28-5-billion-yen/",
-   "published_utc": "2026-12-28T06:32:08+00:00",
-   "title_original": "Kusuri No Aoki Holdings Co Ltd - To Buy Back Up To 6.02% Of Own Shares Worth 28.5 Billion Yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ea3c2a7dd503d31d"
   },
   {
    "source_id": "nikkei_asia",
@@ -52096,23 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c151e594b47af138"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanBPbndnTnNsUUdWRk5ucjk1QVh3cEI0SHhpTlk0ajV2ZVNBQjVDei1pU2JubUFZaFVjaEMxai1NV1JkeUVEN0Joc3hSQi13VHh6VGNjTFlYR0NQNTF2YkNraWlMNnd4a1YwLWYwSUNrRlZWWFNQUFBPSFNBV09jbjhzOXdoa1I2ZmZTS2xKNmRNTU1RaFE?oc=5",
-   "published_utc": "2026-12-07T09:12:35+00:00",
-   "title_original": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "de5cfed1a3d28fcc"
   },
   {
    "source_id": "manual_ia",
