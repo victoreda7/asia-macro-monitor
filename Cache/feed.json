@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T06:12:52.557518+00:00",
- "collected_at_utc": "2026-12-28T06:12:52.557518+00:00",
+ "generated_at_utc": "2026-12-28T06:22:52.453044+00:00",
+ "collected_at_utc": "2026-12-28T06:22:52.453044+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1104,
+  "japan": 1105,
   "china": 964,
-  "taiwan": 280,
+  "taiwan": 279,
   "korea": 652
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:31:29+00:00"
+   "newest": "2026-12-28T06:11:15+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-28T12:18:00+09:00"
+   "newest": "2026-12-28T14:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T06:05:34+00:00"
+   "newest": "2026-12-28T05:30:35+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T12:36:08+09:00"
+   "newest": "2026-12-28T15:19:14+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T06:00:57+00:00"
+   "newest": "2026-12-28T06:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-28T05:29:55+00:00"
+   "newest": "2026-12-28T06:18:35+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:23:00+00:00"
+   "newest": "2026-12-28T06:11:43+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:44:07+00:00"
+   "newest": "2026-12-28T06:10:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,79 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1026
+  "ked_global": 1027
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "US to relax rules on weapons exports to Japan, South Korea",
+   "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
+   "published_utc": "2026-12-28T06:22:50.706968+00:00",
+   "title_original": "US to relax rules on weapons exports to Japan, South Korea",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e85b04f8c54ac4f9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "JGB yield curve steepens in thin trade, market weighs BOJ's rate hike pace",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48308A:0-jgb-yield-curve-steepens-in-thin-trade-market-weighs-boj-s-rate-hike-pace/",
+   "published_utc": "2026-12-28T06:22:00+00:00",
+   "title_original": "JGB yield curve steepens in thin trade, market weighs BOJ's rate hike pace",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3c96e2e61ee5821a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Stocks falter on chip worries; yen hits five-month low",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48300B:0-stocks-falter-on-chip-worries-yen-hits-five-month-low/",
+   "published_utc": "2026-12-28T06:21:21+00:00",
+   "title_original": "Stocks falter on chip worries; yen hits five-month low",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0c46e2e366e1c84a"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Yen exchange rate 1 dollar = mid-162 yen level The weakest level of yen since the July intervention",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98910",
+   "published_utc": "2026-12-28T06:19:14+00:00",
+   "title_original": "円相場 1ドル＝162円台半ば 7月介入以来の円安水準",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4d36a1b5cb8db1e"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -379,6 +449,23 @@
    "live_wire": true,
    "manual": false,
    "id": "16e54f005e1de192"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds",
+   "url": "https://www.tradingview.com/news/seekingalpha:60caa23d2094b:0-sk-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds/",
+   "published_utc": "2026-12-28T05:59:59+00:00",
+   "title_original": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fd6f03d0d4ba6563"
   },
   {
    "source_id": "investing_econ",
@@ -1821,57 +1908,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7efa1ee72ed8f758"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Industrial Output Expands 0.2% In November",
-   "url": "https://www.tradingview.com/news/dpa_afx:e7f10b8495747:0-japan-industrial-output-expands-0-2-in-november/",
-   "published_utc": "2026-12-28T00:11:28+00:00",
-   "title_original": "Japan Industrial Output Expands 0.2% In November",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ed438958fccd2eb0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN",
-   "url": "https://www.tradingview.com/news/macenews:f58979a62094b:0-japan-nov-industrial-output-9-out-of-15-industries-rise-6-are-down/",
-   "published_utc": "2026-12-28T00:11:00+00:00",
-   "title_original": "JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0e9b4802e8d0f7f6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES",
-   "url": "https://www.tradingview.com/news/macenews:b2aa19898094b:0-japan-nov-m-m-industrial-output-rise-also-pushed-up-by-aircraft-parts-telecom-optic-cables/",
-   "published_utc": "2026-12-28T00:10:00+00:00",
-   "title_original": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "39f5b0857c458c60"
   },
   {
    "source_id": "nhk_economy",
@@ -52090,41 +52126,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a453b1f75356ae47"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-   "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969",
-   "published_utc": "2026-12-07T05:53:38+00:00",
-   "title_original": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c50ec6714ba6efab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "유스연합",
-   "title_en": "Mortgage interest rates rose even during the base rate freeze… When will my loan change?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nOGtqeXNlTUpLT0x5OU0yVWZwRXI5bEVEX0NWTU4zZXVzNGpnSnd4NGtHV0FhbExvR0wtVWtkU2FlNm5iSGF1LUItWWNDREN3MU9j?oc=5",
-   "published_utc": "2026-12-07T05:52:18+00:00",
-   "title_original": "기준금리 동결기에도 오른 주담대 금리…내 대출은 언제 바뀔까",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "edffce1e9def27aa"
   },
   {
    "source_id": "manual_ia",
