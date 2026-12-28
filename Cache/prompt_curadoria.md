@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T09:42:58.270328+00:00
+Última coleta: 2026-12-28T09:52:49.877102+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
-  🇨🇳 China          969
-  🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  651
+  🇨🇳 China          970
+  🇹🇼 Taiwan         281
+  🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
   - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
+  - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [china] Trump will not sign China AI chip bill but will let it become law
   - [korea] Construction, manufacturing jobs shrink amid automation, weak domestic demand
+  - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [korea] “Impact of Cuba Airstrikes”... Won-Dollar Exchange Rate Tops 1,340 Won
   - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [japan] BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses
-  - [japan] ``Sun Moni'' announcer Takako Zenba has questions about the emotional criticism of the Takaichi administration
-  - [korea] Seoul shares fall over 2 pct on chip export curb woes
-  - [korea] (URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T09:42:58+00:00",
+      "published_utc": "2026-12-28T09:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

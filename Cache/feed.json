@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T09:42:58.270328+00:00",
- "collected_at_utc": "2026-12-28T09:42:58.270328+00:00",
+ "generated_at_utc": "2026-12-28T09:52:49.877102+00:00",
+ "collected_at_utc": "2026-12-28T09:52:49.877102+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1100,
-  "china": 969,
-  "taiwan": 280,
-  "korea": 651
+  "china": 970,
+  "taiwan": 281,
+  "korea": 649
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,9 +65,9 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": "",
-   "newest": "2026-12-28T07:32:00+00:00"
+   "newest": "2026-12-28T09:45:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T09:06:11+00:00"
+   "newest": "2026-12-28T09:36:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:31:59+00:00"
+   "newest": "2026-12-28T09:33:45+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:22:45+00:00"
+   "newest": "2026-12-28T08:36:47+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T08:30:34+00:00"
+   "newest": "2026-12-28T08:36:47+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:11:43+00:00"
+   "newest": "2026-12-28T09:22:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1048
+  "ked_global": 1049
  },
  "items": [
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzVjWUpwczRSbXRpY2d0R0U1SGFCSFFncGtrYWpDcFNXTmNQTEVMYW1FRmVNREhPUVZpaVp0ak13YXNwQjdSMlg4T214UVZPS1IwdlhUOXN0dzZET0EwTFVERUFhSTJVQS1uZDNvWk1YRGdsOE9KZmhtRjdCWHY3MW5PZjNtZmpZSi12Z1Z0UHN0MTFEWEVyVHZqcGlsbnFnNUFyenM4b1VhbzM2UVNlUDF3?oc=5",
+   "published_utc": "2026-12-28T09:33:45+00:00",
+   "title_original": "Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d7f9145d8d527370"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富",
@@ -380,6 +397,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4d2b9ddc3b19c8e8"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rate on deposits of financial institutions’ reserve accounts | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11THhMWTVGTjJJd0hLUjFFOTF6VWJ3WjNZM0VHbVQxYXJrM0lsUmZhN1lYalRxWDh1TTdEODRSNnItampKYmh5dnU0OTlkTUs3MjE1dkNYS3JSNk1nVFE?oc=5",
+   "published_utc": "2026-12-28T09:22:00+00:00",
+   "title_original": "因應升息半碼央行：即日起調整金融機構準備金乙戶存款利率| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab2cc47c6084d895"
   },
   {
    "source_id": "investing_live",
@@ -601,6 +635,24 @@
    "live_wire": false,
    "manual": false,
    "id": "040e95ccd5d41ad3"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+   "published_utc": "2026-12-28T08:12:53+00:00",
+   "title_original": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e6458314b12eb12"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52061,58 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "feeb401abf685de4"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - source (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LaXFKUjd3b0Rza0VrYUVIRDQxQVpGaXFfMllWM2hBNEF1STJubWpPQzQ1MUV0Y2kyMUE5VTN6c2R4RDA2YVR1dXhVZmFVME9YeC1TdDh3QU5jbE03d0JrZmdFVC1tY3k0M2tIcTcxNXNpRFExclcxNVdycFdieTg?oc=5",
-   "published_utc": "2026-12-07T07:55:17+00:00",
-   "title_original": "日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0c2334accd336a0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "디지털데일리",
-   "title_en": "Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook dot plot is a double-edged sword”… Raising the need for improvement",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLcHhjYnBfV2FqSUdLelV0NVlQSWlHZDI4TWV1d1dTWnVQelJ3Yzd2bm9ldGFsajkxZDlzcFEzdjA1UldvcFhETGo0MENOaS0zb2xHRnFRbmNZRlNNb1pydnJxRF8?oc=5",
-   "published_utc": "2026-12-07T07:49:22+00:00",
-   "title_original": "김진일 금통위원 “금리전망 점도표 양날의 검”…개선 필요성 제기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f886b74e449506b3"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix to pause 24GB mobile DRAM production in 2027",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTh3SkJSQ05aNnhOSG05Y253M3RUVS15U283Um04UHpRS3lKUldwT0I2bEVDQ2dEOTAwLXhQWlk3RWVhVU5yYy1aeXl2WWFoeVZCXzFLUTZWd0QzLXRBaVM1MTBPbFR2RFkwbkpYVWFDR3NsSk5vbnRXbmtMWkJ3eURETGNMTFBmUmVIdE1yZ1EyV0Zxdlk1eGxjbmoydw?oc=5",
-   "published_utc": "2026-12-07T07:44:36+00:00",
-   "title_original": "SK Hynix to pause 24GB mobile DRAM production in 2027",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b78f6713abce1080"
   },
   {
    "source_id": "manual_ia",
