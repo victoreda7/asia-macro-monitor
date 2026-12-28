@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T00:22:49.086567+00:00",
- "collected_at_utc": "2026-12-28T00:22:49.086567+00:00",
+ "generated_at_utc": "2026-12-28T00:32:51.948973+00:00",
+ "collected_at_utc": "2026-12-28T00:32:51.948973+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1088,
-  "china": 963,
-  "taiwan": 289,
-  "korea": 660
+  "japan": 1094,
+  "china": 959,
+  "taiwan": 288,
+  "korea": 659
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T00:18:16+00:00"
+   "newest": "2026-12-28T00:27:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-27T22:30:19+00:00"
+   "newest": "2026-12-28T00:18:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T17:34:34+00:00"
+   "newest": "2026-12-28T00:24:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T16:00:00+09:00"
+   "newest": "2026-12-28T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T00:11:28+00:00"
+   "newest": "2026-12-28T00:24:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T23:20:53+00:00"
+   "newest": "2026-12-28T00:14:42+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T09:00:00+09:00"
+   "newest": "2026-12-28T09:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,166 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 990
+  "ked_global": 991
  },
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 25 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-28T00:30:00+00:00",
+   "title_original": "Interest Rate (December 25 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9676e9db344b4735"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan factory output, retail sales miss forecasts in Nov",
+   "url": "https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223",
+   "published_utc": "2026-12-28T00:27:01+00:00",
+   "title_original": "Japan factory output, retail sales miss forecasts in Nov",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7507dbb67b65adbd"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump won’t sign China AI chip bill but will let it become law",
+   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+   "published_utc": "2026-12-28T00:24:16+00:00",
+   "title_original": "Trump won’t sign China AI chip bill but will let it become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "18609b2487850f93"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261227000355:0-nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-market-talk/",
+   "published_utc": "2026-12-28T00:23:00+00:00",
+   "title_original": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk",
+   "region": "japan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3a677349e9d17816"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+   "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+   "published_utc": "2026-12-28T00:18:20+00:00",
+   "title_original": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "81b4961bb1d0bffb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Retail Sales Climb 2.2% On Year In November",
+   "url": "https://www.tradingview.com/news/dpa_afx:5c2a3a819e080:0-japan-retail-sales-climb-2-2-on-year-in-november/",
+   "published_utc": "2026-12-28T00:16:57+00:00",
+   "title_original": "Japan Retail Sales Climb 2.2% On Year In November",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "27ccf402a35a63a8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV RETAIL SALES Y/Y RISE LED BY AUTOS, FUELS, CLOTHING, FOOD/BEVERAGES, COSMETICS",
+   "url": "https://www.tradingview.com/news/macenews:8e32c3353094b:0-japan-nov-retail-sales-y-y-rise-led-by-autos-fuels-clothing-food-beverages-cosmetics/",
+   "published_utc": "2026-12-28T00:16:00+00:00",
+   "title_original": "JAPAN NOV RETAIL SALES Y/Y RISE LED BY AUTOS, FUELS, CLOTHING, FOOD/BEVERAGES, COSMETICS",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1f71457fb9fa0fa1"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan member says there is a “considerable distance” from monetary tightening (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12N2JoTlNWTHBjQUZqY04tcjNNWHpXWE54cElXd3ZsZHBIenh3WEs3R2ZWR2pyTzBPbFRDVklucC01Sk1lRVNQeWp5dHZIX2NOdjJfQXlLakFESmRlZl93VkZGYmJtRjdVYTMtb1hiMzJjVGdfRFZ3bXhzbVZDdEE?oc=5",
+   "published_utc": "2026-12-28T00:14:42+00:00",
+   "title_original": "金融引き締めには「相当な距離」と日銀委員（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5486ca17dc4128a0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK",
+   "url": "https://www.tradingview.com/news/macenews:b0dc63cb5094b:0-japan-meti-maintains-view-retail-sales-taking-one-step-forward-and-one-step-back/",
+   "published_utc": "2026-12-28T00:14:00+00:00",
+   "title_original": "JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7efa1ee72ed8f758"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -362,6 +519,40 @@
    "live_wire": true,
    "manual": false,
    "id": "ed438958fccd2eb0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN",
+   "url": "https://www.tradingview.com/news/macenews:f58979a62094b:0-japan-nov-industrial-output-9-out-of-15-industries-rise-6-are-down/",
+   "published_utc": "2026-12-28T00:11:00+00:00",
+   "title_original": "JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0e9b4802e8d0f7f6"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES",
+   "url": "https://www.tradingview.com/news/macenews:b2aa19898094b:0-japan-nov-m-m-industrial-output-rise-also-pushed-up-by-aircraft-parts-telecom-optic-cables/",
+   "published_utc": "2026-12-28T00:10:00+00:00",
+   "title_original": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "39f5b0857c458c60"
   },
   {
    "source_id": "tradingview_live",
@@ -384,11 +575,11 @@
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
-   "title_en": "Trump won’t sign China AI chip bill but will let it become law",
-   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
-   "published_utc": "2026-12-28T00:06:36+00:00",
-   "title_original": "Trump won’t sign China AI chip bill but will let it become law",
-   "region": "china",
+   "title_en": "Japan November factory output edges up 0.2% month-on-month",
+   "url": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
+   "published_utc": "2026-12-28T00:06:24+00:00",
+   "title_original": "Japan November factory output edges up 0.2% month-on-month",
+   "region": "japan",
    "topics": [
     "industrial"
    ],
@@ -396,7 +587,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "18609b2487850f93"
+   "id": "e0e4814f7571515d"
   },
   {
    "source_id": "nhk_economy",
@@ -482,25 +673,6 @@
    "live_wire": true,
    "manual": false,
    "id": "62b1bd9c3e2bebf9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46G03X:0-boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/",
-   "published_utc": "2026-12-27T23:56:13+00:00",
-   "title_original": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "074da37eed02f24c"
   },
   {
    "source_id": "tradingview_live",
@@ -603,23 +775,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e3413d7c7f9948c6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan November factory output edges up 0.2% month-on-month",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47806F:0-japan-november-factory-output-edges-up-0-2-month-on-month/",
-   "published_utc": "2026-12-27T23:50:15+00:00",
-   "title_original": "Japan November factory output edges up 0.2% month-on-month",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "95d5ee84c98a5101"
   },
   {
    "source_id": "boj_whatsnew",
@@ -1891,7 +2046,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "From January to November 2026, profits of industrial enterprises above designated size nationwide increased by 14.8%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5peUExbGxJcGZnV25KdERxNUVKdUE1cmVGZk14czJNajlUQnQ2S1NDR2t1b2hoVHJDVDdzLTRLOXFrVmtIU2pzUXAwa1lQU0xrZzJweTdMR09yWVExc2V5OG9JdVdHWmdDY2tQUG9KSHNPeDQ?oc=5",
    "published_utc": "2026-12-27T01:30:00+00:00",
    "title_original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
    "region": "china",
@@ -1902,7 +2057,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bd7d1e1b0a893c50"
+   "id": "4d6f6e2fde45d667"
   },
   {
    "source_id": "investing_live",
@@ -2693,8 +2848,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -2707,7 +2862,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -2728,8 +2883,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -2742,7 +2897,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -3063,8 +3218,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -3079,7 +3234,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -3203,8 +3358,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -3218,7 +3373,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -3522,8 +3677,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -3537,7 +3692,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -3574,8 +3729,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -3589,7 +3744,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -3607,24 +3762,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0d067e5182fb3988"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQTFYMFNVU2dPNHFJYldjcEVGSkEzRFprZ2JjdnpyQ2V1SWhHRkhaMU9FTmtFc0t5MmF4RTNGOGtWeS15MDdLa2J0QTJJbDFiVFdSVTVB?oc=5",
-   "published_utc": "2026-12-25T07:29:09+00:00",
-   "title_original": "央行今日开展2000亿元中期借贷便利操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74611291fb96a618"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -4180,6 +4317,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c68b767257c2127f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "The central bank launched a 200 billion yuan medium-term lending facility operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR05nbXU0Sklqc2s1WTJtSGtDTUc0NXN6R3I5bTFVRll4bFdZdXVOTVNvTXd4VTVZR3A2cENzMm1McnZiZDhlTlZkSjFHeHh2bFZrcVR3?oc=5",
+   "published_utc": "2026-12-25T03:52:24+00:00",
+   "title_original": "央行今日开展2000亿元中期借贷便利操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb7cfd315d0bcb75"
   },
   {
    "source_id": "nhk_politics",
@@ -4744,6 +4899,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-25T01:16:45+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "中华网新闻",
    "title_en": "The central bank will carry out 200 billion yuan of MLF operations to maintain sufficient liquidity",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdkRZOV9lTVpQR2tsVHlWSVU2amlWME90LUlXUUM4NENDQTMwQmpaeV8xMjFZYW1lbkl6VzBDcTRFVG13alpOaFlHbXBqRnpEMG5xV2xIcXVFNHJEcmR0eGZIQUhpVWJiWWNqZnEtSV8?oc=5",
@@ -4882,23 +5055,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9a43e804ff6cb792"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 24 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-25T00:30:00+00:00",
-   "title_original": "Interest Rate (December 24 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "639fd05aceb656e3"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5469,8 +5625,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -5484,7 +5640,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -6486,8 +6642,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -6502,7 +6658,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6678,24 +6834,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe830f0035f73cad"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
-   "published_utc": "2026-12-24T09:31:47+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f547044cbbb3568c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51992,142 +52130,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8e7c67c6031d3705"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "K-beauty M&A stays hot even years into export boom",
-   "url": "https://www.koreaherald.com/article/10960582",
-   "published_utc": "2026-12-06T12:02:53+00:00",
-   "title_original": "K-beauty M&A stays hot even years into export boom",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9de2390b86d3e6ec"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Huge tungsten belt could double China’s reserves vital to AI chips and weapons",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWJkMWkyWFhfMV95bTRxLUJpUkxxMDJva3NGZEZJN1RQUm9GREYxcGliN2RNMXMwQUdXTUZsbVJ3SUdsMVFveFJRaXNBWjhuS0RjeVFwNndjSk9IRG9LbzVIR0xYNi1jR0JzSDIwNFI3eldSN2VqNlBFZ3NadWlBUlFqYkxROXJ1RDlUaG40cEJWQVlvVjNfd3MtVktFM2dHdEw5UGdjNXc0WmZqSUtEb3huYnJodkRVQW96MWNEaVJWeHd6dEV5bUtzY1FjWE3SAc8BQVVfeXFMUG15YzB1WnNWQ0oyYjA0RV9LeFgzVkhkYkVDWGJPWVRwa3Z5SXBTQ1RrenEybHJTbjZBdkZSSjZ0cE5EdHF2eDlLNF96Smp0TzJXVjd6SEZLVk5SVWkxUVF0NGtvNEh5RGJoQlFndWlYN1ZoM2JvS0lGU3BjWnp3RnpBUGhSaDJYbVUzTE8xTE5KcUxidVNuM3Y0UUZwRTJ0WTAxSFBRWDlBYzdkbDM4bnJEckNsdS1BMzQwNXVEWEdPdUw4blg4VjBOeDIyaVNJ?oc=5",
-   "published_utc": "2026-12-06T12:00:11+00:00",
-   "title_original": "Huge tungsten belt could double China’s reserves vital to AI chips and weapons",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "019ec6faaacc0eb6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Brave New Coin",
-   "title_en": "Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test",
-   "url": "https://www.tradingview.com/news/bravenewcoin:8fae4dbe0094b:0/",
-   "published_utc": "2026-12-06T11:56:13+00:00",
-   "title_original": "Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dd8ea9fe562f2902"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "China Regulator Presses Shareholders at 37 Listed Firms to Return 19.6 Billion Yuan",
-   "url": "https://www.tradingview.com/news/binance_news:224456e38094b:0-china-regulator-presses-shareholders-at-37-listed-firms-to-return-19-6-billion-yuan/",
-   "published_utc": "2026-12-06T11:04:16+00:00",
-   "title_original": "China Regulator Presses Shareholders at 37 Listed Firms to Return 19.6 Billion Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "82d377045b1ea915"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVHNXalk2NzNhRWZjRnhCNjIzRnlyc19COW4tb0RjV3ZheUFYeHVncEU1U3QtZ25CRXZLMzJhNVpEMERLQ1kwRGh0MC0taTlRWEU1LS1wN05CeWhPVmF0S25xSXVlOFJFbjBRNGROVV91dUhsdC1sYmdjY0lUZjYyTnlYNG52VWJXbE4zSjgzM1FqTXhhcTdITGtCUnZKN2FxdFliNGw5OHEtU1VIZlc0Smtlc0xfUQ?oc=5",
-   "published_utc": "2026-12-06T10:47:17+00:00",
-   "title_original": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4afd6dc0f211998d"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
-   "url": "https://focustaiwan.tw/politics/202612060008",
-   "published_utc": "2026-12-06T09:58:22+00:00",
-   "title_original": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ee206748deaae025"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-   "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
-   "published_utc": "2026-12-06T09:24:22+00:00",
-   "title_original": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d03d7a9901c57343"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3c3ZXZGblpDRlhTUTJQS0ZwbWxIU1JDT3VhSXNyelVuSU9PaGNSQ0JXa3gweGlhdl9KTllRc3IwUXkzc1djZENqaEZRTzdWYzBnTTIzS1hmaW0tOUhfcGwwdkJyVjY3MEJvV3RIaV9rQjRSckJqZTg5dnBSMC00cjB3cWNBeHhOTHpTWHA1M0Eya1h4Y0k4aUVJelRwQXMtdElraWRtTG02MEJEUVFDSVYydVhzMU5qaGZmekhFV1VlMmc?oc=5",
-   "published_utc": "2026-12-06T09:20:26+00:00",
-   "title_original": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d90a6c8fa48be41"
   },
   {
    "source_id": "manual_ia",

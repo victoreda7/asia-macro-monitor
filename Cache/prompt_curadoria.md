@@ -7,32 +7,41 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T00:22:49.086567+00:00
+Última coleta: 2026-12-28T00:32:51.948973+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
-  🇨🇳 China          963
-  🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  660
+  🇯🇵 Japão          1094
+  🇨🇳 China          959
+  🇹🇼 Taiwan         288
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan Industrial Output Expands 0.2% In November
-  - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT
+  - [japan] Interest Rate (December 25 2026)
+  - [japan] Japan factory output, retail sales miss forecasts in Nov
   - [china] Trump won’t sign China AI chip bill but will let it become law
+  - [japan] Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk
+  - [japan] BOJ debated inflationary impact of weak yen, December meeting summary shows
+  - [japan] Japan Retail Sales Climb 2.2% On Year In November
+  - [japan] JAPAN NOV RETAIL SALES Y/Y RISE LED BY AUTOS, FUELS, CLOTHING, FOOD/BEVERAGES, COSMETICS
+  - [japan] Bank of Japan member says there is a “considerable distance” from monetary tightening (Kyodo News)
+  - [japan] JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK
+  - [japan] Japan Industrial Output Expands 0.2% In November
+  - [japan] JAPAN NOV INDUSTRIAL OUTPUT: 9 OUT OF 15 INDUSTRIES RISE, 6 ARE DOWN
+  - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE ALSO PUSHED UP BY AIRCRAFT PARTS, TELECOM OPTIC CABLES
+  - [japan] JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT
+  - [japan] Japan November factory output edges up 0.2% month-on-month
   - [japan] Industrial production index for November was 0.2% higher than the previous month
   - [japan] JAPAN METI FORECAST INDEX: DEC INDUSTRIAL OUTPUT +1.8% M/M (ADJUSTED FOR UPWARD BIAS), JAN+13.6%
   - [korea] Key facts: SK hynix starts HBM4E early; mass-produces 8-layer chips; plans fund in 2027
   - [japan] JAPAN NOV RETAIL SALES +2.2% Y/Y (OCT REVISED TO +3.7% FROM +3.6%); 9TH STRAIGHT RISE; MEDIAN FORECAST +1.9% (
   - [japan] JAPAN NOV RETAIL SALES -0.9% M/M (OCT REVISED TO +1.9% FROM +1.8%); MEDIAN FORECAST -0.8% (RANGE: -0.3% TO -1.
-  - [japan] BOJ debated inflationary impact of weak yen, December meeting summary shows
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT +4.8% Y/Y (OCT REVISED TO -0.9% FROM -1.1%), 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
   - [japan] JAPAN METI KEEPS VIEW: INDUSTRIAL OUTPUT TAKING ONE STEP FORWARD AND ONE STEP BACK
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT +0.2% M/M (OCT REVISED TO -1.4% FROM -1.6%); 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
   - [japan] Japan Nov Inventory-Shipments Ratio -3.4% on Month
   - [japan] Japan Nov Shipments +0.5% on Month
   - [china] Trump won't sign Chinese AI chip bill, but will allow it to become law
-  - [japan] Japan November factory output edges up 0.2% month-on-month
   - [japan] Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026
   - [china] U.S. stock futures dip as Trump lets China AI chip bill become law
   - [china] Trump says China export controls bill will become law without his signature
@@ -48,15 +57,6 @@ Total: 3000 manchetes
   - [china] Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report
   - [korea] “The Bank of Korea raises the base interest rate by 0.75%p... Annual interest for self-employed people increas
   - [china] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance
-  - [korea] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead
-  - [china] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance
-  - [taiwan] 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
-  - [taiwan] US imports from Taiwan top China’s decades later
-  - [taiwan] The head of the Bank of Israel resigned and said he would stay in office until March 2027 to facilitate the tr
-  - [korea] [Major news from the financial sector of the year ①] Entering the period of interest rate hike, increasing int
-  - [korea] The Day President Lee Emphasized, “The BOK Union Chief Has Explained Why It Should Move to Sejong” ... Lee Eon
-  - [korea] Real Estate Assets: 3.4 Billion Won for the Top 1% vs. 170 Million Won for the Median... Gap Widens to a Stagg
-  - [china] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T00:22:49+00:00",
+      "published_utc": "2026-12-28T00:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
