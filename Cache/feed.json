@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T16:13:23.316550+00:00",
- "collected_at_utc": "2026-12-28T16:13:23.316550+00:00",
+ "generated_at_utc": "2026-12-28T16:22:53.200814+00:00",
+ "collected_at_utc": "2026-12-28T16:22:53.200814+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1096,
-  "china": 980,
+  "japan": 1097,
+  "china": 979,
   "taiwan": 281,
   "korea": 643
  },
- "elapsed_s": 64.3,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2026-12-28T16:00:56+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T13:06:53+00:00"
+   "newest": "2026-12-28T10:09:23+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T16:11:58+00:00"
+   "newest": "2026-12-28T16:21:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1087
+  "ked_global": 1088
  },
  "items": [
   {
@@ -604,7 +604,7 @@
    "id": "03b27d12f1987754"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_jp_reuters",
    "source_name": "Reuters",
    "title_en": "Dollar strengthens amid shaky sentiment, yen on intervention watch",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
@@ -618,7 +618,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c6d9a6a42fa66108"
+   "id": "01c2a092228403a1"
   },
   {
    "source_id": "tradingview_live",
@@ -721,23 +721,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cf5521c57049fc6a"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5",
-   "published_utc": "2026-12-28T11:47:24+00:00",
-   "title_original": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "acd50aff816ccb37"
   },
   {
    "source_id": "tradingview_live",
@@ -52111,6 +52094,23 @@
    "live_wire": false,
    "manual": false,
    "id": "feaf2d0c5044fdfb"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Consumption Activity Index",
+   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "published_utc": "2026-12-07T05:00:00+00:00",
+   "title_original": "Consumption Activity Index",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "59b2bbbcbbf50853"
   },
   {
    "source_id": "manual_ia",
