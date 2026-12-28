@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T16:02:50.748554+00:00",
- "collected_at_utc": "2026-12-28T16:02:50.748554+00:00",
+ "generated_at_utc": "2026-12-28T16:13:23.316550+00:00",
+ "collected_at_utc": "2026-12-28T16:13:23.316550+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1097,
-  "china": 979,
+  "japan": 1096,
+  "china": 980,
   "taiwan": 281,
   "korea": 643
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 64.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-28T15:39:49+00:00"
+   "newest": "2026-12-28T16:00:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T15:52:03+00:00"
+   "newest": "2026-12-28T16:11:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1086
+  "ked_global": 1087
  },
  "items": [
   {
@@ -604,7 +604,7 @@
    "id": "03b27d12f1987754"
   },
   {
-   "source_id": "gn_jp_reuters",
+   "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "Dollar strengthens amid shaky sentiment, yen on intervention watch",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
@@ -618,7 +618,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "01c2a092228403a1"
+   "id": "c6d9a6a42fa66108"
   },
   {
    "source_id": "tradingview_live",
@@ -721,6 +721,23 @@
    "live_wire": false,
    "manual": false,
    "id": "cf5521c57049fc6a"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5",
+   "published_utc": "2026-12-28T11:47:24+00:00",
+   "title_original": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "acd50aff816ccb37"
   },
   {
    "source_id": "tradingview_live",
@@ -1738,6 +1755,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e85b04f8c54ac4f9"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2tydGpIRGF5SnRmT2ZtQ1pPdkQ3REI0Y2VrMXJwa0RrbEVJTFgzN081dk1QcU5FMnJMMUItUnJqSEppTFZ6eXItZ1ZRcEZrazhmUWNDNVhvVnFTOGg1NF82SUthOFlTa2RkZ0s5cEJCV2REc2xRcTNJRzhwb0xIWjJ4MmZfdzE4N2NoVFQ4bF8?oc=5",
+   "published_utc": "2026-12-28T06:20:08+00:00",
+   "title_original": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a10e698f3409a62b"
   },
   {
    "source_id": "nhk_economy",
@@ -52077,40 +52111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "feaf2d0c5044fdfb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "London Stock Exchange",
-   "title_en": "REG - Samsung Electronics Samsung Elec - SMSD - Response to Inquiry Disclosure Request(Undetermi.)",
-   "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG1813Ga:0-reg-samsung-electronics-samsung-elec-smsd-response-to-inquiry-disclosure-request-undetermi/",
-   "published_utc": "2026-12-07T09:34:35+00:00",
-   "title_original": "REG - Samsung Electronics Samsung Elec - SMSD - Response to Inquiry Disclosure Request(Undetermi.)",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "90597ebddcec0268"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Consumption Activity Index",
-   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
-   "published_utc": "2026-12-07T05:00:00+00:00",
-   "title_original": "Consumption Activity Index",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "59b2bbbcbbf50853"
   },
   {
    "source_id": "manual_ia",
