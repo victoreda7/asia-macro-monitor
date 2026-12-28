@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T04:32:52.942252+00:00
+Última coleta: 2026-12-28T04:42:53.890487+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1107
@@ -48,6 +48,7 @@ Total: 3000 manchetes
   - [japan] ``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to th
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
   - [japan] Euro set for worst year since 2015; yen on intervention watch
+  - [korea] The Bank of Korea raises the base interest rate, encouraging banks to lower interest rates on medium-term loan
   - [japan] Japan’s factory output ekes out gains as AI concerns gather
   - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net injection of 38 billi
   - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
   - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
-  - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Jan 7
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T04:32:53+00:00",
+      "published_utc": "2026-12-28T04:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
