@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T02:32:52.033449+00:00
+Última coleta: 2026-12-28T02:42:50.488823+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1102
+  🇯🇵 Japão          1103
   🇨🇳 China          957
-  🇹🇼 Taiwan         282
+  🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] ``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long wa
+  - [korea] Six Institutions, Including the BOK and KDIC, to Join Forces Against Relocation to Regional Areas
   - [japan] “There is a big risk of not raising interest rates” Bank of Japan releases “main opinions” from December monet
   - [japan] Yen briefly hits 5-month low after BOJ policy signals
+  - [japan] The summary of the opinions of the Bank of Japan's December meeting was released. Members are worried that the
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [japan] Bank of Japan debated inflationary impact of weak yen, December summary shows
   - [japan] Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
   - [japan] Additional interest rate hikes by the Bank of Japan, reduction in the consumption tax rate on food items...Eco
-  - [japan] Interest Rate (December 25 2026)
-  - [japan] JAPAN NOV RETAIL SALES Y/Y GAINS WEIGHED BY FALLS IN DEPARTMENT STORE, MACHINERY EQUIPMENT
-  - [japan] Japan factory output, retail sales miss forecasts in Nov
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T02:32:52+00:00",
+      "published_utc": "2026-12-28T02:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
