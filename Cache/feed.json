@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T05:32:52.109612+00:00",
- "collected_at_utc": "2026-12-28T05:32:52.109612+00:00",
+ "generated_at_utc": "2026-12-28T05:43:03.663304+00:00",
+ "collected_at_utc": "2026-12-28T05:43:03.663304+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 279,
   "korea": 653
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 32,
+   "count": 34,
    "error": "",
-   "newest": "2026-12-28T11:29:21+08:00"
+   "newest": "2026-12-28T13:21:27+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T05:18:30+00:00"
+   "newest": "2026-12-28T05:36:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T03:38:48+00:00"
+   "newest": "2026-12-28T02:00:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:54:59+00:00"
+   "newest": "2026-12-28T05:21:29+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T05:30:49+00:00"
+   "newest": "2026-12-28T05:40:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:26:07+00:00"
+   "newest": "2026-12-28T05:27:32+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:20:00+00:00"
+   "newest": "2026-12-28T02:43:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:46:01+00:00"
+   "newest": "2026-12-28T05:22:24+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1022
+  "ked_global": 1023
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
+   "url": "https://www.tradingview.com/news/seekingalpha:4e11164cd094b:0-japan-retail-sales-slow-to-2-2-y-y-in-november-industrial-production-ticks-up-0-2-m-m/",
+   "published_utc": "2026-12-28T05:31:37+00:00",
+   "title_original": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e83177a075869ea9"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Protest against BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95QzEzdjgyTmkxR2hta0hSSUJUcGNja1otUW1vNWNFd0RqTGhzQXo0X1Vacmt1ZzJtTDRoUC1LNEhuejZSbktobXVpMFpXUW80VjgyaUJPeXVpTUQ3V196M2hJWFVpaU0yaFpnYXExbUxIMjcyT3pJ?oc=5",
+   "published_utc": "2026-12-28T05:27:32+00:00",
+   "title_original": "Protest against BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1307fe98d0e845b4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -1718,24 +1752,6 @@
    "live_wire": true,
    "manual": false,
    "id": "39f5b0857c458c60"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT",
-   "url": "https://www.tradingview.com/news/macenews:437429523094b:0-japan-nov-m-m-industrial-output-rise-led-by-higher-production-of-chip-making-equipment-after-pullback-in-oct/",
-   "published_utc": "2026-12-28T00:07:00+00:00",
-   "title_original": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f0c26ebbd59cfc34"
   },
   {
    "source_id": "nhk_economy",
@@ -11487,23 +11503,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b3f65463f75f6a77"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Protest against BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yYlo4SnJrU09jcVlFZnd6UXpKMlgtSjlEZ29lTF9YaVZxY1F6Vl83VUtlOTFiZXZtWjg2ZnVRMm1YN2Y0YnRkandvRjgtcC1pQ3FiMnJLN3NrZw?oc=5",
-   "published_utc": "2026-12-23T06:51:54+00:00",
-   "title_original": "Protest against BOK relocation",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9119e973648f1d0d"
   },
   {
    "source_id": "gn_kr_bok",

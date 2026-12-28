@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T05:32:52.109612+00:00
+Última coleta: 2026-12-28T05:43:03.663304+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1106
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
+  - [korea] Protest against BOK relocation
   - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
   - [china] Trump will not sign China AI chip bill but will let it become law
   - [china] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, S
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Elec, SK hynix start week lower on U.S. chip curbs
   - [japan] ``Main opinions'' announced at the Bank of Japan's December meeting, ``There is still a considerable distance 
   - [japan] ``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to th
-  - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
-  - [japan] Euro set for worst year since 2015; yen on intervention watch
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T05:32:52+00:00",
+      "published_utc": "2026-12-28T05:43:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
