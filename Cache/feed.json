@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-28T21:43:06.724928+00:00",
- "collected_at_utc": "2026-12-28T21:43:06.724928+00:00",
+ "generated_at_utc": "2026-12-28T21:52:49.816011+00:00",
+ "collected_at_utc": "2026-12-28T21:52:49.816011+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 281,
   "korea": 641
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T19:16:56+00:00"
+   "newest": "2026-12-28T21:19:43+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-28T21:39:02+00:00"
+   "newest": "2026-12-28T21:45:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T21:12:19+00:00"
+   "newest": "2026-12-28T21:30:56+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-28T06:19:21+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-29T05:11:29+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-29T05:13:40+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T21:40:33+00:00"
+   "newest": "2026-12-28T21:51:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T06:30:00+09:00"
+   "newest": "2026-12-29T06:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,11 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1120,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 1121
  },
  "items": [
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+   "published_utc": "2026-12-28T21:19:43+00:00",
+   "title_original": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e6458314b12eb12"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -707,24 +723,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4427f84b4065d568"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-   "published_utc": "2026-12-28T16:28:17+00:00",
-   "title_original": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3e6458314b12eb12"
   },
   {
    "source_id": "tradingview_live",
@@ -33635,6 +33633,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Basic situation of national fixed asset investment from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xaXZTTW1UcHdENTZCRlJ3T2N0Qk9VZWdjTExvVHRPX3JjZlRVVkYtdkQ5bTU2MXhVOFNLSk5DT3VPUFhYUG1kZFBXS1Z5LU9NdFFtWmVHY3lwZl8zdHBoWS1kNFpoXzhSVWI1dzQydFVsUHNs?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年1—11月份全国固定资产投资基本情况",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e198c426e05b78b"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of the national real estate market from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -33648,23 +33663,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4cf3604db27a4f24"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Basic situation of national fixed asset investment from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年1—11月份全国固定资产投资基本情况",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "65a0eade92c38b99"
   },
   {
    "source_id": "gn_kr_bok",
