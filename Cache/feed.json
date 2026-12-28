@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T03:12:54.789847+00:00",
- "collected_at_utc": "2026-12-28T03:12:54.789847+00:00",
+ "generated_at_utc": "2026-12-28T03:23:09.576484+00:00",
+ "collected_at_utc": "2026-12-28T03:23:09.576484+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1103,
+  "japan": 1104,
   "china": 959,
   "taiwan": 281,
-  "korea": 657
+  "korea": 656
  },
- "elapsed_s": 34.9,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -123,7 +139,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-25T15:00:00+09:00"
+   "newest": "2026-12-28T12:18:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -171,23 +187,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T01:21:00+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T11:49:16+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T12:01:05+09:00"
+   "newest": "2026-12-27T05:10:51+00:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-27T23:14:36+00:00"
+   "newest": "2026-12-28T03:20:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T03:11:00+00:00"
+   "newest": "2026-12-28T03:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:33:10+00:00"
+   "newest": "2026-12-28T03:00:18+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,28 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1008
+  "ked_global": 1009,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Bank of Japan's rate hike continue in 2027? Prime Minister Takaichi's ``true intentions'' are questioned in the key ``deliberation committee personnel appointment'' (Daily Shincho)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2RG9HSjR3cTh1a28yLXJVUTRJQk5lNFBBSy00TXBmWXZwbDVjUW9KMHlWNXViZ3l6YnJjekRUSTY0YlQxeTlHN3RqZnY4b29mcS1neHJVUU9SWW5aTGpJVk1tWFNjRFIyTEFDRGc2WWV4Z0tyeEgtUVZsYUZZdWs?oc=5",
+   "published_utc": "2026-12-28T03:00:18+00:00",
+   "title_original": "日銀の利上げは2027年も続くのか？ カギを握る「審議委員人事」で高市首相が問われる「真意」（デイリー新潮）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c0c19f06b9054e6e"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -610,6 +629,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5077e6160e3b36b4"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "``Main opinions'' announced at the Bank of Japan's December meeting, ``There is still a considerable distance to the tightening zone'' (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZll3RUZxVWt0WTdJVFJuTXMzRXRvWWlxSTBFNEtGV2lDUEpFdHFTSjJYNEdJZkg2dnlmcXhkdlVVWGZ0OUoxcDZkVy1Sbnozd2hiS3BmYXhRWUNRQjQzdG95MnRGaVhlTlFYa2ZiVVhCeXR2ZHJRWGdHUFRUZjN2dEdaOUhvZ19OeU5iSW13?oc=5",
+   "published_utc": "2026-12-28T02:04:15+00:00",
+   "title_original": "日銀１２月会合「主な意見」公表、「引き締めゾーンまでまだ相当な距離がある」 (読売新聞オンライン)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9533d5e4f525c817"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52096,41 +52132,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b4f73a0ed4a72f52"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we preparing for “Ueda Shock 2”? (TBS CROSS DIG with Bloomberg)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mZ21HbENuMThzSkNBQmxqRFYtZTdKMFN6NGpLREZydEF0bDlWWGVoeUVHTlV2dnBmdjIxOV9kWWVXQ3VpOE83b3VHS1ZSRnlGem5IcUVMRnd6VVVnU3J6bWRlZWhWd2I0MXludlFsWE5qeGJHc1gyY1BWWm5FUG8?oc=5",
-   "published_utc": "2026-12-07T03:38:14+00:00",
-   "title_original": "日銀が政府に利上げ「伝達」報道の読み方 〜 「植田ショック2」への備えか（TBS CROSS DIG with Bloomberg）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d6dee8318eb2137e"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합인포맥스",
-   "title_en": "Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…consumption is limited” |",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zTGw3cDFFaFRFd2VmMlR6aEtfZW1oS3BqM0JJLVAzbkhLYXE5dUZWZG95TGRMWmhmNlVXLWNWMjhvRmp3TFJIN01xTEp1NWt3N3BGNHVGamhZelpoZ1JvR1VCX3MxeVVxeWNYMTFTYVdHUlBD?oc=5",
-   "published_utc": "2026-12-07T03:25:39+00:00",
-   "title_original": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5334475ad312a77"
   },
   {
    "source_id": "manual_ia",

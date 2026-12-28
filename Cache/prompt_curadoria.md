@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T03:12:54.789847+00:00
+Última coleta: 2026-12-28T03:23:09.576484+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1103
+  🇯🇵 Japão          1104
   🇨🇳 China          959
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  657
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [japan] Will the Bank of Japan's rate hike continue in 2027? Prime Minister Takaichi's ``true intentions'' are questio
   - [china] China is no longer a "rule receiver"...The goal of Xi Jinping's "great power diplomacy" as seen in the China-R
   - [japan] Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness
   - [japan] BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [china] Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s shor
   - [korea] Most Asian currencies tread water, South Korean won weakens most
   - [korea] SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule
+  - [japan] ``Main opinions'' announced at the Bank of Japan's December meeting, ``There is still a considerable distance 
   - [japan] ``Main opinions'' released at Bank of Japan's December meeting, ``There is still a considerable distance to th
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
   - [japan] Euro set for worst year since 2015; yen on intervention watch
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Stocks hesitant as US bill to curb China’s chip access casts shadow
   - [korea] [Exclusive] No Care Facilities, and 175 Million Won in Budget Returned ... Has Jangheung County Given Up on We
   - [japan] Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh — Market Talk
-  - [china] CX Daily: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain
-  - [japan] Monetary tightening: “Still a long way off” Bank of Japan members, opinions from December meeting (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T03:12:55+00:00",
+      "published_utc": "2026-12-28T03:23:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
