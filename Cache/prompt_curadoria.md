@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T13:22:48.388043+00:00
+Última coleta: 2026-12-28T13:33:17.412734+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1101
-  🇨🇳 China          973
+  🇯🇵 Japão          1099
+  🇨🇳 China          976
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  645
+  🇰🇷 Coreia do Sul  644
 
 ## O que já está no feed (não repita)
 
+  - [china] Wall Street set to open lower as US bill on AI chips for China and attacks on Cuba rattle investors
+  - [china] Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors
+  - [china] Trump warns chip bill could make Chinese attack on Taiwan inevitable
   - [japan] Yen Falls Amid Rising Fx Intervention Signals
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] China to adjust import tariff rates and tariff lines from 2027
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi held a press conference regarding the U.S. attack on Cuba, etc.
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
-  - [china] Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows
-  - [korea] Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News
-  - [china] China warns of crypto mining malware targeting AI developers
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T13:22:48+00:00",
+      "published_utc": "2026-12-28T13:33:17+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

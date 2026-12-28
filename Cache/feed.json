@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T13:22:48.388043+00:00",
- "collected_at_utc": "2026-12-28T13:22:48.388043+00:00",
+ "generated_at_utc": "2026-12-28T13:33:17.412734+00:00",
+ "collected_at_utc": "2026-12-28T13:33:17.412734+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1101,
-  "china": 973,
+  "japan": 1099,
+  "china": 976,
   "taiwan": 281,
-  "korea": 645
+  "korea": 644
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 59.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T12:30:00+00:00"
+   "newest": "2026-12-28T12:44:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T13:17:15+00:00"
+   "newest": "2026-12-28T13:29:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T12:48:37+00:00"
+   "newest": "2026-12-28T13:06:27+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T22:18:47+09:00"
+   "newest": "2026-12-28T22:22:47+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T13:22:00+00:00"
+   "newest": "2026-12-28T13:32:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1070
+  "ked_global": 1071
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Wall Street set to open lower as US bill on AI chips for China and attacks on Cuba rattle investors",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4830BM:0/",
+   "published_utc": "2026-12-28T13:28:01+00:00",
+   "title_original": "Wall Street deve abrir em baixa com projeto de lei dos EUA sobre chips de IA para China e ataques a Cuba abalando investidores",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "a66ad49b52ed564b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830LC:0-wall-st-set-for-lower-open-as-china-ai-chip-bill-cuba-strikes-rattle-investors/",
+   "published_utc": "2026-12-28T13:27:32+00:00",
+   "title_original": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a16ce7b32e4f7e4b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Trump warns chip bill could make Chinese attack on Taiwan inevitable",
+   "url": "https://www.tradingview.com/news/seekingalpha:3426dcb95094b:0-trump-warns-chip-bill-could-make-chinese-attack-on-taiwan-inevitable/",
+   "published_utc": "2026-12-28T13:20:27+00:00",
+   "title_original": "Trump warns chip bill could make Chinese attack on Taiwan inevitable",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c23ae9829a60d0e3"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -791,7 +842,7 @@
    "id": "d7f9145d8d527370"
   },
   {
-   "source_id": "gn_jp_reuters",
+   "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
@@ -805,7 +856,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d8820c2880b17d3d"
+   "id": "893c88dcbdbdd778"
   },
   {
    "source_id": "tradingview_live",
@@ -1602,24 +1653,6 @@
    "id": "e85b04f8c54ac4f9"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "JGB yield curve steepens in thin trade, market weighs BOJ's rate hike pace",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48308A:0-jgb-yield-curve-steepens-in-thin-trade-market-weighs-boj-s-rate-hike-pace/",
-   "published_utc": "2026-12-28T06:22:00+00:00",
-   "title_original": "JGB yield curve steepens in thin trade, market weighs BOJ's rate hike pace",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3c96e2e61ee5821a"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Yen exchange rate 1 dollar = mid-162 yen level The weakest level of yen since the July intervention",
@@ -1690,23 +1723,6 @@
    "id": "a03659b2ce84409f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds",
-   "url": "https://www.tradingview.com/news/seekingalpha:60caa23d2094b:0-sk-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds/",
-   "published_utc": "2026-12-28T05:59:59+00:00",
-   "title_original": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fd6f03d0d4ba6563"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "중기이코노미",
    "title_en": "Bank of Korea focuses next year's monetary policy on prices and financial stability",
@@ -1724,23 +1740,6 @@
    "live_wire": false,
    "manual": false,
    "id": "11431a0b459495d4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
-   "url": "https://www.tradingview.com/news/seekingalpha:4e11164cd094b:0-japan-retail-sales-slow-to-2-2-y-y-in-november-industrial-production-ticks-up-0-2-m-m/",
-   "published_utc": "2026-12-28T05:31:37+00:00",
-   "title_original": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e83177a075869ea9"
   },
   {
    "source_id": "gn_kr_mk",
