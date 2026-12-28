@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T09:22:51.674590+00:00
+Última coleta: 2026-12-28T09:32:52.640079+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1100
-  🇨🇳 China          968
+  🇯🇵 Japão          1101
+  🇨🇳 China          969
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  653
+  🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
+  - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
   - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [korea] “Impact of Cuba Airstrikes”... Won-Dollar Exchange Rate Tops 1,340 Won
   - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
+  - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch By Reuters
   - [korea] South Korea shares slip on chip export curbs
   - [korea] Why is Samsung Electronics stock sliding today?
   - [japan] Stock price decline Sell orders for semiconductor-related stocks
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Kusuri No Aoki Holdings Co Ltd - To Buy Back Up To 6.02% Of Own Shares Worth 28.5 Billion Yen
   - [japan] Senshu Ikeda Holdings Inc - To Buy Back Up To 0.72% Of Shares Worth 10 Billion Yen
   - [china] Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sen
-  - [japan] US to relax rules on weapons exports to Japan, South Korea
-  - [japan] JGB yield curve steepens in thin trade, market weighs BOJ's rate hike pace
-  - [japan] Yen exchange rate 1 dollar = mid-162 yen level The weakest level of yen since the July intervention
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T09:22:52+00:00",
+      "published_utc": "2026-12-28T09:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

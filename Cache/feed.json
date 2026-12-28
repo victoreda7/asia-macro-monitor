@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T09:22:51.674590+00:00",
- "collected_at_utc": "2026-12-28T09:22:51.674590+00:00",
+ "generated_at_utc": "2026-12-28T09:32:52.640079+00:00",
+ "collected_at_utc": "2026-12-28T09:32:52.640079+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1100,
-  "china": 968,
+  "japan": 1101,
+  "china": 969,
   "taiwan": 279,
-  "korea": 653
+  "korea": 651
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:05:00+00:00"
+   "newest": "2026-12-28T09:21:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T09:06:11+00:00"
+   "newest": "2026-12-28T09:20:06+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T08:52:45+00:00"
+   "newest": "2026-12-28T09:06:11+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T07:41:16+00:00"
+   "newest": "2026-12-28T07:52:30+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T09:21:04+00:00"
+   "newest": "2026-12-28T09:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:40:52+00:00"
+   "newest": "2026-12-28T09:06:17+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:59:10+00:00"
+   "newest": "2026-12-28T07:11:27+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1046
+  "ked_global": 1047
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report",
+   "url": "https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+   "published_utc": "2026-12-28T09:20:06+00:00",
+   "title_original": "China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "311de4865f2c2e82"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -362,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b4e97f5fc07cdc48"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CLTBIcE5MejRIc01DSnRFdTduUTYxb0VjazhfeG1Zc0ZhOUgzYi1pQ3hTWjVnQXdiVTFYTHNGbk5TTTgzSEM4bTkwWUhSMERkTm9WZTE1cWZRbXpicjd0WVdHUXRIUkNZMC1ZME4xSlRBb2hWWHJRa0U3U0VEYmM?oc=5",
+   "published_utc": "2026-12-28T09:06:17+00:00",
+   "title_original": "日銀12月決定会合 今後の利上げに前向きな意見（ABEMA TIMES）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4e54a7a78acb6ce0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -601,6 +635,24 @@
    "live_wire": false,
    "manual": false,
    "id": "60e2f13faba48977"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Risk-sensitive currencies slide on chip worries; yen on intervention watch By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzVjWUpwczRSbXRpY2d0R0U1SGFCSFFncGtrYWpDcFNXTmNQTEVMYW1FRmVNREhPUVZpaVp0ak13YXNwQjdSMlg4T214UVZPS1IwdlhUOXN0dzZET0EwTFVERUFhSTJVQS1uZDNvWk1YRGdsOE9KZmhtRjdCWHY3MW5PZjNtZmpZSi12Z1Z0UHN0MTFEWEVyVHZqcGlsbnFnNUFyenM4b1VhbzM2UVNlUDF3?oc=5",
+   "published_utc": "2026-12-28T07:52:30+00:00",
+   "title_original": "Risk-sensitive currencies slide on chip worries; yen on intervention watch By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc00cd7d212943fe"
   },
   {
    "source_id": "tradingview_live",
@@ -3799,7 +3851,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国经营网",
    "title_en": "The central bank launches 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YmtZd2pZMmVhOUdKUTR0dUllQjc4MExRYzBlbWdJcFRoY0xjMkNRZVdjT1FTQ1h5S0ItVVpUUUFaTldCTXVNUzJpZzZ6dmpkbzlDZ0FFZ210T2R5eWw0VVV3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ec0NndGVlU012UE5ZSHlDMzZlZUtLSzB4NFNObVdiZE1WREdPZmhsMU5oLWJfQTNhWWdGVEtTdkRxQUlDUnZSLUFqSThFTUZkazIwODdGc3BkaFMtaUtNZ2VR?oc=5",
    "published_utc": "2026-12-26T15:36:00+00:00",
    "title_original": "央行开展2000亿元MLF操作",
    "region": "china",
@@ -3811,7 +3863,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ed0ffd819b80b734"
+   "id": "73568df55f008753"
   },
   {
    "source_id": "tradingview_live",
@@ -32772,6 +32824,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "953e92676e46077c"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of the national real estate market from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -33890,23 +33959,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52063,60 +52115,6 @@
    "live_wire": false,
    "manual": false,
    "id": "76b360d9a109c2a4"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "데일리e뉴스",
-   "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
-   "published_utc": "2026-12-07T07:35:02+00:00",
-   "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2e4832cf87e9803"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iaDZfVVZJUVpNUkR2SVJ4UDBjaVJOZmhHWnpndklmaXIwSnBIMGpEOW9PODNsN0JaSG43T2YtSXZaMDBlZi0xZjhsNmNUdDU2UmJfSTM2cHFKMmlXT1lLOENsSHRGRXkzOG5CRFZvZmJHWTkzaFJudkFfaF9uLUU?oc=5",
-   "published_utc": "2026-12-07T07:27:11+00:00",
-   "title_original": "金融政策の具体的な手法は日銀に委ねられるべき＝木原官房長官（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "114f49c799584730"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "세계일보",
-   "title_en": "Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime mortgages… We prefer high interest rates.”",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Za2ozaFFtR0hPaTk4RzhFaFZFRmdRc3ZKNGlkTW5idjQ1dmNZeG1XQTI3VjFMVkQ4WlBXcEg5alVCWGpVWWtoZHg3LXUtNFRJ0gFUQVVfeXFMTkFqdnJjLVBaRGJFR01kZUpSU0pHcGNQY1NHcXNPT2pSYU1WRzBzdWhJRmgxdF84UGRsSVZteUhGWFBvX1Y1SUhEaXlzOTZCUTJDQVll?oc=5",
-   "published_utc": "2026-12-07T07:20:42+00:00",
-   "title_original": "김진일 한은 금통위원 “서브프라임 모기지 실수 반복 안 돼…고금리 선호”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2bd9209a6583dd44"
   },
   {
    "source_id": "manual_ia",
