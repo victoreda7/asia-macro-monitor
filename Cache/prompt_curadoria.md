@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T12:33:08.251794+00:00
+Última coleta: 2026-12-28T12:43:30.007284+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1100
-  🇨🇳 China          972
+  🇯🇵 Japão          1101
+  🇨🇳 China          973
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  647
+  🇰🇷 Coreia do Sul  645
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [china] US stock futures dip as China chip curbs, strikes on Cuba weigh
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
+  - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [japan] Food prices will rise for more than 20,000 items in 2026 for the second consecutive year, with price hikes occ
   - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
+  - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News
   - [china] China warns of crypto mining malware targeting AI developers
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
-  - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
-  - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T12:33:08+00:00",
+      "published_utc": "2026-12-28T12:43:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
