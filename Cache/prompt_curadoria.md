@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T18:33:08.643757+00:00
+Última coleta: 2026-12-28T18:42:52.529637+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1094
-  🇨🇳 China          985
-  🇹🇼 Taiwan         280
+  🇨🇳 China          984
+  🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  641
 
 ## O que já está no feed (não repita)
 
+  - [china] How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com
+  - [taiwan] Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia
   - [china] It's not just chips - how new controls on exports to China could hit the broader AI trade
   - [china] China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
@@ -25,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
+  - [china] Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation
   - [china] See what's in the bill that restricts China's access to chips and that Trump will let become law
   - [china] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
-  - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
-  - [china] Soybeans fall as Trump warns chip law to harm US-China relations
-  - [japan] Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T18:33:08+00:00",
+      "published_utc": "2026-12-28T18:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

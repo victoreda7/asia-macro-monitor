@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T18:33:08.643757+00:00",
- "collected_at_utc": "2026-12-28T18:33:08.643757+00:00",
+ "generated_at_utc": "2026-12-28T18:42:52.529637+00:00",
+ "collected_at_utc": "2026-12-28T18:42:52.529637+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1094,
-  "china": 985,
-  "taiwan": 280,
+  "china": 984,
+  "taiwan": 281,
   "korea": 641
  },
- "elapsed_s": 50.8,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
    "newest": "2026-12-28T18:24:45+00:00"
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T11:52:45+00:00"
+   "newest": "2026-12-28T14:26:49+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T18:30:37+00:00"
+   "newest": "2026-12-28T18:34:03+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T18:30:00+00:00"
+   "newest": "2026-12-28T18:37:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1101
+  "ked_global": 1102
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com",
+   "url": "https://www.tradingview.com/news/DJN_DN20261228002970:0-how-tighter-china-chip-rules-could-actually-help-bloom-energy-stock-barrons-com/",
+   "published_utc": "2026-12-28T18:36:00+00:00",
+   "title_original": "How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "31a85313b0947777"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+   "url": "https://www.tradingview.com/news/gurufocus:b9967aaf8094b:0-cathie-wood-buys-9-million-in-tsmc-stock-trims-tesla-and-nvidia/",
+   "published_utc": "2026-12-28T18:29:42+00:00",
+   "title_original": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7c8393c232b60755"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "MarketWatch",
@@ -467,7 +501,7 @@
    "id": "2af232105c5dedd5"
   },
   {
-   "source_id": "gn_kr_reuters",
+   "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
@@ -481,7 +515,24 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "fc7753ae542897e1"
+   "id": "623acd90515a10a0"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVEgxNVVEN1ZLRXYzNkNnTENLQjE0bVo4LUpfanRuRGFQT2xGNTZKdXZQR3pBY2NBMEZHSXVkU1dNZFVPSFpsa0RMZzdiUGhQLTdsTjhWTG1GTC05N010SC1hTVhaWXFJdDllWWFEV25tcjdEd3JnWjBYWHF4dzZoRDRnUUFQa0oyU19OUW81aDZ2SmpmWFZSeTJYNFlFZ19LNjVkbFZCeUJOMDY3bGlyaEdJNA?oc=5",
+   "published_utc": "2026-12-28T16:47:16+00:00",
+   "title_original": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc004973f2794f73"
   },
   {
    "source_id": "tradingview_live",
@@ -1425,23 +1476,6 @@
    "id": "232a101d9ff5cee4"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z0IG:0-russian-oil-exports-beyond-china-india-remain-limited-in-2026-despite-new-market-plans-lseg-data-shows/",
-   "published_utc": "2026-12-28T08:51:48+00:00",
-   "title_original": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "47d26f9d4e4e8826"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News",
@@ -1457,23 +1491,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6139184369c24a88"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Cointelegraph",
-   "title_en": "China warns of crypto mining malware targeting AI developers",
-   "url": "https://www.tradingview.com/news/cointelegraph:b0a958e72094b:0-china-warns-of-crypto-mining-malware-targeting-ai-developers/",
-   "published_utc": "2026-12-28T08:33:45+00:00",
-   "title_original": "China warns of crypto mining malware targeting AI developers",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "34f790f58b032cf4"
   },
   {
    "source_id": "investing_live",
@@ -5117,8 +5134,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -5131,7 +5148,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -5152,8 +5169,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -5166,7 +5183,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -5487,8 +5504,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -5503,7 +5520,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5627,8 +5644,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -5642,7 +5659,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -5946,8 +5963,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -5961,7 +5978,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5998,8 +6015,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -6013,7 +6030,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -7876,8 +7893,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -7891,7 +7908,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8911,8 +8928,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -8927,7 +8944,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52094,23 +52111,6 @@
    "live_wire": true,
    "manual": false,
    "id": "023a8283a397db24"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China pledges to modernise factories as US trade truce nears expiry",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
-   "published_utc": "2026-12-07T10:02:58+00:00",
-   "title_original": "China pledges to modernise factories as US trade truce nears expiry",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "93afb940e159f5e0"
   },
   {
    "source_id": "manual_ia",
