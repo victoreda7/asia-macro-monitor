@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T00:43:07.919874+00:00
+Última coleta: 2026-12-28T00:50:51.529030+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump won’t sign China AI chip bill but will let it become law
   - [korea] The Bank of Korea "determines the timing and speed of base interest rate increase depending on internal and ex
   - [japan] The Bank of Japan and monetary policy continue to be affected by exchange rates (main opinions) (current event
   - [korea] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
@@ -24,7 +25,6 @@ Total: 3000 manchetes
   - [japan] Interest Rate (December 25 2026)
   - [japan] JAPAN NOV RETAIL SALES Y/Y GAINS WEIGHED BY FALLS IN DEPARTMENT STORE, MACHINERY EQUIPMENT
   - [japan] Japan factory output, retail sales miss forecasts in Nov
-  - [china] Trump won’t sign China AI chip bill but will let it become law
   - [japan] Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation — Market Talk
   - [japan] BOJ debated inflationary impact of weak yen, December meeting summary shows
   - [japan] Japan Retail Sales Climb 2.2% On Year In November
@@ -50,10 +50,10 @@ Total: 3000 manchetes
   - [japan] Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026
   - [china] U.S. stock futures dip as Trump lets China AI chip bill become law
   - [china] Trump says China export controls bill will become law without his signature
+  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [china] Weekly Recap: Wen's Foodstuff plans 3–5 billion yuan spend and names Vietnam first foreign market
   - [taiwan] Weekly Recap: TSMC forecasts fourth-quarter revenue and schedules January results
   - [japan] Japan Industrial Production Data Due On Monday
-  - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
   - [japan] Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending 
   - [china] Trump says he won’t sign China chip bill but will let it become law
   - [china] Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T00:43:08+00:00",
+      "published_utc": "2026-12-28T00:50:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
