@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T08:22:53.533701+00:00
+Última coleta: 2026-12-28T08:32:53.931248+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1102
@@ -17,10 +17,14 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
+  - [korea] Hnk Machine Tool Wins 7 Billion Won Order
+  - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [china] Trump will not sign China AI chip bill but will let it become law
   - [korea] Construction, manufacturing jobs shrink amid automation, weak domestic demand
   - [china] Trump Signals He’ll Allow China Chip Curbs to Become Law
+  - [korea] “Impact of Cuba Airstrikes”... Won-Dollar Exchange Rate Tops 1,340 Won
   - [china] Key facts: NVIDIA China licenses barred Jan. 1; revenue up 103%; House passed export bill
   - [korea] South Korea shares slip on chip export curbs
   - [korea] Why is Samsung Electronics stock sliding today?
@@ -31,12 +35,15 @@ Total: 3000 manchetes
   - [japan] Japan's November oil imports rise 5.3% y/y as US shipments surge
   - [china] U.S. stock futures fall as Trump lets China AI chip bill become law
   - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
+  - [japan] Stocks falter on chip worries; yen hits five-month low By Reuters
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
+  - [japan] BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses
+  - [japan] ``Sun Moni'' announcer Takako Zenba has questions about the emotional criticism of the Takaichi administration
   - [korea] Seoul shares fall over 2 pct on chip export curb woes
   - [korea] (URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes
   - [japan] Kusuri No Aoki Holdings Co Ltd - To Buy Back Up To 6.02% Of Own Shares Worth 28.5 Billion Yen
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [china] Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
   - [korea] SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds
   - [japan] Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M
-  - [korea] Incheon Handball Veteran Shim Jae-bok Starts Coaching, Calls Star a Guide
-  - [taiwan] The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal t
-  - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
-  - [china] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, S
-  - [china] Rising Chinese import prices threaten Europe’s cheap goods dividend
-  - [china] China puts brakes on infrastructure spending splurge
-  - [china] ``Tax revenues are rapidly increasing'' in China amid economic slowdown... Background to the shocking tighteni
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T08:22:53+00:00",
+      "published_utc": "2026-12-28T08:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
