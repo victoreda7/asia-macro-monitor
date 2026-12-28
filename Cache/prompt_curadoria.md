@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T22:02:51.882597+00:00
+Última coleta: 2026-12-28T22:12:50.971748+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] How did Germany end up importing more machinery from China than it exports?
+  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
   - [china] SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns
   - [taiwan] TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint
@@ -34,7 +35,6 @@ Total: 3000 manchetes
   - [china] Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today
   - [china] Wall St falls as China chip bill, Cuba strikes rattle markets
   - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
-  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
   - [china] Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T22:02:52+00:00",
+      "published_utc": "2026-12-28T22:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
