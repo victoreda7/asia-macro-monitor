@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T14:13:03.895510+00:00
+Última coleta: 2026-12-28T14:22:53.838728+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [china] Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns
   - [china] Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions
   - [china] Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Tightens Corporate Payment Controls Following Cyberattacks
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
   - [japan] Prime Minister Takaichi held a press conference regarding the U.S. attack on Cuba, etc.
-  - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T14:13:04+00:00",
+      "published_utc": "2026-12-28T14:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
