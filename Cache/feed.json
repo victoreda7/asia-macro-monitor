@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T05:43:03.663304+00:00",
- "collected_at_utc": "2026-12-28T05:43:03.663304+00:00",
+ "generated_at_utc": "2026-12-28T05:52:52.912058+00:00",
+ "collected_at_utc": "2026-12-28T05:52:52.912058+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1106,
   "china": 962,
-  "taiwan": 279,
-  "korea": 653
+  "taiwan": 280,
+  "korea": 652
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T03:24:00+00:00"
+   "newest": "2026-12-28T05:42:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T02:18:54+00:00"
+   "newest": "2026-12-28T05:36:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T05:30:35+00:00"
+   "newest": "2026-12-28T05:48:04+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:00:00+00:00"
+   "newest": "2026-12-28T03:38:48+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T05:40:00+00:00"
+   "newest": "2026-12-28T05:48:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:21:16+00:00"
+   "newest": "2026-12-28T05:37:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:43:00+00:00"
+   "newest": "2026-12-28T05:23:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:22:24+00:00"
+   "newest": "2026-12-28T05:44:07+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1023
+  "ked_global": 1024
  },
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
+   "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+   "published_utc": "2026-12-28T05:36:23+00:00",
+   "title_original": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4550e6095a13879"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -379,6 +397,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1307fe98d0e845b4"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The stock market crash drags down the consumer confidence index for three consecutive drops. Scholars reveal the 2 variables of AI export next year.",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBMlNLTXVzUFNpU1pEcXA4MlBHQXNtNlBIdWFaMnB2UUtXWDNFWWltRG5HdGR6Uml6ZTVJMU1jX3N3a1o0LVNZZVpzdzlybE9JenE1SkNhTlZzSDlzb3c?oc=5",
+   "published_utc": "2026-12-28T05:23:00+00:00",
+   "title_original": "股災拖累消費者信心指數連3降 學者揭明年AI出口2變數",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "be1a9e8db114562b"
   },
   {
    "source_id": "tradingview_live",
@@ -1060,23 +1095,6 @@
    "live_wire": true,
    "manual": false,
    "id": "adc34cadd33b082c"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Euro set for worst year since 2015; yen on intervention watch",
-   "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
-   "published_utc": "2026-12-28T02:00:36+00:00",
-   "title_original": "Euro set for worst year since 2015; yen on intervention watch",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "66c9a4939e8e7a08"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52109,23 +52127,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a368b0f1edc964a3"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "S. Korea's economy projected to grow 3.9 pct in 2027, but non-chip growth at 1.6 pct",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hdTg0YThIM21FcExyWWVVVHVaeU8xN090c1BYUVZuQngwUDhXVjYxeExEV2tNLURLNHR2TGl2Tm1pdjVrVVpfQW5pUUlkNUkzMzFVeUpTMk9BZw?oc=5",
-   "published_utc": "2026-12-07T05:28:42+00:00",
-   "title_original": "S. Korea's economy projected to grow 3.9 pct in 2027, but non-chip growth at 1.6 pct",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1ffd4ce10e9f80b4"
   },
   {
    "source_id": "manual_ia",
