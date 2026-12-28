@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T19:42:55.887449+00:00
+Última coleta: 2026-12-28T19:53:17.594304+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          985
+  🇯🇵 Japão          1094
+  🇨🇳 China          986
   🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  640
 
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [korea] SK hynix Stock Falls 3.7% With Its 20 Trillion Won Buyback Finished
   - [china] IonQ Stock Slides on China Chip Law Pressure
   - [china] Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today
+  - [china] Wall St falls as China chip bill, Cuba strikes rattle markets
   - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Battered yen draws record deposits in South Korea
   - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
-  - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T19:42:56+00:00",
+      "published_utc": "2026-12-28T19:53:17+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
