@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T04:12:54.910787+00:00",
- "collected_at_utc": "2026-12-28T04:12:54.910787+00:00",
+ "generated_at_utc": "2026-12-28T04:22:52.005493+00:00",
+ "collected_at_utc": "2026-12-28T04:22:52.005493+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1104,
-  "china": 960,
-  "taiwan": 281,
+  "japan": 1106,
+  "china": 959,
+  "taiwan": 280,
   "korea": 655
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T00:35:58+00:00"
+   "newest": "2026-12-28T04:16:25+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T21:12:56+00:00"
+   "newest": "2026-12-26T01:21:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T01:30:00+00:00"
+   "newest": "2026-12-28T03:56:10+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T03:20:08+00:00"
+   "newest": "2026-12-28T04:15:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T04:12:01+00:00"
+   "newest": "2026-12-28T04:16:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T03:00:18+00:00"
+   "newest": "2026-12-28T04:14:54+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T08:54:38+00:00"
+   "newest": "2026-12-28T04:09:52+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:33:00+00:00"
+   "newest": "2026-12-28T04:09:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1014
+  "ked_global": 1015
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from December meeting of the Bank of Japan (Mainichi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cnZNeU5yVjVyRzZzRXdvQ25xM2lQcTBPSjRMNGpWX2toR0VHcjkxU2xVTVZsTXVOLW1JeEJUSENQTERsVjVRdDFlUWNLNFY5WlMxczlUNUdlUkRTMG9LMlc3dFBRaDVaNHdpZUxXVG1KS3JzczhqNHBhNVN2Ync?oc=5",
+   "published_utc": "2026-12-28T04:14:54+00:00",
+   "title_original": "米欧中央銀行の利上げによる円安を懸念 日銀12月会合主な意見（毎日新聞）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9c423cff53e658a4"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Gov't dismisses allegations over motives behind BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XTGJGSGNwb3NjNThCYjVHTUtrZklTZTF3bUh6dm1HQ01zU2t2Y1hSZ2I3NlVmOEJEb3NsTUYwMFNoV05DbmNYYlFQSEhPbG94amw1d1NXcmI1dw?oc=5",
+   "published_utc": "2026-12-28T04:09:52+00:00",
+   "title_original": "Gov't dismisses allegations over motives behind BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1bea7df6f855232f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -521,6 +556,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8af769fe02ea22be"
+  },
+  {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi held a press conference regarding the resignation of Minister of Education, Culture, Sports, Science and Technology Seki",
+   "url": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html",
+   "published_utc": "2026-12-28T02:30:00+00:00",
+   "title_original": "高市総理は関文部科学大臣の辞任等についての会見を行いました",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d9a41ada4514bb3f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52075,58 +52127,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe1c60862309c9a5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "On February 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EaFI2ZHpidFBza2plNF9qWE4tNHAxZlhudXVHcGFBZTNxbXl4X0hYNjU5aTExVU9nMFc1VTFFdnhTT3lNUzJLZkdra2s?oc=5",
-   "published_utc": "2026-12-07T04:48:46+00:00",
-   "title_original": "2月7日央行开展3045亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1dad753dc581e864"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXFERkFiXzFtRFNyUGFtODE2dmp3R2RoQTg4aU5FQjQtbjEyVWNtNTBnRzdhLVAtc0hSLUMwODBJWm1TZ0VHMUJFcHE2cnQ0aTR0RHMwMGRIVlF2c2lIYjdra05GbmZ1aGlYNHhObHcxOGZKanVaUFJEYzJOQk5odWtyckV5WDBZM2I3UnVCSnhOU0VTOWp5TzRmUlR4Zw?oc=5",
-   "published_utc": "2026-12-07T04:39:00+00:00",
-   "title_original": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dd10a57d60486bd7"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkU5UHVTcXlfSEh3cjkxb2NqTWNlbE9KN0hhQ2ZXazRWMGpvQ1pBLUhpMFpLZTE3ODNFdG1jc0g2VThDUjdGSG9XWFhoX0loelBTTV9NdWxkVGYxaV8wZzV6bVlLcWRhQXQ5WUh6NWFYbURPMVp2dG9wcnZTdFBmYjlnaEZTTTFjUkNWYVczbGdwWFlN?oc=5",
-   "published_utc": "2026-12-07T03:59:18+00:00",
-   "title_original": "SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c63054c3b8125823"
   },
   {
    "source_id": "manual_ia",

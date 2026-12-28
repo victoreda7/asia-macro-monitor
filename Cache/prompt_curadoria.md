@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T04:12:54.910787+00:00
+Última coleta: 2026-12-28T04:22:52.005493+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1104
-  🇨🇳 China          960
-  🇹🇼 Taiwan         281
+  🇯🇵 Japão          1106
+  🇨🇳 China          959
+  🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
+  - [korea] Gov't dismisses allegations over motives behind BOK relocation
   - [china] China's yuan dips as US chip export bill weighs on sentiment
   - [korea] South Korea shares slip on chip export curbs
   - [japan] Stock prices fall, sell orders for semiconductor-related stocks
@@ -27,6 +29,7 @@ Total: 3000 manchetes
   - [japan] BOJ's Summary of Opinions Supports Continued Rate Increases — Market Talk
   - [japan] ``There is a big risk of not raising interest rates.'' Bank of Japan ``Main opinion'' ``We are still a long wa
   - [korea] Six Institutions, Including the BOK and KDIC, to Join Forces Against Relocation to Regional Areas
+  - [japan] Prime Minister Takaichi held a press conference regarding the resignation of Minister of Education, Culture, S
   - [japan] “There is a big risk of not raising interest rates” Bank of Japan releases “main opinions” from December monet
   - [japan] Yen briefly hits 5-month low after BOJ policy signals
   - [japan] The summary of the opinions of the Bank of Japan's December meeting was released. Members are worried that the
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y2.6T Of 10-year Govt Bonds Jan 5
   - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net investment of 38 bill
   - [china] Announcement of the National Bureau of Statistics on the final verification of GDP in 2025
-  - [japan] Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers
-  - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Jan 7
-  - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 5
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T04:12:55+00:00",
+      "published_utc": "2026-12-28T04:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
