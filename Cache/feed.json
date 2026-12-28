@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T11:32:49.630960+00:00",
- "collected_at_utc": "2026-12-28T11:32:49.630960+00:00",
+ "generated_at_utc": "2026-12-28T11:42:50.792299+00:00",
+ "collected_at_utc": "2026-12-28T11:42:50.792299+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -18,7 +18,7 @@
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:37:00+00:00"
+   "newest": "2026-12-28T10:46:54+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,9 +65,9 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 25,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-28T11:18:00+00:00"
+   "newest": "2026-12-28T11:35:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T11:29:51+00:00"
+   "newest": "2026-12-28T11:35:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:10:57+00:00"
+   "newest": "2026-12-28T10:56:26+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T07:00:13+00:00"
+   "newest": "2026-12-28T09:01:07+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T11:31:46+00:00"
+   "newest": "2026-12-28T11:41:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T05:39:20+00:00"
+   "newest": "2026-12-28T01:59:39+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1059
+  "ked_global": 1060
  },
  "items": [
   {
@@ -604,24 +604,6 @@
    "id": "d7f9145d8d527370"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByeXVxZVhlUUV6dlN6RjFOMEFEU1lWXzFtZDJnYVc4a284UUNrV0o5SkVnZGtYaTJVXzM3Q3NESF9xbGl1amxMZVZSYV9fU0MyZ21QeGVCM3V5aWJCSjZXNndTUEh2dw?oc=5",
-   "published_utc": "2026-12-28T09:32:14+00:00",
-   "title_original": "央行将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b88e412637082df1"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's November net gold imports via Hong Kong fall 17.8% m/m",
@@ -671,6 +653,24 @@
    "live_wire": true,
    "manual": false,
    "id": "311de4865f2c2e82"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByeXVxZVhlUUV6dlN6RjFOMEFEU1lWXzFtZDJnYVc4a284UUNrV0o5SkVnZGtYaTJVXzM3Q3NESF9xbGl1amxMZVZSYV9fU0MyZ21QeGVCM3V5aWJCSjZXNndTUEh2dw?oc=5",
+   "published_utc": "2026-12-28T09:18:19+00:00",
+   "title_original": "央行将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b88e412637082df1"
   },
   {
    "source_id": "nhk_economy",
@@ -2045,6 +2045,23 @@
    "id": "1ca149ed843d9c46"
   },
   {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "published_utc": "2026-12-28T02:10:23+00:00",
+   "title_original": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "623acd90515a10a0"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Bank of Japan wary of upside risk of inflation, need to raise interest rates going forward",
@@ -2304,6 +2321,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4eaff294026b8318"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXFDVHQwWHdWbFJ2Q1REb3lmSmUzQVZodU0xQXJZc0lrZVA1bFhRa2FTWUZHeF9wdUpYWjNZZ09KRDF2VHlhSl9HeFJreVdkRDhLQzJDN1pwbXpNLVhzU21rM0JQUjNCTzlwWTFHQWYtbldWNTVNQ1ZEYWtNSmlZLTV5a1BIOUx2SXdaTGxRWlVrRUVlOHBlX0N2d1JHUFNSTExhZEVVSlZLcVVYZHdKbkFWNA?oc=5",
+   "published_utc": "2026-12-28T01:25:00+00:00",
+   "title_original": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a038b7e89a90d42"
   },
   {
    "source_id": "nikkei_asia",
@@ -52081,42 +52115,6 @@
    "live_wire": false,
    "manual": false,
    "id": "09a82cca2f46fb1c"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%",
-   "url": "https://www.koreaherald.com/article/10961666",
-   "published_utc": "2026-12-07T08:20:20+00:00",
-   "title_original": "Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fcf7672bb728a2cc"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Topics on Yahoo! Comments] \"Relationship between Bank of Japan interest rate hikes and active fiscal policy\" and \"Impact of interest rate hikes on fiscal management\" - Attention is focused on the adjustment of monetary policy and fiscal policy",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlcnd3YmlSOFZjMzlPS1l6Z2hEZlNuMVctVzBwNmE4cHhRSHlMd0diVmd5LUlMSXVYQ3JZNWZrcXlOOTBNMm9rQXU3X0Q0cTF6NUprbTZUakFuTURYYVFkejVibTIxejE4TlozZHZWckI0ZmlTTzRrV1lUdVBrX28?oc=5",
-   "published_utc": "2026-12-07T08:19:55+00:00",
-   "title_original": "【ヤフコメで話題】「日銀利上げと積極財政の関係」「利上げが財政運営に与える影響」 - 金融政策と財政政策の調整に注目集まる",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9312cd9b649ceca6"
   },
   {
    "source_id": "manual_ia",
