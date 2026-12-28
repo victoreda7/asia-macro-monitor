@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T05:52:52.912058+00:00
+Última coleta: 2026-12-28T06:02:54.325333+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1106
-  🇨🇳 China          962
+  🇯🇵 Japão          1104
+  🇨🇳 China          964
   🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  652
 
@@ -24,6 +24,8 @@ Total: 3000 manchetes
   - [japan] BOJ December summary signals backing for further rate hikes while urging caution above 1.5%
   - [china] Trump will not sign China AI chip bill but will let it become law
   - [china] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, S
+  - [china] Rising Chinese import prices threaten Europe’s cheap goods dividend
+  - [china] China puts brakes on infrastructure spending splurge
   - [china] ``Tax revenues are rapidly increasing'' in China amid economic slowdown... Background to the shocking tighteni
   - [china] Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules
   - [china] China and Hong Kong stocks drop on US chip curb jitters
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] On December 28, the central bank launched a 56 billion yuan overnight reverse repurchase operation.
   - [china] Weekly Liquidity Observation | As New Year’s Eve approaches, attention will be paid to the central bank’s shor
   - [korea] Most Asian currencies tread water, South Korean won weakens most
-  - [korea] SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule
-  - [korea] Samsung Elec, SK hynix start week lower on U.S. chip curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T05:52:53+00:00",
+      "published_utc": "2026-12-28T06:02:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

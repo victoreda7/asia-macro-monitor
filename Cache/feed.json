@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T05:52:52.912058+00:00",
- "collected_at_utc": "2026-12-28T05:52:52.912058+00:00",
+ "generated_at_utc": "2026-12-28T06:02:54.325333+00:00",
+ "collected_at_utc": "2026-12-28T06:02:54.325333+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1106,
-  "china": 962,
+  "japan": 1104,
+  "china": 964,
   "taiwan": 280,
   "korea": 652
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,15 +57,15 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 206,
+   "count": 208,
    "error": "",
-   "newest": "2026-12-28T02:39:01+00:00"
+   "newest": "2026-12-28T05:54:20+00:00"
   },
   {
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": "",
    "newest": "2026-12-27T08:23:00+00:00"
   },
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T03:38:48+00:00"
+   "newest": "2026-12-28T02:00:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T12:37:00+09:00"
+   "newest": "2026-12-28T12:36:08+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T05:48:10+00:00"
+   "newest": "2026-12-28T06:00:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T23:24:38+00:00"
+   "newest": "2026-12-28T05:55:31+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1024
+  "ked_global": 1025
  },
  "items": [
   {
@@ -465,6 +465,40 @@
    "live_wire": true,
    "manual": false,
    "id": "450eac1c4b9c35eb"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+   "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54",
+   "published_utc": "2026-12-28T05:00:02+00:00",
+   "title_original": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6f24ddfb2e8ad239"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China puts brakes on infrastructure spending splurge",
+   "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af",
+   "published_utc": "2026-12-28T05:00:02+00:00",
+   "title_original": "China puts brakes on infrastructure spending splurge",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2016d07de774417b"
   },
   {
    "source_id": "toyo_keizai",
@@ -1112,6 +1146,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9c3f018fc53e0a54"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Euro set for worst year since 2015; yen on intervention watch",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+   "published_utc": "2026-12-28T01:56:28+00:00",
+   "title_original": "Euro set for worst year since 2015; yen on intervention watch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f10e8f69bc62977a"
   },
   {
    "source_id": "tradingview_live",
@@ -52075,58 +52126,6 @@
    "live_wire": false,
    "manual": false,
    "id": "397583eb7b50062d"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Finance Minister Katayama: Support money “Up to 280,000 yen per year will be considered for eligible households when fully introduced”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87509",
-   "published_utc": "2026-12-07T05:38:00+00:00",
-   "title_original": "片山財務相 支援金“本格導入時 対象世帯に最大年28万円検討”",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6677842858eb6b6a"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Deputy Governor Uchida to speak in Maebashi in January, first time to attend local meeting since July 2025 (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS2h4NktVV3h5YjFVdFREak5MN29wTGROdWRqdUYyQ0ZZaWthZVRuMDRpb3VvWGNyb3Q4NTFVTTJmNk8xMVMydnhtZFM5YlJZTVJrclpkM0YxRF82bGh0UVhDSFBJWG52OXZGbWZwQ0Z6Q0hsTXRLNVRLanpncDQ?oc=5",
-   "published_utc": "2026-12-07T05:32:04+00:00",
-   "title_original": "内田日銀副総裁、1月に前橋で発言機会 地方懇談出席は25年7月以来（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "38ed300c2d32bc46"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Deputy Governor Uchida attends Gunma Prefecture Financial and Economic Meeting on January 12th = Bank of Japan (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS2h4NktVV3h5YjFVdFREak5MN29wTGROdWRqdUYyQ0ZZaWthZVRuMDRpb3VvWGNyb3Q4NTFVTTJmNk8xMVMydnhtZFM5YlJZTVJrclpkM0YxRF82bGh0UVhDSFBJWG52OXZGbWZwQ0Z6Q0hsTXRLNVRLanpncDQ?oc=5",
-   "published_utc": "2026-12-07T05:32:04+00:00",
-   "title_original": "内田副総裁、1月12日に群馬県金融経済懇談会に出席＝日銀（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a368b0f1edc964a3"
   },
   {
    "source_id": "manual_ia",
