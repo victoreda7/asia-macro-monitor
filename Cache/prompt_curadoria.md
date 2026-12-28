@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T21:02:50.458311+00:00
+Última coleta: 2026-12-28T21:12:54.713592+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          986
-  🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  640
+  🇯🇵 Japão          1093
+  🇨🇳 China          985
+  🇹🇼 Taiwan         281
+  🇰🇷 Coreia do Sul  641
 
 ## O que já está no feed (não repita)
 
+  - [china] SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns
+  - [taiwan] TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint
   - [china] Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite
   - [china] Project reformulates the export of chips by the USA and restricts the sale of equipment to China
   - [china] How China Can Hit Back at US Over New AI Chip Curbs
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China to adjust import tariff rates and tariff lines from 2027
   - [japan] Dollar strengthens amid shaky sentiment, yen on intervention watch
   - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
-  - [japan] Battered yen draws record deposits in South Korea
-  - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T21:02:50+00:00",
+      "published_utc": "2026-12-28T21:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
