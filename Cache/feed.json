@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T01:32:51.557113+00:00",
- "collected_at_utc": "2026-12-28T01:32:51.557113+00:00",
+ "generated_at_utc": "2026-12-28T01:42:53.342266+00:00",
+ "collected_at_utc": "2026-12-28T01:42:53.342266+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1098,
-  "china": 961,
+  "japan": 1096,
+  "china": 963,
   "taiwan": 285,
   "korea": 656
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 204,
+   "count": 205,
    "error": "",
-   "newest": "2026-12-27T23:35:47+00:00"
+   "newest": "2026-12-28T01:31:51+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T01:24:36+00:00"
+   "newest": "2026-12-28T01:30:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T07:58:55+00:00"
+   "newest": "2026-12-28T01:34:22+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T10:22:00+09:00"
+   "newest": "2026-12-28T10:33:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-26T15:36:00+00:00"
+   "newest": "2026-12-28T01:30:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T01:31:33+00:00"
+   "newest": "2026-12-28T01:40:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T10:00:00+09:00"
+   "newest": "2026-12-28T10:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 998
+  "ked_global": 999
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON",
+   "url": "https://www.tradingview.com/news/dpa_afx:3c2a90f5730b6:0-china-pboc-conducts-cny56-bln-via-o-n-reverse-repo-mon/",
+   "published_utc": "2026-12-28T01:40:47+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "159398c3c7e387ea"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004",
+   "url": "https://www.tradingview.com/news/dpa_afx:0dc57ec8ac3ea:0-china-sets-yuan-central-parity-at-6-7017-mon-vs-6-7004/",
+   "published_utc": "2026-12-28T01:38:30+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "330fda2eff082b63"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -415,6 +449,41 @@
    "id": "0d7ea18c00cb2348"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net investment of 38 billion yuan that day_Company News_Finance",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QQURyc3FBelpfdVl4WmJSallTejk3aUNxdk1PMHlIb3NYSlRWMVVMcVpPR0NtYTlsWTRmRzN0RW41Q2UwbHhqVUd1VHZKV01zVnh6ZXJMT1c2ekU5UWlLNw?oc=5",
+   "published_utc": "2026-12-28T01:30:00+00:00",
+   "title_original": "中国央行开展560亿元隔夜逆回购当日净投放380亿元_公司新闻_财经",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cebf3cd80b6cf3f9"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Announcement of the National Bureau of Statistics on the final verification of GDP in 2025",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fSk5vdTdHQnBDMUFHdzVjdEVBMEF1MGtTbHVUQTExT0R3enpYSWJZM3ZKT19sbURDUUpaTS1zdDdfcGYyN2RYYTBDVS1lRUdoVU1kaWxVUjBRdC15Tkl1eXotelo2NGR5NXVzeEhJcw?oc=5",
+   "published_utc": "2026-12-28T01:30:00+00:00",
+   "title_original": "国家统计局关于2025年国内生产总值最终核实的公告",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3119d84f9a742817"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Japan MOF To Auction Y3.0T Of TD-Bills Jan 7",
@@ -464,23 +533,6 @@
    "live_wire": true,
    "manual": false,
    "id": "eb0bbc675fe02291"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Trump will not sign China AI chip bill but will let it become law",
-   "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
-   "published_utc": "2026-12-28T01:18:47+00:00",
-   "title_original": "Trump will not sign China AI chip bill but will let it become law",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "65470a4fa1937cd6"
   },
   {
    "source_id": "nikkei_asia",
@@ -1240,6 +1292,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2de793da1e129993"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Trump will not sign China AI chip bill but will let it become law",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48205X:0-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
+   "published_utc": "2026-12-27T21:53:08+00:00",
+   "title_original": "Trump will not sign China AI chip bill but will let it become law",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8cfe65a464e09600"
   },
   {
    "source_id": "tradingview_live",
@@ -9748,7 +9817,7 @@
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3dw?oc=5",
    "published_utc": "2026-12-23T14:00:06+00:00",
    "title_original": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
    "region": "china",
@@ -9760,7 +9829,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "0ab1f65c6fecdab7"
+   "id": "ed75eba14fad4ec1"
   },
   {
    "source_id": "nhk_economy",
@@ -52061,74 +52130,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cb5d5cef445f9fed"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Market Operations by the Bank of Japan (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
-   "published_utc": "2026-12-06T23:50:00+00:00",
-   "title_original": "Market Operations by the Bank of Japan (Nov.)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a96331d55ef0236"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWGxFSjlBU2NhVkxzZHVrN2pONmZ0a0tWajF6UEVESzRKNlVXRnNQc0pRc3B6YU90NW5XNFJWcXVjUFhILVQxZDBoY1pfZGtZRnVJem1nU2lhVFMxdjBZS2VrcjJvUWRfcFZDempFX2lKcGJTV2o1dXljalhGdk5jcFpMeVJZOENGWk9fQU9KRGlqeml3cXB1RE4tbGt0d1FobmxQQ0x0bGlaUUtLeWNjMEhsczk?oc=5",
-   "published_utc": "2026-12-06T23:00:00+00:00",
-   "title_original": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ef76e6c54a9f7767"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 will definitely be the ``year of interest rates'' | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966855?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-06T22:30:00+00:00",
-   "title_original": "｢AI相場第2幕｣を支える｢高市成長戦略｣の｢最大リスク｣､2027年はやっぱり｢金利の年｣になる | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "533a43c6b9403815"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalQ4ckpRQy0zQktLLUVnYUJKZGZSYWxvWXdYeXdZcEY0RG1NVG05c0RfcUdOSV8zaGNld3hQM1dGQTFkTWlGSEVXUldpMUgyVFhaeUZNbFhNanJlekFCU0h3dk85eWcyUGpidTNMbWVDTVJ5WWF2ZGtuODg4clhLZUtnTUFoSjBwNjZfRkQxTktYN293OWtCU2pndTlxcS1mLU1scFBIWVJBM1dJeHVJaS0zTQ?oc=5",
-   "published_utc": "2026-12-06T21:04:00+00:00",
-   "title_original": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9899d7394941efd6"
   },
   {
    "source_id": "manual_ia",

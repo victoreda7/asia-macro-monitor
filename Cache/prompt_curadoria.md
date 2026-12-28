@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T01:32:51.557113+00:00
+Última coleta: 2026-12-28T01:42:53.342266+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1098
-  🇨🇳 China          961
+  🇯🇵 Japão          1096
+  🇨🇳 China          963
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY56 BLN VIA O/N REVERSE REPO MON
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7017 MON VS 6.7004
   - [japan] Announcement of 30-year JGBs to Be Issued in January 2027
   - [japan] Announcement of 10-year JGBs to Be Issued in January 2027
   - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Jan 7
   - [japan] Japan MOF To Auction Y2.6T Of 10-year Govt Bonds Jan 5
+  - [china] The People's Bank of China launched a 56 billion yuan overnight reverse repo, with a net investment of 38 bill
+  - [china] Announcement of the National Bureau of Statistics on the final verification of GDP in 2025
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Jan 7
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 5
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Jan 8
-  - [china] Trump will not sign China AI chip bill but will let it become law
   - [china] Trump says he will let China chip curb bill become law without signing it
   - [china] Stocks hesitant as US bill to curb China’s chip access casts shadow
   - [korea] [Exclusive] No Care Facilities, and 175 Million Won in Budget Returned ... Has Jangheung County Given Up on We
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV RETAIL SALES +2.2% Y/Y (OCT REVISED TO +3.7% FROM +3.6%); 9TH STRAIGHT RISE; MEDIAN FORECAST +1.9% (
   - [japan] JAPAN NOV RETAIL SALES -0.9% M/M (OCT REVISED TO +1.9% FROM +1.8%); MEDIAN FORECAST -0.8% (RANGE: -0.3% TO -1.
   - [japan] JAPAN NOV INDUSTRIAL OUTPUT +4.8% Y/Y (OCT REVISED TO -0.9% FROM -1.1%), 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
-  - [japan] JAPAN METI KEEPS VIEW: INDUSTRIAL OUTPUT TAKING ONE STEP FORWARD AND ONE STEP BACK
-  - [japan] JAPAN NOV INDUSTRIAL OUTPUT +0.2% M/M (OCT REVISED TO -1.4% FROM -1.6%); 1ST RISE IN 2 MONTHS; MEDIAN FORECAST
-  - [japan] Japan Nov Inventory-Shipments Ratio -3.4% on Month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T01:32:51+00:00",
+      "published_utc": "2026-12-28T01:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
