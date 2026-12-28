@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T13:16:31.151846+00:00
+Última coleta: 2026-12-28T13:22:48.388043+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1102
-  🇨🇳 China          972
+  🇯🇵 Japão          1101
+  🇨🇳 China          973
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  645
 
 ## O que já está no feed (não repita)
 
   - [japan] Yen Falls Amid Rising Fx Intervention Signals
+  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] China to adjust import tariff rates and tariff lines from 2027
   - [china] Wall Street futures fall as restrictions on China chips and attacks on Cuba
   - [japan] Battered yen draws record deposits in South Korea
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
   - [china] US stock futures dip as China chip curbs, strikes on Cuba weigh
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
+  - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
   - [china] Shares of rare earths companies rise after Trump allows China's AI chip bill to become law
   - [china] Rare earth stocks climb after Trump lets China AI chip bill become law
@@ -40,8 +42,8 @@ Total: 3000 manchetes
   - [japan] Food prices will rise for more than 20,000 items in 2026 for the second consecutive year, with price hikes occ
   - [china] Released before the New Year! The central bank will carry out 200 billion yuan of reverse repurchase, analysis
   - [china] Trump Says He Will Let China Chip Bill Pass Without His Signature
-  - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch
   - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch By Reuters
+  - [japan] Dollar strengthens amid fragile sentiment, yen on intervention watch
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
@@ -49,14 +51,12 @@ Total: 3000 manchetes
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [china] China Tightens Corporate Payment Controls Following Cyberattacks
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
-  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [japan] Prime Minister Takaichi held a press conference regarding the U.S. attack on Cuba, etc.
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
   - [china] Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows
   - [korea] Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News
   - [china] China warns of crypto mining malware targeting AI developers
-  - [korea] Hnk Machine Tool Wins 7 Billion Won Order
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T13:16:31+00:00",
+      "published_utc": "2026-12-28T13:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
