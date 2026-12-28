@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T11:03:37.541033+00:00
+Última coleta: 2026-12-28T11:12:52.231654+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1099
-  🇨🇳 China          973
+  🇨🇳 China          972
   🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  648
+  🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [japan] Main opinions from the Bank of Japan's December meeting: "We are not prejudged on the pace of interest rate hi
+  - [korea] SK hynix starts mass production of HBM4E memory chip
   - [china] China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount
   - [china] U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs
   - [japan] Japan-Korea summit meeting to be held at Awara Onsen in Fukui Prefecture on the 8th of next month
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule
   - [japan] Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency
   - [korea] Seoul shares fall over 2% on chip export curb woes
-  - [japan] Japan's November oil imports rise 5.3% y/y as US shipments surge
-  - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T11:03:38+00:00",
+      "published_utc": "2026-12-28T11:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
