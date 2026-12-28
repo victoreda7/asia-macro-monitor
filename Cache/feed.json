@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T14:03:18.820375+00:00",
- "collected_at_utc": "2026-12-28T14:03:18.820375+00:00",
+ "generated_at_utc": "2026-12-28T14:13:03.895510+00:00",
+ "collected_at_utc": "2026-12-28T14:13:03.895510+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 281,
   "korea": 645
  },
- "elapsed_s": 60.0,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T12:46:36+00:00"
+   "newest": "2026-12-28T13:45:53+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-28T13:44:31+00:00"
+   "newest": "2026-12-28T14:04:28+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T13:31:00+00:00"
+   "newest": "2026-12-28T13:48:41+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T09:00:49+00:00"
+   "newest": "2026-12-28T06:00:10+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T13:06:53+00:00"
+   "newest": "2026-12-28T12:40:32+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T14:02:11+00:00"
+   "newest": "2026-12-28T14:12:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1074
+  "ked_global": 1075
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GlobeNewswire",
+   "title_en": "Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns",
+   "url": "https://www.tradingview.com/news/globenewswire:0311f93d0094b:0-greenland-mines-calls-on-chipmakers-to-back-new-rare-earth-supply-amid-china-export-concerns/",
+   "published_utc": "2026-12-28T14:00:00+00:00",
+   "title_original": "Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "89d6193e0b868114"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Brave New Coin",
@@ -1618,23 +1636,6 @@
    "live_wire": true,
    "manual": false,
    "id": "acd7a5073e1fb365"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sentiment",
-   "url": "https://www.tradingview.com/news/seekingalpha:80976394a094b:0-asian-equities-slide-ahead-of-final-trading-week-as-softer-china-industrial-data-u-s-chip-curbs-weigh-on-sentiment/",
-   "published_utc": "2026-12-28T06:25:39+00:00",
-   "title_original": "Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sentiment",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6fce7681e1caab6a"
   },
   {
    "source_id": "nikkei_asia",
@@ -33304,6 +33305,23 @@
    "id": "65a0eade92c38b99"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -33339,23 +33357,6 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T07:50:58+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
