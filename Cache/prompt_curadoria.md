@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T22:22:49.644775+00:00
+Última coleta: 2026-12-28T22:32:50.117411+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
-  🇨🇳 China          987
+  🇨🇳 China          986
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  641
+  🇰🇷 Coreia do Sul  642
 
 ## O que já está no feed (não repita)
 
   - [china] How did Germany end up importing more machinery from China than it exports?
+  - [korea] Weekly Recap: SK hynix posts record third-quarter results and completes buyback early
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
   - [china] SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Falls Amid Rising Fx Intervention Signals
   - [china] Beijing urged to rally universities, Europe against sweeping US AI chip curbs
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
-  - [china] China to adjust import tariff rates and tariff lines from 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T22:22:50+00:00",
+      "published_utc": "2026-12-28T22:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
