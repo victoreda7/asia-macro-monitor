@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T07:42:50.918898+00:00
+Última coleta: 2026-12-28T07:52:52.210352+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1103
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea shares slip on chip export curbs
+  - [korea] Why is Samsung Electronics stock sliding today?
   - [japan] Stock price decline Sell orders for semiconductor-related stocks
   - [korea] SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule
   - [japan] Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency
@@ -28,6 +30,7 @@ Total: 3000 manchetes
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
+  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [korea] Seoul shares fall over 2 pct on chip export curb woes
   - [korea] (URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes
   - [japan] Kusuri No Aoki Holdings Co Ltd - To Buy Back Up To 6.02% Of Own Shares Worth 28.5 Billion Yen
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Seoul's housing market cools under Lee's crackdown, but only at top
   - [korea] Gov't dismisses allegations over motives behind BOK relocation
   - [japan] Concerns about yen depreciation due to interest rate hikes by US and European central banks Main opinions from
-  - [korea] Why is SK Hynix stock sliding today?
-  - [japan] Why is Japanese Yen US Dollar stock sliding today?
-  - [china] China's yuan dips as US chip export bill weighs on sentiment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T07:42:51+00:00",
+      "published_utc": "2026-12-28T07:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

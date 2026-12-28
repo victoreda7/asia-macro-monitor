@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T07:42:50.918898+00:00",
- "collected_at_utc": "2026-12-28T07:42:50.918898+00:00",
+ "generated_at_utc": "2026-12-28T07:52:52.210352+00:00",
+ "collected_at_utc": "2026-12-28T07:52:52.210352+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 279,
   "korea": 652
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": "",
    "newest": "2026-12-28T07:32:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T07:39:59+00:00"
+   "newest": "2026-12-28T07:42:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T07:33:00+00:00"
+   "newest": "2026-12-28T07:44:40+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:22:45+00:00"
+   "newest": "2026-12-28T06:55:24+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T04:16:55+00:00"
+   "newest": "2026-12-27T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T07:39:00+00:00"
+   "newest": "2026-12-28T07:51:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T02:58:23+00:00"
+   "newest": "2026-12-28T06:00:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1035
+  "ked_global": 1036
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea shares slip on chip export curbs",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N483053:0-south-korea-shares-slip-on-chip-export-curbs/",
+   "published_utc": "2026-12-28T07:47:35+00:00",
+   "title_original": "South Korea shares slip on chip export curbs",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6616353fd18a10b4"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is Samsung Electronics stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5104277",
+   "published_utc": "2026-12-28T07:32:38+00:00",
+   "title_original": "Why is Samsung Electronics stock sliding today?",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3ff9d158716fe151"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -537,6 +572,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c5c3492de361c92a"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5",
+   "published_utc": "2026-12-28T06:53:00+00:00",
+   "title_original": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8896b49f8b2fe902"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1055,24 +1107,6 @@
    "live_wire": true,
    "manual": false,
    "id": "145c8b8f3f836447"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea shares slip on chip export curbs",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48301U:0-south-korea-shares-slip-on-chip-export-curbs/",
-   "published_utc": "2026-12-28T03:41:49+00:00",
-   "title_original": "South Korea shares slip on chip export curbs",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "18751931f563c372"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -23203,23 +23237,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9e7b3a15453c4b7e"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is Samsung Electronics stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
-   "published_utc": "2026-12-18T06:37:38+00:00",
-   "title_original": "Why is Samsung Electronics stock sliding today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8388b9a5b9573b1d"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52103,23 +52120,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8714b25f3b0156c0"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s Politburo vows to secure jobs, stabilise economy ahead of party congress",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0VkaHVZNVp5SGw5bnZnamVrNTlUeFVYa0lqbDZ1M1A0bnQzT19BSzZWb3gwdXhrMTN3cFlNeWpLal9qYUljVy1zUUZMU0EwV1hLZjhLNVlLRjF0a215dWZ5N2NzX1cwLW41d21uUG1Sa24zV1NqSW9ScjBkMEtfNGFZOHRaSWtYOERJREFucUtDVk9IV1lHZ3hJZWFsc2ppSlRaUFFGN0I0SGp0OUVMMEEwM0xTU25mVDFDblZlOWh2REJaT01ueGFsTjBUbkphU2fSAdIBQVVfeXFMTlh3eDA0TXBsbUNlaU1YZVExTmctNGlJbmh6enFwcFRFUmE5d3ZMbUJwVnItMUE4dW9lR3pmeE5WUWhxV1h3WDRFclZ6LTRMenVzbEdHbDZocTlyRlhpTjlhVjdnejhBa2JqWGswS3ZtU1hoRE5xN1ota3FLRUtMdUlEUjN5M0QtVWt5Ym5HaS16VE40ekxQelB5TFRUY3ZFQlNQcnlBcnJFX0dDTjFzY0NkZGtid2s1Z2tqNTluUzdlVTNyODJKVk5Xck9ub1V3VktB?oc=5",
-   "published_utc": "2026-12-07T06:28:27+00:00",
-   "title_original": "China’s Politburo vows to secure jobs, stabilise economy ahead of party congress",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6a103df203eccd5a"
   },
   {
    "source_id": "manual_ia",
