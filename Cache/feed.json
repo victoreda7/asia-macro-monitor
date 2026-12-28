@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T09:32:52.640079+00:00",
- "collected_at_utc": "2026-12-28T09:32:52.640079+00:00",
+ "generated_at_utc": "2026-12-28T09:42:58.270328+00:00",
+ "collected_at_utc": "2026-12-28T09:42:58.270328+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1101,
+  "japan": 1100,
   "china": 969,
-  "taiwan": 279,
+  "taiwan": 280,
   "korea": 651
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": "",
    "newest": "2026-12-28T07:32:00+00:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 35,
+   "count": 39,
    "error": "",
-   "newest": "2026-12-28T13:47:30+08:00"
+   "newest": "2026-12-28T17:20:42+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-28T09:20:06+00:00"
+   "newest": "2026-12-28T09:36:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T07:52:30+00:00"
+   "newest": "2026-12-28T09:31:59+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-28T16:21:00+09:00"
+   "newest": "2026-12-28T18:38:58+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:02:30+00:00"
+   "newest": "2026-12-28T09:32:14+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T08:30:34+00:00"
+   "newest": "2026-12-28T09:03:04+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T09:32:00+00:00"
+   "newest": "2026-12-28T09:40:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:06:17+00:00"
+   "newest": "2026-12-28T09:21:03+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T07:11:27+00:00"
+   "newest": "2026-12-28T06:59:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T08:26:43+00:00"
+   "newest": "2026-12-28T08:42:18+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1047
+  "ked_global": 1048
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByeXVxZVhlUUV6dlN6RjFOMEFEU1lWXzFtZDJnYVc4a284UUNrV0o5SkVnZGtYaTJVXzM3Q3NESF9xbGl1amxMZVZSYV9fU0MyZ21QeGVCM3V5aWJCSjZXNndTUEh2dw?oc=5",
+   "published_utc": "2026-12-28T09:32:14+00:00",
+   "title_original": "央行将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b88e412637082df1"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's November net gold imports via Hong Kong fall 17.8% m/m",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47F0B9:0-china-s-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/",
+   "published_utc": "2026-12-28T09:26:21+00:00",
+   "title_original": "China's November net gold imports via Hong Kong fall 17.8% m/m",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4d2b9ddc3b19c8e8"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -398,24 +433,6 @@
    "id": "4e54a7a78acb6ce0"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdlJlV3FrTFd2MTB1V0ppWlJ6NGhWbUpDUHAwMkpoYzBpOWhTU1BVSU1QWUVPU2FkV21zSk5HUWJBNzJHdFNDRGRmSVJfN000YWtN?oc=5",
-   "published_utc": "2026-12-28T09:02:30+00:00",
-   "title_original": "央行将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ef5e13eeb580364"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite",
@@ -465,6 +482,23 @@
    "live_wire": true,
    "manual": false,
    "id": "47d26f9d4e4e8826"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zaDViR0xfVC0xTU53ZzNySWNmYjZUdURMM0dnekNnV3VtS3M0b1Nwd0E3SmdrUWxNb1psSjh4Q2dHN2pxSFl1aFFSWW5UcTJVMWc?oc=5",
+   "published_utc": "2026-12-28T08:42:18+00:00",
+   "title_original": "Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6139184369c24a88"
   },
   {
    "source_id": "tradingview_live",
@@ -846,6 +880,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f4550e6095a13879"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Taoyuan Airport to test broader eligibility for priority security lanes",
+   "url": "https://focustaiwan.tw/business/202612280010",
+   "published_utc": "2026-12-28T07:01:35+00:00",
+   "title_original": "Taoyuan Airport to test broader eligibility for priority security lanes",
+   "region": "taiwan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "aa4bc2f5a9161fc2"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1885,25 +1936,6 @@
    "live_wire": true,
    "manual": false,
    "id": "330fda2eff082b63"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Asian markets fall as US tightens chip export curbs on China",
-   "url": "https://www.tradingview.com/news/cnbctv:c131af35e094b:0/",
-   "published_utc": "2026-12-28T01:37:23+00:00",
-   "title_original": "Asian markets fall as US tightens chip export curbs on China",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7bcdb883c9fae095"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3851,7 +3883,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国经营网",
    "title_en": "The central bank launches 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ec0NndGVlU012UE5ZSHlDMzZlZUtLSzB4NFNObVdiZE1WREdPZmhsMU5oLWJfQTNhWWdGVEtTdkRxQUlDUnZSLUFqSThFTUZkazIwODdGc3BkaFMtaUtNZ2VR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YmtZd2pZMmVhOUdKUTR0dUllQjc4MExRYzBlbWdJcFRoY0xjMkNRZVdjT1FTQ1h5S0ItVVpUUUFaTldCTXVNUzJpZzZ6dmpkbzlDZ0FFZ210T2R5eWw0VVV3?oc=5",
    "published_utc": "2026-12-26T15:36:00+00:00",
    "title_original": "央行开展2000亿元MLF操作",
    "region": "china",
@@ -3863,7 +3895,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "73568df55f008753"
+   "id": "ed0ffd819b80b734"
   },
   {
    "source_id": "tradingview_live",
@@ -32824,23 +32856,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "953e92676e46077c"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of the national real estate market from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -33959,6 +33974,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52081,40 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b78f6713abce1080"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock values ​​fall; selling continues mainly in semiconductor-related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87632",
-   "published_utc": "2026-12-07T07:36:51+00:00",
-   "title_original": "株価値下がり 半導体関連銘柄を中心に売りが続く",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "be5f1e26824c3e98"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix loses ground in NAND as YMTC expands",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeU4zck9rREgxdjJDdk14Z0RGZDVLTXFHel84UmxpNW9zRzRtMlp1V3ZMd3EwMmFuWmhDZVE1Qkk0b3BQMkxXZVRmQ1BXMTAxSmNja2tVVGNVaXQ2VjNUc1hJa0VyUXB3R2tPb1h4RHJnLU9CQTZodjNMNEp3WU5qb21qaUlTSGkwSWhR?oc=5",
-   "published_utc": "2026-12-07T07:35:25+00:00",
-   "title_original": "SK Hynix loses ground in NAND as YMTC expands",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "76b360d9a109c2a4"
   },
   {
    "source_id": "manual_ia",

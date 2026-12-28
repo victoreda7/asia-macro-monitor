@@ -7,23 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T09:32:52.640079+00:00
+Última coleta: 2026-12-28T09:42:58.270328+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1101
+  🇯🇵 Japão          1100
   🇨🇳 China          969
-  🇹🇼 Taiwan         279
+  🇹🇼 Taiwan         280
   🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
+  - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
-  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
   - [china] Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows
+  - [korea] Nasdaq Futures Slide as South Korean Won Falls Into the 1,340s After Cuba Airstrike News
   - [china] China warns of crypto mining malware targeting AI developers
   - [korea] Hnk Machine Tool Wins 7 Billion Won Order
   - [china] Hong Kong shares slide, China edges lower as US chip curbs weigh
@@ -46,6 +48,7 @@ Total: 3000 manchetes
   - [china] BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe at Tes
   - [japan] Stocks falter on chip worries; yen hits five-month low By Reuters
   - [japan] Risk-sensitive currencies slide on chip worries; yen on intervention watch
+  - [taiwan] Taoyuan Airport to test broader eligibility for priority security lanes
   - [korea] (LEAD) Seoul shares fall over 2 pct on chip export curb woes
   - [japan] Japan's Nikkei closes lower on chip sector concerns
   - [korea] Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] ``Sun Moni'' announcer Takako Zenba has questions about the emotional criticism of the Takaichi administration
   - [korea] Seoul shares fall over 2 pct on chip export curb woes
   - [korea] (URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes
-  - [japan] Kusuri No Aoki Holdings Co Ltd - To Buy Back Up To 6.02% Of Own Shares Worth 28.5 Billion Yen
-  - [japan] Senshu Ikeda Holdings Inc - To Buy Back Up To 0.72% Of Shares Worth 10 Billion Yen
-  - [china] Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T09:32:53+00:00",
+      "published_utc": "2026-12-28T09:42:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
