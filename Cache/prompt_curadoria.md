@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T11:42:50.792299+00:00
+Última coleta: 2026-12-28T11:52:49.820842+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
@@ -35,11 +35,11 @@ Total: 3000 manchetes
   - [china] China's November net gold imports via Hong Kong fall 17.8% m/m
   - [taiwan] In response to a half-digit interest rate hike, the central bank: From now on, it will adjust the interest rat
   - [china] China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report
-  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [japan] The U.S. attacks Cuba and ``buys emergency dollars,'' causing the yen to weaken and the dollar to appreciate.
   - [china] China Tightens Corporate Payment Controls Following Cyberattacks
   - [japan] Bank of Japan December Decision Meeting Positive opinion on future interest rate hikes (ABEMA TIMES)
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
+  - [china] The central bank will launch a 200 billion yuan 7-day reverse repurchase operation
   - [japan] Prime Minister Takaichi held a press conference regarding the U.S. attack on Cuba, etc.
   - [china] Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite
   - [china] AI jitters, Trump escalates China chip curbs - What’s moving markets
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T11:42:51+00:00",
+      "published_utc": "2026-12-28T11:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
