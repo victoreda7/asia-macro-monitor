@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-28T13:42:52.200249+00:00
+Última coleta: 2026-12-28T13:53:06.282340+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1099
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions
+  - [china] Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors
   - [china] Wall Street set to open lower as US bill on AI chips for China and attacks on Cuba rattle investors
   - [china] Trump warns chip bill could make Chinese attack on Taiwan inevitable
   - [japan] Yen Falls Amid Rising Fx Intervention Signals
@@ -27,7 +28,6 @@ Total: 3000 manchetes
   - [japan] Battered yen draws record deposits in South Korea
   - [japan] Yomiuri: Japan to Revamp Retail JGBs with New Products, Lower Minimum Purchase Unit
   - [taiwan] Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla
-  - [china] US stock futures dip as China chip curbs, strikes on Cuba weigh
   - [japan] Ethereum: JPYSC yen stablecoin enters public circulation - 06 Jan 2027
   - [china] Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite
   - [japan] Yen Falls Against Majors
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-28T13:42:52+00:00",
+      "published_utc": "2026-12-28T13:53:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
