@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T13:53:06.282340+00:00",
- "collected_at_utc": "2026-12-28T13:53:06.282340+00:00",
+ "generated_at_utc": "2026-12-28T14:03:18.820375+00:00",
+ "collected_at_utc": "2026-12-28T14:03:18.820375+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1099,
-  "china": 975,
+  "japan": 1100,
+  "china": 974,
   "taiwan": 281,
   "korea": 645
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 60.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-28T13:48:41+00:00"
+   "newest": "2026-12-28T13:44:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:46:01+00:00"
+   "newest": "2026-12-28T12:47:28+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T12:40:32+00:00"
+   "newest": "2026-12-28T13:06:53+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:01:07+00:00"
+   "newest": "2026-12-28T09:56:43+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T13:48:22+00:00"
+   "newest": "2026-12-28T14:02:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T12:49:15+00:00"
+   "newest": "2026-12-28T13:48:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-28T12:22:01+00:00"
+   "newest": "2026-12-28T13:55:41+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-28T19:00:00+09:00"
+   "newest": "2026-12-28T22:52:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1073
+  "ked_global": 1074
  },
  "items": [
   {
@@ -2263,6 +2263,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9c3f018fc53e0a54"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Dollar strengthens amid shaky sentiment, yen on intervention watch By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzVjWUpwczRSbXRpY2d0R0U1SGFCSFFncGtrYWpDcFNXTmNQTEVMYW1FRmVNREhPUVZpaVp0ak13YXNwQjdSMlg4T214UVZPS1IwdlhUOXN0dzZET0EwTFVERUFhSTJVQS1uZDNvWk1YRGdsOE9KZmhtRjdCWHY3MW5PZjNtZmpZSi12Z1Z0UHN0MTFEWEVyVHZqcGlsbnFnNUFyenM4b1VhbzM2UVNlUDF3?oc=5",
+   "published_utc": "2026-12-28T01:57:47+00:00",
+   "title_original": "Dollar strengthens amid shaky sentiment, yen on intervention watch By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b953a981a70c5b0b"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -33287,23 +33304,6 @@
    "id": "65a0eade92c38b99"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -33339,6 +33339,23 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T07:50:58+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
@@ -52097,23 +52114,6 @@
    "live_wire": false,
    "manual": false,
    "id": "039115e1573b92cc"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
-   "published_utc": "2026-12-07T08:49:07+00:00",
-   "title_original": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ef0b324bb24d6997"
   },
   {
    "source_id": "manual_ia",
