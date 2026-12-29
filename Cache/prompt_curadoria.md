@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T06:42:49.493288+00:00
+Última coleta: 2026-12-29T06:52:51.289879+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          993
+  🇯🇵 Japão          1072
+  🇨🇳 China          992
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
-  - [china] Chinese state buyers snap up US soybeans despite concerns about AI chip bill
+  - [japan] Japan's Nikkei climbs as AI-linked shares track US chip stock gains
+  - [korea] South Korea plans income tax band changes to ease cost of living
+  - [china] Exclusive-Chinese state buyers snap up US soybeans despite concerns about AI chip bill
   - [korea] Business group chiefs warn exports alone cannot sustain growth
   - [china] Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI
   - [korea] Cheongyul Cosmetics innovates in hygiene, workplace safety
@@ -25,9 +27,11 @@ Total: 3000 manchetes
   - [korea] Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
   - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
+  - [korea] [Looking back at 2026 finance through numbers] ‘2.50 → 3.25’... 1.75p higher base interest rate, difficult liv
   - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
   - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
   - [japan] National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai 
+  - [japan] Dollar stands strong, yen stays weak after US strikes on Cuba
   - [china] China has a trade advantage — but not because of subsidies
   - [china] UK parliament to snub Chinese premier during visit
   - [taiwan] Academia Sinica estimates that the economic growth this year and next will be 13.62% and 7.16%, which is bette
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
   - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
-  - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
-  - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
-  - [china] Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T06:42:49+00:00",
+      "published_utc": "2026-12-29T06:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
