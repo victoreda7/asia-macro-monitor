@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T02:32:50.999572+00:00
+Última coleta: 2026-12-29T02:42:50.669422+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          984
-  🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  647
+  🇯🇵 Japão          1089
+  🇨🇳 China          985
+  🇹🇼 Taiwan         278
+  🇰🇷 Coreia do Sul  648
 
 ## O que já está no feed (não repita)
 
+  - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
   - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
+  - [china] Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
   - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
@@ -33,6 +35,7 @@ Total: 3000 manchetes
   - [china] Key facts: BYD begins upgrades for about 3 million China cars; buys Brazil lithium rights; Stella Li says it w
   - [taiwan] Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B
   - [china] Rare-Earth Stocks Rally as China Expected to Counter U.S. Chip Controls
+  - [korea] South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December
   - [korea] S. Korea's chip boom set to extend into 2027, but challenges remain
   - [korea] South Korea's December Inflation Likely Above 2% Target — Market Talk
   - [korea] Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [korea] SK hynix Stock Falls 3.7% With Its 20 Trillion Won Buyback Finished
   - [china] IonQ Stock Slides on China Chip Law Pressure
-  - [china] Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today
-  - [china] Wall St falls as China chip bill, Cuba strikes rattle markets
-  - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T02:32:51+00:00",
+      "published_utc": "2026-12-29T02:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T02:32:50.999572+00:00",
- "collected_at_utc": "2026-12-29T02:32:50.999572+00:00",
+ "generated_at_utc": "2026-12-29T02:42:50.669422+00:00",
+ "collected_at_utc": "2026-12-29T02:42:50.669422+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
-  "china": 984,
-  "taiwan": 279,
-  "korea": 647
+  "japan": 1089,
+  "china": 985,
+  "taiwan": 278,
+  "korea": 648
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-28T21:28:34+00:00"
+   "newest": "2026-12-29T01:00:01+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T01:58:20+00:00"
+   "newest": "2026-12-29T02:31:46+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:46:09+00:00"
+   "newest": "2026-12-29T02:10:38+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T02:31:07+00:00"
+   "newest": "2026-12-29T02:42:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T00:06:37+00:00"
+   "newest": "2026-12-28T21:04:54+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T21:23:04+00:00"
+   "newest": "2026-12-28T23:12:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1150
+  "ked_global": 1151
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Strategists Expect Japan to Wait for More Yen Weakness Before Intervening",
+   "url": "https://www.tradingview.com/news/binance_news:e28517c70094b:0-strategists-expect-japan-to-wait-for-more-yen-weakness-before-intervening/",
+   "published_utc": "2026-12-29T02:28:20+00:00",
+   "title_original": "Strategists Expect Japan to Wait for More Yen Weakness Before Intervening",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9d6a440638c28d03"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -433,6 +450,23 @@
    "live_wire": false,
    "manual": false,
    "id": "61ad67a8d2cbd796"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity",
+   "url": "https://www.tradingview.com/news/binance_news:6861dfb92094b:0-nanjing-opens-redemption-for-first-token-vouchers-offering-up-to-5-million-yuan-per-entity/",
+   "published_utc": "2026-12-29T01:56:03+00:00",
+   "title_original": "Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e57064dff7b868a8"
   },
   {
    "source_id": "tradingview_live",
@@ -623,6 +657,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5a44cbae530fed78"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December",
+   "url": "https://www.tradingview.com/news/binance_news:dc5f81545094b:0-south-korea-business-confidence-posts-biggest-drop-in-nearly-two-years-in-december/",
+   "published_utc": "2026-12-29T00:32:19+00:00",
+   "title_original": "South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0ecf5697cc9c6d8d"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1701,6 +1752,23 @@
    "live_wire": false,
    "manual": false,
    "id": "780dc807842cb14c"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "IRFC Gets Third Yen Loan of 2026 in $100 Million DBS Deal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhxT1k1Mk44ZEpQWGxlbzJkSTIzckF5UWhFcThidURZdVVQMU9YSS1uVmFqUHEwSGJ5c285MFY2em1WOFFzcTk2N1lTdEFYVzBSS3NDVm5rMGM2UmlkZXllWWFGb0FvUEFlbVFSTlNteWFSRk5lOUVKN0xEWXpfcThjTzhmbEdhWm5HeXBSdVMzVWRXSmMxQ0FpUnd5YzJ1VEplUjhjb21xMlVqZ0djcw?oc=5",
+   "published_utc": "2026-12-28T10:38:51+00:00",
+   "title_original": "IRFC Gets Third Yen Loan of 2026 in $100 Million DBS Deal",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8781ee881d85e699"
   },
   {
    "source_id": "gn_jp_investing",
@@ -3162,6 +3230,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2a038b7e89a90d42"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1FlZjJXdkNsVG1ZdVMxaXNBQWtvcFZBb0Z3dU50b203bWxwSERuMkdkVXpwVHBZMjczeFBta1Q4QnJlTklhMmdFTFBlZF9XeTB3UElXV3dCblhzWDlydmx2TjF4WnlkUXZMM1pnMXhlVnVTOFhrMWUxYmkyR3NOaVRvVjRZNmRtbkdCY3FlNjNacDg?oc=5",
+   "published_utc": "2026-12-28T01:21:00+00:00",
+   "title_original": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "28465cd869ddc3e7"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5687,8 +5772,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -5701,7 +5786,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -5722,8 +5807,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -5736,7 +5821,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -6057,8 +6142,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -6073,7 +6158,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6197,8 +6282,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -6212,7 +6297,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -6516,8 +6601,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -6531,7 +6616,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -6568,8 +6653,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -6583,7 +6668,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -8464,8 +8549,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -8479,7 +8564,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -9499,8 +9584,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -9515,7 +9600,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52024,91 +52109,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a57b45c98653bb64"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Foreigners Sell 1.49 Trillion Won of Samsung, SK Hynix Stock in Two Days",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kYzk2eldTcWFCWWkwbVRIbWlhNzBHRlNLVzVjWnUwSmI4a2FSMzV1aUl1ekd6clRXZEliN25sOWpOVDNPQnVLdWpHYktHWVU?oc=5",
-   "published_utc": "2026-12-07T23:40:43+00:00",
-   "title_original": "Foreigners Sell 1.49 Trillion Won of Samsung, SK Hynix Stock in Two Days",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6aa0ea037ad6bd3a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES",
-   "url": "https://www.tradingview.com/news/macenews:80172d4d7094b:0-japan-oct-household-spending-y-y-fall-led-by-electricity-bills-personal-computers-game-machines/",
-   "published_utc": "2026-12-07T23:35:00+00:00",
-   "title_original": "JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b4f76fef0619625f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVERALL SPENDING FELL 6.8%",
-   "url": "https://www.tradingview.com/news/macenews:06e039732094b:0-japan-oct-real-core-household-spending-ex-housing-vehicles-gift-money-1-5-y-y-vs-7-5-in-sept-when-overall-spending-fell-6-8/",
-   "published_utc": "2026-12-07T23:33:00+00:00",
-   "title_original": "JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVERALL SPENDING FELL 6.8%",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "028bc70605aef7c8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan's AI supply chain looks to cash in on emissions cuts",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN1hpb3lIUGdsdDMyT1VqVnJRVHZhRGFhaW5yZm9ySEdKRlZJa1UtSlJKdDRWWkZRLS04elgtQklweVpXZ0h1alI2VGRRQzNnczVxTGowYXNuNTJ5QWFwaWxQNHcwaWo1aUsxODVtcUhPTlNnb3RZVWNlOHdTbUVMQ1V2SWMwOGN3U2RiTXlKdWg4alBfNkJLRHhPSnFLTFpxUFBXRlROLTNFQQ?oc=5",
-   "published_utc": "2026-12-07T23:06:23+00:00",
-   "title_original": "Taiwan's AI supply chain looks to cash in on emissions cuts",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "21a4d1a2e7205108"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and edge computing",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUd5YU83RkFQa3hQRHJHaFRwM1R1eWFOd0lWWldMLW13MWloT29ESXUzcldRcnQ4V2lITWdOMkR5V1BleGVkdXhuWW14ZkdwNktQRml0a19nUUFCaEdpYml3QmZlUWRQQlJCeE9zM0NfNVBZMnBpdlZfN3hwQWdTSTNLaDVBNmpKS3BnRzhBdkE4dEJZeHpzMVNkQWQydXdhVnlIM0FYTzFmX0YxbE80SUtsam5qMEJRa0E?oc=5",
-   "published_utc": "2026-12-07T23:06:00+00:00",
-   "title_original": "Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and edge computing",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "59152a80e76ef751"
   },
   {
    "source_id": "manual_ia",
