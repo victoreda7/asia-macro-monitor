@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T12:32:51.169877+00:00
+Última coleta: 2026-12-29T12:42:52.390925+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          990
-  🇹🇼 Taiwan         283
+  🇨🇳 China          989
+  🇹🇼 Taiwan         284
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan Warns Trump That America's AI Ambitions Need Its Chips
   - [china] UK parliament to snub Chinese premier during visit
   - [japan] Interest rate hike? Is the yen weak? [Mr. Daisuke Karakama] | Business | Toyo Keizai Online
   - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China
   - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low
   - [china] Exclusive-Chinese state buyers snap up US soybeans despite concerns about AI chip bill
-  - [korea] Business group chiefs warn exports alone cannot sustain growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T12:32:51+00:00",
+      "published_utc": "2026-12-29T12:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
