@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T10:02:49.005784+00:00
+Última coleta: 2026-12-29T10:12:54.237109+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          990
+  🇯🇵 Japão          1068
+  🇨🇳 China          989
   🇹🇼 Taiwan         284
   🇰🇷 Coreia do Sul  659
 
@@ -46,6 +46,7 @@ Total: 3000 manchetes
   - [korea] South Korea plans income tax band changes to ease cost of living
   - [korea] Why is SK Hynix stock rallying today?
   - [taiwan] Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China
+  - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low
   - [china] Exclusive-Chinese state buyers snap up US soybeans despite concerns about AI chip bill
   - [korea] Business group chiefs warn exports alone cannot sustain growth
   - [china] Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
   - [korea] [Looking back at 2026 finance through numbers] ‘2.50 → 3.25’... 1.75p higher base interest rate, difficult liv
   - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
-  - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T10:02:49+00:00",
+      "published_utc": "2026-12-29T10:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

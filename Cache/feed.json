@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T10:02:49.005784+00:00",
- "collected_at_utc": "2026-12-29T10:02:49.005784+00:00",
+ "generated_at_utc": "2026-12-29T10:12:54.237109+00:00",
+ "collected_at_utc": "2026-12-29T10:12:54.237109+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 990,
+  "japan": 1068,
+  "china": 989,
   "taiwan": 284,
   "korea": 659
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-29T09:42:19+00:00"
+   "newest": "2026-12-29T10:00:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T09:34:44+00:00"
+   "newest": "2026-12-29T09:54:42+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:23:46+00:00"
+   "newest": "2026-12-29T08:13:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:28:50+00:00"
+   "newest": "2026-12-29T09:29:17+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:46:24+00:00"
+   "newest": "2026-12-29T09:29:17+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T10:01:40+00:00"
+   "newest": "2026-12-29T10:12:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T15:00:00+09:00"
+   "newest": "2026-12-29T19:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1196
+  "ked_global": 1197
  },
  "items": [
   {
@@ -842,6 +842,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8b7ad07fe4808161"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "published_utc": "2026-12-29T06:31:15+00:00",
+   "title_original": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "27642f196ad89412"
   },
   {
    "source_id": "investing_live",
@@ -1738,7 +1755,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Yen Slides to Weakest Since July in Thin Holiday Trading",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5",
    "published_utc": "2026-12-28T21:30:20+00:00",
@@ -52079,23 +52096,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0116cbea06b5804c"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China nears record trade surplus as exports power through headwinds",
-   "url": "https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds",
-   "published_utc": "2026-12-08T03:03:12.066634+00:00",
-   "title_original": "China nears record trade surplus as exports power through headwinds",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f28ef05eb069996"
   },
   {
    "source_id": "manual_ia",
