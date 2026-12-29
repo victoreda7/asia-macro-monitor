@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T09:55:23.491595+00:00
+Última coleta: 2026-12-29T10:02:49.005784+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
   - [china] China extends loan interest subsidy plans through 2027 to boost demand, investment
+  - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
   - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
   - [taiwan] Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks
   - [korea] [News & Analysis] South Korea’s Patchwork Tax Cuts Offer Middle Class Limited Relief
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] [Looking back at 2026 finance through numbers] ‘2.50 → 3.25’... 1.75p higher base interest rate, difficult liv
   - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
   - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low By Reuters
-  - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T09:55:23+00:00",
+      "published_utc": "2026-12-29T10:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
