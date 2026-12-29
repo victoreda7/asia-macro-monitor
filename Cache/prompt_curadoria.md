@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T18:32:57.339651+00:00
+Última coleta: 2026-12-29T18:42:50.621498+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          989
+  🇯🇵 Japão          1066
+  🇨🇳 China          990
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  659
 
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
   - [china] Soybeans steady as Chinese demand tempers fears of trade tensions
   - [taiwan] Taiwan Warns Trump That America's AI Ambitions Need Its Chips
+  - [china] The central bank issued both long and short tools to protect funds and stabilize the new year.
   - [china] UK parliament to snub Chinese premier during visit
   - [japan] Interest rate hike? Is the yen weak? [Mr. Daisuke Karakama] | Business | Toyo Keizai Online
   - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea plans income tax cuts to ease cost-of-living pressures
   - [taiwan] Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%
   - [korea] Customs agency uncovers W467b in trade-based financial crimes in 2026
-  - [taiwan] Academia Sinica survey: Inflation expectations are heating up. More than 60% expect the CPI to rise by more th
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T18:32:57+00:00",
+      "published_utc": "2026-12-29T18:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T18:32:57.339651+00:00",
- "collected_at_utc": "2026-12-29T18:32:57.339651+00:00",
+ "generated_at_utc": "2026-12-29T18:42:50.621498+00:00",
+ "collected_at_utc": "2026-12-29T18:42:50.621498+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 989,
+  "japan": 1066,
+  "china": 990,
   "taiwan": 285,
   "korea": 659
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T18:13:26+00:00"
+   "newest": "2026-12-29T18:30:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T17:54:22+00:00"
+   "newest": "2026-12-29T18:24:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T02:06:54+00:00"
+   "newest": "2026-12-29T12:25:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T18:31:52+00:00"
+   "newest": "2026-12-29T18:41:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T12:21:38+00:00"
+   "newest": "2026-12-29T13:12:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1248
+  "ked_global": 1249
  },
  "items": [
   {
@@ -481,6 +481,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f3bf16c0e178e5b2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank issued both long and short tools to protect funds and stabilize the new year.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSV9HQUdPNW82d1U0NFZEQncxV01oSDk5QXdSSWVFMFNJNzNuenAwdms3eGRBRS1tZGJTLTdYLV9vV0xySlJVY0VpWFAyVGxzUEVDb0xwTEE1eFpUdWVldmZrc3NEQWI1dzctTVZneXFweXgtOFNFM241VUxiODZDRFJ1cjNPR2ZD?oc=5",
+   "published_utc": "2026-12-29T12:25:00+00:00",
+   "title_original": "央行长短工具齐发 ，护资金面平稳跨年",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "680a5e5a6245dfa8"
   },
   {
    "source_id": "ft",
@@ -52080,24 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "56a141924c6b5c09"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on consumption tax reduction bill",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
-   "published_utc": "2026-12-08T03:57:00+00:00",
-   "title_original": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ebe4f6ce25b73d1b"
   },
   {
    "source_id": "manual_ia",
