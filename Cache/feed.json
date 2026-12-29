@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T08:52:57.568756+00:00",
- "collected_at_utc": "2026-12-29T08:52:57.568756+00:00",
+ "generated_at_utc": "2026-12-29T09:02:50.626492+00:00",
+ "collected_at_utc": "2026-12-29T09:02:50.626492+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 992,
+  "japan": 1066,
+  "china": 993,
   "taiwan": 283,
   "korea": 658
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:03:50+00:00"
+   "newest": "2026-12-29T08:10:09+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T08:51:02+00:00"
+   "newest": "2026-12-29T09:00:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T22:02:15+00:00"
+   "newest": "2026-12-28T21:51:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1188
+  "ked_global": 1189
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48404Q:0-china-extends-loan-interest-subsidy-plans-through-2027-to-boost-demand-investment/",
+   "published_utc": "2026-12-29T08:57:22+00:00",
+   "title_original": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d28f0eaafa4358e1"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1240,24 +1257,6 @@
    "id": "6967444d7dc3cc48"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5",
-   "published_utc": "2026-12-29T02:06:54+00:00",
-   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "340978f30c0b3112"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
@@ -1342,6 +1341,24 @@
    "live_wire": false,
    "manual": false,
    "id": "93a10928597ecf15"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
+   "published_utc": "2026-12-29T01:36:42+00:00",
+   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cce0d91626edef28"
   },
   {
    "source_id": "tradingview_live",
@@ -34970,6 +34987,41 @@
    "id": "1e198c426e05b78b"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to help firms cope with consumption tax cut",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "Japan to help firms cope with consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "db1156ed99aa0920"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -35005,23 +35057,6 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T07:50:58+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
@@ -37080,24 +37115,6 @@
    "live_wire": true,
    "manual": false,
    "id": "51069c5482fdfcd4"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to help firms cope with consumption tax cut",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
-   "published_utc": "2026-12-14T16:56:00+00:00",
-   "title_original": "Japan to help firms cope with consumption tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db1156ed99aa0920"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52080,24 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "10c8ba3d092c33c2"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mV2ljbi01NkxxUUw0NUtlUTczZGMyVS1RZEh2R0o2eGdNR3kxa2FRYVVOWGsxR04waE14eVJ3Z3FheEZyRGNDRERmLUh6VHdFOC1nMnpJZk1MamJLMVE?oc=5",
-   "published_utc": "2026-12-08T02:39:00+00:00",
-   "title_original": "日本第3季GDP下修為萎縮0.2% 出口疲軟拖累| 產經",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f5f86a41d741969"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T08:52:57.568756+00:00
+Última coleta: 2026-12-29T09:02:50.626492+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          992
+  🇯🇵 Japão          1066
+  🇨🇳 China          993
   🇹🇼 Taiwan         283
   🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [china] China extends loan interest subsidy plans through 2027 to boost demand, investment
   - [china] China's Meituan pledges higher pension subsidies for riders in 2027
   - [japan] Japan to see price hike rush ahead of tax cut on food
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] UK parliament to snub Chinese premier during visit
   - [taiwan] Academia Sinica estimates that the economic growth this year and next will be 13.62% and 7.16%, which is bette
   - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
-  - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T08:52:57+00:00",
+      "published_utc": "2026-12-29T09:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
