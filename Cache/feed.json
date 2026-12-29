@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T01:12:53.331692+00:00",
- "collected_at_utc": "2026-12-29T01:12:53.331692+00:00",
+ "generated_at_utc": "2026-12-29T01:22:49.639034+00:00",
+ "collected_at_utc": "2026-12-29T01:22:49.639034+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1092,
-  "china": 982,
+  "china": 981,
   "taiwan": 281,
-  "korea": 645
+  "korea": 646
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:08:07+00:00"
+   "newest": "2026-12-29T01:16:14+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1141
+  "ked_global": 1142
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BeFNNTmFEMWliaWE4QmQxZk80LW1fQWl4VmFZam0zTXdQRHB6aTY4dWhrWHJ4eW1XV0Y1eFRMc2wtZXdHZlUwa3J6N1RjdE9oRm5OVzJVblBSSUZ2dDdJbzhiUmJUUjN1Rjk4S05QSQ?oc=5",
+   "published_utc": "2026-12-29T01:16:14+00:00",
+   "title_original": "Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a3b9e7c95ce5bf7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -844,7 +861,7 @@
    "id": "2af232105c5dedd5"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
@@ -858,7 +875,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "623acd90515a10a0"
+   "id": "fc7753ae542897e1"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52091,23 +52108,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4229adfaf4d6791a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Nvidia made secret China deal to circumvent US export controls: report",
-   "url": "https://www.tradingview.com/news/invezz:0c79d23dc094b:0-nvidia-made-secret-china-deal-to-circumvent-us-export-controls-report/",
-   "published_utc": "2026-12-07T18:14:19+00:00",
-   "title_original": "Nvidia made secret China deal to circumvent US export controls: report",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a66fe13a8b120c2e"
   },
   {
    "source_id": "manual_ia",

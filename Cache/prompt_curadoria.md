@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T01:12:53.331692+00:00
+Última coleta: 2026-12-29T01:22:49.639034+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
-  🇨🇳 China          982
+  🇨🇳 China          981
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  645
+  🇰🇷 Coreia do Sul  646
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [china] Key facts: BYD begins upgrades for about 3 million China cars; buys Brazil lithium rights; Stella Li says it w
   - [taiwan] Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B
   - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Wall St drops on China bill jitters, Cuba strikes; chipmakers fall
   - [china] Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh
   - [korea] Why is SK hynix stock sliding today?
-  - [china] Wall Street opens lower under weight of Chinese chip bill and attacks on Cuba
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T01:12:53+00:00",
+      "published_utc": "2026-12-29T01:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
