@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T20:02:51.958561+00:00
+Última coleta: 2026-12-29T20:12:51.615467+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -53,10 +53,10 @@ Total: 3000 manchetes
   - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
   - [japan] Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions
+  - [china] The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.
   - [china] Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [korea] Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes
   - [china] China's Moore Threads unveil new chips for AI model training
-  - [japan] Japan futures gain on higher oil prices, weak yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T20:02:52+00:00",
+      "published_utc": "2026-12-29T20:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
