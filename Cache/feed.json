@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T07:23:02.036791+00:00",
- "collected_at_utc": "2026-12-29T07:23:02.036791+00:00",
+ "generated_at_utc": "2026-12-29T07:32:52.298497+00:00",
+ "collected_at_utc": "2026-12-29T07:32:52.298497+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 992,
+  "japan": 1069,
+  "china": 990,
   "taiwan": 284,
-  "korea": 656
+  "korea": 657
  },
- "elapsed_s": 36.7,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-29T07:19:21+00:00"
   },
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T06:21:56+00:00"
+   "newest": "2026-12-29T07:19:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:56:51+00:00"
+   "newest": "2026-12-29T07:21:04+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:56:51+00:00"
+   "newest": "2026-12-29T07:21:04+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:56:51+00:00"
+   "newest": "2026-12-29T07:21:04+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T07:22:15+00:00"
+   "newest": "2026-12-29T07:31:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T22:02:15+00:00"
+   "newest": "2026-12-29T03:15:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:00:06+00:00"
+   "newest": "2026-12-29T07:17:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:08:00+00:00"
+   "newest": "2026-12-29T07:23:43+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1179
+  "ked_global": 1180
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China's Moore Threads unveil new chips for AI model training",
+   "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+   "published_utc": "2026-12-29T07:32:51.231904+00:00",
+   "title_original": "China's Moore Threads unveil new chips for AI model training",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "278b7cc819e9aea3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan futures gain on higher oil prices, weak yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N484038:0-japan-futures-gain-on-higher-oil-prices-weak-yen/",
+   "published_utc": "2026-12-29T07:24:27+00:00",
+   "title_original": "Japan futures gain on higher oil prices, weak yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "41991c954f07ca95"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "South Korea plans income tax cuts to ease cost-of-living pressures",
+   "url": "https://www.tradingview.com/news/seekingalpha:9b2bed5d5094b:0-south-korea-plans-income-tax-cuts-to-ease-cost-of-living-pressures/",
+   "published_utc": "2026-12-29T07:22:25+00:00",
+   "title_original": "South Korea plans income tax cuts to ease cost-of-living pressures",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0e5ab39fe3044fcd"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -6406,8 +6457,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -6420,7 +6471,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -6441,8 +6492,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -6455,7 +6506,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -6776,8 +6827,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -6792,7 +6843,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6916,8 +6967,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -6931,7 +6982,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -7235,8 +7286,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -7250,7 +7301,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7287,8 +7338,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -7302,7 +7353,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -9183,8 +9234,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -9198,7 +9249,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -10218,8 +10269,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -10234,7 +10285,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -34799,41 +34850,6 @@
    "id": "1e198c426e05b78b"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to help firms cope with consumption tax cut",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "Japan to help firms cope with consumption tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db1156ed99aa0920"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -34869,6 +34885,23 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T07:50:58+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
@@ -36927,6 +36960,24 @@
    "live_wire": true,
    "manual": false,
    "id": "51069c5482fdfcd4"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to help firms cope with consumption tax cut",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
+   "published_utc": "2026-12-14T16:56:00+00:00",
+   "title_original": "Japan to help firms cope with consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "db1156ed99aa0920"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52049,59 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "53db45328f7d6bd4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launches 185.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PWkhadHlWNkNpWXFCWmJvNG5nM0s4dHRjWlpZa2xPX3lzV19iT0NMTWZNVGp2WndtSWswMmdNZzVoVllhRS1tWWlPZlZfZWFJZUlyZjFR?oc=5",
-   "published_utc": "2026-12-08T01:32:14+00:00",
-   "title_original": "央行开展1855亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "81962e1af7523c8c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cGQtWTA0VmVCYWNvck5ldGZXTGo5WjIxNTNBdlNpZ2RKTWxDdE1uQTY2cmF1aHhYOG9DQnpoVVFUQ0xNVzJ2WnBtdjV1R3dFV0pKazZ2RDlwWlU3NUE?oc=5",
-   "published_utc": "2026-12-08T01:25:09+00:00",
-   "title_original": "央行：12月8日开展了1855亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "96327e2c4d374773"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank launches 185.5 billion overnight reverse repurchase operations",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSRjQ0dDFDQkdzUjVZTk85Q0RCUXVTajZLRVlYb09taXBMbk42MmpsaGZBa2c2ODZ2Wnp1VU1GaHYtZ3E3cS1LZUFXWXNNbkRac1Rj?oc=5",
-   "published_utc": "2026-12-08T01:21:00+00:00",
-   "title_original": "央行开展1855亿隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "afac04079557112a"
   },
   {
    "source_id": "manual_ia",

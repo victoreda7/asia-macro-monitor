@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T07:23:02.036791+00:00
+Última coleta: 2026-12-29T07:32:52.298497+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          992
+  🇯🇵 Japão          1069
+  🇨🇳 China          990
   🇹🇼 Taiwan         284
-  🇰🇷 Coreia do Sul  656
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Moore Threads unveil new chips for AI model training
+  - [japan] Japan futures gain on higher oil prices, weak yen
+  - [korea] South Korea plans income tax cuts to ease cost-of-living pressures
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [taiwan] Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%
   - [korea] Customs agency uncovers W467b in trade-based financial crimes in 2026
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's biggest state banks plan up to 15% cybersecurity budget rise amid AI hacking fears
   - [korea] South Korean local governments distribute up to 300,000 won ``Lunar New Year's living support money'' per pers
   - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
-  - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
-  - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
-  - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T07:23:02+00:00",
+      "published_utc": "2026-12-29T07:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
