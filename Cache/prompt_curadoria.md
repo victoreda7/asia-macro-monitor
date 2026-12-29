@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T14:03:16.784152+00:00
+Última coleta: 2026-12-29T14:12:51.673750+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
   - [china] Soybeans steady as Chinese demand tempers fears of trade tensions
@@ -44,7 +45,6 @@ Total: 3000 manchetes
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
   - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
-  - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
   - [japan] Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions
   - [china] Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [korea] Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T14:03:17+00:00",
+      "published_utc": "2026-12-29T14:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

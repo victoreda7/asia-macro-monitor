@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T14:03:16.784152+00:00",
- "collected_at_utc": "2026-12-29T14:03:16.784152+00:00",
+ "generated_at_utc": "2026-12-29T14:12:51.673750+00:00",
+ "collected_at_utc": "2026-12-29T14:12:51.673750+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 285,
   "korea": 659
  },
- "elapsed_s": 49.3,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-29T13:36:32+00:00"
+   "newest": "2026-12-29T14:02:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T13:16:14+00:00"
+   "newest": "2026-12-29T14:11:53+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T10:30:29+00:00"
+   "newest": "2026-12-29T13:54:24+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T13:40:00+00:00"
+   "newest": "2026-12-29T13:54:24+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T13:52:15+00:00"
+   "newest": "2026-12-29T14:10:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1220
+  "ked_global": 1221
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump’s remarks raise concerns in Taiwan over US policy shift",
+   "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+   "published_utc": "2026-12-29T13:54:42+00:00",
+   "title_original": "Trump’s remarks raise concerns in Taiwan over US policy shift",
+   "region": "taiwan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fea5b8937fe1e5bc"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -808,23 +825,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4ccb8197641ccf60"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Trump’s remarks raise concerns in Taiwan over US policy shift",
-   "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
-   "published_utc": "2026-12-29T07:48:24+00:00",
-   "title_original": "Trump’s remarks raise concerns in Taiwan over US policy shift",
-   "region": "taiwan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fea5b8937fe1e5bc"
   },
   {
    "source_id": "investing_fx",
