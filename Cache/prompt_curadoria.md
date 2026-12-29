@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T13:12:51.913463+00:00
+Última coleta: 2026-12-29T13:22:51.935419+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
   - [china] Soybeans steady as Chinese demand tempers fears of trade tensions
   - [taiwan] Taiwan Warns Trump That America's AI Ambitions Need Its Chips
@@ -49,7 +50,6 @@ Total: 3000 manchetes
   - [china] China's Moore Threads unveil new chips for AI model training
   - [japan] Japan futures gain on higher oil prices, weak yen
   - [korea] South Korea plans income tax cuts to ease cost-of-living pressures
-  - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [taiwan] Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%
   - [korea] Customs agency uncovers W467b in trade-based financial crimes in 2026
   - [taiwan] Academia Sinica survey: Inflation expectations are heating up. More than 60% expect the CPI to rise by more th
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T13:12:52+00:00",
+      "published_utc": "2026-12-29T13:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
