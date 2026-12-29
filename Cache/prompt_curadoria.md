@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T05:43:20.971794+00:00
+Última coleta: 2026-12-29T05:52:50.023416+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1079
-  🇨🇳 China          990
+  🇯🇵 Japão          1078
+  🇨🇳 China          991
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  652
 
 ## O que já está no feed (não repita)
 
+  - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
   - [japan] National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai 
   - [china] China has a trade advantage — but not because of subsidies
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's December Inflation Likely Above 2% Target — Market Talk
   - [korea] Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production
   - [korea] Lee Yeon-bok, Lu Ching Lai Join Restaurant Battles on Culinary Class Wars 3
-  - [japan] Average Contract Interest Rates on Loans and Discounts (Nov.)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T05:43:21+00:00",
+      "published_utc": "2026-12-29T05:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

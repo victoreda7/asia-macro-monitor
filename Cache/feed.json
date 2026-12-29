@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T05:43:20.971794+00:00",
- "collected_at_utc": "2026-12-29T05:43:20.971794+00:00",
+ "generated_at_utc": "2026-12-29T05:52:50.023416+00:00",
+ "collected_at_utc": "2026-12-29T05:52:50.023416+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1079,
-  "china": 990,
+  "japan": 1078,
+  "china": 991,
   "taiwan": 279,
   "korea": 652
  },
- "elapsed_s": 62.7,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:47:00+00:00"
+   "newest": "2026-12-29T05:00:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,17 +73,17 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 37,
+   "count": 39,
    "error": "",
-   "newest": "2026-12-29T10:34:31+08:00"
+   "newest": "2026-12-29T13:09:38+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-29T05:12:37+00:00"
+   "newest": "2026-12-29T05:42:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T05:12:37+00:00"
+   "newest": "2026-12-29T05:42:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T05:27:25+00:00"
+   "newest": "2026-12-29T05:42:10+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T05:21:36+00:00"
+   "newest": "2026-12-29T05:46:51+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T05:03:17+00:00"
+   "newest": "2026-12-29T05:04:07+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T05:10:10+00:00"
+   "newest": "2026-12-29T05:04:07+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T05:41:00+00:00"
+   "newest": "2026-12-29T05:50:21+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:07:36+00:00"
+   "newest": "2026-12-29T00:06:37+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:15:15+00:00"
+   "newest": "2026-12-28T22:02:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1169
+  "ked_global": 1170
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China to cut import tariffs on 936 goods starting Jan. 1, 2027",
+   "url": "https://www.tradingview.com/news/seekingalpha:a1f7de605094b:0-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027/",
+   "published_utc": "2026-12-29T05:46:53+00:00",
+   "title_original": "China to cut import tariffs on 936 goods starting Jan. 1, 2027",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8691feb0c53d8f89"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -1105,7 +1122,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5",
    "published_utc": "2026-12-28T21:12:45+00:00",
@@ -52091,25 +52108,6 @@
    "live_wire": true,
    "manual": false,
    "id": "274af570597334d8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 GDP REVISED DOWN AS HOUSING INVESTMENT, NET EXPORTS TURN OUT TO BE SLIGHTLY WEAKER THAN INITIALLY ESTIMATED",
-   "url": "https://www.tradingview.com/news/macenews:1e30f3b8c094b:0-japan-q3-gdp-revised-down-as-housing-investment-net-exports-turn-out-to-be-slightly-weaker-than-initially-estimated/",
-   "published_utc": "2026-12-07T23:54:00+00:00",
-   "title_original": "JAPAN Q3 GDP REVISED DOWN AS HOUSING INVESTMENT, NET EXPORTS TURN OUT TO BE SLIGHTLY WEAKER THAN INITIALLY ESTIMATED",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade",
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a5e70496089d75b1"
   },
   {
    "source_id": "manual_ia",
