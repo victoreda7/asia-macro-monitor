@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T09:12:49.559095+00:00
+Última coleta: 2026-12-29T09:22:53.275250+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          992
+  🇯🇵 Japão          1067
+  🇨🇳 China          991
   🇹🇼 Taiwan         283
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
   - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
   - [china] China extends loan interest subsidy plans through 2027 to boost demand, investment
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] National budget proposal for next year: Public works expenses will increase; Tottori Prefecture Governor Hirai
   - [japan] Dollar stands strong, yen stays weak after US strikes on Cuba
   - [china] China has a trade advantage — but not because of subsidies
-  - [china] UK parliament to snub Chinese premier during visit
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T09:12:49+00:00",
+      "published_utc": "2026-12-29T09:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
