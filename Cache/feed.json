@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T05:33:49.408778+00:00",
- "collected_at_utc": "2026-12-29T05:33:49.408778+00:00",
+ "generated_at_utc": "2026-12-29T05:43:20.971794+00:00",
+ "collected_at_utc": "2026-12-29T05:43:20.971794+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 279,
   "korea": 652
  },
- "elapsed_s": 90.7,
+ "elapsed_s": 62.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
    "newest": "2026-12-29T05:12:37+00:00"
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T14:38:31+00:00"
+   "newest": "2026-12-29T03:37:23+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T05:31:34+00:00"
+   "newest": "2026-12-29T05:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T22:02:15+00:00"
+   "newest": "2026-12-29T03:15:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T02:36:00+00:00"
+   "newest": "2026-12-29T05:06:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-29T04:35:09+00:00"
+   "newest": "2026-12-29T05:34:03+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T04:45:34+00:00"
+   "newest": "2026-12-29T05:25:27+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1168
+  "ked_global": 1169
  },
  "items": [
   {
@@ -363,6 +363,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9b8e2e95a1749fac"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai hopes for progress in road construction (Nihonkai TV)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRWx2czZCWVRRdy13TGR1bDE5a3dZNW9tS3dWSnpYQmljaGZ3bjQzRDZBSmJ4bGNyRWRnMmdFTjlicEVlbE5VaGJEMGhPVmVuenNSRE5rVTBycUdxRFlHRVQxQk5tTmVpRmplbks0b3kwSXNJZmV4NG40ZlNRYzQ?oc=5",
+   "published_utc": "2026-12-29T05:06:02+00:00",
+   "title_original": "国の来年度予算案 公共事業費が増額 鳥取県・平井知事は道路整備が進展することに期待（日本海テレビ）",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "622c4e39b2562af6"
   },
   {
    "source_id": "ft",
@@ -52093,23 +52110,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a5e70496089d75b1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 REVISED GDP: DOMESTIC DEMAND CONTRIBUTION +0.5 PCT POINT VS. PRELIM +0.6 POINT; MEDIAN FORECAST +0.6 POINT",
-   "url": "https://www.tradingview.com/news/macenews:8963df279094b:0-japan-q3-revised-gdp-domestic-demand-contribution-0-5-pct-point-vs-prelim-0-6-point-median-forecast-0-6-point/",
-   "published_utc": "2026-12-07T23:54:00+00:00",
-   "title_original": "JAPAN Q3 REVISED GDP: DOMESTIC DEMAND CONTRIBUTION +0.5 PCT POINT VS. PRELIM +0.6 POINT; MEDIAN FORECAST +0.6 POINT",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2f234c7002acc544"
   },
   {
    "source_id": "manual_ia",
