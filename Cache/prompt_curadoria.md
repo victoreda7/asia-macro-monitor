@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T03:43:04.543801+00:00
+Última coleta: 2026-12-29T03:56:29.275462+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          985
-  🇹🇼 Taiwan         277
+  🇯🇵 Japão          1086
+  🇨🇳 China          987
+  🇹🇼 Taiwan         278
   🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [china] Yuan firms to two-week high on strong fix
+  - [china] China's biggest state banks plan up to 15% cybersecurity budget rise amid AI hacking fears
+  - [taiwan] Trump’s Taiwan remarks raise concerns over US policy shift
   - [korea] SK Group chief urges businesses to reinvest export gains in people
   - [korea] South Korean local governments distribute up to 300,000 won ``Lunar New Year's living support money'' per pers
   - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Project reformulates the export of chips by the USA and restricts the sale of equipment to China
   - [china] How China Can Hit Back at US Over New AI Chip Curbs
   - [china] How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com
-  - [taiwan] Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia
-  - [china] It's not just chips - how new controls on exports to China could hit the broader AI trade
-  - [china] China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T03:43:04+00:00",
+      "published_utc": "2026-12-29T03:56:29+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
