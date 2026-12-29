@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T11:02:51.319122+00:00",
- "collected_at_utc": "2026-12-29T11:02:51.319122+00:00",
+ "generated_at_utc": "2026-12-29T11:12:52.957746+00:00",
+ "collected_at_utc": "2026-12-29T11:12:52.957746+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 989,
+  "china": 990,
   "taiwan": 284,
-  "korea": 659
+  "korea": 658
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:59:00+00:00"
+   "newest": "2026-12-29T06:36:10+00:00"
   },
   {
    "source_id": "ft",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-29T10:42:52+00:00"
+   "newest": "2026-12-29T11:07:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T09:19:24+00:00"
+   "newest": "2026-12-29T10:41:15+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:13:00+00:00"
+   "newest": "2026-12-29T08:23:46+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T11:02:00+00:00"
+   "newest": "2026-12-29T11:12:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1202
+  "ked_global": 1203
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers",
+   "url": "https://www.tradingview.com/news/tradingview:581767ce5423a:0-transuite-org-subsidiary-partners-to-develop-china-ev-charging-stations-targeting-up-to-100-000-chargers/",
+   "published_utc": "2026-12-29T11:04:05+00:00",
+   "title_original": "Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4a5e0a72111cd54e"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1684,23 +1701,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f5bdca630404e6f5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea's December Inflation Likely Above 2% Target — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261228005296:0-south-korea-s-december-inflation-likely-above-2-target-market-talk/",
-   "published_utc": "2026-12-29T00:09:00+00:00",
-   "title_original": "South Korea's December Inflation Likely Above 2% Target — Market Talk",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "64ad8269113c2045"
   },
   {
    "source_id": "gn_kr_mk",
