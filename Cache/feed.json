@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T12:52:51.149646+00:00",
- "collected_at_utc": "2026-12-29T12:52:51.149646+00:00",
+ "generated_at_utc": "2026-12-29T13:02:53.771340+00:00",
+ "collected_at_utc": "2026-12-29T13:02:53.771340+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 989,
+  "china": 988,
   "taiwan": 284,
-  "korea": 659
+  "korea": 660
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:36:10+00:00"
+   "newest": "2026-12-29T08:59:00+00:00"
   },
   {
    "source_id": "ft",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T10:59:41+00:00"
+   "newest": "2026-12-29T08:23:46+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T12:51:00+00:00"
+   "newest": "2026-12-29T13:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-29T12:07:09+00:00"
+   "newest": "2026-12-29T13:00:10+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1213
+  "ked_global": 1214
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Soybeans steady as Chinese demand tempers fears of trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48408J:0-soybeans-steady-as-chinese-demand-tempers-fears-of-trade-tensions/",
+   "published_utc": "2026-12-29T12:52:50+00:00",
+   "title_original": "Soybeans steady as Chinese demand tempers fears of trade tensions",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "af74003e3c5c9916"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
@@ -1685,23 +1702,6 @@
    "live_wire": false,
    "manual": false,
    "id": "007904ca7050769f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0EA:0-chinese-chip-designer-alkaidsemi-battery-materials-maker-kunlun-rise-in-hong-kong-debuts/",
-   "published_utc": "2026-12-29T01:21:04+00:00",
-   "title_original": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "995a3e88aca21c72"
   },
   {
    "source_id": "investing_fx",
@@ -4118,6 +4118,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f10e8f69bc62977a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "디지털애셋",
+   "title_en": "The Bank of Korea will not mention stablecoins in next year's monetary policy direction.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xMTFheG94LUdXekpMaDNxV19CczlsYkpzLXZXeFRQMnVEWnh0eV9MSTh5Zl9meWp3S1dlM2pHeU9nQUxXQjk5VndxRXJMRUV5NEFoU1dsNEVKMDIyZTFJUHdseXFHVnd0bHN0ZHFld3F3Zw?oc=5",
+   "published_utc": "2026-12-28T01:50:00+00:00",
+   "title_original": "한은, 내년 통화정책 운영방향에 스테이블코인 거론 안해",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3715bbd4bb154fac"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6782,8 +6800,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -6796,7 +6814,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -6817,8 +6835,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -6831,7 +6849,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -7152,8 +7170,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -7168,7 +7186,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7292,8 +7310,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -7307,7 +7325,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -7611,8 +7629,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -7626,7 +7644,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7663,8 +7681,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -7678,7 +7696,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -9559,8 +9577,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -9574,7 +9592,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52080,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3d4c2624a988d72e"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's trade surplus hits record $1.16 trillion as exports stay strong",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "published_utc": "2026-12-08T03:14:21+00:00",
-   "title_original": "China's trade surplus hits record $1.16 trillion as exports stay strong",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d68eaa516d5fd4a8"
   },
   {
    "source_id": "manual_ia",
