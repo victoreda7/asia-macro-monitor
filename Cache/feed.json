@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T13:32:53.427756+00:00",
- "collected_at_utc": "2026-12-29T13:32:53.427756+00:00",
+ "generated_at_utc": "2026-12-29T13:43:06.112316+00:00",
+ "collected_at_utc": "2026-12-29T13:43:06.112316+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 285,
   "korea": 660
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 47.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-29T13:22:49+00:00"
+   "newest": "2026-12-29T13:37:06+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T10:59:41+00:00"
+   "newest": "2026-12-29T12:43:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T12:51:43+00:00"
+   "newest": "2026-12-29T12:52:10+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T13:31:46+00:00"
+   "newest": "2026-12-29T13:42:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T10:36:19+00:00"
+   "newest": "2026-12-29T13:12:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1217
+  "ked_global": 1218
  },
  "items": [
   {
@@ -2527,23 +2527,6 @@
    "id": "23b902d5f92f4282"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China to adjust import tariff rates and tariff lines from 2027",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mbEhreEIxbGtnd0ZwNTFzdWxZOHVKQm5HSjNucWxESXp1M3FyRzRLVUZnbXRIVzFBVHFnNjhyMkZrckpBX29WMTJvU2Nibko2dF9LX3hScEh2U09hLWNRV0hsVVZfbGRDdThxLUlKWFJiemQ1WWEyZWZvZHQ?oc=5",
-   "published_utc": "2026-12-28T12:49:15+00:00",
-   "title_original": "China to adjust import tariff rates and tariff lines from 2027",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "03b27d12f1987754"
-  },
-  {
    "source_id": "gn_jp_reuters",
    "source_name": "Reuters",
    "title_en": "Dollar strengthens amid shaky sentiment, yen on intervention watch",
@@ -2576,6 +2559,23 @@
    "live_wire": true,
    "manual": false,
    "id": "92b9f6624902fcbf"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China to adjust import tariff rates and tariff lines from 2027",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKa2lpTS1UdzY1azVTX3ZWdk42S0FnRFBXbmEzNld5VDFkM2ZUVmJjQnJzcHZvcW1NVzZxQTVVVk1ZeTBtTDFFbk01ZW01RjBpMklGUmdpWlFzUGY5Ykl4Y0xFQ293dDByUE1OMHBZdUk5VDlnZmFBMC16QS0?oc=5",
+   "published_utc": "2026-12-28T12:20:30+00:00",
+   "title_original": "China to adjust import tariff rates and tariff lines from 2027",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "460dc9bbd1374ac4"
   },
   {
    "source_id": "gn_kr_ked",
@@ -25276,24 +25276,6 @@
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
-   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
-   "published_utc": "2026-12-18T08:00:00+00:00",
-   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9bbe0623ef418893"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
    "title_en": "Expert: BOJ likely to keep raising rates into next year",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GQWw1QUhDcEVIekg5dlJRcDFCNHRPQ1dqVURLS0ZHY1BJYjZST0RsbmtiYUU0eG40YWFHengtdGhWX3RzVXlwdk1UVDNpTGlyWGZ1OGxWU2k1UFA0bUJ6aVFZZmMyV0wyMXZ0bE93?oc=5",
    "published_utc": "2026-12-18T08:00:00+00:00",
@@ -28336,6 +28318,24 @@
    "live_wire": true,
    "manual": false,
    "id": "284961f15aa15df2"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+   "published_utc": "2026-12-17T16:06:00+00:00",
+   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "gn_jp_investing",
