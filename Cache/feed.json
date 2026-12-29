@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-29T21:32:49.768064+00:00",
- "collected_at_utc": "2026-12-29T21:32:49.768064+00:00",
+ "generated_at_utc": "2026-12-29T21:42:53.949304+00:00",
+ "collected_at_utc": "2026-12-29T21:42:53.949304+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 986,
+  "japan": 1071,
+  "china": 985,
   "taiwan": 285,
   "korea": 659
  },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-29T21:24:24+00:00"
+   "newest": "2026-12-29T21:32:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T21:06:23+00:00"
+   "newest": "2026-12-29T21:24:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T21:32:00+00:00"
+   "newest": "2026-12-29T21:40:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-30T06:15:00+09:00"
+   "newest": "2026-12-30T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1266
+  "ked_global": 1267
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japanese paper industry fears steel sector's fate as China imports surge",
+   "url": "https://asia.nikkei.com/business/materials/japanese-paper-industry-fears-steel-sector-s-fate-as-china-imports-surge",
+   "published_utc": "2026-12-29T21:42:53.061716+00:00",
+   "title_original": "Japanese paper industry fears steel sector's fate as China imports surge",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "900f331de661dc76"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter",
+   "url": "https://www.tradingview.com/news/gurufocus:abe97d497094b:0-sk-hynix-stock-hbm4e-production-starts-early-after-an-80-margin-quarter/",
+   "published_utc": "2026-12-29T21:19:55+00:00",
+   "title_original": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f49da0a4c1aca26b"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -1822,23 +1856,6 @@
    "id": "340978f30c0b3112"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261228005453:0-how-chinese-carmakers-are-avoiding-europe-s-tariffs-building-evs-in-spain-wsj/",
-   "published_utc": "2026-12-29T02:00:00+00:00",
-   "title_original": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "731a2f8a537a0b7e"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Samsung Electronics to support global expansion of 15 startups at CES 2027",
@@ -1981,7 +1998,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
    "published_utc": "2026-12-28T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
    "region": "japan",
@@ -1992,7 +2009,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "fb7191cc090997a2"
+   "id": "8637cab5822eebdd"
   },
   {
    "source_id": "scmp_business",
@@ -5005,7 +5022,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
    "published_utc": "2026-12-27T23:50:00+00:00",
    "title_original": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
    "region": "japan",
@@ -5017,7 +5034,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "71a5d69ea1eed200"
+   "id": "7bb61f98bdbbc163"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -7057,8 +7074,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -7071,7 +7088,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -7092,8 +7109,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -7106,7 +7123,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -7427,8 +7444,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -7443,7 +7460,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7567,8 +7584,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -7582,7 +7599,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -7886,8 +7903,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -7901,7 +7918,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7938,8 +7955,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -7953,7 +7970,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -8063,7 +8080,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Liquidity Indicators in the JGB Markets (November)",
-   "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+   "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
    "published_utc": "2026-12-25T07:00:00+00:00",
    "title_original": "Liquidity Indicators in the JGB Markets (November)",
    "region": "japan",
@@ -8074,7 +8091,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "a59a0bd3241c7390"
+   "id": "35d7fde43e488a7d"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -9834,8 +9851,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -9849,7 +9866,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12805,7 +12822,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "published_utc": "2026-12-23T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Nov.)",
    "region": "japan",
@@ -12816,7 +12833,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "392688ffbdfdf4ca"
+   "id": "f4d009153b725f91"
   },
   {
    "source_id": "gn_kr_bok",
@@ -16286,7 +16303,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
    "published_utc": "2026-12-22T23:50:00+00:00",
    "title_original": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
    "region": "japan",
@@ -16298,7 +16315,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2c5071c9a7b1be2f"
+   "id": "3ea56cf3e6f2d6a3"
   },
   {
    "source_id": "tradingview_live",
@@ -17826,7 +17843,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
    "published_utc": "2026-12-22T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -17837,7 +17854,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2d61ffb51861d32c"
+   "id": "f5a130fdf323c5cf"
   },
   {
    "source_id": "mof_jp",
@@ -18348,7 +18365,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-12-22T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -18359,7 +18376,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9774b75f82219d2f"
+   "id": "549870a4319d8a4a"
   },
   {
    "source_id": "gn_jp_investing",
@@ -19175,7 +19192,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 20)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
    "published_utc": "2026-12-22T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 20)",
    "region": "japan",
@@ -19186,7 +19203,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "068ed5d6149efd68"
+   "id": "f9e30605a7872ddf"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -21201,7 +21218,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
    "published_utc": "2026-12-21T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
    "region": "japan",
@@ -21212,13 +21229,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d379c6fd951ec674"
+   "id": "ae91f6427eb47990"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
    "published_utc": "2026-12-21T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
    "region": "japan",
@@ -21229,7 +21246,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9ae1b97613f52b85"
+   "id": "371469a30e5ae243"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -27085,7 +27102,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
    "published_utc": "2026-12-18T02:53:00+00:00",
    "title_original": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
    "region": "japan",
@@ -27096,7 +27113,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "10a10532e07b6c06"
+   "id": "02d8b8f94dd0a6ec"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -29969,7 +29986,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Developments in Real Exports and Real Imports",
-   "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
    "published_utc": "2026-12-17T07:00:00+00:00",
    "title_original": "Developments in Real Exports and Real Imports",
    "region": "japan",
@@ -29980,7 +29997,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ef504da8e8250954"
+   "id": "660ca9ffa7c57e97"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -32420,7 +32437,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-12-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Nov.)",
    "region": "japan",
@@ -32432,7 +32449,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2c2af84d181803d1"
+   "id": "16a7aad3707170f4"
   },
   {
    "source_id": "gn_kr_bok",
@@ -36996,7 +37013,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Comprehensive Data Set",
-   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
    "published_utc": "2026-12-14T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Comprehensive Data Set",
    "region": "japan",
@@ -37007,7 +37024,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "468a4c720e2b3a84"
+   "id": "31793e3ca183cdaf"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -39526,7 +39543,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 10)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
    "published_utc": "2026-12-14T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 10)",
    "region": "japan",
@@ -39537,7 +39554,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4ae06e203f95ce1d"
+   "id": "a78a829464870897"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -39731,7 +39748,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Summary and Outline",
-   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
    "published_utc": "2026-12-13T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Summary and Outline",
    "region": "japan",
@@ -39742,7 +39759,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "bba396f21d11150e"
+   "id": "8c583bc6b851ece1"
   },
   {
    "source_id": "nikkei_asia",
@@ -42957,7 +42974,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Semiannual Report on Currency and Monetary Control (Summary)",
-   "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
    "published_utc": "2026-12-11T05:00:00+00:00",
    "title_original": "Semiannual Report on Currency and Monetary Control (Summary)",
    "region": "japan",
@@ -42968,7 +42985,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "656ef6e8214e62f2"
+   "id": "0b3ab9fbe4ba61a9"
   },
   {
    "source_id": "nikkei_asia",
@@ -46824,7 +46841,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
    "published_utc": "2026-12-10T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
    "region": "japan",
@@ -46835,7 +46852,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9e4fd62dae6ed6e2"
+   "id": "290f5bae017d8059"
   },
   {
    "source_id": "gn_kr_bok",
@@ -47521,7 +47538,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Corporate Goods Price Index (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
    "published_utc": "2026-12-09T23:50:00+00:00",
    "title_original": "Corporate Goods Price Index (Nov.)",
    "region": "japan",
@@ -47532,7 +47549,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "1ce2685f18259546"
+   "id": "5ec7034e957d030d"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -52079,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ab3108c96a4a3af2"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "South Korea holds opportunities beyond the chipmakers",
-   "url": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590",
-   "published_utc": "2026-12-08T05:00:28+00:00",
-   "title_original": "South Korea holds opportunities beyond the chipmakers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "61faf2dd61d7f23c"
   },
   {
    "source_id": "manual_ia",

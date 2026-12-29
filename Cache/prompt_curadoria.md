@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T21:32:49.768064+00:00
+Última coleta: 2026-12-29T21:42:53.949304+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          986
+  🇯🇵 Japão          1071
+  🇨🇳 China          985
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese paper industry fears steel sector's fate as China imports surge
+  - [korea] SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter
   - [japan] The reason why the interest rate market is quiet despite the expansion of the national debt...The déjà vu-like
   - [japan] Why is the food consumption tax set at 1% instead of "zero"? Behind the scenes of Prime Minister Takaichi's ha
   - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's Meituan pledges higher pension subsidies for riders in 2027
   - [japan] Japan to see price hike rush ahead of tax cut on food
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
-  - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
-  - [japan] Impact on price hikes? Why does the yen continue to be weak?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T21:32:50+00:00",
+      "published_utc": "2026-12-29T21:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
