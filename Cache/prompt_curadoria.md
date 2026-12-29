@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T23:06:35.051425+00:00
+Última coleta: 2026-12-29T23:12:52.958314+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1073
   🇨🇳 China          984
   🇹🇼 Taiwan         285
-  🇰🇷 Coreia do Sul  659
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [china] To protect liquidity during the New Year, the central bank launched a 200 billion yuan seven-day reverse repur
+  - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
+  - [korea] Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised
   - [china] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
   - [japan] Japanese paper industry fears steel sector's fate as China imports surge
   - [korea] SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
   - [china] China extends loan interest subsidy plans through 2027 to boost demand, investment
-  - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
-  - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
-  - [taiwan] Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T23:06:35+00:00",
+      "published_utc": "2026-12-29T23:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
