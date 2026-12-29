@@ -7,31 +7,33 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T04:03:08.539694+00:00
+Última coleta: 2026-12-29T04:12:50.104046+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1086
+  🇯🇵 Japão          1084
   🇨🇳 China          987
-  🇹🇼 Taiwan         278
-  🇰🇷 Coreia do Sul  649
+  🇹🇼 Taiwan         279
+  🇰🇷 Coreia do Sul  650
 
 ## O que já está no feed (não repita)
 
+  - [korea] Regional GDP up 4.4% in 2025 on gains in manufacturing, services
+  - [korea] SK Group chief urges businesses to reinvest export gains in people
   - [china] Yuan firms to two-week high on strong fix
+  - [taiwan] TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders
   - [china] China's biggest state banks plan up to 15% cybersecurity budget rise amid AI hacking fears
   - [taiwan] Trump’s Taiwan remarks raise concerns over US policy shift
-  - [korea] SK Group chief urges businesses to reinvest export gains in people
   - [korea] South Korean local governments distribute up to 300,000 won ``Lunar New Year's living support money'' per pers
   - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
   - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
+  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
   - [china] Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
   - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
-  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
   - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns
   - [taiwan] TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint
   - [china] Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite
-  - [china] Project reformulates the export of chips by the USA and restricts the sale of equipment to China
-  - [china] How China Can Hit Back at US Over New AI Chip Curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T04:03:08+00:00",
+      "published_utc": "2026-12-29T04:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

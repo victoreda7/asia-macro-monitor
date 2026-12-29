@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T04:03:08.539694+00:00",
- "collected_at_utc": "2026-12-29T04:03:08.539694+00:00",
+ "generated_at_utc": "2026-12-29T04:12:50.104046+00:00",
+ "collected_at_utc": "2026-12-29T04:12:50.104046+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1086,
+  "japan": 1084,
   "china": 987,
-  "taiwan": 278,
-  "korea": 649
+  "taiwan": 279,
+  "korea": 650
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T02:14:00+00:00"
+   "newest": "2026-12-29T03:47:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T07:26:00+00:00"
+   "newest": "2026-12-29T03:50:00+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T03:42:20+00:00"
+   "newest": "2026-12-29T04:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T04:01:06+00:00"
+   "newest": "2026-12-29T04:10:43+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:04:15+00:00"
+   "newest": "2026-12-29T03:57:44+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T03:52:27+00:00"
+   "newest": "2026-12-29T04:08:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T12:00:00+09:00"
+   "newest": "2026-12-29T13:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1159
+  "ked_global": 1160
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Regional GDP up 4.4% in 2025 on gains in manufacturing, services",
+   "url": "https://www.koreaherald.com/article/10982939",
+   "published_utc": "2026-12-29T04:10:43+00:00",
+   "title_original": "Regional GDP up 4.4% in 2025 on gains in manufacturing, services",
+   "region": "korea",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1429a91afc93733a"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "SK Group chief urges businesses to reinvest export gains in people",
+   "url": "https://www.koreaherald.com/article/10982927",
+   "published_utc": "2026-12-29T04:04:29+00:00",
+   "title_original": "SK Group chief urges businesses to reinvest export gains in people",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e544548a14b2141a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,6 +397,23 @@
    "live_wire": true,
    "manual": false,
    "id": "90a1d1d98116a505"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+   "url": "https://www.tradingview.com/news/stocktwits:6d0b4a616094b:0-tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/",
+   "published_utc": "2026-12-29T03:52:20+00:00",
+   "title_original": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e31ada022d61db18"
   },
   {
    "source_id": "tradingview_live",
@@ -396,23 +448,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3ffa428064e8f584"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "SK Group chief urges businesses to reinvest export gains in people",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEMXJSNTVHXy1GeEh5Tkl3MUdNSkNCVjN3RFNkUW1jZUVzNE5KeFFwVjRKdWhIZnlFQVp5MUtvZ2FhNGhDRTFTM21UMGR3MHJxUXc1SHRRUERYQQ?oc=5",
-   "published_utc": "2026-12-29T03:00:06+00:00",
-   "title_original": "SK Group chief urges businesses to reinvest export gains in people",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5ac5c9598a790d96"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -502,6 +537,24 @@
    "id": "6541c0deb9065d7c"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5",
+   "published_utc": "2026-12-29T02:06:54+00:00",
+   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "340978f30c0b3112"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
@@ -586,24 +639,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93a10928597ecf15"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
-   "published_utc": "2026-12-29T01:36:42+00:00",
-   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cce0d91626edef28"
   },
   {
    "source_id": "tradingview_live",
@@ -898,7 +933,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Yen Slides to Weakest Since July in Thin Holiday Trading",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5",
    "published_utc": "2026-12-28T21:30:20+00:00",
@@ -1840,7 +1875,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "IRFC Gets Third Yen Loan of 2026 in $100 Million DBS Deal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhxT1k1Mk44ZEpQWGxlbzJkSTIzckF5UWhFcThidURZdVVQMU9YSS1uVmFqUHEwSGJ5c285MFY2em1WOFFzcTk2N1lTdEFYVzBSS3NDVm5rMGM2UmlkZXllWWFGb0FvUEFlbVFSTlNteWFSRk5lOUVKN0xEWXpfcThjTzhmbEdhWm5HeXBSdVMzVWRXSmMxQ0FpUnd5YzJ1VEplUjhjb21xMlVqZ0djcw?oc=5",
    "published_utc": "2026-12-28T10:38:51+00:00",
@@ -2048,7 +2083,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Tightens Corporate Payment Controls Following Cyberattacks",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1pQb2VNRE42RVpOQ0F0a0dTbTZONDJzakFnZTRNMXVsOTMzek80MzhlcjJHa2hpTGhBY1VNNzFHZkdvS09RcC1yellYUlAySzFtTXc4ajhZY3d6VkxTMkY2NXJyc3VvWkZfZnN4OFA4XzBWSzkwQXJHWTBwMXlCSkJyb0dUSjlFdkdKVzZjWTNEUVM3WFV3Mjdpb0thc0JzZWZMZHBjY0JfTFlqS2ZzMHFnNnNNUQ?oc=5",
    "published_utc": "2026-12-28T09:07:24+00:00",
@@ -52075,40 +52110,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f1039513e6c9bf69"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Jul-Sep Revised Nominal GDP +0.3%; Prelim +0.4%",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008213_20261207008220:0-japan-jul-sep-revised-nominal-gdp-0-3-prelim-0-4/",
-   "published_utc": "2026-12-07T23:51:00+00:00",
-   "title_original": "Japan Jul-Sep Revised Nominal GDP +0.3%; Prelim +0.4%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ec20115bd598e055"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan revises Q3 GDP down to annualised 0.8% contraction",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46G031:0-japan-revises-q3-gdp-down-to-annualised-0-8-contraction/",
-   "published_utc": "2026-12-07T23:50:26+00:00",
-   "title_original": "Japan revises Q3 GDP down to annualised 0.8% contraction",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ddb2a8fb0bf8b684"
   },
   {
    "source_id": "manual_ia",
