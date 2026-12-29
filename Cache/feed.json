@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T08:22:53.181893+00:00",
- "collected_at_utc": "2026-12-29T08:22:53.181893+00:00",
+ "generated_at_utc": "2026-12-29T08:33:07.738959+00:00",
+ "collected_at_utc": "2026-12-29T08:33:07.738959+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
+  "japan": 1067,
   "china": 992,
   "taiwan": 283,
-  "korea": 657
+  "korea": 658
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-29T08:02:02+00:00"
+   "newest": "2026-12-29T08:22:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-29T16:53:52+09:00"
+   "newest": "2026-12-29T17:23:08+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:46:24+00:00"
+   "newest": "2026-12-29T08:12:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:21:04+00:00"
+   "newest": "2026-12-29T07:03:50+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T04:21:57+00:00"
+   "newest": "2026-12-29T08:30:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T08:20:00+00:00"
+   "newest": "2026-12-29T08:32:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:05:59+00:00"
+   "newest": "2026-12-29T03:07:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T05:06:02+00:00"
+   "newest": "2026-12-29T08:09:04+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1185
+  "ked_global": 1186
  },
  "items": [
   {
@@ -379,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7bf5aef3c23d80dc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "韓国、所得税の課税区分見直し 物価上昇で負担軽減策（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX2hQS2FsX2dtOWJGbTZfajZOWGM1OXBTaVJ2T2xfVEVZOWNiTDNEb0psaEFoaTRIRzFNVVVCMHM0endFNXRKQ3RoNU0wZmpNQXFrWDhHVDJuT0RfdXVxVVplcVNxdWY5clc0OXpRdFJXU05XRGN2UlhiUkhqUFE?oc=5",
+   "published_utc": "2026-12-29T08:09:04+00:00",
+   "title_original": "韓国、所得税の課税区分見直し 物価上昇で負担軽減策（ロイター）",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f9d11c9d5f1028f6"
   },
   {
    "source_id": "tradingview_live",
@@ -1171,6 +1188,24 @@
    "id": "3a06cf6511985847"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "조선일보",
+   "title_en": "A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy report",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2lZUDl5alZfYU5lVHQ3aVM5T0tOZE5xdmpQRHlTRExyRkZPZUhGRllMaEF3Tkp5WG5LLU1laDhJejNTU2dCUWp4dWJrQk5sVVlyaUkxNERqcVF6Tk02enlHRDE2eWdSQ2JXSEtJLUN2Q0tmbklIbEpmbDFNR2NLQmR3UEh6LU5ub1hENUpn?oc=5",
+   "published_utc": "2026-12-29T02:16:28+00:00",
+   "title_original": "한은 긴축 기조 완화 신호?…내년 통화정책 보고서에 ‘인상’ 빠졌다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "14eada20c74c9442"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Strategists Downplay Intervention Threat Despite Yen Weakness",
@@ -1203,24 +1238,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6967444d7dc3cc48"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5",
-   "published_utc": "2026-12-29T02:06:54+00:00",
-   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "340978f30c0b3112"
   },
   {
    "source_id": "tradingview_live",
@@ -1307,6 +1324,24 @@
    "live_wire": false,
    "manual": false,
    "id": "93a10928597ecf15"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
+   "published_utc": "2026-12-29T01:36:42+00:00",
+   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cce0d91626edef28"
   },
   {
    "source_id": "tradingview_live",
@@ -1942,6 +1977,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fc004973f2794f73"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan 7-day reverse repurchase operation on December 29",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RHBjaENJWTRDUFc2eFNSNngtUTFDa0ZiNHNZaWdKTDZtZ2tLT2JHdEJkbUIzRVBLYjFwNmtnWFJpT1Rob3V6UW1Ia1Ezdzc2aFgxWEJPX0xaTDVBZmFDelNsQXBBdw?oc=5",
+   "published_utc": "2026-12-28T16:42:12+00:00",
+   "title_original": "央行：12月29日将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "25c85eccb13df1de"
   },
   {
    "source_id": "tradingview_live",
@@ -2610,24 +2663,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cc84715288042d13"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "조선일보",
-   "title_en": "A signal from the Bank of Korea to ease its austerity stance?... ‘Impressed’ by next year’s monetary policy report",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2lZUDl5alZfYU5lVHQ3aVM5T0tOZE5xdmpQRHlTRExyRkZPZUhGRllMaEF3Tkp5WG5LLU1laDhJejNTU2dCUWp4dWJrQk5sVVlyaUkxNERqcVF6Tk02enlHRDE2eWdSQ2JXSEtJLUN2Q0tmbklIbEpmbDFNR2NLQmR3UEh6LU5ub1hENUpn?oc=5",
-   "published_utc": "2026-12-28T09:56:44+00:00",
-   "title_original": "한은 긴축 기조 완화 신호?…내년 통화정책 보고서에 ‘인상’ 빠졌다",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "14eada20c74c9442"
   },
   {
    "source_id": "gn_jp_investing",
@@ -6064,24 +6099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "297dcbf2a6d8d894"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "Central Bank: Will launch 200 billion yuan 7-day reverse repurchase operation on December 29",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZHVTRzNwZlhmNjY4aWVIbDdBRzZUcEFBd3BMUzB6N3VrRk1pRjJONXNLMkZqNkp0eUNGU0hjV1NqU0NhUUxfWlpobXEtdl9SSzd4cW80aE9CM2o1UjgyczI1YTNULW1kMUlJUUl3VzF1UQ?oc=5",
-   "published_utc": "2026-12-26T09:17:33+00:00",
-   "title_original": "央行：12月29日将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c2bbd67b72eef76"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -10182,6 +10199,24 @@
    "id": "9dd55c64555eef41"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2ZGZlMnYwamVrMHZJaThPRjhqaVpSWGZDejIwZlRtZUc1bUZXSFFTRmpTakxMb1pXM2hYV0kwanYydE1lZWZNV2NXNWhRaWdDS1FWTmp2MWJ3c09uQWc?oc=5",
+   "published_utc": "2026-12-24T12:03:12+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e27a401bd5d386f3"
+  },
+  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
@@ -12233,24 +12268,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -22408,6 +22425,23 @@
    "id": "d73179aedb7614c9"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
+   "published_utc": "2026-12-19T08:00:00+00:00",
+   "title_original": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "70a2245e07388f89"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
    "title_en": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: ‘I’m Afraid of America Losing...’",
@@ -23418,23 +23452,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e86f92376622cbd2"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
-   "published_utc": "2026-12-18T16:05:00+00:00",
-   "title_original": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "70a2245e07388f89"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -34953,6 +34970,41 @@
    "id": "1e198c426e05b78b"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to help firms cope with consumption tax cut",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "Japan to help firms cope with consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "db1156ed99aa0920"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -34988,23 +35040,6 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T07:50:58+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
@@ -37063,24 +37098,6 @@
    "live_wire": true,
    "manual": false,
    "id": "51069c5482fdfcd4"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to help firms cope with consumption tax cut",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
-   "published_utc": "2026-12-14T16:56:00+00:00",
-   "title_original": "Japan to help firms cope with consumption tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db1156ed99aa0920"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52081,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8f5f86a41d741969"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan Is Set to Expand What It Counts as Defense Spending",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVNDZnhqTEEtX3V3WmlpazZ4VUV6bkVQZHgySjhkSFhDaVY4bmZXaGxLaWd1eGFxQ3dlbEU0R2lEMEh3WC1HV09UQTRVZS1xNjg0WExZNVpVNG9wUmNhUHR1TlJ5VGcyRnNIRTJ4eXJrUThLWDRVZ3ROY3d2RDBtYjZfWm9lOGtkdVQ2OXVvR1VmSjNuZlFtZjMwNmtIS0xsY2JVRTNCTXFFZmc1?oc=5",
-   "published_utc": "2026-12-08T02:35:00+00:00",
-   "title_original": "Japan Is Set to Expand What It Counts as Defense Spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bb182086d274a1b8"
   },
   {
    "source_id": "manual_ia",
