@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T00:43:02.065126+00:00
+Última coleta: 2026-12-29T00:52:48.451610+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Rare-Earth Stocks Rally as China Expected to Counter U.S. Chip Controls
   - [korea] S. Korea's chip boom set to extend into 2027, but challenges remain
   - [korea] South Korea's December Inflation Likely Above 2% Target — Market Talk
   - [korea] Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korean battery, solar firms stand to benefit as China tightens screws on excess capacity
   - [china] Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors
   - [china] Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns
-  - [china] Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T00:43:02+00:00",
+      "published_utc": "2026-12-29T00:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
