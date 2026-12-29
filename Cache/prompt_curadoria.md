@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T05:22:51.900389+00:00
+Última coleta: 2026-12-29T05:33:49.408778+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
+  🇯🇵 Japão          1079
   🇨🇳 China          990
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  651
+  🇰🇷 Coreia do Sul  652
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
   - [china] China has a trade advantage — but not because of subsidies
   - [china] UK parliament to snub Chinese premier during visit
   - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Lee Yeon-bok, Lu Ching Lai Join Restaurant Battles on Culinary Class Wars 3
   - [japan] Average Contract Interest Rates on Loans and Discounts (Nov.)
   - [china] How did Germany end up importing more machinery from China than it exports?
-  - [korea] Weekly Recap: SK hynix posts record third-quarter results and completes buyback early
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T05:22:52+00:00",
+      "published_utc": "2026-12-29T05:33:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
