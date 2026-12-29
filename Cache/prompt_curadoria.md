@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T04:12:50.104046+00:00
+Última coleta: 2026-12-29T04:22:50.543770+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
+  🇯🇵 Japão          1083
   🇨🇳 China          987
   🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  650
+  🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
+  - [korea] Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.
+  - [japan] Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand
   - [korea] Regional GDP up 4.4% in 2025 on gains in manufacturing, services
   - [korea] SK Group chief urges businesses to reinvest export gains in people
   - [china] Yuan firms to two-week high on strong fix
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
   - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
-  - [china] SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns
-  - [taiwan] TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint
-  - [china] Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T04:12:50+00:00",
+      "published_utc": "2026-12-29T04:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
