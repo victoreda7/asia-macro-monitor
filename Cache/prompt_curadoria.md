@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T13:53:30.622831+00:00
+Última coleta: 2026-12-29T14:03:16.784152+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          987
+  🇨🇳 China          988
   🇹🇼 Taiwan         285
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
   - [china] China manterá política de comércio de bens de consumo em 2027, diz órgão estatal de planejamento
   - [china] Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance
+  - [china] Chinese shipyards capture 94% of global car carrier orders amid EV export boom
   - [korea] SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain
   - [china] Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Nikkei climbs as AI-linked shares track US chip stock gains
   - [korea] South Korea plans income tax band changes to ease cost of living
   - [korea] Why is SK Hynix stock rallying today?
-  - [taiwan] Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T13:53:30+00:00",
+      "published_utc": "2026-12-29T14:03:17+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
