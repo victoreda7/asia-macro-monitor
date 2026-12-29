@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T04:22:50.543770+00:00",
- "collected_at_utc": "2026-12-29T04:22:50.543770+00:00",
+ "generated_at_utc": "2026-12-29T04:32:52.112551+00:00",
+ "collected_at_utc": "2026-12-29T04:32:52.112551+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 279,
   "korea": 651
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T04:20:13+00:00"
+   "newest": "2026-12-29T04:29:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T01:06:19+00:00"
+   "newest": "2026-12-29T04:12:54+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T04:16:48+00:00"
+   "newest": "2026-12-29T04:31:21+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:09:23+00:00"
+   "newest": "2026-12-28T10:23:13+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T04:21:17+00:00"
+   "newest": "2026-12-29T04:31:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1161
+  "ked_global": 1162
  },
  "items": [
   {
@@ -383,6 +383,23 @@
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
+   "title_en": "Trump’s Taiwan remarks raise concerns over US policy shift",
+   "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+   "published_utc": "2026-12-29T04:12:57+00:00",
+   "title_original": "Trump’s Taiwan remarks raise concerns over US policy shift",
+   "region": "taiwan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3ffa428064e8f584"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
    "url": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
    "published_utc": "2026-12-29T04:12:54+00:00",
@@ -393,9 +410,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "a68cf274397d7ee3"
+   "id": "a519fb01aef4bdfc"
   },
   {
    "source_id": "korea_herald_biz",
@@ -482,23 +499,6 @@
    "live_wire": true,
    "manual": false,
    "id": "050a9c3be9c1c870"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Trump’s Taiwan remarks raise concerns over US policy shift",
-   "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
-   "published_utc": "2026-12-29T03:42:20+00:00",
-   "title_original": "Trump’s Taiwan remarks raise concerns over US policy shift",
-   "region": "taiwan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3ffa428064e8f584"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -588,24 +588,6 @@
    "id": "6541c0deb9065d7c"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5",
-   "published_utc": "2026-12-29T02:06:54+00:00",
-   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "340978f30c0b3112"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
@@ -690,6 +672,24 @@
    "live_wire": false,
    "manual": false,
    "id": "93a10928597ecf15"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
+   "published_utc": "2026-12-29T01:36:42+00:00",
+   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cce0d91626edef28"
   },
   {
    "source_id": "tradingview_live",
