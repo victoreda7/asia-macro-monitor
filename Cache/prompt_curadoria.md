@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T22:33:07.631065+00:00
+Última coleta: 2026-12-29T22:42:53.095275+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          985
+  🇯🇵 Japão          1072
+  🇨🇳 China          984
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  659
 
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
   - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
   - [japan] Japan's paper industry fears repeat of steel crisis as China imports surge
+  - [japan] In November, the Bank of Japan announced that there were 154,200 individual savings accounts with 100 million 
   - [japan] Japan business leaders more bullish on economic growth than 3 months ago: poll
   - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
   - [china] Soybeans rally as Chinese demand tempers fears of trade tensions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
   - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
   - [taiwan] Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks
-  - [korea] [News & Analysis] South Korea’s Patchwork Tax Cuts Offer Middle Class Limited Relief
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T22:33:07+00:00",
+      "published_utc": "2026-12-29T22:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
