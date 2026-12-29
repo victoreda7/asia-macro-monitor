@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T06:53:41.537898+00:00
+Última coleta: 2026-12-29T07:02:51.444221+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -30,7 +30,7 @@ Total: 3000 manchetes
   - [korea] [Looking back at 2026 finance through numbers] ‘2.50 → 3.25’... 1.75p higher base interest rate, difficult liv
   - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
   - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
-  - [japan] National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai 
+  - [japan] National budget proposal for next year: Public works expenses will increase; Tottori Prefecture Governor Hirai
   - [japan] Dollar stands strong, yen stays weak after US strikes on Cuba
   - [china] China has a trade advantage — but not because of subsidies
   - [china] UK parliament to snub Chinese premier during visit
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T06:53:41+00:00",
+      "published_utc": "2026-12-29T07:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
