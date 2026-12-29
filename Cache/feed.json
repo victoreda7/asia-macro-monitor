@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T01:22:49.639034+00:00",
- "collected_at_utc": "2026-12-29T01:22:49.639034+00:00",
+ "generated_at_utc": "2026-12-29T01:33:14.183926+00:00",
+ "collected_at_utc": "2026-12-29T01:33:14.183926+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 981,
+  "japan": 1091,
+  "china": 982,
   "taiwan": 281,
   "korea": 646
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 53.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-29T01:01:07+00:00"
+   "newest": "2026-12-29T01:22:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T22:17:21+00:00"
+   "newest": "2026-12-29T01:06:19+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T06:00:10+00:00"
+   "newest": "2026-12-28T08:37:34+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T09:20:21+00:00"
+   "newest": "2026-12-27T07:50:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:18:16+00:00"
+   "newest": "2026-12-29T01:22:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T22:00:20+00:00"
+   "newest": "2026-12-29T01:30:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T00:20:33+00:00"
+   "newest": "2026-12-28T22:00:20+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T01:09:41+00:00"
+   "newest": "2026-12-29T01:31:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1142
+  "ked_global": 1143
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017",
+   "url": "https://www.tradingview.com/news/dpa_afx:56563bfa74dfa:0-china-sets-yuan-central-parity-at-6-7002-tues-vs-6-7017/",
+   "published_utc": "2026-12-29T01:31:38+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3e556ef19b1d4481"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank launches 103 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kdm1pcDd3bHFhNkR5aldYdk41SlhGczI4cEhIWnl3VFFkejRVLVpsQjJoLUVRcE5GbDNEWmFyZ3ZhZ3E0d1hGalFPMmZ4VF82M0lV?oc=5",
+   "published_utc": "2026-12-29T01:22:00+00:00",
+   "title_original": "央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dfdd0dba842a3144"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -362,6 +397,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2a3b9e7c95ce5bf7"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+   "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+   "published_utc": "2026-12-29T01:06:19+00:00",
+   "title_original": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e0be2158f5ac008c"
   },
   {
    "source_id": "tradingview_live",
@@ -396,23 +448,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ead84dc33d97ec69"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N484006:0-dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/",
-   "published_utc": "2026-12-29T00:59:21+00:00",
-   "title_original": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a03ce027b76f1b1b"
   },
   {
    "source_id": "gn_kr_mk",
@@ -52073,41 +52108,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a8cff64eb2e0ffc6"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax reduction bill: National Komeito's support fails, and independents are encouraged",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022",
-   "published_utc": "2026-12-07T19:57:00+00:00",
-   "title_original": "消費税減税法案 国民 公明の賛同メド立たず無所属に働きかけも",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "285970c4af8c48cc"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Nvidia made secret deal with China to bypass US export controls",
-   "url": "https://www.tradingview.com/news/invezz:392563fb3bc81:0/",
-   "published_utc": "2026-12-07T18:16:13+00:00",
-   "title_original": "Nvidia fez acordo secreto com a China para contornar controles de exportação dos EUA",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "4229adfaf4d6791a"
   },
   {
    "source_id": "manual_ia",

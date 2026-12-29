@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T01:22:49.639034+00:00
+Última coleta: 2026-12-29T01:33:14.183926+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          981
+  🇯🇵 Japão          1091
+  🇨🇳 China          982
   🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  646
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
+  - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
+  - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers
   - [china] Key facts: BYD begins upgrades for about 3 million China cars; buys Brazil lithium rights; Stella Li says it w
   - [taiwan] Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B
-  - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers
   - [china] Rare-Earth Stocks Rally as China Expected to Counter U.S. Chip Controls
   - [korea] S. Korea's chip boom set to extend into 2027, but challenges remain
   - [korea] South Korea's December Inflation Likely Above 2% Target — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] 1st LD-Writethru-Economic Watch: China to adjust import tariff rates and tariff lines from 2027
   - [china] Economic Watch: China to adjust import tariff rates and tariff lines from 2027
   - [china] Wall St drops on China bill jitters, Cuba strikes; chipmakers fall
-  - [china] Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh
-  - [korea] Why is SK hynix stock sliding today?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T01:22:49+00:00",
+      "published_utc": "2026-12-29T01:33:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
