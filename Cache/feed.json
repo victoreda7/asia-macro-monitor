@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T21:12:56.761742+00:00",
- "collected_at_utc": "2026-12-29T21:12:56.761742+00:00",
+ "generated_at_utc": "2026-12-29T21:22:51.069301+00:00",
+ "collected_at_utc": "2026-12-29T21:22:51.069301+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
+  "japan": 1070,
   "china": 986,
   "taiwan": 285,
-  "korea": 658
+  "korea": 659
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-29T21:10:04+00:00"
+   "newest": "2026-12-29T21:12:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T19:54:22+00:00"
+   "newest": "2026-12-29T21:06:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-30T05:16:04+09:00"
+   "newest": "2026-12-30T06:18:28+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T15:08:31+00:00"
+   "newest": "2026-12-29T18:08:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-30T06:05:00+09:00"
+   "newest": "2026-12-30T06:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1264
+  "ked_global": 1265
  },
  "items": [
   {
@@ -2096,6 +2096,23 @@
    "live_wire": true,
    "manual": false,
    "id": "ecd97feaf027c01f"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "글로벌이코노믹",
+   "title_en": "[2026 Settlement ②] The Bank of Korea pivots from interest rate cuts to hikes… Austerity pressure continues next year",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnZEQ0VLcnNXVUZLWTM5YlNKNmVVSFJ2TzBYMlVZbTh6NExLajJqM09RNVlkYjJ4ajdYbG9sM2xXYTQxUlExVkpzUEZGSTh5bUdQYXY3VUlrQVpydkVaMlltdGc4NHBob0V0aU1rMFNSV3ZTREEzRWNJVUZXa3I3RkdBRXQ?oc=5",
+   "published_utc": "2026-12-28T21:00:00+00:00",
+   "title_original": "[2026년 결산②] 한은, 금리인하에서 인상기조로 피벗…내년 긴축 압력 지속",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5786747fd0d6ff6"
   },
   {
    "source_id": "tradingview_live",
@@ -52079,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "61faf2dd61d7f23c"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "High price bankruptcies exceed 1,000 in a year for the first time",
-   "url": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
-   "published_utc": "2026-12-08T04:51:49+00:00",
-   "title_original": "物価高倒産 初の年間1000件突破",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "47b1036489338f88"
   },
   {
    "source_id": "manual_ia",
