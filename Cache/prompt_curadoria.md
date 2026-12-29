@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T07:52:55.520306+00:00
+Última coleta: 2026-12-29T08:05:00.511079+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          990
+  🇨🇳 China          991
   🇹🇼 Taiwan         283
-  🇰🇷 Coreia do Sul  658
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
+  - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
   - [china] Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [korea] Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand
   - [korea] Regional GDP up 4.4% in 2025 on gains in manufacturing, services
   - [korea] SK Group chief urges businesses to reinvest export gains in people
-  - [china] Yuan firms to two-week high on strong fix
-  - [taiwan] TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T07:52:56+00:00",
+      "published_utc": "2026-12-29T08:05:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

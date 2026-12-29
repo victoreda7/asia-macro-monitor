@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T07:52:55.520306+00:00",
- "collected_at_utc": "2026-12-29T07:52:55.520306+00:00",
+ "generated_at_utc": "2026-12-29T08:05:00.511079+00:00",
+ "collected_at_utc": "2026-12-29T08:05:00.511079+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1069,
-  "china": 990,
+  "china": 991,
   "taiwan": 283,
-  "korea": 658
+  "korea": 657
  },
- "elapsed_s": 36.3,
+ "elapsed_s": 161.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:11:00+00:00"
+   "newest": "2026-12-29T07:39:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-29T07:37:34+00:00"
+   "newest": "2026-12-29T08:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:16:14+00:00"
+   "newest": "2026-12-29T08:02:59+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-29T16:15:00+09:00"
+   "newest": "2026-12-29T16:53:52+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T07:49:36+00:00"
+   "newest": "2026-12-29T08:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:05:59+00:00"
+   "newest": "2026-12-29T03:07:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:11:06+00:00"
+   "newest": "2026-12-29T07:40:45+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1182
+  "ked_global": 1183
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access",
+   "url": "https://www.tradingview.com/news/tradingview:63cb0ae626c32:0-key-facts-mu-reports-63-6b-revenue-2027-hbm-sold-out-rules-could-limit-china-access/",
+   "published_utc": "2026-12-29T08:00:00+00:00",
+   "title_original": "Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fdb172ed8e349333"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Food prices to increase by March next year for about 3 times the number of items Will be brought forward before the consumption tax cut",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+   "published_utc": "2026-12-29T07:53:52+00:00",
+   "title_original": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "becbbad832efb68d"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -1082,25 +1118,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9d6a440638c28d03"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Food prices to increase by March next year for about 3 times the number of items Will be brought forward before the consumption tax cut",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
-   "published_utc": "2026-12-29T02:24:00+00:00",
-   "title_original": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "becbbad832efb68d"
   },
   {
    "source_id": "tradingview_live",
@@ -22357,6 +22374,23 @@
    "id": "d73179aedb7614c9"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
+   "published_utc": "2026-12-19T08:00:00+00:00",
+   "title_original": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "70a2245e07388f89"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
    "title_en": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: ‘I’m Afraid of America Losing...’",
@@ -23367,23 +23401,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e86f92376622cbd2"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
-   "published_utc": "2026-12-18T16:05:00+00:00",
-   "title_original": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "70a2245e07388f89"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52082,24 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "72afa57565029575"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, SK Hynix face fresh pressure as US proposes new tariffs",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzZOZmdpNXJjbkVYYjlmYjV5cFBHb3h6djNaWkdhazhIWno4ZUJIQzF4LVJ1cUVfQ0tmSjBRQXJPUjBuem92YVNWMVQzUnZKdEJGdTduRTZyRGhoMGRkQlJGMnlKdkdiUE5pdmJiMlh6a3g3QUV2ZjliaWduOVZ2WE01T0gzMnh5Z1ZDZzRjVk1tMXN5MGlrV25JekRsUQ?oc=5",
-   "published_utc": "2026-12-08T02:15:00+00:00",
-   "title_original": "Samsung, SK Hynix face fresh pressure as US proposes new tariffs",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8c2d52ffa5c35ba8"
   },
   {
    "source_id": "manual_ia",
