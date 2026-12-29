@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-29T19:42:50.514896+00:00",
- "collected_at_utc": "2026-12-29T19:42:50.514896+00:00",
+ "generated_at_utc": "2026-12-29T19:52:49.363162+00:00",
+ "collected_at_utc": "2026-12-29T19:52:49.363162+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 285,
   "korea": 658
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,14 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -81,9 +89,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-29T19:40:02+00:00"
+   "newest": "2026-12-29T19:32:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -156,14 +164,6 @@
    "count": 60,
    "error": "",
    "newest": "2026-12-28T10:30:00+09:00"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-29T12:43:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T16:00:00+00:00"
+   "newest": "2026-12-29T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T15:08:31+00:00"
+   "newest": "2026-12-29T18:08:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T18:38:15+00:00"
+   "newest": "2026-12-29T18:35:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,7 +343,8 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1255
+  "ked_global": 1256,
+  "gn_cn_nbs": 1
  },
  "items": [
   {
