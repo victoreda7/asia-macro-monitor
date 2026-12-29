@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T02:03:02.174943+00:00",
- "collected_at_utc": "2026-12-29T02:03:02.174943+00:00",
+ "generated_at_utc": "2026-12-29T02:14:38.051816+00:00",
+ "collected_at_utc": "2026-12-29T02:14:38.051816+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1089,
-  "china": 985,
+  "china": 986,
   "taiwan": 280,
-  "korea": 646
+  "korea": 645
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 140.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,14 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "mof_jp",
+   "name": "MOF Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (HTTP 503) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -73,9 +81,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 33,
+   "count": 35,
    "error": "",
-   "newest": "2026-12-28T20:44:07+08:00"
+   "newest": "2026-12-29T09:05:26+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-29T01:42:36+00:00"
+   "newest": "2026-12-29T02:01:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-28T22:48:54+00:00"
+   "newest": "2026-12-29T01:48:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:16:14+00:00"
+   "newest": "2026-12-29T02:02:59+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -150,20 +158,12 @@
    "newest": "2026-12-28T12:47:28+00:00"
   },
   {
-   "source_id": "mof_jp",
-   "name": "MOF Japan",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-28T10:30:00+09:00"
-  },
-  {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T03:38:48+00:00"
+   "newest": "2026-12-29T01:01:28+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:37:00+00:00"
+   "newest": "2026-12-29T02:06:54+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T02:01:42+00:00"
+   "newest": "2026-12-29T02:11:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:48:45+00:00"
+   "newest": "2026-12-28T17:37:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T10:30:00+09:00"
+   "newest": "2026-12-29T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1146
+  "ked_global": 1147,
+  "mof_jp": 1
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5",
+   "published_utc": "2026-12-29T02:06:54+00:00",
+   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "340978f30c0b3112"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261228005453:0-how-chinese-carmakers-are-avoiding-europe-s-tariffs-building-evs-in-spain-wsj/",
+   "published_utc": "2026-12-29T02:00:00+00:00",
+   "title_original": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "731a2f8a537a0b7e"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -397,24 +433,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93a10928597ecf15"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
-   "published_utc": "2026-12-29T01:36:42+00:00",
-   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cce0d91626edef28"
   },
   {
    "source_id": "tradingview_live",
@@ -52090,23 +52108,6 @@
    "live_wire": false,
    "manual": false,
    "id": "43ab1d587d9be759"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant",
-   "url": "https://www.tradingview.com/news/tradingview:0431c2034ed5f:0-weekly-recap-sk-hynix-target-cuts-and-solidigm-drops-new-york-nand-plant/",
-   "published_utc": "2026-12-07T22:00:00+00:00",
-   "title_original": "Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "397288f9eb78ad4e"
   },
   {
    "source_id": "manual_ia",

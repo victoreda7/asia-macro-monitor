@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T02:03:02.174943+00:00
+Última coleta: 2026-12-29T02:14:38.051816+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
-  🇨🇳 China          985
+  🇨🇳 China          986
   🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  646
+  🇰🇷 Coreia do Sul  645
 
 ## O que já está no feed (não repita)
 
+  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
+  - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
   - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
-  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
   - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
-  - [china] Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T02:03:02+00:00",
+      "published_utc": "2026-12-29T02:14:38+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
