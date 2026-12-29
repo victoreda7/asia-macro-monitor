@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T00:23:12.283961+00:00",
- "collected_at_utc": "2026-12-29T00:23:12.283961+00:00",
+ "generated_at_utc": "2026-12-29T00:32:51.743792+00:00",
+ "collected_at_utc": "2026-12-29T00:32:51.743792+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1091,
-  "china": 984,
+  "china": 983,
   "taiwan": 281,
-  "korea": 644
+  "korea": 645
  },
- "elapsed_s": 53.2,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T00:17:10+00:00"
+   "newest": "2026-12-29T00:18:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-28T10:28:21+00:00"
+   "newest": "2026-12-29T00:30:57+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T22:00:20+00:00"
+   "newest": "2026-12-29T00:20:33+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T00:21:47+00:00"
+   "newest": "2026-12-29T00:29:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1136
+  "ked_global": 1137
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korea's chip boom set to extend into 2027, but challenges remain",
+   "url": "https://www.koreaherald.com/article/10982447",
+   "published_utc": "2026-12-29T00:30:57+00:00",
+   "title_original": "S. Korea's chip boom set to extend into 2027, but challenges remain",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5bdca630404e6f5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -777,7 +794,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVEgxNVVEN1ZLRXYzNkNnTENLQjE0bVo4LUpfanRuRGFQT2xGNTZKdXZQR3pBY2NBMEZHSXVkU1dNZFVPSFpsa0RMZzdiUGhQLTdsTjhWTG1GTC05N010SC1hTVhaWXFJdDllWWFEV25tcjdEd3JnWjBYWHF4dzZoRDRnUUFQa0oyU19OUW81aDZ2SmpmWFZSeTJYNFlFZ19LNjVkbFZCeUJOMDY3bGlyaEdJNA?oc=5",
    "published_utc": "2026-12-28T16:47:16+00:00",
@@ -2208,7 +2225,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnZWckFER0FXMVZOTXdUb3F0U3RCRU45clJMNDJQNWJKVWZYd0VXWXh5SWNYMEFIWU95RTJwOEYyQmJOaV9Gal9raDdlMjlpNjl6VVU5MENZeXAtMVJERDN3NnZIaHZIUHZIY1pQdElZUzQ5aWJMQlRLWHJHbXVraWNTVS1GUFU1bWJnZDZRMGRqMXJYV1NSN3NQN2pnWFVpYXdBc0p5eVhnUlBCdFpj?oc=5",
    "published_utc": "2026-12-28T05:14:00+00:00",
@@ -2523,7 +2540,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk0zZHRJcW5idENLcWxvR0NTMU1sRWx6NFpCRnBGZ1NkbW93eDVQYlRLejR4TENRVHlDampEVFdMam9zcDdPVGNYX1BrRzlRejFEWFVOemlDTEs5NEZCTDBwTWpWeGxnMEI3RndxUkRyaVNzcFRPSEwwdHMyMW92UGtaNXE5U0pLRkNuY2VKOW5EOC1icExlb2xoQlhzR3ZMSlJtQnFUS3hkQ043WEE?oc=5",
    "published_utc": "2026-12-28T02:16:00+00:00",
@@ -5358,8 +5375,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -5372,7 +5389,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -5393,8 +5410,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -5407,7 +5424,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -5728,8 +5745,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -5744,7 +5761,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5868,8 +5885,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -5883,7 +5900,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -6187,8 +6204,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -6202,7 +6219,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -6239,8 +6256,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -6254,7 +6271,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -8135,8 +8152,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -8150,7 +8167,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8980,24 +8997,6 @@
    "id": "9dd55c64555eef41"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2ZGZlMnYwamVrMHZJaThPRjhqaVpSWGZDejIwZlRtZUc1bUZXSFFTRmpTakxMb1pXM2hYV0kwanYydE1lZWZNV2NXNWhRaWdDS1FWTmp2MWJ3c09uQWc?oc=5",
-   "published_utc": "2026-12-24T12:03:12+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e27a401bd5d386f3"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
@@ -9188,8 +9187,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -9204,7 +9203,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -11049,6 +11048,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -52092,23 +52109,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b0dd6a8ad6a0f74c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I14X:0-yuan-cheng-cable-s-consortium-to-acquire-43-3-stake-in-zhongfu-carbon-fiber-core-cable-technology/",
-   "published_utc": "2026-12-07T13:27:29+00:00",
-   "title_original": "Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "10adee14fad91ed1"
   },
   {
    "source_id": "manual_ia",
