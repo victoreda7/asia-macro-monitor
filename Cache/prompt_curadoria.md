@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T11:42:51.170894+00:00
+Última coleta: 2026-12-29T11:52:50.639867+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
+  🇯🇵 Japão          1067
   🇨🇳 China          990
   🇹🇼 Taiwan         284
-  🇰🇷 Coreia do Sul  658
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
   - [china] Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance
+  - [korea] SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain
   - [china] Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
+  - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
   - [japan] Why the yen continues to be weak: the current state of the Japanese economy
   - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI
   - [korea] Cheongyul Cosmetics innovates in hygiene, workplace safety
   - [korea] BOK says it opposed relocation twice before government's announcement
-  - [korea] Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026
-  - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T11:42:51+00:00",
+      "published_utc": "2026-12-29T11:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T11:42:51.170894+00:00",
- "collected_at_utc": "2026-12-29T11:42:51.170894+00:00",
+ "generated_at_utc": "2026-12-29T11:52:50.639867+00:00",
+ "collected_at_utc": "2026-12-29T11:52:50.639867+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
+  "japan": 1067,
   "china": 990,
   "taiwan": 284,
-  "korea": 658
+  "korea": 659
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 51,
+   "count": 52,
    "error": "",
-   "newest": "2026-12-29T18:23:08+08:00"
+   "newest": "2026-12-29T19:07:11+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T11:24:53+00:00"
+   "newest": "2026-12-29T11:49:28+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T09:06:35+00:00"
+   "newest": "2026-12-29T11:36:18+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T09:35:00+00:00"
+   "newest": "2026-12-29T11:42:10+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-29T19:37:00+09:00"
+   "newest": "2026-12-29T20:47:57+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:00:10+00:00"
+   "newest": "2026-12-29T09:17:53+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T11:33:12+00:00"
+   "newest": "2026-12-29T11:51:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:05:59+00:00"
+   "newest": "2026-12-29T09:07:20+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-29T10:41:03+00:00"
+   "newest": "2026-12-29T11:40:44+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1206
+  "ked_global": 1207
  },
  "items": [
   {
@@ -362,6 +362,23 @@
    "live_wire": false,
    "manual": false,
    "id": "397c0bf656c6a33c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
+   "url": "https://www.tradingview.com/news/gurufocus:ba27d52d1094b:0-sk-hynix-accelerates-ai-memory-production-with-20-efficiency-gain/",
+   "published_utc": "2026-12-29T11:05:20+00:00",
+   "title_original": "SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "251be1337c19075d"
   },
   {
    "source_id": "tradingview_live",
@@ -415,6 +432,23 @@
    "live_wire": true,
    "manual": false,
    "id": "39848fe713d42ac2"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?",
+   "url": "https://www.investing.com/analysis/the-435-trillion-won-battle-in-nvidias-shadow-samsung-or-sk-hynix-200694387",
+   "published_utc": "2026-12-29T10:15:56+00:00",
+   "title_original": "The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8a2150d51da0d3ae"
   },
   {
    "source_id": "yahoo_business",
@@ -1684,23 +1718,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5a44cbae530fed78"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December",
-   "url": "https://www.tradingview.com/news/binance_news:dc5f81545094b:0-south-korea-business-confidence-posts-biggest-drop-in-nearly-two-years-in-december/",
-   "published_utc": "2026-12-29T00:32:19+00:00",
-   "title_original": "South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0ecf5697cc9c6d8d"
   },
   {
    "source_id": "korea_herald_biz",
@@ -52079,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5fee420ef0226de3"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock prices fall, sell orders for semiconductors",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88226",
-   "published_utc": "2026-12-08T03:05:54+00:00",
-   "title_original": "株価 値下がり 半導体関連に売り注文",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5f00daf698fab932"
   },
   {
    "source_id": "manual_ia",
