@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T08:12:52.654078+00:00",
- "collected_at_utc": "2026-12-29T08:12:52.654078+00:00",
+ "generated_at_utc": "2026-12-29T08:22:53.181893+00:00",
+ "collected_at_utc": "2026-12-29T08:22:53.181893+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 991,
+  "japan": 1068,
+  "china": 992,
   "taiwan": 283,
   "korea": 657
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:46:00+00:00"
+   "newest": "2026-12-29T08:16:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:11:53+00:00"
+   "newest": "2026-12-29T08:16:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:09:00+00:00"
+   "newest": "2026-12-29T08:14:48+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:00:06+00:00"
+   "newest": "2026-12-28T22:00:20+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T08:10:47+00:00"
+   "newest": "2026-12-29T08:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:07:36+00:00"
+   "newest": "2026-12-29T06:05:59+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:40:45+00:00"
+   "newest": "2026-12-29T08:10:05+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1184
+  "ked_global": 1185
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's Meituan pledges higher pension subsidies for riders in 2027",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48409S:0-china-s-meituan-pledges-higher-pension-subsidies-for-riders-in-2027/",
+   "published_utc": "2026-12-29T08:19:30+00:00",
+   "title_original": "China's Meituan pledges higher pension subsidies for riders in 2027",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1d2500127d815a6a"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to see price hike rush ahead of tax cut on food",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43alRDUXZWUXdxWHJraG1VZVp3SVNoeW1BNUxFV2RKR29nZ3FobGpvX0l0SDk3b2xmcWNDQUc3WEFsVzEwLW1kSlRoOGxGNzRENVJrb3dQQ2plcm1seTZJVWJucw?oc=5",
+   "published_utc": "2026-12-29T08:14:48+00:00",
+   "title_original": "Japan to see price hike rush ahead of tax cut on food",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7bf5aef3c23d80dc"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -1908,24 +1942,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc004973f2794f73"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan 7-day reverse repurchase operation on December 29",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RHBjaENJWTRDUFc2eFNSNngtUTFDa0ZiNHNZaWdKTDZtZ2tLT2JHdEJkbUIzRVBLYjFwNmtnWFJpT1Rob3V6UW1Ia1Ezdzc2aFgxWEJPX0xaTDVBZmFDelNsQXBBdw?oc=5",
-   "published_utc": "2026-12-28T16:42:12+00:00",
-   "title_original": "央行：12月29日将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "25c85eccb13df1de"
   },
   {
    "source_id": "tradingview_live",
@@ -6050,6 +6066,24 @@
    "id": "297dcbf2a6d8d894"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "Central Bank: Will launch 200 billion yuan 7-day reverse repurchase operation on December 29",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZHVTRzNwZlhmNjY4aWVIbDdBRzZUcEFBd3BMUzB6N3VrRk1pRjJONXNLMkZqNkp0eUNGU0hjV1NqU0NhUUxfWlpobXEtdl9SSzd4cW80aE9CM2o1UjgyczI1YTNULW1kMUlJUUl3VzF1UQ?oc=5",
+   "published_utc": "2026-12-26T09:17:33+00:00",
+   "title_original": "央行：12月29日将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4c2bbd67b72eef76"
+  },
+  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "Opinion | China is raising property sector’s profile, but don’t expect more stimulus",
@@ -6526,8 +6560,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -6540,7 +6574,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -6561,8 +6595,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -6575,7 +6609,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -6896,8 +6930,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -6912,7 +6946,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7036,8 +7070,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -7051,7 +7085,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -7355,8 +7389,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -7370,7 +7404,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7407,8 +7441,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -7422,7 +7456,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -9303,8 +9337,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -9318,7 +9352,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -10338,8 +10372,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -10354,7 +10388,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52064,41 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bb182086d274a1b8"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
-   "published_utc": "2026-12-08T02:23:18+00:00",
-   "title_original": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd3d6c87e6d7c09d"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWZLY2lNYjZXdXZrUHlLcmNRbnFUb3hLd1J6aks1cTEtZFlTMHpsVVNOa3dpTjViRE9NRmRnY1BQemhJcTlVQmQ1Skx5S1BlV1o4R0ZPSTNkcmZHdFl1R1B0ZVB3NkhwMzNSZUs1dzEyajE1THAtcEwyVHgzTkI1QWlqdGFoNjNaWlNWeWNLeW5jMVF0RnRrdzkwTGxzcGdUcnRVR2lxX1hIUVAzOWFnVw?oc=5",
-   "published_utc": "2026-12-08T02:16:00+00:00",
-   "title_original": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "72afa57565029575"
   },
   {
    "source_id": "manual_ia",

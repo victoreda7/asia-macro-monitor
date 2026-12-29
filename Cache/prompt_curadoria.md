@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T08:12:52.654078+00:00
+Última coleta: 2026-12-29T08:22:53.181893+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          991
+  🇯🇵 Japão          1068
+  🇨🇳 China          992
   🇹🇼 Taiwan         283
   🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Meituan pledges higher pension subsidies for riders in 2027
+  - [japan] Japan to see price hike rush ahead of tax cut on food
   - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
   - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
   - [korea] Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.
-  - [korea] Regional GDP up 4.4% in 2025 on gains in manufacturing, services
-  - [korea] SK Group chief urges businesses to reinvest export gains in people
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T08:12:53+00:00",
+      "published_utc": "2026-12-29T08:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
