@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T20:52:50.956257+00:00
+Última coleta: 2026-12-29T21:02:53.195039+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          989
+  🇨🇳 China          988
   🇹🇼 Taiwan         285
-  🇰🇷 Coreia do Sul  657
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
   - [japan] Japan's paper industry fears repeat of steel crisis as China imports surge
   - [japan] Japan business leaders more bullish on economic growth than 3 months ago: poll
   - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions
   - [china] The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.
   - [china] Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
-  - [korea] Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T20:52:51+00:00",
+      "published_utc": "2026-12-29T21:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
