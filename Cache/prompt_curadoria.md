@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T10:22:52.741188+00:00
+Última coleta: 2026-12-29T10:33:01.686401+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
   - [japan] Why the yen continues to be weak: the current state of the Japanese economy
   - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
   - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
   - [korea] [Looking back at 2026 finance through numbers] ‘2.50 → 3.25’... 1.75p higher base interest rate, difficult liv
-  - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T10:22:53+00:00",
+      "published_utc": "2026-12-29T10:33:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
