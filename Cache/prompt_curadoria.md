@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T01:52:53.453691+00:00
+Última coleta: 2026-12-29T02:03:02.174943+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          983
-  🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  645
+  🇯🇵 Japão          1089
+  🇨🇳 China          985
+  🇹🇼 Taiwan         280
+  🇰🇷 Coreia do Sul  646
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
   - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
   - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
+  - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
+  - [china] Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers
   - [china] Key facts: BYD begins upgrades for about 3 million China cars; buys Brazil lithium rights; Stella Li says it w
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
   - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
   - [china] Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation
-  - [china] See what's in the bill that restricts China's access to chips and that Trump will let become law
-  - [china] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions
-  - [china] Bloom Energy May Be an Unlikely Winner in the U.S.-China Chip War — Barrons.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T01:52:54+00:00",
+      "published_utc": "2026-12-29T02:03:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
