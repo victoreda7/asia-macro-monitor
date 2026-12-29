@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T09:22:53.275250+00:00",
- "collected_at_utc": "2026-12-29T09:22:53.275250+00:00",
+ "generated_at_utc": "2026-12-29T09:32:50.197370+00:00",
+ "collected_at_utc": "2026-12-29T09:32:50.197370+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 283,
   "korea": 659
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,15 +67,15 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T07:39:00+00:00"
+   "newest": "2026-12-29T07:11:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 47,
+   "count": 49,
    "error": "",
-   "newest": "2026-12-29T16:16:57+08:00"
+   "newest": "2026-12-29T16:59:02+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-29T09:09:49+00:00"
+   "newest": "2026-12-29T09:24:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T08:58:19+00:00"
+   "newest": "2026-12-29T09:06:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-29T18:18:29+09:00"
+   "newest": "2026-12-29T18:23:36+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:12:43+00:00"
+   "newest": "2026-12-29T08:28:50+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T09:21:00+00:00"
+   "newest": "2026-12-29T09:32:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:32:42+00:00"
+   "newest": "2026-12-29T08:35:24+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1191
+  "ked_global": 1192
  },
  "items": [
   {
@@ -381,6 +381,23 @@
    "id": "1fafb211bb4ca219"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
+   "url": "https://www.investing.com/news/economy-news/china-extends-loan-interest-subsidy-plans-through-2027-to-boost-demand-investment-5105808",
+   "published_utc": "2026-12-29T09:06:35+00:00",
+   "title_original": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7fb11e6ec72aa8d8"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "CoinMarketCal",
    "title_en": "DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026",
@@ -396,23 +413,6 @@
    "live_wire": true,
    "manual": false,
    "id": "17082f60fba606f5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48404Q:0-china-extends-loan-interest-subsidy-plans-through-2027-to-boost-demand-investment/",
-   "published_utc": "2026-12-29T08:57:22+00:00",
-   "title_original": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d28f0eaafa4358e1"
   },
   {
    "source_id": "tradingview_live",
@@ -22493,23 +22493,6 @@
    "id": "d73179aedb7614c9"
   },
   {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
-   "published_utc": "2026-12-19T08:00:00+00:00",
-   "title_original": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "70a2245e07388f89"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
    "title_en": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: ‘I’m Afraid of America Losing...’",
@@ -23520,6 +23503,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e86f92376622cbd2"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
+   "published_utc": "2026-12-18T16:05:00+00:00",
+   "title_original": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "70a2245e07388f89"
   },
   {
    "source_id": "gn_jp_yahoo",

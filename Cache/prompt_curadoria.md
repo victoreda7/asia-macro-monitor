@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T09:22:53.275250+00:00
+Última coleta: 2026-12-29T09:32:50.197370+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -19,8 +19,8 @@ Total: 3000 manchetes
 
   - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
-  - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
   - [china] China extends loan interest subsidy plans through 2027 to boost demand, investment
+  - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
   - [china] China's Meituan pledges higher pension subsidies for riders in 2027
   - [japan] Japan to see price hike rush ahead of tax cut on food
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T09:22:53+00:00",
+      "published_utc": "2026-12-29T09:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
