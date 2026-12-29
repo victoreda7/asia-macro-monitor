@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T08:33:07.738959+00:00
+Última coleta: 2026-12-29T08:42:52.271824+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -19,7 +19,7 @@ Total: 3000 manchetes
 
   - [china] China's Meituan pledges higher pension subsidies for riders in 2027
   - [japan] Japan to see price hike rush ahead of tax cut on food
-  - [korea] 韓国、所得税の課税区分見直し 物価上昇で負担軽減策（ロイター）
+  - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
   - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T08:33:08+00:00",
+      "published_utc": "2026-12-29T08:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
