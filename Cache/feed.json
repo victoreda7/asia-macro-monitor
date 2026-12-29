@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T14:42:51.318883+00:00",
- "collected_at_utc": "2026-12-29T14:42:51.318883+00:00",
+ "generated_at_utc": "2026-12-29T14:52:51.635271+00:00",
+ "collected_at_utc": "2026-12-29T14:52:51.635271+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 988,
+  "japan": 1069,
+  "china": 987,
   "taiwan": 285,
   "korea": 659
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:59:00+00:00"
+   "newest": "2026-12-29T03:50:00+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T14:38:02+00:00"
+   "newest": "2026-12-29T14:40:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T14:41:46+00:00"
+   "newest": "2026-12-29T14:51:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T09:07:20+00:00"
+   "newest": "2026-12-29T12:08:24+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T14:26:00+00:00"
+   "newest": "2026-12-29T14:30:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T12:21:38+00:00"
+   "newest": "2026-12-29T10:36:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1224
+  "ked_global": 1225
  },
  "items": [
   {
@@ -4829,6 +4829,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7bb61f98bdbbc163"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVZwYl8wSmplMVJDTUNfWldkdG1aR2JvX2lCQmJYWmJyVGhyX0d6V3B1MUlHWUxzdi1EOFhoZ2RuNHo2UTNteGdWNmpTbC1ramw2VWpVMFd4aHQtSVZ4UFFpNFJ4S21YOThjMXpDaFFmdjhsbFFOTTZKU2VLdXF3ZVczOXBjbDUxNjh6NGtmTlY?oc=5",
+   "published_utc": "2026-12-27T23:42:29+00:00",
+   "title_original": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e42e7b9e9e699ceb"
   },
   {
    "source_id": "ft",
@@ -52081,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ba15bb17d03edd73"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
-   "published_utc": "2026-12-08T03:24:00+00:00",
-   "title_original": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bfbe93d4571715cd"
   },
   {
    "source_id": "manual_ia",
