@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T02:42:50.669422+00:00
+Última coleta: 2026-12-29T02:52:51.622930+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean local governments distribute up to 300,000 won ``Lunar New Year's living support money'' per pers
   - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
   - [korea] SK hynix Stock Falls 3.7% With Its 20 Trillion Won Buyback Finished
-  - [china] IonQ Stock Slides on China Chip Law Pressure
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T02:42:50+00:00",
+      "published_utc": "2026-12-29T02:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
