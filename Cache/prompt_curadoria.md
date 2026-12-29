@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T02:24:37.909221+00:00
+Última coleta: 2026-12-29T02:32:50.999572+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          985
-  🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  646
+  🇯🇵 Japão          1090
+  🇨🇳 China          984
+  🇹🇼 Taiwan         279
+  🇰🇷 Coreia do Sul  647
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
+  - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
   - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today
   - [china] Wall St falls as China chip bill, Cuba strikes rattle markets
   - [china] Wall Street backtracks as Chinese chip bill, Cuba attacks shake markets
-  - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will let become law
-  - [korea] Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T02:24:38+00:00",
+      "published_utc": "2026-12-29T02:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
