@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T01:42:51.243023+00:00
+Última coleta: 2026-12-29T01:52:53.453691+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
+  - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
   - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] See what's in the bill that restricts China's access to chips and that Trump will let become law
   - [china] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions
   - [china] Bloom Energy May Be an Unlikely Winner in the U.S.-China Chip War — Barrons.com
-  - [china] 1st LD-Writethru-Economic Watch: China to adjust import tariff rates and tariff lines from 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T01:42:51+00:00",
+      "published_utc": "2026-12-29T01:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
