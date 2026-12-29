@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T19:22:52.022559+00:00
+Última coleta: 2026-12-29T19:33:13.534658+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          990
+  🇯🇵 Japão          1068
+  🇨🇳 China          989
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan business leaders more bullish on economic growth than 3 months ago: poll
   - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
+  - [china] Soybeans rally as Chinese demand tempers fears of trade tensions
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
   - [china] China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes
   - [china] China's Moore Threads unveil new chips for AI model training
   - [japan] Japan futures gain on higher oil prices, weak yen
-  - [korea] South Korea plans income tax cuts to ease cost-of-living pressures
-  - [taiwan] Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T19:22:52+00:00",
+      "published_utc": "2026-12-29T19:33:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T19:22:52.022559+00:00",
- "collected_at_utc": "2026-12-29T19:22:52.022559+00:00",
+ "generated_at_utc": "2026-12-29T19:33:13.534658+00:00",
+ "collected_at_utc": "2026-12-29T19:33:13.534658+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 990,
+  "japan": 1068,
+  "china": 989,
   "taiwan": 285,
   "korea": 658
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 57.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-29T19:14:02+00:00"
+   "newest": "2026-12-29T19:06:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T16:04:37+00:00"
+   "newest": "2026-12-29T19:27:18+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T19:05:18+00:00"
+   "newest": "2026-12-29T19:30:05+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T19:12:00+00:00"
+   "newest": "2026-12-29T19:30:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1253
+  "ked_global": 1254
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan business leaders more bullish on economic growth than 3 months ago: poll",
+   "url": "https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-3-months-ago-poll",
+   "published_utc": "2026-12-29T19:33:12.990431+00:00",
+   "title_original": "Japan business leaders more bullish on economic growth than 3 months ago: poll",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c75b44fbf0510e15"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -362,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "654928b8e0530074"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Soybeans rally as Chinese demand tempers fears of trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4840FX:0-soybeans-rally-as-chinese-demand-tempers-fears-of-trade-tensions/",
+   "published_utc": "2026-12-29T19:15:11+00:00",
+   "title_original": "Soybeans rally as Chinese demand tempers fears of trade tensions",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2ed614dd5a377990"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1733,23 +1767,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e57064dff7b868a8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES",
-   "url": "https://www.tradingview.com/news/dpa_afx:9ea514fba7357:0-china-pboc-conducts-cny103-bln-via-o-n-reverse-repo-tues/",
-   "published_utc": "2026-12-29T01:37:19+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c3f3af89ad7ceb7c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -10558,6 +10575,24 @@
    "id": "9dd55c64555eef41"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2ZGZlMnYwamVrMHZJaThPRjhqaVpSWGZDejIwZlRtZUc1bUZXSFFTRmpTakxMb1pXM2hYV0kwanYydE1lZWZNV2NXNWhRaWdDS1FWTmp2MWJ3c09uQWc?oc=5",
+   "published_utc": "2026-12-24T12:03:12+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e27a401bd5d386f3"
+  },
+  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
@@ -12609,24 +12644,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -52079,24 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "51451f28d5ae740a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
-   "published_utc": "2026-12-08T04:12:52+00:00",
-   "title_original": "央行8000亿逆回购砸下来，你的房贷存款利息要变了",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c938f765fb59224"
   },
   {
    "source_id": "manual_ia",
