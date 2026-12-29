@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T11:22:51.842964+00:00",
- "collected_at_utc": "2026-12-29T11:22:51.842964+00:00",
+ "generated_at_utc": "2026-12-29T11:34:26.649662+00:00",
+ "collected_at_utc": "2026-12-29T11:34:26.649662+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 284,
   "korea": 658
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 129.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:59:00+00:00"
+   "newest": "2026-12-29T07:11:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T11:18:02+00:00"
+   "newest": "2026-12-29T11:32:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T10:13:33+00:00"
+   "newest": "2026-12-29T11:02:48+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T10:00:47+00:00"
+   "newest": "2026-12-29T11:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T11:22:00+00:00"
+   "newest": "2026-12-29T11:33:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:05:59+00:00"
+   "newest": "2026-12-29T03:07:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1204
+  "ked_global": 1205
  },
  "items": [
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
+   "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance",
+   "published_utc": "2026-12-29T11:30:08+00:00",
+   "title_original": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "397c0bf656c6a33c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -2098,7 +2115,7 @@
    "id": "2af232105c5dedd5"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
@@ -2112,7 +2129,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "623acd90515a10a0"
+   "id": "fc7753ae542897e1"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -25189,24 +25206,6 @@
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
-   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
-   "published_utc": "2026-12-18T08:00:00+00:00",
-   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9bbe0623ef418893"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
    "title_en": "Expert: BOJ likely to keep raising rates into next year",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GQWw1QUhDcEVIekg5dlJRcDFCNHRPQ1dqVURLS0ZHY1BJYjZST0RsbmtiYUU0eG40YWFHengtdGhWX3RzVXlwdk1UVDNpTGlyWGZ1OGxWU2k1UFA0bUJ6aVFZZmMyV0wyMXZ0bE93?oc=5",
    "published_utc": "2026-12-18T08:00:00+00:00",
@@ -28249,6 +28248,24 @@
    "live_wire": true,
    "manual": false,
    "id": "284961f15aa15df2"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+   "published_utc": "2026-12-17T16:06:00+00:00",
+   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "gn_jp_investing",
@@ -52079,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5f00daf698fab932"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China trade surplus widens as imports beat forecasts, exports growth cools",
-   "url": "https://www.investing.com/news/economic-indicators/china-trade-surplus-widens-as-imports-beat-forecasts-exports-growth-cools-5072385",
-   "published_utc": "2026-12-08T03:04:23+00:00",
-   "title_original": "China trade surplus widens as imports beat forecasts, exports growth cools",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0116cbea06b5804c"
   },
   {
    "source_id": "manual_ia",

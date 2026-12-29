@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T11:22:51.842964+00:00
+Última coleta: 2026-12-29T11:34:26.649662+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance
   - [china] Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK says it opposed relocation twice before government's announcement
   - [korea] Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
-  - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T11:22:52+00:00",
+      "published_utc": "2026-12-29T11:34:27+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
