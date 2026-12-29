@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T02:14:38.051816+00:00",
- "collected_at_utc": "2026-12-29T02:14:38.051816+00:00",
+ "generated_at_utc": "2026-12-29T02:18:20.914841+00:00",
+ "collected_at_utc": "2026-12-29T02:18:20.914841+00:00",
  "degraded": false,
  "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1089,
-  "china": 986,
+  "china": 985,
   "taiwan": 280,
-  "korea": 645
+  "korea": 646
  },
- "elapsed_s": 140.9,
+ "elapsed_s": 141.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -24,9 +24,9 @@
   {
    "source_id": "mof_jp",
    "name": "MOF Japan",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "falha pontual (HTTP 503) — tenta de novo na próxima coleta",
+   "error": "HTTP 503",
    "newest": ""
   },
   {
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T02:02:59+00:00"
+   "newest": "2026-12-29T02:11:53+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:01:28+00:00"
+   "newest": "2026-12-28T03:38:48+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T02:11:49+00:00"
+   "newest": "2026-12-29T02:15:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-28T22:50:07+00:00"
+   "newest": "2026-12-29T02:12:01+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,12 +339,12 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T09:56:44+00:00"
+   "newest": "2026-12-28T13:42:49+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1147,
-  "mof_jp": 1
+  "ked_global": 1148,
+  "mof_jp": 2
  },
  "items": [
   {
@@ -1256,6 +1256,23 @@
    "live_wire": true,
    "manual": false,
    "id": "89d6193e0b868114"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "대한데일리",
+   "title_en": "Bank of Korea maintains base interest rate at 3.50% per annum... 4 consecutive freezes",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91aG9Bb0hHVk5CZ0QteFhUS0hZdTRLalBzWm9wbWQzc2FPMGVMc2d6bVFpQldMZGxkeE9XS21vOXU5cWVfNmlhUFo1LXprNlZqNkJtQWE1QXlYYk54UDZUdFVOX2Joc1BtclR3?oc=5",
+   "published_utc": "2026-12-28T13:42:49+00:00",
+   "title_original": "한국은행, 기준금리 연 3.50% 유지…4연속 동결",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8453a1dffb75451f"
   },
   {
    "source_id": "tradingview_live",
@@ -52091,23 +52108,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9d148d02b53c139e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTE1V2NfOTNsOUZfM2lhcGZ3SmFnb2VNcjVUSHJhRXR1MVlRd0FWWDQ0czl4a1FRajREWXpnUTVpNmJyLUwyNktabm9mQ2FGMkxibENkcmo0aHA0N2p2T0kwcnBiQ29vWkdZTGZKUHJlanNER1JsYWpSVXNMS3JDaTAtaURVXzhHY1hfRF9acHFtX2YydUU3d2pnYWhvQm4tN21rN1NVeTB1UFhZMFVtYkswZng3QQ?oc=5",
-   "published_utc": "2026-12-07T22:51:21+00:00",
-   "title_original": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "43ab1d587d9be759"
   },
   {
    "source_id": "manual_ia",
