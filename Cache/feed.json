@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T06:22:51.458477+00:00",
- "collected_at_utc": "2026-12-29T06:22:51.458477+00:00",
+ "generated_at_utc": "2026-12-29T06:33:07.192124+00:00",
+ "collected_at_utc": "2026-12-29T06:33:07.192124+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1073,
-  "china": 992,
-  "taiwan": 280,
+  "japan": 1071,
+  "china": 993,
+  "taiwan": 281,
   "korea": 655
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 210,
+   "count": 209,
    "error": "",
    "newest": "2026-12-29T05:31:17+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T06:15:44+00:00"
+   "newest": "2026-12-29T06:21:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T05:48:36+00:00"
+   "newest": "2026-12-29T06:21:56+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T03:37:23+00:00"
+   "newest": "2026-12-29T04:26:55+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T06:17:53+00:00"
+   "newest": "2026-12-29T06:26:21+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T06:19:57+00:00"
+   "newest": "2026-12-29T06:32:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T04:43:00+00:00"
+   "newest": "2026-12-29T06:18:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,15 +343,32 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1172
+  "ked_global": 1173
  },
  "items": [
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
+   "title_en": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N484048:0-dollar-holds-firm-after-us-strikes-on-cuba-yen-near-5-month-low/",
+   "published_utc": "2026-12-29T06:29:54+00:00",
+   "title_original": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "17ade9e4eef3ad1f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
    "title_en": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N484010:0-chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill/",
-   "published_utc": "2026-12-29T06:19:16+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48402R:0-chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill/",
+   "published_utc": "2026-12-29T06:27:14+00:00",
    "title_original": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
    "region": "china",
    "topics": [
@@ -361,7 +378,42 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "95bfff21c66b8131"
+   "id": "0ee0aa4c3c718493"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Business group chiefs warn exports alone cannot sustain growth",
+   "url": "https://www.koreaherald.com/article/10983184",
+   "published_utc": "2026-12-29T06:26:21+00:00",
+   "title_original": "Business group chiefs warn exports alone cannot sustain growth",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fdc619ad0e9cd458"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI",
+   "url": "https://www.tradingview.com/news/seekingalpha:94276b7f8094b:0-asia-markets-advance-on-chipmaker-rebound-easing-cuba-tensions-ahead-of-china-pmi/",
+   "published_utc": "2026-12-29T06:23:35+00:00",
+   "title_original": "Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI",
+   "region": "china",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "06ea4e236840c38e"
   },
   {
    "source_id": "korea_herald_biz",
@@ -452,6 +504,23 @@
   {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
+   "title_en": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist",
+   "url": "https://www.tradingview.com/news/benzinga:d581569ae094b:0-micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist/",
+   "published_utc": "2026-12-29T05:20:31+00:00",
+   "title_original": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f51ba47d05cc7adb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
    "title_en": "Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘America’s AI Ambitions Need Taiwan’",
    "url": "https://www.tradingview.com/news/benzinga:217e4b448094b:0-taiwan-fires-back-at-trump-over-erroneous-china-remarks-beijing-threatens-retaliation-over-us-chip-bill-america-s-ai-ambitions-need-taiwan/",
    "published_utc": "2026-12-29T05:07:25+00:00",
@@ -516,6 +585,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b8cd947eaf0449cf"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSTNray1DSGdaRXliWFRPVmppZHZjWEM3d2pvSFE5aHRtU2I4QVMyV01iYU8zZ2ZCSEo0YkRaM1RTeDlwSFhQM1NrcV9YSkNvaFRwMDAzNGNDMzNmZmc?oc=5",
+   "published_utc": "2026-12-29T04:43:00+00:00",
+   "title_original": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddf683e709797539"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -774,6 +860,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6541c0deb9065d7c"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXIyRnFMR1ZQVXlxSkxkaDUyMkotMkw0Z0RyR2dPUXZPTlBGR1E2MkpvRlBud2pubEYxWVFlYW1ManVsZTB1TXkwRDQ0SUotc1pXQlY0WUFSQjRBcjgxRFVjRnZNM1B4ZmEtYmRRWURLR0JjRHpYWGNNSjVralpDVjFtc2ZWZHNLUVlGLVhKMVJPdzNfWmx6MDh0dEViSDBhYVNDQW4xSlc2ajhrcGdIWlhjUXZib1A4YmpMY3haUQ?oc=5",
+   "published_utc": "2026-12-29T02:13:09+00:00",
+   "title_original": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6967444d7dc3cc48"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6148,8 +6251,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -6162,7 +6265,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -6183,8 +6286,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -6197,7 +6300,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -6518,8 +6621,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -6534,7 +6637,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6658,8 +6761,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -6673,7 +6776,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -6977,8 +7080,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -6992,7 +7095,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7029,8 +7132,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -7044,7 +7147,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -8925,8 +9028,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -8940,7 +9043,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -9960,8 +10063,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -9976,7 +10079,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52000,112 +52103,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b041d0002fa0a235"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan’s Q3 GDP contracts more than initially estimated on weak exports",
-   "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
-   "published_utc": "2026-12-08T00:24:19+00:00",
-   "title_original": "Japan’s Q3 GDP contracts more than initially estimated on weak exports",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7e95669cccd38284"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Nvidia Plunge Sends Samsung Electronics and SK hynix Into the Red... KOSPI Retreats to the 5,100 Level Intraday",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01RXh3LXE3amlRLWJiSWl6YzFGd3k1NGZvV0lTcC1XYkpUYU95cURBeGEwamh4X3V4cXI0SHNyRVM4MGlYV0dadHF3U1dqcGM?oc=5",
-   "published_utc": "2026-12-08T00:18:36+00:00",
-   "title_original": "Nvidia Plunge Sends Samsung Electronics and SK hynix Into the Red... KOSPI Retreats to the 5,100 Level Intraday",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0fd20c7667a043c2"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2c2eEtncEVnQVpQdFVmOWVLMHdBcE9qbWtQV1hxVmdXTXBtVTZrVW5RUGVTZDc1M1BiMTBwb1dmSEY4Ty1FOWNaNFZ0cWZXUEo4ZVM5eGlpYS1KSUxyYUxsV3BkZzV4M0g3M2Q5ZS1ieUpwMFZIT2FLNWMzMkgyaFNoRHRwcFdwQy1sWFp4elZQMVJHVDIzRUNMZzlTd2gyX3ItU2ZyZkplNDZBemV5bV9oRm1ndw?oc=5",
-   "published_utc": "2026-12-08T00:13:21+00:00",
-   "title_original": "Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c716bcbaaee0079c"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korea posts current account surplus of $50b in Oct. amid chip supercycle",
-   "url": "https://www.koreaherald.com/article/10961994",
-   "published_utc": "2026-12-08T00:10:58+00:00",
-   "title_original": "S. Korea posts current account surplus of $50b in Oct. amid chip supercycle",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "36955cb8e48c68a9"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan Q3 GDP revised lower as weak spending, exports weigh",
-   "url": "https://www.investing.com/news/economic-indicators/japan-q3-gdp-revised-lower-as-weak-spending-exports-weigh-5072195",
-   "published_utc": "2026-12-08T00:07:09+00:00",
-   "title_original": "Japan Q3 GDP revised lower as weak spending, exports weigh",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d921afdeac2fa8f3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q2 REVISED REAL GDP: +0.6% Q/Q VS. +0.4% IN PREVIOUS REPORT, +2.2% ANNUALIZED VS. +1.7%",
-   "url": "https://www.tradingview.com/news/macenews:854d3aa79094b:0-japan-q2-revised-real-gdp-0-6-q-q-vs-0-4-in-previous-report-2-2-annualized-vs-1-7/",
-   "published_utc": "2026-12-07T23:59:00+00:00",
-   "title_original": "JAPAN Q2 REVISED REAL GDP: +0.6% Q/Q VS. +0.4% IN PREVIOUS REPORT, +2.2% ANNUALIZED VS. +1.7%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "631811bc0fba0537"
   },
   {
    "source_id": "manual_ia",

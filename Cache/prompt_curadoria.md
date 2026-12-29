@@ -7,26 +7,31 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T06:22:51.458477+00:00
+Última coleta: 2026-12-29T06:33:07.192124+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          992
-  🇹🇼 Taiwan         280
+  🇯🇵 Japão          1071
+  🇨🇳 China          993
+  🇹🇼 Taiwan         281
   🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low
   - [china] Chinese state buyers snap up US soybeans despite concerns about AI chip bill
+  - [korea] Business group chiefs warn exports alone cannot sustain growth
+  - [china] Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI
   - [korea] Cheongyul Cosmetics innovates in hygiene, workplace safety
   - [korea] BOK says it opposed relocation twice before government's announcement
   - [korea] Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
   - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
+  - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
   - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
   - [japan] National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai 
   - [china] China has a trade advantage — but not because of subsidies
   - [china] UK parliament to snub Chinese premier during visit
+  - [taiwan] 中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經
   - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
   - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
   - [korea] Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.
@@ -42,6 +47,7 @@ Total: 3000 manchetes
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
   - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
+  - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers By Reuters
   - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
   - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
-  - [china] Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts
-  - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
-  - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers
-  - [china] Key facts: BYD begins upgrades for about 3 million China cars; buys Brazil lithium rights; Stella Li says it w
-  - [taiwan] Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B
-  - [china] Rare-Earth Stocks Rally as China Expected to Counter U.S. Chip Controls
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T06:22:51+00:00",
+      "published_utc": "2026-12-29T06:33:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
