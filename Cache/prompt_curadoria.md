@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T13:02:53.771340+00:00
+Última coleta: 2026-12-29T13:12:51.913463+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          988
-  🇹🇼 Taiwan         284
+  🇨🇳 China          987
+  🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
   - [china] Soybeans steady as Chinese demand tempers fears of trade tensions
   - [taiwan] Taiwan Warns Trump That America's AI Ambitions Need Its Chips
   - [china] UK parliament to snub Chinese premier during visit
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea plans income tax band changes to ease cost of living
   - [korea] Why is SK Hynix stock rallying today?
   - [taiwan] Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China
-  - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T13:02:54+00:00",
+      "published_utc": "2026-12-29T13:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

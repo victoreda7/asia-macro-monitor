@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T13:02:53.771340+00:00",
- "collected_at_utc": "2026-12-29T13:02:53.771340+00:00",
+ "generated_at_utc": "2026-12-29T13:12:51.913463+00:00",
+ "collected_at_utc": "2026-12-29T13:12:51.913463+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 988,
-  "taiwan": 284,
+  "china": 987,
+  "taiwan": 285,
   "korea": 660
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 54,
    "error": "",
-   "newest": "2026-12-29T19:07:11+08:00"
+   "newest": "2026-12-29T21:00:17+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T12:42:57+00:00"
+   "newest": "2026-12-29T13:10:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T11:42:10+00:00"
+   "newest": "2026-12-29T13:08:07+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:57:04+00:00"
+   "newest": "2026-12-29T10:07:17+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T11:02:48+00:00"
+   "newest": "2026-12-29T12:51:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T13:02:00+00:00"
+   "newest": "2026-12-29T13:12:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1214
+  "ked_global": 1215
  },
  "items": [
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Taiwan customs seeks foster families for 9 Labrador puppies",
+   "url": "https://focustaiwan.tw/society/202612290021",
+   "published_utc": "2026-12-29T13:00:17+00:00",
+   "title_original": "Taiwan customs seeks foster families for 9 Labrador puppies",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f056fb198de48505"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -3616,7 +3633,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnZWckFER0FXMVZOTXdUb3F0U3RCRU45clJMNDJQNWJKVWZYd0VXWXh5SWNYMEFIWU95RTJwOEYyQmJOaV9Gal9raDdlMjlpNjl6VVU5MENZeXAtMVJERDN3NnZIaHZIUHZIY1pQdElZUzQ5aWJMQlRLWHJHbXVraWNTVS1GUFU1bWJnZDZRMGRqMXJYV1NSN3NQN2pnWFVpYXdBc0p5eVhnUlBCdFpj?oc=5",
    "published_utc": "2026-12-28T05:14:00+00:00",
@@ -52081,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ffe9c5350ff4691e"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "The ‘important aspect’ behind why China just isn’t consuming like it used to",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1Vzem5DMldYS19qQmpRWTU4MW85aUVPSEhiODVxNGRaeHFMY0RvcG54QlViWmRwN1RlUllVcFZ6Rnd1UjlRNnNKdDRBdWxNZGVVdXlyMnZpMERnNVF6Sk1yS0dvTXJuLUZLWjA0OElqNHpQYzBOQ29HdUdPUmRER1drQ0kwX0ViUGN2eTlSSUlyc0h5VWVNSHg0N2lDc1NkWlJpcTMxMTc0SUZIZDZ6Sm96OXQySnJYS3hVdXlTQ1hqOC1tM0w4aWdLWFBUM21xcXIzT9IB1AFBVV95cUxNMkZtQTZjRU9GeEpOSGp5T0p6YjV4SzR0dkdRSkRna0pSbVhFcnNxVEhDT0ZzSm1ZY1pZRWk4MU00QWlMZV9FWUlBenJCZ2RuZUkyODQ0T2RPdWF6cXV5cEI3Y3k4SnJpNDkyX0U2elZfYVB5MHh5TzZCOVBER0lRcmVxWE1FZ2ZwWmtiUjUwWmh5U04ySTZjdzRCQzdaQ0VteW9xNXBybkJKQjRvYjhpbnNRZ25Ld0haSWQzM2ZzbDRmcE41V0tmZTlna2lxTjJJcGRTSA?oc=5",
-   "published_utc": "2026-12-08T03:15:45+00:00",
-   "title_original": "The ‘important aspect’ behind why China just isn’t consuming like it used to",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d4c2624a988d72e"
   },
   {
    "source_id": "manual_ia",
