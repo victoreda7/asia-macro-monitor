@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T09:32:50.197370+00:00
+Última coleta: 2026-12-29T09:43:00.445483+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
   🇨🇳 China          991
-  🇹🇼 Taiwan         283
-  🇰🇷 Coreia do Sul  659
+  🇹🇼 Taiwan         284
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%
   - [china] China extends loan interest subsidy plans through 2027 to boost demand, investment
   - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
+  - [taiwan] Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks
   - [china] China's Meituan pledges higher pension subsidies for riders in 2027
   - [japan] Japan to see price hike rush ahead of tax cut on food
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
   - [japan] National budget proposal for next year: Public works expenses will increase; Tottori Prefecture Governor Hirai
   - [japan] Dollar stands strong, yen stays weak after US strikes on Cuba
-  - [china] China has a trade advantage — but not because of subsidies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T09:32:50+00:00",
+      "published_utc": "2026-12-29T09:43:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
