@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T05:03:17.711129+00:00
+Última coleta: 2026-12-29T05:12:49.499641+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1082
-  🇨🇳 China          988
+  🇯🇵 Japão          1080
+  🇨🇳 China          990
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [china] China has a trade advantage — but not because of subsidies
+  - [china] UK parliament to snub Chinese premier during visit
   - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
   - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
   - [korea] Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Average Contract Interest Rates on Loans and Discounts (Nov.)
   - [china] How did Germany end up importing more machinery from China than it exports?
   - [korea] Weekly Recap: SK hynix posts record third-quarter results and completes buyback early
-  - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
-  - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T05:03:18+00:00",
+      "published_utc": "2026-12-29T05:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
