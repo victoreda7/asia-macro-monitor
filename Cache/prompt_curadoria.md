@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T21:52:52.611574+00:00
+Última coleta: 2026-12-29T22:03:08.895879+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -17,8 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
   - [japan] Japanese paper industry fears steel sector's fate as China imports surge
   - [korea] SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter
+  - [japan] In November, the Bank of Japan announced that there were 154,200 individual deposit accounts with 100 million 
   - [japan] The reason why the interest rate market is quiet despite the expansion of the national debt...The déjà vu-like
   - [japan] Why is the food consumption tax set at 1% instead of "zero"? Behind the scenes of Prime Minister Takaichi's ha
   - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
@@ -28,6 +30,7 @@ Total: 3000 manchetes
   - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
   - [china] Soybeans rally as Chinese demand tempers fears of trade tensions
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
+  - [china] China makes progress in recording, review of fiscal and budgetary matters
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
   - [china] China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million
   - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] DIA: Bithumb opens DIA/KRW spot trading - 29 Dec 2026
   - [taiwan] Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks
   - [korea] [News & Analysis] South Korea’s Patchwork Tax Cuts Offer Middle Class Limited Relief
-  - [china] China's Meituan pledges higher pension subsidies for riders in 2027
-  - [japan] Japan to see price hike rush ahead of tax cut on food
-  - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T21:52:52+00:00",
+      "published_utc": "2026-12-29T22:03:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
