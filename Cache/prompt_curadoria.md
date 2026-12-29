@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T10:33:01.686401+00:00
+Última coleta: 2026-12-29T10:42:52.937441+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
   - [japan] Why the yen continues to be weak: the current state of the Japanese economy
   - [korea] South Korea to issue 219.8 trillion won in treasury bonds in 2027
@@ -30,7 +31,6 @@ Total: 3000 manchetes
   - [japan] Japan to see price hike rush ahead of tax cut on food
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
   - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
-  - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
   - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
   - [japan] Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T10:33:01+00:00",
+      "published_utc": "2026-12-29T10:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
