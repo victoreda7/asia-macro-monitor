@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T07:32:52.298497+00:00
+Última coleta: 2026-12-29T07:43:11.374700+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
+  🇯🇵 Japão          1068
   🇨🇳 China          990
   🇹🇼 Taiwan         284
-  🇰🇷 Coreia do Sul  657
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes
   - [china] China's Moore Threads unveil new chips for AI model training
   - [japan] Japan futures gain on higher oil prices, weak yen
   - [korea] South Korea plans income tax cuts to ease cost-of-living pressures
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders
   - [china] China's biggest state banks plan up to 15% cybersecurity budget rise amid AI hacking fears
   - [korea] South Korean local governments distribute up to 300,000 won ``Lunar New Year's living support money'' per pers
-  - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T07:32:52+00:00",
+      "published_utc": "2026-12-29T07:43:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
