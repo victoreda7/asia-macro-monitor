@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T05:52:50.023416+00:00
+Última coleta: 2026-12-29T06:12:51.557479+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1078
+  🇯🇵 Japão          1075
   🇨🇳 China          991
-  🇹🇼 Taiwan         279
-  🇰🇷 Coreia do Sul  652
+  🇹🇼 Taiwan         280
+  🇰🇷 Coreia do Sul  654
 
 ## O que já está no feed (não repita)
 
-  - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
+  - [korea] BOK says it opposed relocation twice before government's announcement
+  - [korea] Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
+  - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
+  - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
   - [japan] National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai 
   - [china] China has a trade advantage — but not because of subsidies
   - [china] UK parliament to snub Chinese premier during visit
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Rare-Earth Stocks Rally as China Expected to Counter U.S. Chip Controls
   - [korea] South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December
   - [korea] S. Korea's chip boom set to extend into 2027, but challenges remain
-  - [korea] South Korea's December Inflation Likely Above 2% Target — Market Talk
-  - [korea] Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production
-  - [korea] Lee Yeon-bok, Lu Ching Lai Join Restaurant Battles on Culinary Class Wars 3
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T05:52:50+00:00",
+      "published_utc": "2026-12-29T06:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T05:52:50.023416+00:00",
- "collected_at_utc": "2026-12-29T05:52:50.023416+00:00",
+ "generated_at_utc": "2026-12-29T06:12:51.557479+00:00",
+ "collected_at_utc": "2026-12-29T06:12:51.557479+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1078,
+  "japan": 1075,
   "china": 991,
-  "taiwan": 279,
-  "korea": 652
+  "taiwan": 280,
+  "korea": 654
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 210,
+   "count": 209,
    "error": "",
    "newest": "2026-12-29T05:31:17+00:00"
   },
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-29T05:42:19+00:00"
+   "newest": "2026-12-29T06:00:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T05:42:19+00:00"
+   "newest": "2026-12-29T05:48:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T05:46:51+00:00"
+   "newest": "2026-12-29T06:01:55+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T05:50:21+00:00"
+   "newest": "2026-12-29T06:11:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T00:06:37+00:00"
+   "newest": "2026-12-29T03:07:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T22:02:15+00:00"
+   "newest": "2026-12-29T03:15:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T14:00:00+09:00"
+   "newest": "2026-12-29T15:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1170
+  "ked_global": 1171
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BOK says it opposed relocation twice before government's announcement",
+   "url": "https://www.koreaherald.com/article/10983130",
+   "published_utc": "2026-12-29T06:01:55+00:00",
+   "title_original": "BOK says it opposed relocation twice before government's announcement",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c05e37698c281a5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CoinMarketCal",
+   "title_en": "Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026",
+   "url": "https://www.tradingview.com/news/coinmarketcal:4da86d1e6094b:0-impossible-cloud-network-token-upbit-opens-icnt-krw-spot-trading-by-29-dec-2026/",
+   "published_utc": "2026-12-29T06:00:07+00:00",
+   "title_original": "Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0cb2256d80750cd4"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
+   "url": "https://www.investing.com/news/economy-news/south-korea-december-exports-seen-rising-879-as-chip-boom-endures-reuters-poll-5105743",
+   "published_utc": "2026-12-29T05:48:21+00:00",
+   "title_original": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9b8e2e95a1749fac"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -364,22 +416,21 @@
    "id": "8691feb0c53d8f89"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
-   "url": "https://www.investing.com/news/economy-news/south-korea-december-exports-seen-rising-879-as-chip-boom-endures-reuters-poll-5105743",
-   "published_utc": "2026-12-29T05:12:37+00:00",
-   "title_original": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
-   "region": "korea",
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘America’s AI Ambitions Need Taiwan’",
+   "url": "https://www.tradingview.com/news/benzinga:217e4b448094b:0-taiwan-fires-back-at-trump-over-erroneous-china-remarks-beijing-threatens-retaliation-over-us-chip-bill-america-s-ai-ambitions-need-taiwan/",
+   "published_utc": "2026-12-29T05:07:25+00:00",
+   "title_original": "Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘America’s AI Ambitions Need Taiwan’",
+   "region": "taiwan",
    "topics": [
-    "trade",
     "industrial"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": false,
+   "live_wire": true,
    "manual": false,
-   "id": "9b8e2e95a1749fac"
+   "id": "98ce418a2bff0432"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -34456,41 +34507,6 @@
    "id": "1e198c426e05b78b"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to help firms cope with consumption tax cut",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "Japan to help firms cope with consumption tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db1156ed99aa0920"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -34526,6 +34542,23 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T07:50:58+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
@@ -36584,6 +36617,24 @@
    "live_wire": true,
    "manual": false,
    "id": "51069c5482fdfcd4"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to help firms cope with consumption tax cut",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
+   "published_utc": "2026-12-14T16:56:00+00:00",
+   "title_original": "Japan to help firms cope with consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "db1156ed99aa0920"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52056,58 +52107,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2e05ba4bb373be52"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 REVISED GDP: PRIVATE INVENTORIES CONTRIBUTION -0.1 PCT POINT VS. PRELIM +0.0 POINT; MEDIAN FORECAST +0.1 POINT",
-   "url": "https://www.tradingview.com/news/macenews:75c2469bb094b:0-japan-q3-revised-gdp-private-inventories-contribution-0-1-pct-point-vs-prelim-0-0-point-median-forecast-0-1-point/",
-   "published_utc": "2026-12-07T23:57:00+00:00",
-   "title_original": "JAPAN Q3 REVISED GDP: PRIVATE INVENTORIES CONTRIBUTION -0.1 PCT POINT VS. PRELIM +0.0 POINT; MEDIAN FORECAST +0.1 POINT",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b97df475162de3c4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 REVISED GDP: PRIVATE CONSUMPTION CONTRIBUTION -0.1 PCT POINT VS. PRELIM -0.1 POINT",
-   "url": "https://www.tradingview.com/news/macenews:a48e80637094b:0-japan-q3-revised-gdp-private-consumption-contribution-0-1-pct-point-vs-prelim-0-1-point/",
-   "published_utc": "2026-12-07T23:56:00+00:00",
-   "title_original": "JAPAN Q3 REVISED GDP: PRIVATE CONSUMPTION CONTRIBUTION -0.1 PCT POINT VS. PRELIM -0.1 POINT",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a0587dec7a4e4c29"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 REVISED GDP: CAPEX CONTRIBUTION +0.3 PCT POINT VS. PRELIM +0.3 POINT",
-   "url": "https://www.tradingview.com/news/macenews:ff9615164094b:0-japan-q3-revised-gdp-capex-contribution-0-3-pct-point-vs-prelim-0-3-point/",
-   "published_utc": "2026-12-07T23:56:00+00:00",
-   "title_original": "JAPAN Q3 REVISED GDP: CAPEX CONTRIBUTION +0.3 PCT POINT VS. PRELIM +0.3 POINT",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "274af570597334d8"
   },
   {
    "source_id": "manual_ia",
