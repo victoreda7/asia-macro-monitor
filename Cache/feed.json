@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T23:32:53.157192+00:00",
- "collected_at_utc": "2026-12-29T23:32:53.157192+00:00",
+ "generated_at_utc": "2026-12-29T23:42:53.459407+00:00",
+ "collected_at_utc": "2026-12-29T23:42:53.459407+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1073,
-  "china": 984,
+  "china": 985,
   "taiwan": 285,
-  "korea": 658
+  "korea": 657
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-29T23:12:18+00:00"
+   "newest": "2026-12-29T23:31:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T14:52:51+00:00"
+   "newest": "2026-12-29T17:27:30+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T23:18:36+00:00"
+   "newest": "2026-12-29T14:00:15+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T23:30:41+00:00"
+   "newest": "2026-12-29T23:41:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1279
+  "ked_global": 1280
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Soybeans rally as Chinese demand eases fears of trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4840JF:0-soybeans-rally-as-chinese-demand-eases-fears-of-trade-tensions/",
+   "published_utc": "2026-12-29T23:33:20+00:00",
+   "title_original": "Soybeans rally as Chinese demand eases fears of trade tensions",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e484e355ba3cbfdd"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
@@ -1907,23 +1924,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9d6a440638c28d03"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-   "url": "https://www.tradingview.com/news/stocktwits:f18335be9094b:0-pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/",
-   "published_utc": "2026-12-29T02:21:43+00:00",
-   "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3a06cf6511985847"
   },
   {
    "source_id": "gn_kr_bok",
