@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T21:02:53.195039+00:00
+Última coleta: 2026-12-29T21:12:56.761742+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          988
+  🇯🇵 Japão          1071
+  🇨🇳 China          986
   🇹🇼 Taiwan         285
   🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [japan] The reason why the interest rate market is quiet despite the expansion of the national debt...The déjà vu-like
+  - [japan] Why is the food consumption tax set at 1% instead of "zero"? Behind the scenes of Prime Minister Takaichi's ha
+  - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
   - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
   - [japan] Japan's paper industry fears repeat of steel crisis as China imports surge
   - [japan] Japan business leaders more bullish on economic growth than 3 months ago: poll
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea revises income tax classification to reduce burden due to price rise (Reuters)
   - [china] Key facts: MU reports $63.6B revenue; 2027 HBM sold out; rules could limit China access
   - [japan] Impact on price hikes? Why does the yen continue to be weak?
-  - [japan] Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions
-  - [china] The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.
-  - [china] Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T21:02:53+00:00",
+      "published_utc": "2026-12-29T21:12:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

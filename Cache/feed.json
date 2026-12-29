@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T21:02:53.195039+00:00",
- "collected_at_utc": "2026-12-29T21:02:53.195039+00:00",
+ "generated_at_utc": "2026-12-29T21:12:56.761742+00:00",
+ "collected_at_utc": "2026-12-29T21:12:56.761742+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 988,
+  "japan": 1071,
+  "china": 986,
   "taiwan": 285,
   "korea": 658
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-29T20:49:29+00:00"
+   "newest": "2026-12-29T21:10:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T19:42:53+00:00"
+   "newest": "2026-12-29T20:21:21+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T21:02:15+00:00"
+   "newest": "2026-12-29T21:11:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T18:08:10+00:00"
+   "newest": "2026-12-29T15:08:31+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-30T05:50:00+09:00"
+   "newest": "2026-12-30T06:05:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,62 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1263
+  "ked_global": 1264
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "The reason why the interest rate market is quiet despite the expansion of the national debt...The déjà vu-like trick that helped the FY2027 budget proposal and the tightrope walking behind the realization of the pledge | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968726?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-29T21:00:00+00:00",
+   "title_original": "国債膨張でも〈金利市場が静かな理由〉とは…2027年度予算案を助けたデジャブ感あるカラクリと公約実現の裏の綱渡り | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "601d78ff32a1a610"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Why is the food consumption tax set at 1% instead of \"zero\"? Behind the scenes of Prime Minister Takaichi's hasty tax cut, the reversal of approval for the first time in 47 years and the spark for a \"tax increase\" in 2029 | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967934?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-29T21:00:00+00:00",
+   "title_original": "食品消費税はなぜ｢ゼロ｣でなく1%に? 高市首相が急いだ減税の裏側､47年ぶり逆転可決と2029年｢増税｣の火種 | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4c38808f1094f0ea"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
+   "url": "https://www.tradingview.com/news/gurufocus:70b58d708094b:0-tsmc-stock-reported-10-price-hike-comes-with-factories-97-full/",
+   "published_utc": "2026-12-29T20:47:32+00:00",
+   "title_original": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2ef4d2445631f683"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1801,23 +1854,6 @@
    "live_wire": false,
    "manual": false,
    "id": "61ad67a8d2cbd796"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity",
-   "url": "https://www.tradingview.com/news/binance_news:6861dfb92094b:0-nanjing-opens-redemption-for-first-token-vouchers-offering-up-to-5-million-yuan-per-entity/",
-   "published_utc": "2026-12-29T01:56:03+00:00",
-   "title_original": "Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e57064dff7b868a8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52060,41 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "47b1036489338f88"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnRNQmdEdWcydGVMM1p6ZExZZUV5VHVjYkQ4WVpxdHY0ZmtvWHFKWlpBd0MwMHNrbnJXd01LNUh4dEQ1SXBwT21abmpvODgyS1laQnBJeHFRS0pVOVZCOVhSdGh6aEtwWE9lY095d0Z5YURncnNIM3JzcGh4NkhoVXYwMmx2YUdoMzJ4LU83NmpVZXQ2R0E?oc=5",
-   "published_utc": "2026-12-08T04:51:25+00:00",
-   "title_original": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "55a793eb740c3c57"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "On December 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzRFQ3bkVDd3RxclVqc080QVBBWTkwS3o4NUFHNEVLbkw2b2dKOGVXaXR0TUduOHhrdk9jY3M3bFFMdFZ5NHFxVjFwemNqSVZpeU9ncEg3TFNGbVZ3Y0tLaWN2b0Y4dk5KSVVB?oc=5",
-   "published_utc": "2026-12-08T04:50:28+00:00",
-   "title_original": "12月7日央行开展3045亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a021058336ffa96"
   },
   {
    "source_id": "manual_ia",
