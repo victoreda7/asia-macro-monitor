@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T15:22:51.748904+00:00
+Última coleta: 2026-12-29T15:33:15.279324+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million
   - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Academia Sinica survey: Inflation expectations are heating up. More than 60% expect the CPI to rise by more th
   - [japan] Japan's Nikkei climbs as AI-linked shares track US chip stock gains
   - [korea] South Korea plans income tax band changes to ease cost of living
-  - [korea] Why is SK Hynix stock rallying today?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T15:22:51+00:00",
+      "published_utc": "2026-12-29T15:33:15+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

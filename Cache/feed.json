@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T15:22:51.748904+00:00",
- "collected_at_utc": "2026-12-29T15:22:51.748904+00:00",
+ "generated_at_utc": "2026-12-29T15:33:15.279324+00:00",
+ "collected_at_utc": "2026-12-29T15:33:15.279324+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 285,
   "korea": 659
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 54.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-29T15:04:30+00:00"
+   "newest": "2026-12-29T15:24:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T11:30:08+00:00"
+   "newest": "2026-12-29T14:00:15+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T15:20:01+00:00"
+   "newest": "2026-12-29T15:32:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1228
+  "ked_global": 1229
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48403W:0-china-feihe-says-subsidiary-subscribes-citic-bank-wealth-management-product-for-rmb500-million/",
+   "published_utc": "2026-12-29T15:28:09+00:00",
+   "title_original": "China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3f8e30af03c47a7"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1685,23 +1702,6 @@
    "id": "93a10928597ecf15"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017",
-   "url": "https://www.tradingview.com/news/dpa_afx:56563bfa74dfa:0-china-sets-yuan-central-parity-at-6-7002-tues-vs-6-7017/",
-   "published_utc": "2026-12-29T01:31:38+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3e556ef19b1d4481"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank launched a 103 billion yuan overnight reverse repurchase operation today",
@@ -2182,23 +2182,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2af232105c5dedd5"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
-   "published_utc": "2026-12-28T16:47:57+00:00",
-   "title_original": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "623acd90515a10a0"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -4067,6 +4050,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f9c1c48fa045ba8c"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "published_utc": "2026-12-28T02:05:00+00:00",
+   "title_original": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc7753ae542897e1"
   },
   {
    "source_id": "gn_kr_mk",
