@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T03:56:29.275462+00:00
+Última coleta: 2026-12-29T04:03:08.539694+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
+  - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
   - [china] Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite
   - [china] Project reformulates the export of chips by the USA and restricts the sale of equipment to China
   - [china] How China Can Hit Back at US Over New AI Chip Curbs
-  - [china] How Tighter China Chip Rules Could Actually Help Bloom Energy Stock — Barrons.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T03:56:29+00:00",
+      "published_utc": "2026-12-29T04:03:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
