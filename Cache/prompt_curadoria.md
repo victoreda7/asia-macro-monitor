@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T03:02:57.218932+00:00
+Última coleta: 2026-12-29T03:12:52.578230+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
   🇨🇳 China          985
-  🇹🇼 Taiwan         278
-  🇰🇷 Coreia do Sul  648
+  🇹🇼 Taiwan         277
+  🇰🇷 Coreia do Sul  649
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Group chief urges businesses to reinvest export gains in people
   - [korea] South Korean local governments distribute up to 300,000 won ``Lunar New Year's living support money'' per pers
   - [japan] Strategists Expect Japan to Wait for More Yen Weakness Before Intervening
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] It's not just chips - how new controls on exports to China could hit the broader AI trade
   - [china] China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs
   - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
-  - [korea] SK hynix Stock Falls 3.7% With Its 20 Trillion Won Buyback Finished
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T03:02:57+00:00",
+      "published_utc": "2026-12-29T03:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
