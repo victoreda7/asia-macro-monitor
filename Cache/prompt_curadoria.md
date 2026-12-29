@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T06:12:51.557479+00:00
+Última coleta: 2026-12-29T06:22:51.458477+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1075
-  🇨🇳 China          991
+  🇯🇵 Japão          1073
+  🇨🇳 China          992
   🇹🇼 Taiwan         280
-  🇰🇷 Coreia do Sul  654
+  🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese state buyers snap up US soybeans despite concerns about AI chip bill
+  - [korea] Cheongyul Cosmetics innovates in hygiene, workplace safety
   - [korea] BOK says it opposed relocation twice before government's announcement
   - [korea] Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026
   - [korea] South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: BYD begins upgrades for about 3 million China cars; buys Brazil lithium rights; Stella Li says it w
   - [taiwan] Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B
   - [china] Rare-Earth Stocks Rally as China Expected to Counter U.S. Chip Controls
-  - [korea] South Korea Business Confidence Posts Biggest Drop in Nearly Two Years in December
-  - [korea] S. Korea's chip boom set to extend into 2027, but challenges remain
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T06:12:51+00:00",
+      "published_utc": "2026-12-29T06:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
