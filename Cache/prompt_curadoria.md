@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T07:12:55.591301+00:00
+Última coleta: 2026-12-29T07:23:02.036791+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
+  🇯🇵 Japão          1068
   🇨🇳 China          992
-  🇹🇼 Taiwan         282
+  🇹🇼 Taiwan         284
   🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
+  - [taiwan] Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%
   - [korea] Customs agency uncovers W467b in trade-based financial crimes in 2026
+  - [taiwan] Academia Sinica survey: Inflation expectations are heating up. More than 60% expect the CPI to rise by more th
   - [japan] Japan's Nikkei climbs as AI-linked shares track US chip stock gains
   - [korea] South Korea plans income tax band changes to ease cost of living
   - [korea] Why is SK Hynix stock rallying today?
@@ -32,6 +35,7 @@ Total: 3000 manchetes
   - [china] China to cut import tariffs on 936 goods starting Jan. 1, 2027
   - [korea] [Looking back at 2026 finance through numbers] ‘2.50 → 3.25’... 1.75p higher base interest rate, difficult liv
   - [korea] Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist
+  - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low By Reuters
   - [taiwan] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bill: ‘
   - [japan] National budget proposal for next year: Public works expenses will increase; Tottori Prefecture Governor Hirai
   - [japan] Dollar stands strong, yen stays weak after US strikes on Cuba
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
   - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
-  - [japan] Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers By Reuters
-  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
-  - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
-  - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T07:12:55+00:00",
+      "published_utc": "2026-12-29T07:23:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
