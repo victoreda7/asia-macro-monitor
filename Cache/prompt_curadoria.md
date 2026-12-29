@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T00:04:47.847409+00:00
+Última coleta: 2026-12-29T00:12:50.474571+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
+  🇯🇵 Japão          1091
   🇨🇳 China          984
   🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  643
+  🇰🇷 Coreia do Sul  644
 
 ## O que já está no feed (não repita)
 
   - [korea] Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production
+  - [korea] Lee Yeon-bok, Lu Ching Lai Join Restaurant Battles on Culinary Class Wars 3
   - [japan] Average Contract Interest Rates on Loans and Discounts (Nov.)
   - [china] How did Germany end up importing more machinery from China than it exports?
   - [korea] Weekly Recap: SK hynix posts record third-quarter results and completes buyback early
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions
   - [china] Wall Street set to open lower as US bill on AI chips for China and attacks on Cuba rattle investors
   - [china] Trump warns chip bill could make Chinese attack on Taiwan inevitable
-  - [japan] Yen Falls Amid Rising Fx Intervention Signals
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T00:04:48+00:00",
+      "published_utc": "2026-12-29T00:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
