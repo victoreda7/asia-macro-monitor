@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T06:33:07.192124+00:00
+Última coleta: 2026-12-29T06:42:49.493288+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -17,7 +17,6 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Dollar holds firm after US strikes on Cuba, yen near 5-month low
   - [china] Chinese state buyers snap up US soybeans despite concerns about AI chip bill
   - [korea] Business group chiefs warn exports alone cannot sustain growth
   - [china] Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI
@@ -31,7 +30,7 @@ Total: 3000 manchetes
   - [japan] National budget proposal for next year: Public works expenses will increase Tottori Prefecture Governor Hirai 
   - [china] China has a trade advantage — but not because of subsidies
   - [china] UK parliament to snub Chinese premier during visit
-  - [taiwan] 中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經
+  - [taiwan] Academia Sinica estimates that the economic growth this year and next will be 13.62% and 7.16%, which is bette
   - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
   - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
   - [korea] Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
   - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
+  - [china] Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T06:33:07+00:00",
+      "published_utc": "2026-12-29T06:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

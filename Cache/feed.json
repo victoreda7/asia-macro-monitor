@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-29T06:33:07.192124+00:00",
- "collected_at_utc": "2026-12-29T06:33:07.192124+00:00",
+ "generated_at_utc": "2026-12-29T06:42:49.493288+00:00",
+ "collected_at_utc": "2026-12-29T06:42:49.493288+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 281,
   "korea": 655
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 208,
    "error": "",
    "newest": "2026-12-29T05:31:17+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T06:21:56+00:00"
+   "newest": "2026-12-29T06:36:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T04:26:55+00:00"
+   "newest": "2026-12-29T00:58:32+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-29T06:26:21+00:00"
+   "newest": "2026-12-29T06:39:46+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T06:32:01+00:00"
+   "newest": "2026-12-29T06:41:43+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,26 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1173
+  "ked_global": 1174
  },
  "items": [
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N484048:0-dollar-holds-firm-after-us-strikes-on-cuba-yen-near-5-month-low/",
-   "published_utc": "2026-12-29T06:29:54+00:00",
-   "title_original": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "17ade9e4eef3ad1f"
-  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -589,16 +572,17 @@
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
-   "title_en": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
+   "title_en": "Academia Sinica estimates that the economic growth this year and next will be 13.62% and 7.16%, which is better than the central bank, the Accounting General Office and other institutions | Industry and Economics",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSTNray1DSGdaRXliWFRPVmppZHZjWEM3d2pvSFE5aHRtU2I4QVMyV01iYU8zZ2ZCSEo0YkRaM1RTeDlwSFhQM1NrcV9YSkNvaFRwMDAzNGNDMzNmZmc?oc=5",
    "published_utc": "2026-12-29T04:43:00+00:00",
    "title_original": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
    "region": "taiwan",
    "topics": [
-    "monetary"
+    "monetary",
+    "activity"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "ddf683e709797539"
@@ -52103,6 +52087,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b041d0002fa0a235"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "International Transactions in Securities (Monthly ; based on reports from designated major investors)",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/monthEng.pdf",
+   "published_utc": "2026-12-07T23:50:00+00:00",
+   "title_original": "International Transactions in Securities (Monthly ; based on reports from designated major investors)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6f8ee31b7a42adaa"
   },
   {
    "source_id": "manual_ia",
