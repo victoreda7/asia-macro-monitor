@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-28T23:52:53.255521+00:00",
- "collected_at_utc": "2026-12-28T23:52:53.255521+00:00",
+ "generated_at_utc": "2026-12-29T00:04:47.847409+00:00",
+ "collected_at_utc": "2026-12-29T00:04:47.847409+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1092,
-  "china": 985,
+  "china": 984,
   "taiwan": 281,
-  "korea": 642
+  "korea": 643
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 149.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-28T23:51:34+00:00"
+   "newest": "2026-12-29T00:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T08:45:00+09:00"
+   "newest": "2026-12-29T08:50:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1133
+  "ked_global": 1134
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production",
+   "url": "https://www.tradingview.com/news/tradingview:1e2892de51ca0:0-key-facts-sk-hynix-spent-about-40-trillion-won-signed-14-deals-began-hbm4e-production/",
+   "published_utc": "2026-12-29T00:00:00+00:00",
+   "title_original": "Key facts: SK hynix spent about 40 trillion won; signed 14 deals; began HBM4E production",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1f0549f9889370dd"
+  },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
@@ -52093,23 +52110,6 @@
    "live_wire": false,
    "manual": false,
    "id": "536c36dbd6dd6eb8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0EK:0/",
-   "published_utc": "2026-12-07T12:12:24+00:00",
-   "title_original": "A fabricante de motores a jato CFM informa que a China Southern escolheu os motores LEAP para mais de 60 aeronaves da Airbus",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "27531a17328f7e7f"
   },
   {
    "source_id": "manual_ia",
