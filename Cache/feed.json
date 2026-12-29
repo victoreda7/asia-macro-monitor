@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-29T12:03:01.395893+00:00",
- "collected_at_utc": "2026-12-29T12:03:01.395893+00:00",
+ "generated_at_utc": "2026-12-29T12:12:52.121902+00:00",
+ "collected_at_utc": "2026-12-29T12:12:52.121902+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 991,
+  "japan": 1068,
+  "china": 990,
   "taiwan": 283,
   "korea": 659
  },
- "elapsed_s": 44.9,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 210,
    "error": "",
-   "newest": "2026-12-29T11:00:02+00:00"
+   "newest": "2026-12-29T12:07:47+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-29T11:49:28+00:00"
+   "newest": "2026-12-29T12:00:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-29T20:47:57+09:00"
+   "newest": "2026-12-29T21:10:39+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T12:02:08+00:00"
+   "newest": "2026-12-29T12:12:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:05:59+00:00"
+   "newest": "2026-12-29T09:07:20+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-29T11:40:44+00:00"
+   "newest": "2026-12-29T12:07:09+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-29T19:00:00+09:00"
+   "newest": "2026-12-29T21:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1208
+  "ked_global": 1209
  },
  "items": [
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "UK parliament to snub Chinese premier during visit",
+   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac",
+   "published_utc": "2026-12-29T12:07:47+00:00",
+   "title_original": "UK parliament to snub Chinese premier during visit",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b8cd947eaf0449cf"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Interest rate hike? Is the yen weak? [Mr. Daisuke Karakama] | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968735?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-29T12:00:00+00:00",
+   "title_original": "利上げか？円安か？【唐鎌大輔氏】 | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "34d38af856ca20fc"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1218,23 +1253,6 @@
    "live_wire": false,
    "manual": false,
    "id": "86d5459849729fdd"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "UK parliament to snub Chinese premier during visit",
-   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac",
-   "published_utc": "2026-12-29T05:00:12+00:00",
-   "title_original": "UK parliament to snub Chinese premier during visit",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b8cd947eaf0449cf"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2973,7 +2991,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Tightens Corporate Payment Controls Following Cyberattacks",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1pQb2VNRE42RVpOQ0F0a0dTbTZONDJzakFnZTRNMXVsOTMzek80MzhlcjJHa2hpTGhBY1VNNzFHZkdvS09RcC1yellYUlAySzFtTXc4ajhZY3d6VkxTMkY2NXJyc3VvWkZfZnN4OFA4XzBWSzkwQXJHWTBwMXlCSkJyb0dUSjlFdkdKVzZjWTNEUVM3WFV3Mjdpb0thc0JzZWZMZHBjY0JfTFlqS2ZzMHFnNnNNUQ?oc=5",
    "published_utc": "2026-12-28T09:07:24+00:00",
@@ -25223,6 +25241,24 @@
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
+   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+   "published_utc": "2026-12-18T08:00:00+00:00",
+   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe0623ef418893"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
    "title_en": "Expert: BOJ likely to keep raising rates into next year",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GQWw1QUhDcEVIekg5dlJRcDFCNHRPQ1dqVURLS0ZHY1BJYjZST0RsbmtiYUU0eG40YWFHengtdGhWX3RzVXlwdk1UVDNpTGlyWGZ1OGxWU2k1UFA0bUJ6aVFZZmMyV0wyMXZ0bE93?oc=5",
    "published_utc": "2026-12-18T08:00:00+00:00",
@@ -28265,24 +28301,6 @@
    "live_wire": true,
    "manual": false,
    "id": "284961f15aa15df2"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
-   "published_utc": "2026-12-17T16:06:00+00:00",
-   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "gn_jp_investing",
@@ -52079,23 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce",
-   "published_utc": "2026-12-08T03:14:05+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5fee420ef0226de3"
   },
   {
    "source_id": "manual_ia",
