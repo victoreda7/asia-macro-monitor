@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T07:02:51.444221+00:00
+Última coleta: 2026-12-29T07:12:55.591301+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1070
   🇨🇳 China          992
-  🇹🇼 Taiwan         281
-  🇰🇷 Coreia do Sul  655
+  🇹🇼 Taiwan         282
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [korea] Customs agency uncovers W467b in trade-based financial crimes in 2026
   - [japan] Japan's Nikkei climbs as AI-linked shares track US chip stock gains
   - [korea] South Korea plans income tax band changes to ease cost of living
+  - [korea] Why is SK Hynix stock rallying today?
+  - [taiwan] Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China
   - [china] Exclusive-Chinese state buyers snap up US soybeans despite concerns about AI chip bill
   - [korea] Business group chiefs warn exports alone cannot sustain growth
   - [china] Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
-  - [china] Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity
-  - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
-  - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T07:02:51+00:00",
+      "published_utc": "2026-12-29T07:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
