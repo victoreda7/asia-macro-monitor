@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T03:12:52.578230+00:00
+Última coleta: 2026-12-29T03:22:51.323109+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -47,6 +47,7 @@ Total: 3000 manchetes
   - [korea] Weekly Recap: SK hynix posts record third-quarter results and completes buyback early
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
+  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
   - [china] SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns
   - [taiwan] TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint
   - [china] Wall Street retreats with restrictions on chip exports to China and attack on Cuba reducing risk appetite
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia
   - [china] It's not just chips - how new controls on exports to China could hit the broader AI trade
   - [china] China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs
-  - [china] EU wheat tracks Chicago lower as US-China trade tensions weigh
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T03:12:52+00:00",
+      "published_utc": "2026-12-29T03:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
