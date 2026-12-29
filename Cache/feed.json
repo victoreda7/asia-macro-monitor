@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T07:43:11.374700+00:00",
- "collected_at_utc": "2026-12-29T07:43:11.374700+00:00",
+ "generated_at_utc": "2026-12-29T07:52:55.520306+00:00",
+ "collected_at_utc": "2026-12-29T07:52:55.520306+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
+  "japan": 1069,
   "china": 990,
-  "taiwan": 284,
+  "taiwan": 283,
   "korea": 658
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 36.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T06:03:00+00:00"
+   "newest": "2026-12-29T04:48:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T04:39:00+00:00"
+   "newest": "2026-12-29T07:46:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-29T07:37:34+00:00"
   },
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T07:19:21+00:00"
+   "newest": "2026-12-29T07:37:34+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-29T16:19:38+09:00"
+   "newest": "2026-12-29T16:19:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T07:42:32+00:00"
+   "newest": "2026-12-29T07:49:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-29T06:47:45+00:00"
+   "newest": "2026-12-29T07:49:12+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1181
+  "ked_global": 1182
  },
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Impact on price hikes? Why does the yen continue to be weak?",
+   "url": "https://news.yahoo.co.jp/pickup/6608051?source=rss",
+   "published_utc": "2026-12-29T07:49:12+00:00",
+   "title_original": "物価高に影響? なぜ円安は続く",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4ccb8197641ccf60"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3RNb3hqXzFxbjRkaXhlMG0xTUJCeDlhSTltdkpDLXQyNkE0ZUF2UHJxWUVyQTBmMnRqMFBhR1Vhd1NwOUw5SXlySkVRT2dPeG9ydnJkcmxYTU9IOC1LTl8zaHlnM3lVbFNZczZQNkRIWFlpa2hTbzVIb0R4REVUSW9ScVh2VmpRaG16WmtPdVVzWVRXdUdvU20xMWRuMGR0X05MWG0yeUtnV1ZrUGllWkN0aW5VMlBCcHZud1NVbjNwUVpGb185Sw?oc=5",
+   "published_utc": "2026-12-29T07:42:00+00:00",
+   "title_original": "Analysis: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "850caf8ffc5d0f4c"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -10481,6 +10516,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-24T09:31:47+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: A 200 billion yuan MLF operation will be carried out on December 25 with a term of 1 year",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWU5OelFGbjUwcmlXQm1qVUluT3ItcHVtR05QWTQ2Zmt6Njl0VzlZRmQ0OEw3MHE4S1V4b2p6eHp2aGV3djdIaHR2aWdmSW5qN3M4Y2ZMMmtZZ29CNVAwNQ?oc=5",
@@ -10513,24 +10566,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EWDJLV3lpaGtxemhlREhCTTMxTmd1czlPbGpKeVc3a01pRWpXdGFCYzY5RFN0bnk0QmtCZmVDOE4tMHM3MS1KYUJPejJOYnFOb1M0b1RxT05hb0lVeGd5UEQ2NVI4dktTSEw3WnBHZC1Vdw?oc=5",
-   "published_utc": "2026-12-24T09:26:00+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c5e1fd5f5538ee1"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -34867,41 +34902,6 @@
    "id": "1e198c426e05b78b"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to help firms cope with consumption tax cut",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "Japan to help firms cope with consumption tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db1156ed99aa0920"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "The ins and outs of Japan's food tax cut",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "The ins and outs of Japan's food tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "17815d2ec0cf9c26"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
@@ -34937,6 +34937,23 @@
    "live_wire": false,
    "manual": false,
    "id": "59df15ae29e2139d"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "The ins and outs of Japan's food tax cut",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdlRQSlA5ZVRVUTl4alR0blJxYUdhTWFhM0JSQnYxYnBEWXdYc3RkOGNYUkxuaFJuNFdNb01Kb05rc3Q3XzNOajlhdGxTZXJDYUlJRHVXSlhYNnNYYVdBaElkNTA4VE4yQzRON1Fn?oc=5",
+   "published_utc": "2026-12-15T07:50:58+00:00",
+   "title_original": "The ins and outs of Japan's food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17815d2ec0cf9c26"
   },
   {
    "source_id": "ft",
@@ -36995,6 +37012,24 @@
    "live_wire": true,
    "manual": false,
    "id": "51069c5482fdfcd4"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to help firms cope with consumption tax cut",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
+   "published_utc": "2026-12-14T16:56:00+00:00",
+   "title_original": "Japan to help firms cope with consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "db1156ed99aa0920"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52065,41 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8c2d52ffa5c35ba8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Intel Foundry expands EMIB, Foveros advanced packaging push",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnVRUXBnenZUcXF2R2tHQlFIai1xZFQ1M3p5Vml1NVlTU0RMUUN4Z29HSjJWa3RBa29KMXBkS1pzdUc1clM4Uk1nTy1MYk50b1VfRGVaSVpQeEljSENpOXNpb3pZVmx6TTNpNnVjOHdRdUw3YXpxQThRS19xZkZIRzZhemMycjU2cnZqcXIyTXFxRXpoSk1fNW9R?oc=5",
-   "published_utc": "2026-12-08T01:59:25+00:00",
-   "title_original": "Intel Foundry expands EMIB, Foveros advanced packaging push",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0e6ae93cf03f869"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 8, the central bank launched a 185.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzX1cwQXUwbWk5ekVCT2xGYkVaMlBLQkpXWWs4Tk11OVBtbWpxVXkyQ2R5Z21CaXVWaDhKUTVkZGN5dHRRek5hd29QdDk2bVJ0Z0RyVm43YTRRSjRoUl9kUGNDZEJwWENR?oc=5",
-   "published_utc": "2026-12-08T01:39:42+00:00",
-   "title_original": "12月8日央行开展1855亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2cd34bc5ef95afa3"
   },
   {
    "source_id": "manual_ia",
