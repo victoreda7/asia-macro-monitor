@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-29T04:32:52.112551+00:00
+Última coleta: 2026-12-29T04:43:59.113050+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1083
-  🇨🇳 China          987
+  🇯🇵 Japão          1082
+  🇨🇳 China          988
   🇹🇼 Taiwan         279
   🇰🇷 Coreia do Sul  651
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. Drops Chinese Chipmaker CXMT From Military Blacklist
   - [japan] JGB yields edge higher as Japan stocks gain, US yields rise
   - [korea] Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.
   - [taiwan] Trump’s Taiwan remarks raise concerns over US policy shift
@@ -31,12 +32,12 @@ Total: 3000 manchetes
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
   - [korea] Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Mi
   - [japan] Strategists Downplay Intervention Threat Despite Yen Weakness
+  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ
   - [korea] Samsung Electronics to support global expansion of 15 startups at CES 2027
   - [china] Nanjing Opens Redemption for First Token Vouchers, Offering Up to 5 Million Yuan per Entity
   - [china] CHINA PBOC CONDUCTS CNY103 BLN VIA O/N REVERSE REPO TUES
   - [china] The central bank launched a 303 billion yuan reverse repurchase operation, with a net withdrawal of 153 billio
-  - [china] On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7002 TUES VS 6.7017
   - [china] The central bank launched a 103 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 103 billion yuan overnight reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Weekly Recap: SK hynix posts record third-quarter results and completes buyback early
   - [japan] Yen Slides to Weakest Since July in Thin Holiday Trading
   - [china] Trump to Let China Chip Curbs Become Law, Testing Trade Truce
-  - [china] Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-29T04:32:53+00:00",
+      "published_utc": "2026-12-29T04:43:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

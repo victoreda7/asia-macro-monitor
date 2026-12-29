@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-29T04:32:52.112551+00:00",
- "collected_at_utc": "2026-12-29T04:32:52.112551+00:00",
+ "generated_at_utc": "2026-12-29T04:43:59.113050+00:00",
+ "collected_at_utc": "2026-12-29T04:43:59.113050+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1083,
-  "china": 987,
+  "japan": 1082,
+  "china": 988,
   "taiwan": 279,
   "korea": 651
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 99.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T01:00:00+00:00"
+   "newest": "2026-12-29T04:39:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-29T04:29:34+00:00"
+   "newest": "2026-12-29T04:20:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T08:37:34+00:00"
+   "newest": "2026-12-29T00:15:21+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-27T07:20:21+00:00"
+   "newest": "2026-12-27T07:50:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-28T10:23:13+00:00"
+   "newest": "2026-12-29T00:48:40+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T04:18:52+00:00"
+   "newest": "2026-12-29T04:33:43+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-29T04:31:19+00:00"
+   "newest": "2026-12-29T04:39:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-29T02:12:01+00:00"
+   "newest": "2026-12-29T04:35:09+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1162
+  "ked_global": 1163
  },
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "U.S. Drops Chinese Chipmaker CXMT From Military Blacklist",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0M4UWctay1JSVFUWkVVMTgwNEdLampoTVJaQ2dtSEwxd3FMNFo1LTJiX0JtMjhnTTFxMjhlU0FidmNZQU5acjFKb3lYVmRDZ21vanRNbHp3TzF4ODVTLUJZZGh0ekp3UnI4MVp6bEQ4TklZRWd3c1p4M3pOQjQ4bFFzc3k3aF9TTnVDdG1SdW81M3RvdXNSc0JUNDVyV3Z3YXRQVzlUeE93dnI4d1hB?oc=5",
+   "published_utc": "2026-12-29T04:39:00+00:00",
+   "title_original": "U.S. Drops Chinese Chipmaker CXMT From Military Blacklist",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9f47f269e4db4013"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -588,6 +605,24 @@
    "id": "6541c0deb9065d7c"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5",
+   "published_utc": "2026-12-29T02:06:54+00:00",
+   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "340978f30c0b3112"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain — WSJ",
@@ -672,24 +707,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93a10928597ecf15"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 29, the central bank launched a 103 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
-   "published_utc": "2026-12-29T01:36:42+00:00",
-   "title_original": "12月29日央行开展1030亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cce0d91626edef28"
   },
   {
    "source_id": "tradingview_live",
@@ -52093,23 +52110,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e66edce8b1ad70db"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Japan's economy shrinks 0.8% in July-Sept., revised down",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByb3FCVkRvMEUwWnU4ZjlDYU9CM3VnTWl1NTVxbU9sWDZGY0sxaVVBS0JtMlVvTHUzdURJVHBPRmQ0WHJmcmFjb0w3QVlwTDA2VVdDdERKazFfZw?oc=5",
-   "published_utc": "2026-12-07T23:52:00+00:00",
-   "title_original": "BREAKING NEWS: Japan's economy shrinks 0.8% in July-Sept., revised down",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "988b14f524e7d54e"
   },
   {
    "source_id": "manual_ia",
