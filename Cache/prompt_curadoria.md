@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T09:22:49.727158+00:00
+Última coleta: 2026-12-30T09:33:06.997739+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          976
+  🇯🇵 Japão          1070
+  🇨🇳 China          974
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  665
+  🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
+  - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
+  - [japan] 住宅ローン10年固定 3行金利下げ
   - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
   - [china] China's diesel exports to surge in January, gasoline to dip, sources say
   - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits
   - [china] How China’s illicit Nvidia chip trade intersects with its AI industry
   - [china] China blames Taiwan for betraying its own interests over US chip bill
-  - [korea] S. Korea selects 10 won-yuan direct trading market makers for 2027
-  - [korea] [Top 10 news] Chip boom ushers in $1 trillion export era
-  - [china] China's yuan hits 3-week high as central bank fixing breaches key threshold
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T09:22:50+00:00",
+      "published_utc": "2026-12-30T09:33:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

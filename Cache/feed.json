@@ -1,24 +1,40 @@
 {
- "generated_at_utc": "2026-12-30T09:22:49.727158+00:00",
- "collected_at_utc": "2026-12-30T09:22:49.727158+00:00",
+ "generated_at_utc": "2026-12-30T09:33:06.997739+00:00",
+ "collected_at_utc": "2026-12-30T09:33:06.997739+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 976,
+  "japan": 1070,
+  "china": 974,
   "taiwan": 290,
-  "korea": 665
+  "korea": 666
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -67,7 +83,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T13:00:00+00:00"
+   "newest": "2026-12-30T09:16:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T09:06:38+00:00"
+   "newest": "2026-12-30T09:31:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-29T08:14:48+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-30T10:47:48+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-30T18:08:01+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T08:30:07+00:00"
+   "newest": "2026-12-30T09:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T09:20:25+00:00"
+   "newest": "2026-12-30T09:32:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-30T08:56:20+00:00"
+   "newest": "2026-12-30T09:21:30+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T08:39:33+00:00"
+   "newest": "2026-12-30T08:43:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,63 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1339
+  "ked_global": 1340,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
+   "url": "https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+   "published_utc": "2026-12-30T09:30:08+00:00",
+   "title_original": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "176bce85c2519feb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230000901:0-sk-hynix-to-buy-about-7-billion-of-equipment-from-asml/",
+   "published_utc": "2026-12-30T09:22:00+00:00",
+   "title_original": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a928b0fe95126678"
+  },
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "住宅ローン10年固定 3行金利下げ",
+   "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+   "published_utc": "2026-12-30T09:21:30+00:00",
+   "title_original": "住宅ローン10年固定 3行金利下げ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3bdcb482daef8c21"
+  },
   {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
@@ -12178,6 +12232,24 @@
    "id": "9dd55c64555eef41"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T12:03:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
+  },
+  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
@@ -14212,24 +14284,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -52044,57 +52098,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3b0c8d37d201271e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQeXRzRlNmWHhqcjhqWWl1MEx5X3NBS0xYTFZJUEFIdFVwb2FuZVFfbGRlaUpMUVlUN3BmWGpld09BbGJRekFQYTdmSHJMU0lLVHphc3V6eDVNbEdxaHZvaDNaeEVacHdmX1JwVW51eWJPSXVuTTdlTXZva2p5RzhKaUFRRkFaRmRpaU9paFpRUkdoRHY2UkhHSjA?oc=5",
-   "published_utc": "2026-12-08T22:40:14+00:00",
-   "title_original": "Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "38aea91105217132"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQeXRzRlNmWHhqcjhqWWl1MEx5X3NBS0xYTFZJUEFIdFVwb2FuZVFfbGRlaUpMUVlUN3BmWGpld09BbGJRekFQYTdmSHJMU0lLVHphc3V6eDVNbEdxaHZvaDNaeEVacHdmX1JwVW51eWJPSXVuTTdlTXZva2p5RzhKaUFRRkFaRmRpaU9paFpRUkdoRHY2UkhHSjA?oc=5",
-   "published_utc": "2026-12-08T22:40:14+00:00",
-   "title_original": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a45e51ac830c3253"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
-   "url": "https://www.tradingview.com/news/seekingalpha:d8c82abda094b:0-doj-indicts-chinese-executive-who-helped-divert-nvidia-chips-to-china/",
-   "published_utc": "2026-12-08T22:21:24+00:00",
-   "title_original": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "71356073c28ccccf"
   },
   {
    "source_id": "manual_ia",
