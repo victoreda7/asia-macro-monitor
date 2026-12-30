@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T05:32:51.785905+00:00",
- "collected_at_utc": "2026-12-30T05:32:51.785905+00:00",
+ "generated_at_utc": "2026-12-30T05:43:10.596135+00:00",
+ "collected_at_utc": "2026-12-30T05:43:10.596135+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
+  "japan": 1073,
   "china": 982,
   "taiwan": 289,
-  "korea": 657
+  "korea": 656
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 53.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 213,
+   "count": 212,
    "error": "",
    "newest": "2026-12-30T05:31:01+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T05:28:03+00:00"
+   "newest": "2026-12-30T05:40:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T04:54:17+00:00"
+   "newest": "2026-12-30T05:28:03+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T05:17:44+00:00"
+   "newest": "2026-12-30T05:32:30+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:14:48+00:00"
+   "newest": "2026-12-29T10:19:53+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T03:36:22+00:00"
+   "newest": "2026-12-30T05:35:09+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T05:31:12+00:00"
+   "newest": "2026-12-30T05:37:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:19:11+00:00"
+   "newest": "2026-12-30T00:11:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,12 +343,29 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1316
+  "ked_global": 1317
  },
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48502N:0-dollar-near-22-month-high-before-fed-minutes-yen-firms-in-thin-trade/",
+   "published_utc": "2026-12-30T05:37:29+00:00",
+   "title_original": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d57ff75ef7e7435"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
    "url": "https://www.investing.com/news/economy-news/china-says-us-chip-curbs-threaten-taiwans-semiconductor-supply-chain-5107089",
    "published_utc": "2026-12-30T05:28:03+00:00",
@@ -360,9 +377,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "040f69e31055c506"
+   "id": "8934d475f9ed990d"
   },
   {
    "source_id": "nikkei_asia",
@@ -7972,8 +7989,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -7986,7 +8003,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -8007,8 +8024,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -8021,7 +8038,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -8342,8 +8359,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -8358,7 +8375,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8482,8 +8499,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -8497,7 +8514,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -8801,8 +8818,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -8816,7 +8833,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -8853,8 +8870,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -8868,7 +8885,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -10749,8 +10766,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -10764,7 +10781,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52076,25 +52093,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bc4efb9c463d5e1b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "Shin Hyeon-song \"We will maintain monetary policy strictly until we are confident that the inflation rate will converge to 2%.\"",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2VnRGU05Objk5V3ctTE9nVHU1TkEzaE1wQlJRb29WVUFjcGkweGxCbWNXZDVGSFZXZEFiWGZIYktIZ3RCWGluR1FueE9YdzVVbkxzR19OOTJaenAta0dXddIBeEFVX3lxTE9KaDhVekIwUDYza19jYjFiX19oMzYtMUo4MDZyWmNnck5zS2pLZ1pXaUszZnEtbXBfRGozclpJRmZaM2xPcDBnUHVEekpoTUJ2VzN2T0EzWTFndnBtS0QtTzY4bzVvMDZBQjNUNGdianhvTU1fRXRWXw?oc=5",
-   "published_utc": "2026-12-08T11:48:44+00:00",
-   "title_original": "신현송 \"물가상승률 2% 수렴 확신까지 통화정책 엄격히 유지\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5fb81d0d9f46797"
   },
   {
    "source_id": "manual_ia",

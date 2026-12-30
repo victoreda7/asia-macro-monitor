@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T05:32:51.785905+00:00
+Última coleta: 2026-12-30T05:43:10.596135+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1073
   🇨🇳 China          982
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  657
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
   - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
   - [korea] “If the Bank of Korea further increases the base interest rate, the interest burden will increase to 13 trilli
-  - [korea] Today's Reports: Shinhan Cuts Samsung, SK Hynix Price Targets 29%, 37%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T05:32:52+00:00",
+      "published_utc": "2026-12-30T05:43:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
