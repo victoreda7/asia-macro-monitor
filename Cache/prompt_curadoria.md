@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T15:22:48.512160+00:00
+Última coleta: 2026-12-30T15:32:54.809983+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          978
+  🇯🇵 Japão          1068
+  🇨🇳 China          979
   🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
+  - [china] China fires off new EV subsidies to spark demand
   - [japan] Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update
   - [china] YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations
   - [korea] Apple agrees to pay Samsung 30% more for mobile memory chips: report
@@ -32,7 +34,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
   - [china] China's State Council appoints, removes officials
   - [korea] Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M
-  - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [korea] SK Hynix to buy DUV scanners from ASML for €6.53 billion
   - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
   - [korea] SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
   - [china] Chinese banks tighten payment controls after AI-powered cyberattacks, sources say
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
-  - [taiwan] Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T15:22:48+00:00",
+      "published_utc": "2026-12-30T15:32:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T15:22:48.512160+00:00",
- "collected_at_utc": "2026-12-30T15:22:48.512160+00:00",
+ "generated_at_utc": "2026-12-30T15:32:54.809983+00:00",
+ "collected_at_utc": "2026-12-30T15:32:54.809983+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 978,
+  "japan": 1068,
+  "china": 979,
   "taiwan": 291,
   "korea": 662
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 36.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T15:12:23+00:00"
+   "newest": "2026-12-30T15:20:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T15:21:57+00:00"
+   "newest": "2026-12-30T15:32:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T14:15:00+00:00"
+   "newest": "2026-12-30T15:22:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1376
+  "ked_global": 1377
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230001497:0-sk-hynix-s-asml-deal-isn-t-micron-s-only-problem-barrons-com/",
+   "published_utc": "2026-12-30T15:26:00+00:00",
+   "title_original": "SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "59dc3a20c3bafdc4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China fires off new EV subsidies to spark demand",
+   "url": "https://www.tradingview.com/news/seekingalpha:025554f15094b:0-china-fires-off-new-ev-subsidies-to-spark-demand/",
+   "published_utc": "2026-12-30T15:23:30+00:00",
+   "title_original": "China fires off new EV subsidies to spark demand",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f558ecdd3aa7ef6b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -600,23 +634,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c02729cd019e4970"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com",
-   "url": "https://www.tradingview.com/news/DJN_DN20261230001497:0-sk-hynix-s-asml-deal-isn-t-micron-s-only-problem-barrons-com/",
-   "published_utc": "2026-12-30T11:31:00+00:00",
-   "title_original": "SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "59dc3a20c3bafdc4"
   },
   {
    "source_id": "investing_live",
@@ -1355,24 +1372,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a8d625c63cc2f596"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48502W:0-japan-s-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble/",
-   "published_utc": "2026-12-30T05:49:43+00:00",
-   "title_original": "Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e6ea6232f7567b76"
   },
   {
    "source_id": "korea_herald_biz",
@@ -2910,7 +2909,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2921,7 +2920,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bed0f66a5b6652f7"
+   "id": "8e63950a433bbab9"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9035,8 +9034,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -9049,7 +9048,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -9070,8 +9069,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9084,7 +9083,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9405,8 +9404,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9421,7 +9420,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9545,8 +9544,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9560,7 +9559,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9864,8 +9863,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9879,7 +9878,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9916,8 +9915,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9931,7 +9930,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11812,8 +11811,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11827,7 +11826,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12448,10 +12447,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
-   "published_utc": "2026-12-24T13:43:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12462,7 +12461,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01e70fc5ac34ebf8"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_reuters",
