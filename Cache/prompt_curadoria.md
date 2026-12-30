@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T18:32:50.940689+00:00
+Última coleta: 2026-12-30T18:42:50.213982+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
@@ -17,13 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
   - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
   - [china] China Tightens Corporate Payment Controls After AI-Assisted Thefts
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hyn
   - [korea] SK Hynix Sends a $7 Billion Signal to ASML Stock Investors
   - [korea] ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix
-  - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [taiwan] Wedbush Has a bullish Message For TSMC Stock Investors
   - [china] China fires off new EV subsidies to spark demand
   - [japan] Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T18:32:51+00:00",
+      "published_utc": "2026-12-30T18:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
