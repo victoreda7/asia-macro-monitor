@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-30T08:42:52.489494+00:00",
- "collected_at_utc": "2026-12-30T08:42:52.489494+00:00",
+ "generated_at_utc": "2026-12-30T08:52:50.699024+00:00",
+ "collected_at_utc": "2026-12-30T08:52:50.699024+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1072,
-  "china": 977,
+  "china": 976,
   "taiwan": 288,
-  "korea": 663
+  "korea": 664
  },
  "elapsed_s": 33.1,
  "sources": [
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T08:30:24+00:00"
+   "newest": "2026-12-30T08:48:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T07:04:00+00:00"
+   "newest": "2026-12-30T08:49:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T08:03:59+00:00"
+   "newest": "2026-12-30T04:48:32+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T08:41:37+00:00"
+   "newest": "2026-12-30T08:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1335
+  "ked_global": 1336
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144",
+   "published_utc": "2026-12-30T08:41:07+00:00",
+   "title_original": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "28c8950e2d71fad3"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2397,7 +2414,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2408,7 +2425,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8e63950a433bbab9"
+   "id": "bed0f66a5b6652f7"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -52078,23 +52095,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5fa8165aeb7e98f"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "The US Department of Justice indicts the CEO and owner of a Chinese company on suspicion of violating export control laws... Did he collude with MegaSpeed ​​to divert Nvidia technology? | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/967081?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-08T20:30:00+00:00",
-   "title_original": "米司法省､中国企業CEO兼オーナーを輸出規制法違反の疑いで起訴…メガスピードと共謀してエヌビディア技術を転用か | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3216fa8de3361306"
   },
   {
    "source_id": "manual_ia",
