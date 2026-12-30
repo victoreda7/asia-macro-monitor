@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T22:42:49.534924+00:00
+Última coleta: 2026-12-30T22:53:04.517955+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          975
+  🇨🇳 China          976
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [china] China PMI Data Due On Thursday
   - [taiwan] Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia
   - [korea] ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
   - [korea] SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M
   - [korea] SK Hynix to buy DUV scanners from ASML for €6.53 billion
   - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
-  - [korea] SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T22:42:49+00:00",
+      "published_utc": "2026-12-30T22:53:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
