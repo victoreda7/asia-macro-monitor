@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T19:18:19.702768+00:00",
- "collected_at_utc": "2026-12-30T19:18:19.702768+00:00",
+ "generated_at_utc": "2026-12-30T19:22:51.499149+00:00",
+ "collected_at_utc": "2026-12-30T19:22:51.499149+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1066,
+  "japan": 1067,
   "china": 982,
   "taiwan": 291,
-  "korea": 661
+  "korea": 660
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T17:48:55+00:00"
+   "newest": "2026-12-30T19:06:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T17:47:26+00:00"
+   "newest": "2026-12-30T18:56:31+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T19:11:00+00:00"
+   "newest": "2026-12-30T19:21:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:45:04+00:00"
+   "newest": "2026-12-30T19:19:06+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1400
+  "ked_global": 1401
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Financial normalization will not end with the Bank of Japan's interest rate hike alone; the \"negative legacy\" of unprecedented easing and the reason why we should hurry up with \"quantitative tightening\"",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSkZXdGoxRkpvcW9KX3A5eWxCQUUzMW9wZU4tOEFveG9pLV9VMGNqQ2FYbEtaUkYtM0pzLWhpVDRjdUJMT0NjMVBoV0FVb0ppRWtzWGthbGpJLUhUWFVOc21mZnpNOE1weTJ5akdUSnpLcFgzcjJTbmVRQm9zZmc?oc=5",
+   "published_utc": "2026-12-30T19:19:06+00:00",
+   "title_original": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "db7c0c4360db9521"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -2975,7 +2992,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2986,7 +3003,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8e63950a433bbab9"
+   "id": "bed0f66a5b6652f7"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -12548,10 +12565,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "东方财富",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
-   "published_utc": "2026-12-24T13:21:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
+   "published_utc": "2026-12-24T13:43:59+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12562,7 +12579,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53079260b94fdeb6"
+   "id": "01e70fc5ac34ebf8"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -13161,6 +13178,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-24T09:31:47+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: A 200 billion yuan MLF operation will be carried out on December 25 with a term of 1 year",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWU5OelFGbjUwcmlXQm1qVUluT3ItcHVtR05QWTQ2Zmt6Njl0VzlZRmQ0OEw3MHE4S1V4b2p6eHp2aGV3djdIaHR2aWdmSW5qN3M4Y2ZMMmtZZ29CNVAwNQ?oc=5",
@@ -13526,24 +13561,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c29ffd91d142f9b3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
-   "published_utc": "2026-12-24T08:00:00+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f547044cbbb3568c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52069,24 +52086,6 @@
    "live_wire": false,
    "manual": false,
    "id": "06b2015e455d51e6"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea's Q3 growth revised up to 1.1% on chip exports",
-   "url": "https://www.koreaherald.com/article/10963619",
-   "published_utc": "2026-12-09T01:19:10+00:00",
-   "title_original": "Korea's Q3 growth revised up to 1.1% on chip exports",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "309003ad0b32ea86"
   },
   {
    "source_id": "manual_ia",

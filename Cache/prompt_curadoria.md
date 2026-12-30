@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T19:18:19.702768+00:00
+Última coleta: 2026-12-30T19:22:51.499149+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
+  🇯🇵 Japão          1067
   🇨🇳 China          982
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [japan] Financial normalization will not end with the Bank of Japan's interest rate hike alone; the "negative legacy" 
   - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
   - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese exporters face choice as India tariffs phone cases: relocate or lose out?
   - [japan] 10-year fixed home loan interest rate cut by 3 banks
   - [china] Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender
-  - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T19:18:19+00:00",
+      "published_utc": "2026-12-30T19:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
