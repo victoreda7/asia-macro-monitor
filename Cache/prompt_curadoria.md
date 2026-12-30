@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T01:37:06.541045+00:00
+Última coleta: 2026-12-30T01:42:52.470136+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1075
-  🇨🇳 China          979
+  🇯🇵 Japão          1074
+  🇨🇳 China          981
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  656
+  🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan food price hikes to triple in early 2027
+  - [japan] Yen Nears Previous Intervention Zone — Market Talk
+  - [china] CHINA PBOC CONDUCTS CNY211.5 BLN VIA O/N REVERSE REPO WEDS
   - [china] China's yuan guidance fix breaches key threshold for first time since 2022
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6998 WEDS VS 6.7002
+  - [japan] Japan food price hikes to triple in early 2027
+  - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
   - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
@@ -29,8 +33,8 @@ Total: 3000 manchetes
   - [japan] "Looking for a new home with two women and a cat" The contents of the "ideal home" they acquired by renovating
   - [korea] Key facts: SK hynix reports 104.6T won revenue, 83.3T won profit; starts HBM4E production
   - [china] Soybeans rally as Chinese demand eases fears of trade tensions
-  - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
   - [china] To protect liquidity during the New Year, the central bank launched a 200 billion yuan seven-day reverse repur
+  - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
   - [korea] Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised
   - [china] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
   - [japan] Japanese paper industry fears steel sector's fate as China imports surge
@@ -41,10 +45,10 @@ Total: 3000 manchetes
   - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
   - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
   - [japan] Japan's paper industry fears repeat of steel crisis as China imports surge
-  - [japan] In November, the Bank of Japan announced that there were 154,200 individual savings accounts with 100 million 
   - [japan] Japan business leaders more bullish on economic growth than 3 months ago: poll
   - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
   - [china] Soybeans rally as Chinese demand tempers fears of trade tensions
+  - [japan] In November, the Bank of Japan announced that there were 154,200 individual savings accounts with 100 million 
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China makes progress in recording, review of fiscal and budgetary matters
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
   - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
   - [china] Soybeans steady as Chinese demand tempers fears of trade tensions
-  - [taiwan] Taiwan Warns Trump That America's AI Ambitions Need Its Chips
-  - [china] The central bank issued both long and short tools to protect funds and stabilize the new year.
-  - [china] UK parliament to snub Chinese premier during visit
-  - [japan] Interest rate hike? Is the yen weak? [Mr. Daisuke Karakama] | Business | Toyo Keizai Online
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T01:37:07+00:00",
+      "published_utc": "2026-12-30T01:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
