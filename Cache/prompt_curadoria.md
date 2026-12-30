@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T02:43:05.776981+00:00
+Última coleta: 2026-12-30T02:52:51.360065+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
-  🇨🇳 China          982
+  🇨🇳 China          983
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  657
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese chip designers CVA, XTX jump in Hong Kong trading debuts
   - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
   - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
   - [japan] Yen Nears Previous Intervention Zone — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] In November, the Bank of Japan announced that there were 154,200 individual savings accounts with 100 million 
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China makes progress in recording, review of fiscal and budgetary matters
-  - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T02:43:06+00:00",
+      "published_utc": "2026-12-30T02:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
