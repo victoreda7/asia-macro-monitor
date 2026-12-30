@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T08:52:50.699024+00:00
+Última coleta: 2026-12-30T09:03:53.340144+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1071
   🇨🇳 China          976
   🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  664
+  🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
+  - [korea] Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report
   - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
   - [china] China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea Western Power (KOWEPO) President Lee Jung-bok: “Not a Single Person Should Be Outside the Bounds of Safe
   - [china] China offers first-time EV buyers 12% subsidy to revive slowing car market
   - [japan] [Japanese stocks in 2027] Mr. Musha declares! The AI ​​bubble ``collapse theory'' is a ``lie'' / KIOXIA will `
-  - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
-  - [japan] Dollar's Gains Vs Yen Has Been Capped This Year — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T08:52:51+00:00",
+      "published_utc": "2026-12-30T09:03:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
