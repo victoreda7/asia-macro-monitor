@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T12:33:07.990206+00:00",
- "collected_at_utc": "2026-12-30T12:33:07.990206+00:00",
+ "generated_at_utc": "2026-12-30T12:42:52.301483+00:00",
+ "collected_at_utc": "2026-12-30T12:42:52.301483+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1070,
-  "china": 979,
+  "china": 978,
   "taiwan": 290,
-  "korea": 661
+  "korea": 662
  },
- "elapsed_s": 50.1,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T12:12:50+00:00"
+   "newest": "2026-12-30T12:31:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T08:38:28+00:00"
+   "newest": "2026-12-30T11:00:52+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T12:32:00+00:00"
+   "newest": "2026-12-30T12:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1359
+  "ked_global": 1360
  },
  "items": [
   {
@@ -362,6 +362,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4c524d0e3adcb2b9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
+   "url": "https://www.tradingview.com/news/gurufocus:89a7a174d094b:0-sk-hynix-stock-gains-after-7-billion-asml-equipment-deal/",
+   "published_utc": "2026-12-30T12:09:42+00:00",
+   "title_original": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f9b4dcbb12ba6689"
   },
   {
    "source_id": "tradingview_live",
@@ -1615,23 +1632,6 @@
    "live_wire": true,
    "manual": false,
    "id": "516795d574e45a04"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.6998 WEDS VS 6.7002",
-   "url": "https://www.tradingview.com/news/dpa_afx:0f7d8838386a9:0-china-sets-yuan-central-parity-at-6-6998-weds-vs-6-7002/",
-   "published_utc": "2026-12-30T01:35:37+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.6998 WEDS VS 6.7002",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8ef894bd4d046730"
   },
   {
    "source_id": "gn_cn_pboc",

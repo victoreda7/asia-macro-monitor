@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T12:33:07.990206+00:00
+Última coleta: 2026-12-30T12:42:52.301483+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          979
+  🇨🇳 China          978
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
   - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
+  - [korea] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
   - [china] China's State Council appoints, removes officials
   - [korea] Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Year in Review: China’s Clean-Energy Giants Go Beyond Exports
   - [japan] Japan's Nikkei completes 20% annual surge as yen, JGBs tumble
   - [china] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Cur
-  - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T12:33:08+00:00",
+      "published_utc": "2026-12-30T12:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
