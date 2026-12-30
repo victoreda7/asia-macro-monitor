@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T07:52:52.951255+00:00
+Última coleta: 2026-12-30T08:03:21.810650+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
-  🇨🇳 China          978
+  🇨🇳 China          977
   🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [china] Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output
+  - [korea] Stellantis: Samsung SDI to Become Sole Owner of Battery Manufacturing JV
+  - [japan] Yen Rises Amid Rising Fx Intervention Risks
   - [china] China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump
   - [korea] Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares
   - [korea] Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China issues $6 billion in special bonds for goods trade-in funds
   - [china] Chinese chip designers CVA, XTX jump in Hong Kong trading debuts
   - [china] Exclusive | Fake Hong Kong university exam papers being sold online for 1,500 yuan
-  - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
-  - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
-  - [japan] Yen Nears Previous Intervention Zone — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T07:52:53+00:00",
+      "published_utc": "2026-12-30T08:03:22+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

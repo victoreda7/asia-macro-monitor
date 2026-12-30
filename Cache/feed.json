@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T07:52:52.951255+00:00",
- "collected_at_utc": "2026-12-30T07:52:52.951255+00:00",
+ "generated_at_utc": "2026-12-30T08:03:21.810650+00:00",
+ "collected_at_utc": "2026-12-30T08:03:21.810650+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1074,
-  "china": 978,
+  "china": 977,
   "taiwan": 288,
-  "korea": 660
+  "korea": 661
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 63.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T07:39:03+00:00"
+   "newest": "2026-12-30T08:00:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T07:12:18+00:00"
+   "newest": "2026-12-30T07:48:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T07:41:56+00:00"
+   "newest": "2026-12-30T07:04:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T07:50:36+00:00"
+   "newest": "2026-12-30T08:00:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-30T07:03:50+00:00"
+   "newest": "2026-12-30T07:55:55+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1330
+  "ked_global": 1331
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output",
+   "url": "https://www.tradingview.com/news/tradingview:23d4b75a8b391:0-key-facts-usa-rare-earth-reports-first-magnet-revenue-chinese-export-curbs-limit-output/",
+   "published_utc": "2026-12-30T08:00:00+00:00",
+   "title_original": "Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c64e0edf32dce1e8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Stellantis: Samsung SDI to Become Sole Owner of Battery Manufacturing JV",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230000723_20261230000728:0-stellantis-samsung-sdi-to-become-sole-owner-of-battery-manufacturing-jv/",
+   "published_utc": "2026-12-30T07:58:00+00:00",
+   "title_original": "Stellantis: Samsung SDI to Become Sole Owner of Battery Manufacturing JV",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6cd96b2448ea9d79"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Yen Rises Amid Rising Fx Intervention Risks",
+   "url": "https://www.tradingview.com/news/dpa_afx:60bbbee2c0476:0-yen-rises-amid-rising-fx-intervention-risks/",
+   "published_utc": "2026-12-30T07:57:24+00:00",
+   "title_original": "Yen Rises Amid Rising Fx Intervention Risks",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "43d98a7b08b0bafd"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
@@ -3116,6 +3167,23 @@
    "live_wire": false,
    "manual": false,
    "id": "dfdd0dba842a3144"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Purchasing Managers Index Monthly Report",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MLW5lTVVXS2lTaWItV0tydW9mNUdrX3VIbVhJYVRZekNOZGd6UExMcnFHYzZIcTdIRlRXSTZCcGV4Ulh6QmJzbWhFc3JBanIyaGk1NEo5VExZZXVJVDVlQ2hwMDZUMGppSWxzeE1Zdw?oc=5",
+   "published_utc": "2026-12-29T01:12:07+00:00",
+   "title_original": "采购经理指数月度报告",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "880673a45e90a310"
   },
   {
    "source_id": "investing_fx",
@@ -52027,74 +52095,6 @@
    "live_wire": true,
    "manual": false,
    "id": "383ff5f05823b40d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme",
-   "url": "https://www.tradingview.com/news/invezz:cafd9fb95094b:0-megaspeed-linked-chinese-ceo-charged-in-alleged-2-5b-nvidia-chip-diversion-scheme/",
-   "published_utc": "2026-12-08T18:07:13+00:00",
-   "title_original": "Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0c4062431ed880eb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "AFP",
-   "title_en": "US accuses three people of smuggling Nvidia chips to China",
-   "url": "https://www.tradingview.com/news/afp:a0c6696069608:0/",
-   "published_utc": "2026-12-08T17:45:16+00:00",
-   "title_original": "EUA acusa três pessoas de contrabando de chips da Nvidia para a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "d2e14d79f620227c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China",
-   "url": "https://www.tradingview.com/news/stocktwits:e0c696b42094b:0-us-department-of-justice-reportedly-alleges-megaspeed-did-smuggle-nvidia-chips-to-china/",
-   "published_utc": "2026-12-08T17:38:49+00:00",
-   "title_original": "US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d3deb1e671a72c24"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "AMOne One Japanese Yen Bond Fund III 2024-03 Share Price Chart",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ucERBUDBTV2lfMlNid0hxSWs1WmxfUXRXY1QtSXhUQVA0Rmd3cFFFeDZadHpVZ0VmX2dCMGhUNHZKakE1Z1I3a1lOYWdrMDZYdUpRRjZtUDFsUmpGT3RBYlRjQ2JBek53bUxmbA?oc=5",
-   "published_utc": "2026-12-08T17:15:47+00:00",
-   "title_original": "AMOne One Japanese Yen Bond Fund III 2024-03 Share Price Chart",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8fdc33e5fd6c550e"
   },
   {
    "source_id": "manual_ia",
