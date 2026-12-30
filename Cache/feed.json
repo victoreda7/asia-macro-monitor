@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T12:12:51.220609+00:00",
- "collected_at_utc": "2026-12-30T12:12:51.220609+00:00",
+ "generated_at_utc": "2026-12-30T12:22:51.931414+00:00",
+ "collected_at_utc": "2026-12-30T12:22:51.931414+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
-  "china": 977,
+  "japan": 1070,
+  "china": 979,
   "taiwan": 290,
   "korea": 661
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 35.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T12:08:04+00:00"
+   "newest": "2026-12-30T12:12:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T11:24:59+00:00"
+   "newest": "2026-12-30T12:00:41+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T07:00:00+00:00"
+   "newest": "2026-12-30T09:57:53+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T04:59:15+00:00"
+   "newest": "2026-12-30T08:38:28+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T12:11:41+00:00"
+   "newest": "2026-12-30T12:21:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:11:16+00:00"
+   "newest": "2026-12-30T09:11:43+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T11:54:15+00:00"
+   "newest": "2026-12-30T12:06:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:09:52+00:00"
+   "newest": "2026-12-30T06:10:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1357
+  "ked_global": 1358
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Chinese EV-Maker Stocks Rally on New Subsidies — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230001751:0-chinese-ev-maker-stocks-rally-on-new-subsidies-wsj/",
+   "published_utc": "2026-12-30T12:15:00+00:00",
+   "title_original": "Chinese EV-Maker Stocks Rally on New Subsidies — WSJ",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4c524d0e3adcb2b9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Invezz",
@@ -740,6 +757,23 @@
    "live_wire": true,
    "manual": false,
    "id": "28c8950e2d71fad3"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+   "published_utc": "2026-12-30T08:38:28+00:00",
+   "title_original": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5a7556cd21d9623c"
   },
   {
    "source_id": "tradingview_live",
@@ -1616,23 +1650,6 @@
    "live_wire": false,
    "manual": false,
    "id": "11473ec89a741268"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "bne Intellinews",
-   "title_en": "Japan food price hikes to triple in early 2027",
-   "url": "https://www.tradingview.com/news/moodys:d96d17bf1007f:0-japan-food-price-hikes-to-triple-in-early-2027/",
-   "published_utc": "2026-12-30T01:34:11+00:00",
-   "title_original": "Japan food price hikes to triple in early 2027",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1576815f80917cd1"
   },
   {
    "source_id": "korea_herald_biz",
@@ -52080,23 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "803ae08622596546"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeWdHaVdpRXItMFJfLUgwT1NGcHBqekJ6YnhiNmNlX3NqLWszZjFONzBXTmFjeVNmLV9FclBkdE1WSFpFajZVZlhQMTZyMVNfdG9Vei1DY1FoTU9jcm05OXJWSU93MGdUdTlwcjl1UUFxNkNpU1FPTUpTNG1oUG8?oc=5",
-   "published_utc": "2026-12-08T23:58:04+00:00",
-   "title_original": "11月マネーストックＭ２は前年比＋1.5％＝日銀（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c22324e01ee280e4"
   },
   {
    "source_id": "manual_ia",

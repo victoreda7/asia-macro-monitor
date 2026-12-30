@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T12:12:51.220609+00:00
+Última coleta: 2026-12-30T12:22:51.931414+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          977
+  🇯🇵 Japão          1070
+  🇨🇳 China          979
   🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
   - [china] China's State Council appoints, removes officials
   - [korea] Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M
@@ -40,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Fukusei trading value increases for 4th consecutive year due to Dainakukai and Bank of Japan's monetary policy
   - [japan] Fukusei trading value increases for 4 consecutive years due to Dainakukai, Bank of Japan's monetary policy (Ky
   - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
+  - [china] Chinese banks tighten payment controls after AI-powered cyberattacks, sources say
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
   - [taiwan] Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027
   - [china] China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Nikkei completes 20% annual surge as yen, JGBs tumble
   - [china] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Cur
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters
-  - [korea] Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk
-  - [taiwan] Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T12:12:51+00:00",
+      "published_utc": "2026-12-30T12:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
