@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T10:53:04.159554+00:00
+Última coleta: 2026-12-30T11:03:07.211193+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
   🇨🇳 China          975
-  🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  663
+  🇹🇼 Taiwan         291
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
   - [japan] Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms
   - [china] China Ecological Land Management Enters Framework Deal For Possible Shanghai Suyuan Information Technology Acq
   - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
   - [korea] Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill
   - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
-  - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T10:53:04+00:00",
+      "published_utc": "2026-12-30T11:03:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
