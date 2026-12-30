@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T13:35:18.083626+00:00
+Última coleta: 2026-12-30T13:43:16.947870+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
+  🇯🇵 Japão          1071
   🇨🇳 China          979
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] Record number of re-imported cars Improved quality
   - [china] (China Economic Roundtable) China to tap consumption, investment to boost domestic demand
   - [japan] Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms
   - [taiwan] Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Stellantis: Samsung SDI to Become Sole Owner of Battery Manufacturing JV
   - [japan] Yen Rises Amid Rising Fx Intervention Risks
   - [china] China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump
-  - [korea] Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T13:35:18+00:00",
+      "published_utc": "2026-12-30T13:43:17+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
