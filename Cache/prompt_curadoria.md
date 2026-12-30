@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T07:42:54.084069+00:00
+Última coleta: 2026-12-30T07:52:52.951255+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
-  🇨🇳 China          977
+  🇨🇳 China          978
   🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [china] China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump
   - [korea] Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares
   - [korea] Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year
   - [china] Year in Review: China’s Clean-Energy Giants Go Beyond Exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
   - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
   - [japan] Yen Nears Previous Intervention Zone — Market Talk
-  - [china] CHINA PBOC CONDUCTS CNY211.5 BLN VIA O/N REVERSE REPO WEDS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T07:42:54+00:00",
+      "published_utc": "2026-12-30T07:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
