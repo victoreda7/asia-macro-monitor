@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T09:43:11.715404+00:00
+Última coleta: 2026-12-30T09:52:51.817147+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
   - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
   - [japan] 10-year fixed home loan interest rate cut by 3 banks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
   - [china] China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits
-  - [china] How China’s illicit Nvidia chip trade intersects with its AI industry
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T09:43:12+00:00",
+      "published_utc": "2026-12-30T09:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
