@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T03:41:40.023342+00:00
+Última coleta: 2026-12-30T03:42:50.392615+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea Western Power (KOWEPO) President Lee Jung-bok: “Not a Single Person Should Be Outside the Bounds of Safe
   - [japan] [Japanese stocks in 2027] Mr. Musha declares! The AI ​​bubble ``collapse theory'' is a ``lie'' / KIOXIA will `
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
   - [japan] Dollar's Gains Vs Yen Has Been Capped This Year — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Why is the food consumption tax set at 1% instead of "zero"? Behind the scenes of Prime Minister Takaichi's ha
   - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
   - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
-  - [japan] Japan's paper industry fears repeat of steel crisis as China imports surge
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T03:41:40+00:00",
+      "published_utc": "2026-12-30T03:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
