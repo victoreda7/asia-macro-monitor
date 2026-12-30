@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T13:25:18.747084+00:00",
- "collected_at_utc": "2026-12-30T13:25:18.747084+00:00",
+ "generated_at_utc": "2026-12-30T13:35:18.083626+00:00",
+ "collected_at_utc": "2026-12-30T13:35:18.083626+00:00",
  "degraded": false,
  "sources_ok": 39,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 291,
   "korea": 660
  },
- "elapsed_s": 181.0,
+ "elapsed_s": 179.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -24,9 +24,9 @@
   {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "falha pontual (The read operation timed out) — tenta de novo na próxima coleta",
+   "error": "The read operation timed out",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-30T12:21:46+00:00"
+   "newest": "2026-12-30T11:00:03+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T13:21:22+00:00"
+   "newest": "2026-12-30T13:31:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T13:13:30+00:00"
+   "newest": "2026-12-30T12:55:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T09:28:39+00:00"
+   "newest": "2026-12-30T13:12:23+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,8 +343,8 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1364,
-  "nikkei_asia": 1
+  "ked_global": 1365,
+  "nikkei_asia": 2
  },
  "items": [
   {
@@ -584,6 +584,23 @@
    "live_wire": true,
    "manual": false,
    "id": "9794c92b7697457a"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "published_utc": "2026-12-30T10:26:54+00:00",
+   "title_original": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "56aad65fe72b653e"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2827,7 +2844,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2838,7 +2855,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bed0f66a5b6652f7"
+   "id": "8e63950a433bbab9"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -52077,25 +52094,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5de288b3f14db86"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highest in Asahikawa at 557 yen. Tokyo wards: 912 yen (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0VlRJSmFIREJUX09vX1VSQzhCNHB5bHF3VGZ1TnRHUVpnOEFldmd0Uk5oTGdQWXhhNnVpVk5WVWVodDdLTms3Zy15TXZNOU1TT29uVGFvc1pRVFNxODNUS1hLekFxeGczMUgxUnFZUG02Zk9rLWxrOU1sdzZaVVU?oc=5",
-   "published_utc": "2026-12-09T00:03:00+00:00",
-   "title_original": "【10月の小売物価】外食のカレーライス1皿、81市で鹿児島市1218円が最も高く旭川市は557円。東京都区部は912円（LIMO）",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "daf9e8064471e1b5"
   },
   {
    "source_id": "manual_ia",
