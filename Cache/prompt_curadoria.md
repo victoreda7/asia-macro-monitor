@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T05:12:52.654365+00:00
+Última coleta: 2026-12-30T05:22:50.264845+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
-  🇨🇳 China          981
+  🇨🇳 China          982
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  658
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
+  - [china] How China’s illicit Nvidia chip trade intersects with its AI industry
   - [china] China blames Taiwan for betraying its own interests over US chip bill
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] “If the Bank of Korea further increases the base interest rate, the interest burden will increase to 13 trilli
   - [korea] Today's Reports: Shinhan Cuts Samsung, SK Hynix Price Targets 29%, 37%
   - [japan] "Looking for a new home with two women and a cat" The contents of the "ideal home" they acquired by renovating
-  - [korea] Key facts: SK hynix reports 104.6T won revenue, 83.3T won profit; starts HBM4E production
-  - [china] Soybeans rally as Chinese demand eases fears of trade tensions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T05:12:53+00:00",
+      "published_utc": "2026-12-30T05:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

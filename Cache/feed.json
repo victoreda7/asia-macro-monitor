@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T05:12:52.654365+00:00",
- "collected_at_utc": "2026-12-30T05:12:52.654365+00:00",
+ "generated_at_utc": "2026-12-30T05:22:50.264845+00:00",
+ "collected_at_utc": "2026-12-30T05:22:50.264845+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1072,
-  "china": 981,
+  "china": 982,
   "taiwan": 289,
-  "korea": 658
+  "korea": 657
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T04:02:00+00:00"
+   "newest": "2026-12-30T04:28:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-30T04:32:01+00:00"
+   "newest": "2026-12-30T05:00:24+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T04:36:22+00:00"
+   "newest": "2026-12-30T05:17:44+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T05:10:21+00:00"
+   "newest": "2026-12-30T05:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,15 +343,32 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1314
+  "ked_global": 1315
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Investors turn selective on Japan tech supply chain in volatile AI trading",
+   "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading",
+   "published_utc": "2026-12-30T05:22:49.419284+00:00",
+   "title_original": "Investors turn selective on Japan tech supply chain in volatile AI trading",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "70b926a287ff0eae"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China Unveils Fresh Subsidies for Electric Vehicle Buyers",
-   "url": "https://www.tradingview.com/news/DJN_DN20261230000006:0-china-unveils-fresh-subsidies-for-electric-vehicle-buyers/",
-   "published_utc": "2026-12-30T05:06:00+00:00",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230000033:0-china-unveils-fresh-subsidies-for-electric-vehicle-buyers/",
+   "published_utc": "2026-12-30T05:21:00+00:00",
    "title_original": "China Unveils Fresh Subsidies for Electric Vehicle Buyers",
    "region": "china",
    "topics": [
@@ -361,7 +378,24 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "7739fc9066115743"
+   "id": "3e5fc626563e1c7c"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+   "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+   "published_utc": "2026-12-30T05:00:04+00:00",
+   "title_original": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d669048c1b3563ad"
   },
   {
    "source_id": "investing_econ",
@@ -1053,24 +1087,6 @@
    "id": "d937767b0fbc0750"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth rate is negative (Diamond Online)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
-   "published_utc": "2026-12-29T22:47:36+00:00",
-   "title_original": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "27c7a1cbdbe60584"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised",
@@ -1086,6 +1102,24 @@
    "live_wire": false,
    "manual": false,
    "id": "20f457bb2fbfcc12"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth rate is negative (Diamond Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
+   "published_utc": "2026-12-29T22:42:17+00:00",
+   "title_original": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "27c7a1cbdbe60584"
   },
   {
    "source_id": "scmp_business",
@@ -7920,8 +7954,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -7934,7 +7968,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -7955,8 +7989,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -7969,7 +8003,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -8290,8 +8324,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -8306,7 +8340,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8430,8 +8464,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -8445,7 +8479,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -8749,8 +8783,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -8764,7 +8798,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -8801,8 +8835,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -8816,7 +8850,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -10697,8 +10731,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -10712,7 +10746,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52060,42 +52094,6 @@
    "live_wire": true,
    "manual": false,
    "id": "63fede804d286b11"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Governor of the Bank of Korea: “Despite the semiconductor boom, a K-shaped economy is evident...maintenance of austerity measures”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Lb1VkYXhyOVVHRVkzRVJzdnowYzJGS1lvdWg2WTZDVlFfRTYtblkyYWdBVHpOOE1xd1AwZGt6UzlEUEtWYkxTdllSRjJDTkpZeDgwQmpkMXJ4UVFMbEkwVtIBYEFVX3lxTE5Lb1VkYXhyOVVHRVkzRVJzdnowYzJGS1lvdWg2WTZDVlFfRTYtblkyYWdBVHpOOE1xd1AwZGt6UzlEUEtWYkxTdllSRjJDTkpZeDgwQmpkMXJ4UVFMbEkwVg?oc=5",
-   "published_utc": "2026-12-08T11:47:22+00:00",
-   "title_original": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "311e8bd080b6c8fb"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
-   "published_utc": "2026-12-08T11:18:31+00:00",
-   "title_original": "成長戦略の計画案 国内生産半導体の売上高 2030年15兆円に",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "manual_ia",
