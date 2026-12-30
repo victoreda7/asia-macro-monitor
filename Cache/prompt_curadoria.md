@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T02:52:51.360065+00:00
+Última coleta: 2026-12-30T03:02:49.410295+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] Chinese chip designers CVA, XTX jump in Hong Kong trading debuts
   - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
   - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
@@ -55,7 +56,6 @@ Total: 3000 manchetes
   - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
   - [china] Soybeans rally as Chinese demand tempers fears of trade tensions
   - [japan] In November, the Bank of Japan announced that there were 154,200 individual savings accounts with 100 million 
-  - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China makes progress in recording, review of fiscal and budgetary matters
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T02:52:51+00:00",
+      "published_utc": "2026-12-30T03:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
