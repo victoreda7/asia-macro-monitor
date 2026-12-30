@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T15:32:54.809983+00:00",
- "collected_at_utc": "2026-12-30T15:32:54.809983+00:00",
+ "generated_at_utc": "2026-12-30T15:42:51.950314+00:00",
+ "collected_at_utc": "2026-12-30T15:42:51.950314+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 979,
-  "taiwan": 291,
+  "china": 978,
+  "taiwan": 292,
   "korea": 662
  },
- "elapsed_s": 36.8,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-30T15:20:56+00:00"
+   "newest": "2026-12-30T15:32:06+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T13:42:19+00:00"
+   "newest": "2026-12-30T15:18:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T11:30:08+00:00"
+   "newest": "2026-12-30T12:00:06+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T15:32:11+00:00"
+   "newest": "2026-12-30T15:41:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1377
+  "ked_global": 1378
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "London Stock Exchange",
+   "title_en": "REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hynix",
+   "url": "https://www.tradingview.com/news/reuters.com,2026-12-30:newsml_RSd1707Ja:0-reg-leverage-shares-plc-leverage-3x-hnx3-leverage-3x-hnx3-results-of-adjourned-meeting-3x-sk-hynix/",
+   "published_utc": "2026-12-30T15:32:14+00:00",
+   "title_original": "REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hynix",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b3576d019bb86ee6"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "SK Hynix Sends a $7 Billion Signal to ASML Stock Investors",
+   "url": "https://www.tradingview.com/news/gurufocus:05e5a253b094b:0-sk-hynix-sends-a-7-billion-signal-to-asml-stock-investors/",
+   "published_utc": "2026-12-30T15:27:39+00:00",
+   "title_original": "SK Hynix Sends a $7 Billion Signal to ASML Stock Investors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "37c8445a8087c1ec"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix",
+   "url": "https://www.tradingview.com/news/gurufocus:59271a033094b:0-asml-lands-6-94-billion-chip-equipment-deal-from-sk-hynix/",
+   "published_utc": "2026-12-30T15:26:11+00:00",
+   "title_original": "ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5d047fb36ea79249"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -362,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "59dc3a20c3bafdc4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Wedbush Has a bullish Message For TSMC Stock Investors",
+   "url": "https://www.tradingview.com/news/gurufocus:f11aa95b2094b:0-wedbush-has-a-bullish-message-for-tsmc-stock-investors/",
+   "published_utc": "2026-12-30T15:23:55+00:00",
+   "title_original": "Wedbush Has a bullish Message For TSMC Stock Investors",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f6daeacdb3808893"
   },
   {
    "source_id": "tradingview_live",
@@ -549,6 +617,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f9b4dcbb12ba6689"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "No panic over US chip ban as it may spur China’s breakthrough: state media",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3ZWM2c1ejd5aXcwSG9vOHJGMFVwaE54M3oydmRnNG5EYi1ST2J1TDh2aGM0VVhFaXRleTBxdFhhVHJRdEFVSUY1WWxfbHdabzlPVGhMeGlMUTNZdlpqcXBXdEczSkVDOFd4WVVSZ0NTaTRZNVJrR3NxSUh6N0NBeGJoM3QyVF83bzhPbFFQZTZsQWd1M2hkSWtQNV9XbmxrQ2FNWWpHeG0tSS1oWkxvUHJPbGxVdzB4RjF1VWV5U05lbk52cEdj0gHHAUFVX3lxTFBjaTB0eVRuTEczRVZUS1ZlUlM4T0xseEE1OFhCczVpLVR6YmM3MjVucmVoWkxkUmloSXVXdEtOX1NQVFBwa09iMDJMZFZhMVRzUEtjclB4VXMza2FIcHJ6QmdaWGQxbVlubWtUeENTZTllbmVDWWJ1OXpBZzdUS2VsM2NCaVl6Z3NQUjF6aXZ3Z0NlMVh6V1Y5MU90WV9WeDJBUjlEYlZSaHJ3c3FXQkJKTTA4QU9jenVIa1R2ZWZ0WjdrbDNNYUE?oc=5",
+   "published_utc": "2026-12-30T12:00:06+00:00",
+   "title_original": "No panic over US chip ban as it may spur China’s breakthrough: state media",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e4c309e67f40559"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1237,23 +1322,6 @@
    "id": "c7286c78d38b5834"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs",
-   "url": "https://www.tradingview.com/news/stocktwits:bcedd6c20094b:0-usar-mp-crml-uuuu-head-for-2026-losses-thailand-seeks-myanmar-mine-suspensions-as-china-weighs-export-curbs/",
-   "published_utc": "2026-12-30T07:03:03+00:00",
-   "title_original": "USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f24379ae23c50181"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters",
@@ -1271,24 +1339,6 @@
    "id": "4363366c0b94c527"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261230000506:0-limited-spillovers-from-chip-boom-may-keep-bank-of-korea-on-hold-market-talk/",
-   "published_utc": "2026-12-30T06:47:00+00:00",
-   "title_original": "Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3524b2703e0e7049"
-  },
-  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
@@ -1304,23 +1354,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d0a1a4537b7ef5d5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Por que o Shinhan cortou as metas de preço da Samsung e da SK Hynix",
-   "url": "https://www.tradingview.com/news/invezz:bdbd7f3a1bc81:0/",
-   "published_utc": "2026-12-30T06:27:25+00:00",
-   "title_original": "Por que o Shinhan cortou as metas de preço da Samsung e da SK Hynix",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "330c40ab9105c129"
   },
   {
    "source_id": "nikkei_asia",
@@ -1355,23 +1388,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7ac6bd27c3fb4323"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
-   "url": "https://www.tradingview.com/news/seekingalpha:415471bf0094b:0-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china-report/",
-   "published_utc": "2026-12-30T05:54:30+00:00",
-   "title_original": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a8d625c63cc2f596"
   },
   {
    "source_id": "korea_herald_biz",
@@ -9034,8 +9050,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -9048,7 +9064,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -9069,8 +9085,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9083,7 +9099,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -9404,8 +9420,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9420,7 +9436,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9544,8 +9560,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9559,7 +9575,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9863,8 +9879,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9878,7 +9894,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9915,8 +9931,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9930,7 +9946,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -11811,8 +11827,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11826,7 +11842,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52072,23 +52088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b09149eb34c92f40"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision",
-   "url": "https://www.koreaherald.com/article/10963480",
-   "published_utc": "2026-12-09T00:34:17+00:00",
-   "title_original": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "237fe7b5612e1773"
   },
   {
    "source_id": "manual_ia",

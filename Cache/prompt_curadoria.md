@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T15:32:54.809983+00:00
+Última coleta: 2026-12-30T15:42:51.950314+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          979
-  🇹🇼 Taiwan         291
+  🇨🇳 China          978
+  🇹🇼 Taiwan         292
   🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hyn
+  - [korea] SK Hynix Sends a $7 Billion Signal to ASML Stock Investors
+  - [korea] ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix
   - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
+  - [taiwan] Wedbush Has a bullish Message For TSMC Stock Investors
   - [china] China fires off new EV subsidies to spark demand
   - [japan] Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update
   - [china] YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations
@@ -29,6 +33,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says
   - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
   - [korea] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal
+  - [china] No panic over US chip ban as it may spur China’s breakthrough: state media
   - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
   - [korea] SK Hynix sobe após acordo de US$ 6,94 bi com ASML para ampliar capacidade de IA
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China's diesel exports to surge in January, gasoline to dip, sources say
   - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
   - [korea] Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report
-  - [japan] Fukusei trading value increases for 4th consecutive year due to Dainakukai and Bank of Japan's monetary policy
-  - [japan] Fukusei trading value increases for 4 consecutive years due to Dainakukai, Bank of Japan's monetary policy (Ky
-  - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
-  - [china] Chinese banks tighten payment controls after AI-powered cyberattacks, sources say
-  - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T15:32:55+00:00",
+      "published_utc": "2026-12-30T15:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
