@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T20:52:49.320137+00:00
+Última coleta: 2026-12-30T21:02:53.864701+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          980
+  🇯🇵 Japão          1070
+  🇨🇳 China          979
   🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [japan] A weight loss facility that charges 300,000 yen for 3 months has been withdrawn after 10 years of deficit... S
   - [japan] Quarterly New Year's Gift Stock Ranking ① "Next fiscal year's profit increase rate & next fiscal year's profit
   - [japan] Computers and smartphones: Should you buy now or wait? Even with a 60% price cut for SSDs, they're about twice
   - [korea] SK Hynix in spotlight as BofA cuts estimates on weak China demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [japan] Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)
   - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
-  - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T20:52:49+00:00",
+      "published_utc": "2026-12-30T21:02:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
