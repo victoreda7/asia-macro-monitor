@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T14:03:51.323711+00:00
+Última coleta: 2026-12-30T14:12:58.187007+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          978
+  🇯🇵 Japão          1070
+  🇨🇳 China          979
   🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [china] YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations
   - [korea] Apple agrees to pay Samsung 30% more for mobile memory chips: report
   - [japan] Record number of re-imported cars Improved quality
   - [china] (China Economic Roundtable) China to tap consumption, investment to boost domestic demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year
   - [china] Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output
   - [korea] Stellantis: Samsung SDI to Become Sole Owner of Battery Manufacturing JV
-  - [japan] Yen Rises Amid Rising Fx Intervention Risks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T14:03:51+00:00",
+      "published_utc": "2026-12-30T14:12:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

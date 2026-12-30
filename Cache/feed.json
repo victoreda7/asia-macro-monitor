@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T14:03:51.323711+00:00",
- "collected_at_utc": "2026-12-30T14:03:51.323711+00:00",
+ "generated_at_utc": "2026-12-30T14:12:58.187007+00:00",
+ "collected_at_utc": "2026-12-30T14:12:58.187007+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
-  "china": 978,
+  "japan": 1070,
+  "china": 979,
   "taiwan": 291,
   "korea": 660
  },
- "elapsed_s": 94.8,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T14:02:05+00:00"
+   "newest": "2026-12-30T14:08:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T14:02:34+00:00"
+   "newest": "2026-12-30T14:12:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1368
+  "ked_global": 1369
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Quartr",
+   "title_en": "YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations",
+   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:6416312:0-yrd-a-cny-4-01-billion-allowance-drove-a-steep-loss-amid-a-shift-to-asset-light-operations/",
+   "published_utc": "2026-12-30T14:06:35+00:00",
+   "title_original": "YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e94c1641940eaddd"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -1702,23 +1719,6 @@
    "id": "29337587d3c9802a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Nears Previous Intervention Zone — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261229005050:0-yen-nears-previous-intervention-zone-market-talk/",
-   "published_utc": "2026-12-30T01:40:00+00:00",
-   "title_original": "Yen Nears Previous Intervention Zone — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "517844633a5a0216"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank launched a 211.5 billion yuan reverse repurchase operation, with a net investment of 108.5 billion yuan that day_Company News_Finance",
@@ -2860,7 +2860,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2871,7 +2871,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bed0f66a5b6652f7"
+   "id": "8e63950a433bbab9"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -12380,10 +12380,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
-   "published_utc": "2026-12-24T13:43:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12394,7 +12394,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01e70fc5ac34ebf8"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_reuters",
