@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T10:13:10.252097+00:00
+Última coleta: 2026-12-30T10:22:51.084906+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [japan] Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)
   - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
@@ -45,7 +46,6 @@ Total: 3000 manchetes
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters
   - [korea] Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk
   - [taiwan] Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland
-  - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [china] China's GDP growth to decelerate to 4.4% in 2027, economists say
   - [china] BYD and Chinese EV stocks rally on Beijing's new subsidies
   - [china] Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T10:13:10+00:00",
+      "published_utc": "2026-12-30T10:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
