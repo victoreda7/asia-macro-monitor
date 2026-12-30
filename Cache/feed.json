@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T08:12:49.250303+00:00",
- "collected_at_utc": "2026-12-30T08:12:49.250303+00:00",
+ "generated_at_utc": "2026-12-30T08:22:49.197044+00:00",
+ "collected_at_utc": "2026-12-30T08:22:49.197044+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 288,
   "korea": 662
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T08:06:52+00:00"
+   "newest": "2026-12-30T08:12:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T04:30:20+00:00"
+   "newest": "2026-12-30T08:00:51+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:56:15+00:00"
+   "newest": "2026-12-30T07:02:05+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T07:41:56+00:00"
+   "newest": "2026-12-30T07:04:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T08:12:00+00:00"
+   "newest": "2026-12-30T08:22:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T00:11:08+00:00"
+   "newest": "2026-12-30T06:11:16+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:04:51+00:00"
+   "newest": "2026-12-30T08:02:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1332
+  "ked_global": 1333
  },
  "items": [
   {
@@ -379,6 +379,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5e3d7123f959d5b8"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+   "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+   "published_utc": "2026-12-30T08:00:51+00:00",
+   "title_original": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d9ca3cb7c634e35c"
   },
   {
    "source_id": "tradingview_live",
@@ -540,7 +557,7 @@
    "source_name": "Investing.com",
    "title_en": "Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1poYjNjUGNoODU2UlB6VkZHdDRtQTFTVHRabXJUY3Q0cnprZkhkazd3UEtXYW5XQW5FU3o4RlJENXFVNEtlYlB5TVIzSS00ZWRWa0pzZHkyQ2MxM3VKNndXNXJjSXpiQmYyV1o2U3ZDdUNlQ1h2QzVSb0ZPaVdnWUY4MlM4eDNwRV82N0pnRkZLTE9SRVJlbGU5cGd5ZUIyY0luV2JseDk?oc=5",
-   "published_utc": "2026-12-30T06:56:15+00:00",
+   "published_utc": "2026-12-30T07:02:05+00:00",
    "title_original": "Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters",
    "region": "japan",
    "topics": [
@@ -843,23 +860,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a9e5b23c0195ba47"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
-   "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
-   "published_utc": "2026-12-30T04:30:20+00:00",
-   "title_original": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d9ca3cb7c634e35c"
   },
   {
    "source_id": "korea_herald_biz",
