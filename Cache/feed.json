@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T03:22:52.550380+00:00",
- "collected_at_utc": "2026-12-30T03:22:52.550380+00:00",
+ "generated_at_utc": "2026-12-30T03:32:53.010029+00:00",
+ "collected_at_utc": "2026-12-30T03:32:53.010029+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1073,
+  "japan": 1072,
   "china": 984,
   "taiwan": 289,
-  "korea": 654
+  "korea": 655
  },
- "elapsed_s": 35.1,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T03:12:41+00:00"
+   "newest": "2026-12-30T03:30:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T22:11:11+00:00"
+   "newest": "2026-12-29T07:45:44+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T03:18:29+00:00"
+   "newest": "2026-12-30T03:32:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T22:00:02+00:00"
+   "newest": "2026-12-30T00:10:28+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T05:30:29+00:00"
+   "newest": "2026-12-30T00:16:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1302
+  "ked_global": 1303
  },
  "items": [
   {
@@ -1892,23 +1892,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8b7ad07fe4808161"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "published_utc": "2026-12-29T06:31:15+00:00",
-   "title_original": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "27642f196ad89412"
   },
   {
    "source_id": "investing_live",
@@ -52096,6 +52079,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8dd462073967c7a0"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ucHczdGRtREhIdDUzWjVCRk4xRklEVVc4aEFPTmJZeFE3TW9OSlVPVVVsLWEzY3hVR3hCR2hyMG5KNjdxUEhveHhYclBoUUYtekhIYnBxZXZuTm9ITm5DQkx4UTlhdjhKWTRIRENLNmNqaTZP?oc=5",
+   "published_utc": "2026-12-08T08:00:00+00:00",
+   "title_original": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef0f282861c3f956"
   },
   {
    "source_id": "manual_ia",
