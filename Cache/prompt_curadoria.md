@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T23:12:50.356728+00:00
+Última coleta: 2026-12-30T23:23:01.892168+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          976
+  🇨🇳 China          974
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
+  - [korea] South Korea's Annual Inflation Accelerates in 2026
+  - [korea] South Korea Dec headline inflation at 2.9%, beats forecasts
   - [china] China PMI Data Due On Thursday
   - [taiwan] Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia
   - [korea] ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix sobe após acordo de US$ 6,94 bi com ASML para ampliar capacidade de IA
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
   - [china] China's State Council appoints, removes officials
-  - [korea] Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M
-  - [korea] SK Hynix to buy DUV scanners from ASML for €6.53 billion
-  - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T23:12:50+00:00",
+      "published_utc": "2026-12-30T23:23:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

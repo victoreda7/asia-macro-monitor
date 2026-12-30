@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T23:12:50.356728+00:00",
- "collected_at_utc": "2026-12-30T23:12:50.356728+00:00",
+ "generated_at_utc": "2026-12-30T23:23:01.892168+00:00",
+ "collected_at_utc": "2026-12-30T23:23:01.892168+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1070,
-  "china": 976,
+  "china": 974,
   "taiwan": 294,
-  "korea": 660
+  "korea": 662
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 46.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T19:00:23+00:00"
+   "newest": "2026-12-30T22:16:28+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T23:00:36+00:00"
+   "newest": "2026-12-30T23:15:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T20:02:24+00:00"
+   "newest": "2026-12-30T22:04:56+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T22:09:22+00:00"
+   "newest": "2026-12-30T23:12:09+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T16:00:00+00:00"
+   "newest": "2026-12-30T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T23:01:00+00:00"
+   "newest": "2026-12-30T23:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1424
+  "ked_global": 1425
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Annual Inflation Accelerates in 2026 — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230005231:0-south-korea-s-annual-inflation-accelerates-in-2026-update/",
+   "published_utc": "2026-12-30T23:13:00+00:00",
+   "title_original": "South Korea's Annual Inflation Accelerates in 2026 — Update",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6d87f98f1c57c7ad"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Annual Inflation Accelerates in 2026",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230005124:0-south-korea-s-annual-inflation-accelerates-in-2026/",
+   "published_utc": "2026-12-30T23:03:00+00:00",
+   "title_original": "South Korea's Annual Inflation Accelerates in 2026",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "49ca5c0964a80927"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea Dec headline inflation at 2.9%, beats forecasts",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N4770DM:0-south-korea-dec-headline-inflation-at-2-9-beats-forecasts/",
+   "published_utc": "2026-12-30T23:00:05+00:00",
+   "title_original": "South Korea Dec headline inflation at 2.9%, beats forecasts",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "978f750b715cf361"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -1272,23 +1323,6 @@
    "id": "c7d20a11cdf487cc"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48505C:0-chinese-chip-firms-cva-innovation-xtx-technology-more-than-double-in-hong-kong-debuts/",
-   "published_utc": "2026-12-30T09:02:48+00:00",
-   "title_original": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "91539d8a7e43d983"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
@@ -1377,23 +1411,6 @@
    "id": "5a7556cd21d9623c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48504V:0-south-korea-s-sk-hynix-to-buy-duv-scanners-from-asml-for-6-9-billion/",
-   "published_utc": "2026-12-30T08:29:21+00:00",
-   "title_original": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "56ef740709211490"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027",
@@ -1409,23 +1426,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aad8a6473c6301ce"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261230000787:0-china-s-new-auto-subsidies-likely-to-favor-mass-market-ev-makers-market-talk/",
-   "published_utc": "2026-12-30T08:12:00+00:00",
-   "title_original": "China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0990ddf2d997b2d1"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -9294,8 +9294,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -9308,7 +9308,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -9329,8 +9329,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9343,7 +9343,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9664,8 +9664,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9680,7 +9680,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9804,8 +9804,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9819,7 +9819,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -10123,8 +10123,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -10138,7 +10138,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10175,8 +10175,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -10190,7 +10190,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -12089,8 +12089,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -12104,7 +12104,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12725,10 +12725,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
-   "published_utc": "2026-12-24T13:43:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12739,7 +12739,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01e70fc5ac34ebf8"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -22584,24 +22584,6 @@
    "id": "74ff259e5eca1f59"
   },
   {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
-   "published_utc": "2026-12-21T08:00:00+00:00",
-   "title_original": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d747811e69f4b1e"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Central bank warns of growing risks facing Taiwan's AI sector",
@@ -23855,6 +23837,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7f422d9432d4b8a7"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
+   "published_utc": "2026-12-20T23:51:00+00:00",
+   "title_original": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d747811e69f4b1e"
   },
   {
    "source_id": "gn_tw_digitimes",
