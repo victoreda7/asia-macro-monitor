@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T13:13:10.700792+00:00
+Última coleta: 2026-12-30T13:25:18.747084+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          978
+  🇨🇳 China          979
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [china] (China Economic Roundtable) China to tap consumption, investment to boost domestic demand
+  - [japan] Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms
   - [taiwan] Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says
   - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
   - [korea] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal
@@ -28,7 +30,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix to buy DUV scanners from ASML for €6.53 billion
   - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
   - [korea] SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML
-  - [japan] Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms
   - [china] China Ecological Land Management Enters Framework Deal For Possible Shanghai Suyuan Information Technology Acq
   - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [japan] Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump
   - [korea] Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares
   - [korea] Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year
-  - [china] Year in Review: China’s Clean-Energy Giants Go Beyond Exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T13:13:10+00:00",
+      "published_utc": "2026-12-30T13:25:19+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

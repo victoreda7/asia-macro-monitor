@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T13:13:10.700792+00:00",
- "collected_at_utc": "2026-12-30T13:13:10.700792+00:00",
+ "generated_at_utc": "2026-12-30T13:25:18.747084+00:00",
+ "collected_at_utc": "2026-12-30T13:25:18.747084+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1070,
-  "china": 978,
+  "china": 979,
   "taiwan": 291,
-  "korea": 661
+  "korea": 660
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 181.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,14 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nikkei_asia",
+   "name": "Nikkei Asia",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (The read operation timed out) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T13:08:02+00:00"
+   "newest": "2026-12-30T13:15:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T12:48:40+00:00"
+   "newest": "2026-12-30T13:06:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,14 +198,6 @@
    "newest": "2026-12-30T20:24:06+09:00"
   },
   {
-   "source_id": "nikkei_asia",
-   "name": "Nikkei Asia",
-   "ok": true,
-   "count": 50,
-   "error": "",
-   "newest": ""
-  },
-  {
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T13:12:26+00:00"
+   "newest": "2026-12-30T13:21:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:55:00+00:00"
+   "newest": "2026-12-30T13:13:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1363
+  "ked_global": 1364,
+  "nikkei_asia": 1
  },
  "items": [
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "(China Economic Roundtable) China to tap consumption, investment to boost domestic demand",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wRXV1QTFEenNhbFozVG45a0k3YUhkdVlfcVZUTWVWdVE4RTJvd2VzdDd2WGNTUmtRUFVMTm5jeUNBOGt0UUlUaGoycTZaNE1WWXhXLVlaM3Z3RlJUT0FwX2lLc0tvU3VKSVdLTkxiSEZvNWtBdHVqSWJ5dVY?oc=5",
+   "published_utc": "2026-12-30T13:13:30+00:00",
+   "title_original": "(China Economic Roundtable) China to tap consumption, investment to boost domestic demand",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cdde4942c7a9a642"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+   "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
+   "published_utc": "2026-12-30T13:06:33+00:00",
+   "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ee962fbb84a32ad1"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -532,23 +567,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b8bf493a787f3643"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
-   "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
-   "published_utc": "2026-12-30T10:31:00+00:00",
-   "title_original": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7214f1878fafbcd7"
   },
   {
    "source_id": "tradingview_live",
@@ -8899,8 +8917,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -8913,7 +8931,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -8934,8 +8952,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -8948,7 +8966,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9269,8 +9287,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9285,7 +9303,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9409,8 +9427,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9424,7 +9442,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9728,8 +9746,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9743,7 +9761,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9780,8 +9798,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9795,7 +9813,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11676,8 +11694,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11691,7 +11709,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52078,25 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "daf9e8064471e1b5"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "South Korea Q3 GDP revised higher as AI chip demand drives export strength",
-   "url": "https://www.investing.com/news/economic-indicators/south-korea-q3-gdp-revised-higher-as-ai-chip-demand-drives-export-strength-5075061",
-   "published_utc": "2026-12-09T00:00:17+00:00",
-   "title_original": "South Korea Q3 GDP revised higher as AI chip demand drives export strength",
-   "region": "korea",
-   "topics": [
-    "activity",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "881d356603cdac18"
   },
   {
    "source_id": "manual_ia",
