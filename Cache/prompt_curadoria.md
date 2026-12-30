@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T17:42:50.558861+00:00
+Última coleta: 2026-12-30T17:52:54.453064+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
+  🇯🇵 Japão          1066
   🇨🇳 China          982
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
   - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
   - [china] China Tightens Corporate Payment Controls After AI-Assisted Thefts
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hyn
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] 10-year fixed home loan interest rate cut by 3 banks
   - [china] Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender
   - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
-  - [china] China's diesel exports to surge in January, gasoline to dip, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T17:42:50+00:00",
+      "published_utc": "2026-12-30T17:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
