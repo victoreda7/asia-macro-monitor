@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T08:03:21.810650+00:00
+Última coleta: 2026-12-30T08:12:49.250303+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
+  🇯🇵 Japão          1073
   🇨🇳 China          977
   🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [china] China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk
+  - [korea] South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion
   - [china] Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output
   - [korea] Stellantis: Samsung SDI to Become Sole Owner of Battery Manufacturing JV
   - [japan] Yen Rises Amid Rising Fx Intervention Risks
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar's Gains Vs Yen Has Been Capped This Year — Market Talk
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China issues $6 billion in special bonds for goods trade-in funds
-  - [china] Chinese chip designers CVA, XTX jump in Hong Kong trading debuts
-  - [china] Exclusive | Fake Hong Kong university exam papers being sold online for 1,500 yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T08:03:22+00:00",
+      "published_utc": "2026-12-30T08:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
