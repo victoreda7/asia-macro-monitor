@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T12:04:51.332636+00:00
+Última coleta: 2026-12-30T12:12:51.220609+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [korea] SK Hynix to buy DUV scanners from ASML for €6.53 billion
   - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
+  - [korea] SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML
   - [japan] Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms
   - [china] China Ecological Land Management Enters Framework Deal For Possible Shanghai Suyuan Information Technology Acq
   - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters
   - [korea] Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk
   - [taiwan] Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland
-  - [china] China's GDP growth to decelerate to 4.4% in 2027, economists say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T12:04:51+00:00",
+      "published_utc": "2026-12-30T12:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
