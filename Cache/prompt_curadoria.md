@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T14:33:13.001408+00:00
+Última coleta: 2026-12-30T14:42:59.707410+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          978
+  🇯🇵 Japão          1070
+  🇨🇳 China          976
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  663
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
   - [korea] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal
   - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
+  - [korea] SK Hynix sobe após acordo de US$ 6,94 bi com ASML para ampliar capacidade de IA
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
   - [china] China's State Council appoints, removes officials
   - [korea] Samsung SDI to Acquire Stellantis's Stake in U.S. Battery-Manufacturing Joint Venture for $811.9M
@@ -36,6 +37,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML
   - [china] China Ecological Land Management Enters Framework Deal For Possible Shanghai Suyuan Information Technology Acq
   - [japan] Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms
+  - [korea] Apple deve pagar 30% a mais à Samsung por DRAM: entenda o motivo
   - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [japan] Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)
   - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027
   - [china] China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk
   - [korea] South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion
-  - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year
-  - [china] Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T14:33:13+00:00",
+      "published_utc": "2026-12-30T14:42:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
