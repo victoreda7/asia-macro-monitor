@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T02:03:06.600973+00:00
+Última coleta: 2026-12-30T02:12:51.197784+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1073
-  🇨🇳 China          983
+  🇨🇳 China          982
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  655
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
   - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
   - [japan] Yen Nears Previous Intervention Zone — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY211.5 BLN VIA O/N REVERSE REPO WEDS
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [china] The central bank launched a 211.5 billion yuan reverse repurchase operation, with a net investment of 108.5 bi
   - [japan] Japan food price hikes to triple in early 2027
   - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
+  - [china] Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
   - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
@@ -35,9 +37,9 @@ Total: 3000 manchetes
   - [japan] "Looking for a new home with two women and a cat" The contents of the "ideal home" they acquired by renovating
   - [korea] Key facts: SK hynix reports 104.6T won revenue, 83.3T won profit; starts HBM4E production
   - [china] Soybeans rally as Chinese demand eases fears of trade tensions
-  - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
   - [china] To protect liquidity during the New Year, the central bank launched a 200 billion yuan seven-day reverse repur
   - [korea] Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised
+  - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
   - [china] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
   - [japan] Japanese paper industry fears steel sector's fate as China imports surge
   - [korea] SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China makes progress in recording, review of fiscal and budgetary matters
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
   - [china] China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million
-  - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
-  - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T02:03:07+00:00",
+      "published_utc": "2026-12-30T02:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
