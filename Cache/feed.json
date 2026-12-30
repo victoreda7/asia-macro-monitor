@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T17:32:59.966058+00:00",
- "collected_at_utc": "2026-12-30T17:32:59.966058+00:00",
+ "generated_at_utc": "2026-12-30T17:42:50.558861+00:00",
+ "collected_at_utc": "2026-12-30T17:42:50.558861+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1067,
-  "china": 981,
-  "taiwan": 292,
+  "china": 982,
+  "taiwan": 291,
   "korea": 660
  },
- "elapsed_s": 41.7,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "HTTP 502",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-30T17:09:11+00:00"
+   "newest": "2026-12-30T17:31:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T17:06:17+00:00"
+   "newest": "2026-12-30T17:24:37+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T16:58:19+00:00"
+   "newest": "2026-12-30T17:36:05+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:11:23+00:00"
+   "newest": "2026-12-30T15:13:29+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1389
+  "ked_global": 1390
  },
  "items": [
   {
@@ -1199,6 +1199,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5e3d7123f959d5b8"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Google could match Nvidia's AI chip output in 2027",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjljemh1S0c4UThrTGxsYWo4RWZmcWl6amtTUV9SQWNPQ2F0SjZldE43VkVGdWlEUVB3SVVDUnVqUlQ5WUpTVnpMbHFPb05BNFpYS2FvOXp5TV9yM1lZaGNSUTB4RDdla0hVYTdvcjRWRGQtTDdUeFhaYWZhQzFjZ0FoQjB2MTBTai1yUTc2NzM2dw?oc=5",
+   "published_utc": "2026-12-30T08:06:08+00:00",
+   "title_original": "Google could match Nvidia's AI chip output in 2027",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "390208d5eec75078"
   },
   {
    "source_id": "investing_fx",
@@ -5519,6 +5536,23 @@
   {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
+   "title_en": "China’s central bank warns investors over ‘irrational’ bond trading as yields hit new low",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV056V3NqM1hWZ1I2SFlNaDVFUWVIVW1jWXVGUTZGWEJYMk5Ob2g4dnlEektWLW1zMWJHZXY5VV9ZUk9kUURMZUNValpTRDlDNFVUOEVGZklxUFRMZDYxSW9qd0poeERmME5kN1BZQ1FDb1BWbk1DdGFCSE42OVloMkFQVkRScHpnNFFzRUMyd2FlbHR4SFd1bWVNV2NDUTVWMjdoU0ZXR2s0bXRJemFFTWpFYlE2ZEx6WGdubnlmTGJ5R3lfMUNabUpZbUpXUDk2QTBxQ0VtUTRMUQ?oc=5",
+   "published_utc": "2026-12-28T06:47:40+00:00",
+   "title_original": "China’s central bank warns investors over ‘irrational’ bond trading as yields hit new low",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c3a65feeb9ecdca6"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
    "title_en": "China’s central bank warns investors over ‘irrational’ bond trading",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV056V3NqM1hWZ1I2SFlNaDVFUWVIVW1jWXVGUTZGWEJYMk5Ob2g4dnlEektWLW1zMWJHZXY5VV9ZUk9kUURMZUNValpTRDlDNFVUOEVGZklxUFRMZDYxSW9qd0poeERmME5kN1BZQ1FDb1BWbk1DdGFCSE42OVloMkFQVkRScHpnNFFzRUMyd2FlbHR4SFd1bWVNV2NDUTVWMjdoU0ZXR2s0bXRJemFFTWpFYlE2ZEx6WGdubnlmTGJ5R3lfMUNabUpZbUpXUDk2QTBxQ0VtUTRMUdIB2gFBVV95cUxNOXFUM1BTMkMxbTJTQ1RSOVBlTjVDcWhMMU14cVpZZFlGTW9lLVFvdjA1VU5Da29HSEQ3ZWttRjVfVkgzVGVEWjY2M3kzMzcyUnZ2Tm9LRzlGSVBGLXBpMVExWEJYajZIdjRNT2puN2dacE9fTWRlQUIzSHloTHpjRzh5alJTR2RLVUZ6d2JtODVWVkxlenVJMlU4UWc4UkRUR0J3eTlUeHQ4ZEcxSkljSk5SblFRNzlvWHNneTJGT1VaaDYxaXNIZkpQVDYyOGg5cm5jSU4xZmFMdw?oc=5",
    "published_utc": "2026-12-28T06:47:40+00:00",
@@ -7905,6 +7939,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d71649d9a0c8de45"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "OBC 뉴스",
+   "title_en": "Bank of Korea, inflation will remain above 2% next year... Base interest rate expected to reach 3.75%",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoQVh1WFJSVGJDdnpyZ1hoWUN3WkhGWEptUW5iRjJTYmtwWDhad3I3cy05bXB0UmlKdmFrdzhHc3o1dmhMR2ppdlhqTEFRS242Q2JvSHdJd3hRWXRieWNfa3NJd1pITWZUR0E?oc=5",
+   "published_utc": "2026-12-27T03:31:51+00:00",
+   "title_original": "한은, 내년에도 물가 2% 웃돈다…기준금리 3.75% 전망까지",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f773bc7698e8a02f"
   },
   {
    "source_id": "gn_kr_bok",
@@ -12497,10 +12549,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
-   "published_utc": "2026-12-24T13:43:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12511,7 +12563,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01e70fc5ac34ebf8"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52036,59 +52088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "309003ad0b32ea86"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "ADB raises 2026 growth forecast for S. Korea to 3.8%",
-   "url": "https://www.koreaherald.com/article/10963614",
-   "published_utc": "2026-12-09T01:15:46+00:00",
-   "title_original": "ADB raises 2026 growth forecast for S. Korea to 3.8%",
-   "region": "korea",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e50735e000027882"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2xOc3ZkcnhQUFM5RklCSFI5bm5hLTBlMktON2ZEbVJXb3dja3NtQm45akRNRkMyd20tRWdtTWkyeTFfVXNVcmhIY0RfM1JidUtQMnRQdVN0NmlsaUFXQkhWb2RlbUNwU3k1OGRYaU9QbUgxTlA3STJ5THc5dTNrb25xOElHV1psclBKZms5RlZpMTZLOENNbzhGWHk?oc=5",
-   "published_utc": "2026-12-09T01:10:26+00:00",
-   "title_original": "LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "29cfbe6253fecc10"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Synopsys enters fiscal 2027 with record backlog as chip IP margins recover",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2IyaHVTNFNSRDRmemdHZmVmYVFXZXJFVmNmMEVUdXdyQWFxZ29xZ3JNVk0xMy1HTTgtOGp2ZldGdjRMNmlVZnA3WFA2QnZfSHdCbVB5SXJObkRmRkNYYm1CbmpGLWRXTkR3QVAxNVk3UEFDUzN2czlxbElJa1daVWk4bFlXbE9ocTBJTWpB?oc=5",
-   "published_utc": "2026-12-09T00:58:00+00:00",
-   "title_original": "Synopsys enters fiscal 2027 with record backlog as chip IP margins recover",
-   "region": "taiwan",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79087e301223a55a"
   },
   {
    "source_id": "manual_ia",
