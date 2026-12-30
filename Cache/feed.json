@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T21:13:08.796431+00:00",
- "collected_at_utc": "2026-12-30T21:13:08.796431+00:00",
+ "generated_at_utc": "2026-12-30T21:22:51.813526+00:00",
+ "collected_at_utc": "2026-12-30T21:22:51.813526+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
+  "japan": 1072,
   "china": 977,
   "taiwan": 291,
-  "korea": 661
+  "korea": 660
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -75,7 +59,7 @@
    "ok": true,
    "count": 210,
    "error": "",
-   "newest": "2026-12-30T18:43:56+00:00"
+   "newest": "2026-12-30T21:14:13+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T21:11:02+00:00"
+   "newest": "2026-12-30T21:22:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T20:54:38+00:00"
+   "newest": "2026-12-30T21:06:34+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-29T21:42:03+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 56,
+   "error": "",
+   "newest": "2026-12-30T10:47:48+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 58,
+   "error": "",
+   "newest": "2026-12-30T20:24:00+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T01:42:55+00:00"
+   "newest": "2026-12-30T03:05:44+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T21:12:20+00:00"
+   "newest": "2026-12-30T21:21:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:09:25+00:00"
+   "newest": "2026-12-30T06:10:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-31T06:01:00+09:00"
+   "newest": "2026-12-31T06:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,11 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1412,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 1413
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "``Countries where you can travel cheaply and comfortably even with a weak yen'' A 50-year-old woman visited two countries recommended by AI - There was a reason for the ``good value'' | Life | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968366?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-30T21:15:00+00:00",
+   "title_original": "｢円安でも安く快適に旅できる国｣50歳女性がAIのお勧めで訪ねた2つの国のリアル―｢お得｣には訳があった | ライフ | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "238973c5344b7bd9"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -627,6 +642,23 @@
    "id": "f558ecdd3aa7ef6b"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "(China Economic Roundtable) China to tap consumption, investment to boost domestic demand",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54WXdxMHVTNHFkSDN1d29jNUczNUdNVzNGVXdWaDc3RFVrWTRGanlwWGRHaXE3QU44cmN0QUVlM3QzRnRvZXNoVjhUOGFqRlJHLTR0TlZBSUFwWTlDcDVEV0ZLcE43TFlEVEFJSlZlSkgxamdjay1qUGlGcDI?oc=5",
+   "published_utc": "2026-12-30T14:44:30+00:00",
+   "title_original": "(China Economic Roundtable) China to tap consumption, investment to boost domestic demand",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b5d3ba670fc30146"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update",
@@ -727,23 +759,6 @@
    "live_wire": false,
    "manual": false,
    "id": "20872e364cbe3eff"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "(China Economic Roundtable) China to tap consumption, investment to boost domestic demand",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wRXV1QTFEenNhbFozVG45a0k3YUhkdVlfcVZUTWVWdVE4RTJvd2VzdDd2WGNTUmtRUFVMTm5jeUNBOGt0UUlUaGoycTZaNE1WWXhXLVlaM3Z3RlJUT0FwX2lLc0tvU3VKSVdLTkxiSEZvNWtBdHVqSWJ5dVY?oc=5",
-   "published_utc": "2026-12-30T13:13:30+00:00",
-   "title_original": "(China Economic Roundtable) China to tap consumption, investment to boost domestic demand",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cdde4942c7a9a642"
   },
   {
    "source_id": "investing_econ",
@@ -1928,7 +1943,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sOGdPNDFkTDVuRmotTHVQWDlGZHJrWW9CMkNZbm13eVNXUHB2d1JiaEdQX0p0V0diU3hJWWRUQkw4MDRjODJpYTBQc01JR0hNODlPQ1hHR0tpVUNaMEVUS1BUdXpKbGRI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oc3NuTTNzcFRhUmhtUFVNWEZwZnZFaElaa29RZ3RKVmFaUHJrVTc2MUV3RGFTVDd3TTFYZFZKUjl6QTNsR2twc2VDNVJ2QVBZeVNUdjZQRExZRE5oMlZ2WGFfaEQ?oc=5",
    "published_utc": "2026-12-30T01:42:55+00:00",
    "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
    "region": "china",
@@ -1940,7 +1955,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "29337587d3c9802a"
+   "id": "39d8defc3be06e2f"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12657,9 +12672,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "中国新闻网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QQWpKdXlscXhFRWxJa0ZoQmhMV2JuZFpSeUdWOWxqWjh2cHAxU09NTy1DRG10WVJtWXIxX25ydU5UT2lmdGVhaGZWaHJrV0kwSl9xM1ZGdnY1bHZ0QWFPSV90N19aRVp5?oc=5",
    "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
@@ -12671,7 +12686,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53079260b94fdeb6"
+   "id": "06835aa8bbdbae8c"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -13270,24 +13285,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
-   "published_utc": "2026-12-24T09:31:47+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f547044cbbb3568c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: A 200 billion yuan MLF operation will be carried out on December 25 with a term of 1 year",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWU5OelFGbjUwcmlXQm1qVUluT3ItcHVtR05QWTQ2Zmt6Njl0VzlZRmQ0OEw3MHE4S1V4b2p6eHp2aGV3djdIaHR2aWdmSW5qN3M4Y2ZMMmtZZ29CNVAwNQ?oc=5",
@@ -13320,6 +13317,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EWDJLV3lpaGtxemhlREhCTTMxTmd1czlPbGpKeVc3a01pRWpXdGFCYzY5RFN0bnk0QmtCZmVDOE4tMHM3MS1KYUJPejJOYnFOb1M0b1RxT05hb0lVeGd5UEQ2NVI4dktTSEw3WnBHZC1Vdw?oc=5",
+   "published_utc": "2026-12-24T09:26:00+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c5e1fd5f5538ee1"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52071,23 +52086,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d56bebfabc6e2076"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUFDV0NTcnJMQVRSUm1IQmtoOFo4M19MUjBlV2Fxdi1uakF3X0h4Zk9GMUNtX25Hdks1WHVLWnMzYVhUdVk0X1pKVzBWRExwM0IwZVc5M1UyNVRfbVlNSDVaMWpYbk5LQ3hRcW1yZWRqYVFDc1lXRzV6YWhOSWdxZnBVeVFLTWVLTmZqMWdfUm51d0dLZHpyRlB5SzllcjNWYzREaS00cTEtSEVxa2liUVJfUGg?oc=5",
-   "published_utc": "2026-12-09T01:35:00+00:00",
-   "title_original": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9c6d584d55d3ed21"
   },
   {
    "source_id": "manual_ia",
