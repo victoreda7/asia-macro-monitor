@@ -7,27 +7,30 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T07:12:51.686121+00:00
+Última coleta: 2026-12-30T07:23:07.649458+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          980
+  🇯🇵 Japão          1074
+  🇨🇳 China          978
   🇹🇼 Taiwan         288
-  🇰🇷 Coreia do Sul  659
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year
+  - [china] Year in Review: China’s Clean-Energy Giants Go Beyond Exports
+  - [japan] Japan's Nikkei completes 20% annual surge as yen, JGBs tumble
   - [china] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Cur
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters
   - [korea] Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk
   - [taiwan] Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland
+  - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [china] China's GDP growth to decelerate to 4.4% in 2027, economists say
   - [china] BYD and Chinese EV stocks rally on Beijing's new subsidies
   - [china] Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report
   - [japan] Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble
   - [korea] Samsung, SK hynix chiefs dominate Korean executives' stock awards
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
-  - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [korea] Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill
   - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Nears Previous Intervention Zone — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY211.5 BLN VIA O/N REVERSE REPO WEDS
   - [china] China's yuan guidance fix breaches key threshold for first time since 2022
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6998 WEDS VS 6.7002
-  - [china] The central bank launched a 211.5 billion yuan reverse repurchase operation, with a net investment of 108.5 bi
-  - [japan] Japan food price hikes to triple in early 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T07:12:52+00:00",
+      "published_utc": "2026-12-30T07:23:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

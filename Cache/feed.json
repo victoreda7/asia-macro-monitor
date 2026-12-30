@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T07:12:51.686121+00:00",
- "collected_at_utc": "2026-12-30T07:12:51.686121+00:00",
+ "generated_at_utc": "2026-12-30T07:23:07.649458+00:00",
+ "collected_at_utc": "2026-12-30T07:23:07.649458+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1073,
-  "china": 980,
+  "japan": 1074,
+  "china": 978,
   "taiwan": 288,
-  "korea": 659
+  "korea": 660
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 51.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T05:55:00+00:00"
+   "newest": "2026-12-30T06:22:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T04:12:00+00:00"
+   "newest": "2026-12-30T07:14:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 210,
    "error": "",
-   "newest": "2026-12-30T05:31:01+00:00"
+   "newest": "2026-12-30T05:39:33+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T07:04:36+00:00"
+   "newest": "2026-12-30T07:15:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T06:48:22+00:00"
+   "newest": "2026-12-30T07:12:18+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T06:32:37+00:00"
+   "newest": "2026-12-30T07:14:07+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T07:11:53+00:00"
+   "newest": "2026-12-30T07:20:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T02:32:37+00:00"
+   "newest": "2026-12-30T07:12:13+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1326
+  "ked_global": 1327
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year",
+   "url": "https://www.koreaherald.com/article/10984416",
+   "published_utc": "2026-12-30T07:14:07+00:00",
+   "title_original": "Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "30fa764295a3673b"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Year in Review: China’s Clean-Energy Giants Go Beyond Exports",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3VrdHRrbEJmZllNd2NXUm5SOC1pN2l6WFA0eUU1SjJsRndwcHEyQmxJZVREc2JDWUJsOEd5ZU9CSHFGS1pITWN1Q1VsakhNbXNPQzhWMHdVQThYOTMyOGlQWXJrSVVmTzNqWmpBdmcwOGZWbnNFWEgxcnFMNFJMMkRQZGNYRlBYMEtZemVwS3NvcTZ4b3p6QldyaGRDM2JSTFpwR2VyNGVPYmtRT2JEUHJaLVA?oc=5",
+   "published_utc": "2026-12-30T07:14:00+00:00",
+   "title_original": "Year in Review: China’s Clean-Energy Giants Go Beyond Exports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8607ddfeb853c66f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Nikkei completes 20% annual surge as yen, JGBs tumble",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48505J:0-japan-s-nikkei-completes-20-annual-surge-as-yen-jgbs-tumble/",
+   "published_utc": "2026-12-30T07:10:38+00:00",
+   "title_original": "Japan's Nikkei completes 20% annual surge as yen, JGBs tumble",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c7286c78d38b5834"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
@@ -414,6 +466,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d0a1a4537b7ef5d5"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmVaYWdlTlBwTUE3SFZ2ei02aUFmTmlYam54RmdRN1dfRXZUOEdwNVhwc0E5RmNXT0JxNWUtcjNiVURZN0h5RHRya0VqUTRZNkZ3eDNPMXFERGUzLVlMZW55YnpfN0NqeEdiMmpyQjBwcWxzV3dreVhtd200TWtZbjdEUFlyOWFlcF9RUkJRTGxEeURqREFrZnBaZk1EUkFoMVNVX0sxZlEwRy1k?oc=5",
+   "published_utc": "2026-12-30T06:22:00+00:00",
+   "title_original": "JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "46c89a94b465586f"
   },
   {
    "source_id": "nikkei_asia",
@@ -517,23 +586,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2669ebe42692b9ea"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmVaYWdlTlBwTUE3SFZ2ei02aUFmTmlYam54RmdRN1dfRXZUOEdwNVhwc0E5RmNXT0JxNWUtcjNiVURZN0h5RHRya0VqUTRZNkZ3eDNPMXFERGUzLVlMZW55YnpfN0NqeEdiMmpyQjBwcWxzV3dreVhtd200TWtZbjdEUFlyOWFlcF9RUkJRTGxEeURqREFrZnBaZk1EUkFoMVNVX0sxZlEwRy1k?oc=5",
-   "published_utc": "2026-12-30T05:37:00+00:00",
-   "title_original": "JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "46c89a94b465586f"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2190,7 +2242,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2201,7 +2253,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bed0f66a5b6652f7"
+   "id": "8e63950a433bbab9"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -52041,57 +52093,6 @@
    "live_wire": true,
    "manual": false,
    "id": "37a8a1060ed4a666"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP",
-   "url": "https://www.investing.com/news/pro/doj-indicts-chinese-exec-over-nvidia-chip-smuggling-to-china--ap-432SI-5074242",
-   "published_utc": "2026-12-08T16:12:02+00:00",
-   "title_original": "DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9f13ecc06bf757bd"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
-   "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales-5072248",
-   "published_utc": "2026-12-08T15:30:41+00:00",
-   "title_original": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "adf05b0efbfcd54d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Business Line",
-   "title_en": "India allows refiners to use China, Hong Kong vessels to import oil, gas",
-   "url": "https://www.tradingview.com/news/moodys:ec6cd8c3c0f6e:0-india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/",
-   "published_utc": "2026-12-08T15:21:00+00:00",
-   "title_original": "India allows refiners to use China, Hong Kong vessels to import oil, gas",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6565c141c5f94302"
   },
   {
    "source_id": "manual_ia",
