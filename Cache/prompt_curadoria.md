@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T22:02:52.688318+00:00
+Última coleta: 2026-12-30T22:12:52.730739+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          976
-  🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  660
+  🇯🇵 Japão          1071
+  🇨🇳 China          975
+  🇹🇼 Taiwan         293
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia
+  - [korea] ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
+  - [korea] SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?
   - [japan] ``Countries where you can travel cheaply and comfortably even with a weak yen'' A 50-year-old woman visited tw
   - [japan] Is there a fear of accelerating price increases? Behind the scenes of the record-high 151 trillion yen budget 
   - [korea] North Korea Leader Kim Jong Un To Russia's Putin: Positive Development Of Relation And Expanding It Into New S
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix to buy DUV scanners from ASML for €6.53 billion
   - [taiwan] Mainland Affairs Council: The proportion of ECFA early-harvest goods in Taiwan’s exports to the mainland dropp
   - [korea] SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML
-  - [china] China Ecological Land Management Enters Framework Deal For Possible Shanghai Suyuan Information Technology Acq
-  - [japan] Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms
-  - [korea] Apple deve pagar 30% a mais à Samsung por DRAM: entenda o motivo
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T22:02:53+00:00",
+      "published_utc": "2026-12-30T22:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
