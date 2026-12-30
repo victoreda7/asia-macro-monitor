@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T10:32:50.085562+00:00",
- "collected_at_utc": "2026-12-30T10:32:50.085562+00:00",
+ "generated_at_utc": "2026-12-30T10:42:50.424758+00:00",
+ "collected_at_utc": "2026-12-30T10:42:50.424758+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
-  "china": 973,
+  "japan": 1071,
+  "china": 974,
   "taiwan": 290,
   "korea": 665
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-30T10:12:20+00:00"
+   "newest": "2026-12-30T10:32:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T09:42:19+00:00"
+   "newest": "2026-12-30T10:31:00+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T10:12:07+00:00"
+   "newest": "2026-12-30T10:32:09+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-28T18:00:00+09:00"
+   "newest": "2026-12-30T15:30:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:49:03+00:00"
+   "newest": "2026-12-30T10:28:09+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T10:31:14+00:00"
+   "newest": "2026-12-30T10:41:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1346
+  "ked_global": 1347
  },
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
+   "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
+   "published_utc": "2026-12-30T10:31:00+00:00",
+   "title_original": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7214f1878fafbcd7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,23 +379,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9794c92b7697457a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48505L:0-dollar-climbs-hovers-near-22-month-high-ahead-of-fed-minutes-yen-firms/",
-   "published_utc": "2026-12-30T10:25:21+00:00",
-   "title_original": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "408928279a7bf356"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -966,23 +966,6 @@
    "id": "5ce7c605c29247bb"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
-   "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
-   "published_utc": "2026-12-30T05:42:36+00:00",
-   "title_original": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2669ebe42692b9ea"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill",
@@ -1307,6 +1290,23 @@
    "live_wire": true,
    "manual": false,
    "id": "890ea87d5c4ae8ea"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Exclusive | Fake exam papers for universities in Hong Kong pitched online for 1,500 yuan",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVhOcnZHdzNkTjJINW9UaGRiS1RQSXF4OFNpbWtjcXdGWkVyYXlGOENScExqS0x4dDc0cmVpVmwxWkhOTm9zcVVQYWstV0tBbHBUSjY1alJUTGxEcEVZVS1ad1p6SXlZYmd3bjhVRG5CQlU3VXhXMjZPRW9QNjFTd1RlaVI3NGFSZXF5aWg4aDBhN2l2ajlubWxpQlp6RkJQb3FEQkNHLWVZdzFweDV5MEU4UmVDcWttVmdpNGlXWVZQU3l3TEHSAcYBQVVfeXFMTkxYRy0xSEx2MEdpalBpd0JISnAxVFdfTVNkU29oMnNIQUVUZkdCS1BFdHczRmZ3YnNqZnhoSHVPM1dESUtmVzU4WTJZOW8xVGZ6eGVUWDlvS3JmTEQ1a3F0MWk2SFVZUXRNZ2liWndIYm9abmZGU2lwNnphTTV2aW4zWjh6MEt5WDQ4bUxQNi1TdzZpYzdkOXBFdDlEc0NPVmR4Rnd3UDVWQmZhcmNLWE9BVWxwNU9acjdBYWFhMXhGNWZzcjBB?oc=5",
+   "published_utc": "2026-12-30T02:17:14+00:00",
+   "title_original": "Exclusive | Fake exam papers for universities in Hong Kong pitched online for 1,500 yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a8911d2a00f8d295"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -2586,7 +2586,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2597,7 +2597,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8e63950a433bbab9"
+   "id": "bed0f66a5b6652f7"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8659,8 +8659,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -8673,7 +8673,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -8694,8 +8694,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -8708,7 +8708,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9029,8 +9029,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9045,7 +9045,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9169,8 +9169,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9184,7 +9184,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9488,8 +9488,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9503,7 +9503,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9540,8 +9540,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9555,7 +9555,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11436,8 +11436,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11451,7 +11451,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -40192,23 +40192,6 @@
    "id": "aecf326bf16ee6e8"
   },
   {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK purchases 350 kg of domestically produced gold for 1st time",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9id2Q3MW16cDBTSHhEQUxKTzg4UDVxT3I1eVhnVXB1V2t3dXk0ZkVUU2hDTnVOSWtwdEt1RTEyZUdQLUlCV0pkTUhSck50TTYxTDd6Zm9Mb0hPdw?oc=5",
-   "published_utc": "2026-12-14T09:00:11+00:00",
-   "title_original": "BOK purchases 350 kg of domestically produced gold for 1st time",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "28e2d0f7f6a585ef"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Japan’s Takaichi pushes through controversial food tax cut",
@@ -40434,6 +40417,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7bf4886766658982"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK purchases 350 kg of domestically produced gold for 1st time",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9id2Q3MW16cDBTSHhEQUxKTzg4UDVxT3I1eVhnVXB1V2t3dXk0ZkVUU2hDTnVOSWtwdEt1RTEyZUdQLUlCV0pkTUhSck50TTYxTDd6Zm9Mb0hPdw?oc=5",
+   "published_utc": "2026-12-14T08:00:00+00:00",
+   "title_original": "BOK purchases 350 kg of domestically produced gold for 1st time",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "28e2d0f7f6a585ef"
   },
   {
    "source_id": "gn_jp_investing",
