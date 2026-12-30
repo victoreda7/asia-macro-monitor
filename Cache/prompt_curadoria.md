@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T14:52:48.972703+00:00
+Última coleta: 2026-12-30T15:02:50.450477+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          976
+  🇯🇵 Japão          1069
+  🇨🇳 China          977
   🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  663
 
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [japan] Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update
   - [china] YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations
   - [korea] Apple agrees to pay Samsung 30% more for mobile memory chips: report
+  - [china] China Issues New Rules to Curb Food Delivery Subsidy Competition
   - [japan] Record number of re-imported cars Improved quality
   - [china] (China Economic Roundtable) China to tap consumption, investment to boost domestic demand
   - [japan] Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
   - [taiwan] Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027
   - [china] China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk
-  - [korea] South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T14:52:49+00:00",
+      "published_utc": "2026-12-30T15:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
