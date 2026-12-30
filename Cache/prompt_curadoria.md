@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T01:22:53.017768+00:00
+Última coleta: 2026-12-30T01:37:06.541045+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1075
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan food price hikes to triple in early 2027
+  - [china] China's yuan guidance fix breaches key threshold for first time since 2022
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
   - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank issued both long and short tools to protect funds and stabilize the new year.
   - [china] UK parliament to snub Chinese premier during visit
   - [japan] Interest rate hike? Is the yen weak? [Mr. Daisuke Karakama] | Business | Toyo Keizai Online
-  - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
-  - [china] China manterá política de comércio de bens de consumo em 2027, diz órgão estatal de planejamento
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T01:22:53+00:00",
+      "published_utc": "2026-12-30T01:37:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
