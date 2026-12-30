@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T22:22:51.066725+00:00",
- "collected_at_utc": "2026-12-30T22:22:51.066725+00:00",
+ "generated_at_utc": "2026-12-30T22:32:52.580361+00:00",
+ "collected_at_utc": "2026-12-30T22:32:52.580361+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 294,
   "korea": 661
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T22:18:02+00:00"
+   "newest": "2026-12-30T22:28:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T22:21:00+00:00"
+   "newest": "2026-12-30T22:28:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1419
+  "ked_global": 1420
  },
  "items": [
   {
@@ -1770,6 +1770,24 @@
    "id": "13f4a9237de42326"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Sb0NjY200eVJpc2lRdGF5S0JBV2dIRWFBSUczNlZPendPbkRVX3hKRHYwVzh2ZG16elBKS0gwbnZiRjlfcEw3ZFp3cjZybVpfbGtWWG1JZVE4QWdZYmMwUmQ3WXN5dw?oc=5",
+   "published_utc": "2026-12-30T03:05:44+00:00",
+   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "20bf208884b01fce"
+  },
+  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
@@ -1938,24 +1956,6 @@
    "live_wire": false,
    "manual": false,
    "id": "663d7d0a00c7bdff"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oc3NuTTNzcFRhUmhtUFVNWEZwZnZFaElaa29RZ3RKVmFaUHJrVTc2MUV3RGFTVDd3TTFYZFZKUjl6QTNsR2twc2VDNVJ2QVBZeVNUdjZQRExZRE5oMlZ2WGFfaEQ?oc=5",
-   "published_utc": "2026-12-30T01:42:55+00:00",
-   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "39d8defc3be06e2f"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -9294,8 +9294,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -9308,7 +9308,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -9329,8 +9329,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9343,7 +9343,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9664,8 +9664,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9680,7 +9680,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9804,8 +9804,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9819,7 +9819,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -10123,8 +10123,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -10138,7 +10138,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10175,8 +10175,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -10190,7 +10190,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11881,24 +11881,6 @@
    "id": "f6ec845db081193f"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oeE90VWtVcDVRSTBxbHY2UllLTWNreWo5LXVTaFM3NmVuclBLMXBycEhDQldtQ095bk5TOGI3WjZ2LTkyMzZHZjVqSmpYVjBkV2dwNVkwbHl0VDc2eE9IZkhja2VyZw?oc=5",
-   "published_utc": "2026-12-24T23:15:14+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b7b1004e84c1ab4"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ",
@@ -12089,8 +12071,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -12104,7 +12086,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13370,6 +13352,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EWDJLV3lpaGtxemhlREhCTTMxTmd1czlPbGpKeVc3a01pRWpXdGFCYzY5RFN0bnk0QmtCZmVDOE4tMHM3MS1KYUJPejJOYnFOb1M0b1RxT05hb0lVeGd5UEQ2NVI4dktTSEw3WnBHZC1Vdw?oc=5",
+   "published_utc": "2026-12-24T09:26:00+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c5e1fd5f5538ee1"
   },
   {
    "source_id": "gn_jp_kyodo",
