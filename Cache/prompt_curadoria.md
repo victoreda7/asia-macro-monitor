@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T03:42:50.392615+00:00
+Última coleta: 2026-12-30T03:52:50.796485+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1071
   🇨🇳 China          984
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  655
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
   - [taiwan] Taiwan's high-end PCB shipments, prices rise as AI demand grows
   - [japan] Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Loo
+  - [korea] (2nd LD) Industrial output rebounds in Nov.; retail sales, facility investment down
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
   - [korea] “If the Bank of Korea further increases the base interest rate, the interest burden will increase to 13 trilli
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The reason why the interest rate market is quiet despite the expansion of the national debt...The déjà vu-like
   - [japan] Why is the food consumption tax set at 1% instead of "zero"? Behind the scenes of Prime Minister Takaichi's ha
   - [taiwan] TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full
-  - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T03:42:50+00:00",
+      "published_utc": "2026-12-30T03:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
