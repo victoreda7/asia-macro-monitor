@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T06:52:52.656032+00:00
+Última coleta: 2026-12-30T07:02:49.672953+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [japan] Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble
   - [korea] Samsung, SK hynix chiefs dominate Korean executives' stock awards
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
+  - [japan] JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention
   - [korea] Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill
   - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
@@ -38,6 +39,7 @@ Total: 3000 manchetes
   - [korea] [Top 10 news] Chip boom ushers in $1 trillion export era
   - [china] China's yuan hits 3-week high as central bank fixing breaches key threshold
   - [korea] Korea Western Power (KOWEPO) President Lee Jung-bok: “Not a Single Person Should Be Outside the Bounds of Safe
+  - [china] China offers first-time EV buyers 12% subsidy to revive slowing car market
   - [japan] [Japanese stocks in 2027] Mr. Musha declares! The AI ​​bubble ``collapse theory'' is a ``lie'' / KIOXIA will `
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
   - [japan] Dollar's Gains Vs Yen Has Been Capped This Year — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan food price hikes to triple in early 2027
   - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
   - [china] Central Bank: On December 30, it launched a 211.5 billion yuan overnight reverse repurchase operation_Stock Ma
-  - [china] Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts
-  - [japan] How Japan got 10 times more of a key rare earth than China says it exported
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T06:52:53+00:00",
+      "published_utc": "2026-12-30T07:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
