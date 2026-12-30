@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T04:42:49.098930+00:00",
- "collected_at_utc": "2026-12-30T04:42:49.098930+00:00",
+ "generated_at_utc": "2026-12-30T04:52:51.026870+00:00",
+ "collected_at_utc": "2026-12-30T04:52:51.026870+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
-  "china": 982,
+  "japan": 1072,
+  "china": 981,
   "taiwan": 289,
   "korea": 658
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-30T01:36:40+00:00"
+   "newest": "2026-12-30T04:32:01+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T04:30:20+00:00"
+   "newest": "2026-12-30T04:42:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T17:34:49+00:00"
+   "newest": "2026-12-30T04:38:05+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T02:36:18+00:00"
+   "newest": "2026-12-30T02:47:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:39:32+00:00"
+   "newest": "2026-12-30T03:47:25+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:53:02+00:00"
+   "newest": "2026-12-30T02:17:14+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T04:41:32+00:00"
+   "newest": "2026-12-30T04:44:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1311
+  "ked_global": 1312
  },
  "items": [
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHRjbHNBOWlnVnJaNmx3ODA0M0YtMndaQktQM1RSenkwTVZEZXRTY2NjNVcwR1FWQ0JYUVpMdEJPTlhVZTNyaTZnOWcwTUNDSW9mbmRWUnlNUzNwVXQ2QlAzMnA3b1pER3BUeHFlVUpMM2NGN2Z6aGlVVVYtZGpsRDNQR2ttZlNNeHNQVXBodGVVN2RDZUNzYlNEV3JnX1RCWllWazZLc3hFWXUyN1psNTNJRVNrRlVPcUtkRHRXVE4?oc=5",
+   "published_utc": "2026-12-30T04:38:05+00:00",
+   "title_original": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a9e5b23c0195ba47"
+  },
   {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
@@ -534,6 +551,23 @@
    "live_wire": true,
    "manual": false,
    "id": "890ea87d5c4ae8ea"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Exclusive | Fake Hong Kong university exam papers being sold online for 1,500 yuan",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVhOcnZHdzNkTjJINW9UaGRiS1RQSXF4OFNpbWtjcXdGWkVyYXlGOENScExqS0x4dDc0cmVpVmwxWkhOTm9zcVVQYWstV0tBbHBUSjY1alJUTGxEcEVZVS1ad1p6SXlZYmd3bjhVRG5CQlU3VXhXMjZPRW9QNjFTd1RlaVI3NGFSZXF5aWg4aDBhN2l2ajlubWxpQlp6RkJQb3FEQkNHLWVZdzFweDV5MEU4UmVDcWttVmdpNGlXWVZQU3l3TEHSAcYBQVVfeXFMTkxYRy0xSEx2MEdpalBpd0JISnAxVFdfTVNkU29oMnNIQUVUZkdCS1BFdHczRmZ3YnNqZnhoSHVPM1dESUtmVzU4WTJZOW8xVGZ6eGVUWDlvS3JmTEQ1a3F0MWk2SFVZUXRNZ2liWndIYm9abmZGU2lwNnphTTV2aW4zWjh6MEt5WDQ4bUxQNi1TdzZpYzdkOXBFdDlEc0NPVmR4Rnd3UDVWQmZhcmNLWE9BVWxwNU9acjdBYWFhMXhGNWZzcjBB?oc=5",
+   "published_utc": "2026-12-30T02:17:14+00:00",
+   "title_original": "Exclusive | Fake Hong Kong university exam papers being sold online for 1,500 yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c679fed52f998a37"
   },
   {
    "source_id": "korea_herald_biz",
@@ -7852,8 +7886,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -7866,7 +7900,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -7887,8 +7921,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -7901,7 +7935,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -8222,8 +8256,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -8238,7 +8272,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8362,8 +8396,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -8377,7 +8411,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -8681,8 +8715,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -8696,7 +8730,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -8733,8 +8767,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -8748,7 +8782,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -10629,8 +10663,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -10644,7 +10678,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52062,40 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d14b2630f37722fa"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's imports from Russia gain pace in November, exports slow",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjItRDRfT0Z4R082bnVDU1RUaFZfbVZQMXlVYTRKeVFPWEpuNFVEM1BZQW10SUxCY2xEV2JlX3Zzb184dE9xVVJZWU5KNW1JeWRGYnNoLWhTUDdIeTNlWXIzVHhUbXN1Q0dqQlBxQV9hS1VIS2tjSTZBUmt3M3dNVUNTcHhiZF9NeWZaa3BSTjAxSTUzQmpvMjlXcG9oTUdKV29sbWdLYw?oc=5",
-   "published_utc": "2026-12-08T10:59:44+00:00",
-   "title_original": "China's imports from Russia gain pace in November, exports slow",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "81c0c4b923b83442"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "China's rare earth export volume from January to November decreased by 8.5% year-on-year, but the amount increased by 47.4% year-on-year",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZF9oRnpWY3FyRXgzM21mbHZsaW1ibmhCaW5HM0k4SkxLVUw2TklzQ0F4YTg5QWNVNzVYa3hHTVhydFA1SzRxN1ZZRFV2RFYwMVhsVGowZkxvLWthRkE?oc=5",
-   "published_utc": "2026-12-08T10:56:00+00:00",
-   "title_original": "中國1至11月稀土出口量年減8.5% 金額年增47.4%",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e40be59b98f8a650"
   },
   {
    "source_id": "manual_ia",

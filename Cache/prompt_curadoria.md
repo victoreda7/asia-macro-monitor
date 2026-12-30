@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T04:42:49.098930+00:00
+Última coleta: 2026-12-30T04:52:51.026870+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          982
+  🇯🇵 Japão          1072
+  🇨🇳 China          981
   🇹🇼 Taiwan         289
   🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year
   - [korea] S. Korea selects 10 won-yuan direct trading market makers for 2027
   - [korea] [Top 10 news] Chip boom ushers in $1 trillion export era
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China issues $6 billion in special bonds for goods trade-in funds
   - [china] Chinese chip designers CVA, XTX jump in Hong Kong trading debuts
+  - [china] Exclusive | Fake Hong Kong university exam papers being sold online for 1,500 yuan
   - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
   - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
   - [japan] Yen Nears Previous Intervention Zone — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Soybeans rally as Chinese demand eases fears of trade tensions
   - [china] To protect liquidity during the New Year, the central bank launched a 200 billion yuan seven-day reverse repur
   - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
-  - [korea] Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised
-  - [china] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T04:42:49+00:00",
+      "published_utc": "2026-12-30T04:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
