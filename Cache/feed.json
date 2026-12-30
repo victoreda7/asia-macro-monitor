@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T01:02:49.459414+00:00",
- "collected_at_utc": "2026-12-30T01:02:49.459414+00:00",
+ "generated_at_utc": "2026-12-30T01:12:52.432365+00:00",
+ "collected_at_utc": "2026-12-30T01:12:52.432365+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1075,
-  "china": 982,
-  "taiwan": 287,
+  "china": 979,
+  "taiwan": 290,
   "korea": 656
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T00:16:56+00:00"
+   "newest": "2026-12-30T00:59:32+00:00"
   },
   {
    "source_id": "ft",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-30T00:40:04+00:00"
+   "newest": "2026-12-29T22:00:17+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T00:59:33+00:00"
+   "newest": "2026-12-30T01:09:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-30T06:18:28+09:00"
+   "newest": "2026-12-30T10:08:56+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T01:01:47+00:00"
+   "newest": "2026-12-30T01:10:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T00:30:37+00:00"
+   "newest": "2026-12-30T01:03:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-30T09:45:00+09:00"
+   "newest": "2026-12-30T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1288
+  "ked_global": 1289
  },
  "items": [
   {
@@ -362,6 +362,40 @@
    "live_wire": true,
    "manual": false,
    "id": "c34343d7561a940c"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFlzX0NZdXJvdTlnU0c0T0JJbmFxdGg2TlladEdSekFBRzJfU0FaNHhNS2huZlg1TFZmRDlUMjZvbHBqWE5YMHFxbWZNdzhKTVQzTnVwRFJSdFlReTZvVkdSNVI4NXRRQUhnT3VZS05PTThOZ1E1VnBNN1A0NXZUcm4yeTI0X2hNVjIxLXo1VzNVVDZ4?oc=5",
+   "published_utc": "2026-12-30T00:59:32+00:00",
+   "title_original": "Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "589254462406a70f"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan's high-end PCB shipments, prices rise as AI demand grows",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVRzODg1ODNyTXE2Nm9JWEZQQTZMbVFhT29kUzFtS1h6MGxOSDNxWVJBVmJ3RlM0ZENhSWlmaTJmSXNreXVDYjYxejNCYTkwMmRPUEQ2elh1aW5zYWhidXFlcUVydUVNUzc4NW5XLXFhYXNpUFN1OU5kWTVvaVRZWXRUZ1FIeFF4Z2VWZVk0NjNKQQ?oc=5",
+   "published_utc": "2026-12-30T00:58:07+00:00",
+   "title_original": "Taiwan's high-end PCB shipments, prices rise as AI demand grows",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "598fecd6b025fe52"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -472,8 +506,8 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth rate is negative (Diamond Online)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmNhOFhxd08tOHJCNVRqOXd6SnUwSDYyaUwxMjJkWkF1bmlLNTFBRG9iZGdXYVY5clY0UU54NjhvQXFRaFRWSjBuQW52a0xFSWFUSkkzWEowVlN3NGRYdVJoX09MV0VScG1KdWZydWNENUcxM1Y1TDQ3THJEbURiRmlLS2RzOUpi?oc=5",
-   "published_utc": "2026-12-29T23:11:19+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFhfU0F5b3FzdlZLaDZDem5BTEtwQVpjV0k2Z2lRVFNBd3VxdmFQTE91Wm8xWVhoUGlDUWdjdFNNOVozS29mR2lNSXVPcE8yLXR2X1k2amd2b0w4YjBGZHk5ZVRGbGZENURGZjNCZjdKMHdUWktzZ05CMms2Z1htS3FsNV9EYV8z?oc=5",
+   "published_utc": "2026-12-29T23:04:37+00:00",
    "title_original": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
    "region": "japan",
    "topics": [
@@ -484,7 +518,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "701cc310e75ebd5c"
+   "id": "9447ffc809182f86"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2260,7 +2294,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
    "published_utc": "2026-12-28T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
    "region": "japan",
@@ -2271,7 +2305,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8637cab5822eebdd"
+   "id": "fb7191cc090997a2"
   },
   {
    "source_id": "scmp_business",
@@ -5041,6 +5075,23 @@
    "id": "7507dbb67b65adbd"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3pVLW03LWhMeW9Ra0h5azNNX1lXUEc0ZlpONzYzSWhrUTBRemRfeUlTS25oU1hFVFU1Slp3dnBUQVVNSG1hV0IwZlVSTHBYRmRwT2RFdDFpOFMtQkV2RVdoMnJWeGZJWXFrbGMtRGlfcWt5bXBNWDhjYTRjbWZGc3l3REQ1UVRnUG1mQ21VUGU?oc=5",
+   "published_utc": "2026-12-28T00:16:54+00:00",
+   "title_original": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4fcec17be9136376"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan member says there is a “considerable distance” from monetary tightening (Kyodo News)",
@@ -5267,7 +5318,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
    "published_utc": "2026-12-27T23:50:00+00:00",
    "title_original": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
    "region": "japan",
@@ -5279,7 +5330,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7bb61f98bdbbc163"
+   "id": "71a5d69ea1eed200"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -8325,7 +8376,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Liquidity Indicators in the JGB Markets (November)",
-   "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+   "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
    "published_utc": "2026-12-25T07:00:00+00:00",
    "title_original": "Liquidity Indicators in the JGB Markets (November)",
    "region": "japan",
@@ -8336,7 +8387,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "35d7fde43e488a7d"
+   "id": "a59a0bd3241c7390"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -13050,7 +13101,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "published_utc": "2026-12-23T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Nov.)",
    "region": "japan",
@@ -13061,7 +13112,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f4d009153b725f91"
+   "id": "392688ffbdfdf4ca"
   },
   {
    "source_id": "gn_kr_bok",
@@ -16548,7 +16599,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
    "published_utc": "2026-12-22T23:50:00+00:00",
    "title_original": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
    "region": "japan",
@@ -16560,7 +16611,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3ea56cf3e6f2d6a3"
+   "id": "2c5071c9a7b1be2f"
   },
   {
    "source_id": "tradingview_live",
@@ -18088,7 +18139,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
    "published_utc": "2026-12-22T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -18099,7 +18150,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f5a130fdf323c5cf"
+   "id": "2d61ffb51861d32c"
   },
   {
    "source_id": "mof_jp",
@@ -18610,7 +18661,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-12-22T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -18621,7 +18672,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "549870a4319d8a4a"
+   "id": "9774b75f82219d2f"
   },
   {
    "source_id": "gn_jp_investing",
@@ -19437,7 +19488,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 20)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
    "published_utc": "2026-12-22T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 20)",
    "region": "japan",
@@ -19448,7 +19499,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f9e30605a7872ddf"
+   "id": "068ed5d6149efd68"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -21463,7 +21514,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
    "published_utc": "2026-12-21T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
    "region": "japan",
@@ -21474,13 +21525,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ae91f6427eb47990"
+   "id": "d379c6fd951ec674"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
    "published_utc": "2026-12-21T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
    "region": "japan",
@@ -21491,7 +21542,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "371469a30e5ae243"
+   "id": "9ae1b97613f52b85"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -27347,7 +27398,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
    "published_utc": "2026-12-18T02:53:00+00:00",
    "title_original": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
    "region": "japan",
@@ -27358,7 +27409,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "02d8b8f94dd0a6ec"
+   "id": "10a10532e07b6c06"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -30231,7 +30282,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Developments in Real Exports and Real Imports",
-   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
    "published_utc": "2026-12-17T07:00:00+00:00",
    "title_original": "Developments in Real Exports and Real Imports",
    "region": "japan",
@@ -30242,7 +30293,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "660ca9ffa7c57e97"
+   "id": "ef504da8e8250954"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -32682,7 +32733,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-12-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Nov.)",
    "region": "japan",
@@ -32694,7 +32745,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "16a7aad3707170f4"
+   "id": "2c2af84d181803d1"
   },
   {
    "source_id": "gn_kr_bok",
@@ -37258,7 +37309,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Comprehensive Data Set",
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
    "published_utc": "2026-12-14T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Comprehensive Data Set",
    "region": "japan",
@@ -37269,7 +37320,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "31793e3ca183cdaf"
+   "id": "468a4c720e2b3a84"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -39788,7 +39839,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 10)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
    "published_utc": "2026-12-14T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 10)",
    "region": "japan",
@@ -39799,7 +39850,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "a78a829464870897"
+   "id": "4ae06e203f95ce1d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -39993,7 +40044,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Summary and Outline",
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
    "published_utc": "2026-12-13T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Summary and Outline",
    "region": "japan",
@@ -40004,7 +40055,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8c583bc6b851ece1"
+   "id": "bba396f21d11150e"
   },
   {
    "source_id": "nikkei_asia",
@@ -43219,7 +43270,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Semiannual Report on Currency and Monetary Control (Summary)",
-   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
    "published_utc": "2026-12-11T05:00:00+00:00",
    "title_original": "Semiannual Report on Currency and Monetary Control (Summary)",
    "region": "japan",
@@ -43230,7 +43281,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "0b3ab9fbe4ba61a9"
+   "id": "656ef6e8214e62f2"
   },
   {
    "source_id": "nikkei_asia",
@@ -47086,7 +47137,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
    "published_utc": "2026-12-10T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
    "region": "japan",
@@ -47097,7 +47148,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "290f5bae017d8059"
+   "id": "9e4fd62dae6ed6e2"
   },
   {
    "source_id": "gn_kr_bok",
@@ -47783,7 +47834,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Corporate Goods Price Index (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
    "published_utc": "2026-12-09T23:50:00+00:00",
    "title_original": "Corporate Goods Price Index (Nov.)",
    "region": "japan",
@@ -47794,7 +47845,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5ec7034e957d030d"
+   "id": "1ce2685f18259546"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -52049,57 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4c29b418b97c70ae"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Copper Imports Jumped in November as Arbitrage Window Open",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
-   "published_utc": "2026-12-08T07:12:00+00:00",
-   "title_original": "China Copper Imports Jumped in November as Arbitrage Window Open",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "303380687776e6a1"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
-   "published_utc": "2026-12-08T07:12:00+00:00",
-   "title_original": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "afcba7ecf3bf95cb"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's November iron ore imports post an annual decline for a third month",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclZwMGt5WjVIOHNUemc2aURZX2g1OEVybmhCWkxuNFp2Z1VIZElTeEowUTFVSjltVHFlVVRjaXlwVy1qTUtSTDQyVHhOMmZTZlV5MkhRUHlyWVJpaWZjMk8xaEcwOU02TWlpLU1lRmtyZ3ZONnNZY2dmdlFaSWJUeTRKZlR2aTJTWXJNNU5xVWZaUXNlRjNaVkl3dDdxNk5oRWZ3ZWVZamsyYTJ0RUlJaXhWbUdOOFVMLUZZ?oc=5",
-   "published_utc": "2026-12-08T06:58:10+00:00",
-   "title_original": "China's November iron ore imports post an annual decline for a third month",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1928c402c4f64783"
   },
   {
    "source_id": "manual_ia",

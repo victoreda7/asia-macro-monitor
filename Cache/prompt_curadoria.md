@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T01:02:49.459414+00:00
+Última coleta: 2026-12-30T01:12:52.432365+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1075
-  🇨🇳 China          982
-  🇹🇼 Taiwan         287
+  🇨🇳 China          979
+  🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
+  - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
+  - [taiwan] Taiwan's high-end PCB shipments, prices rise as AI demand grows
   - [japan] Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Loo
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
   - [china] China manterá política de comércio de bens de consumo em 2027, diz órgão estatal de planejamento
   - [china] Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance
-  - [china] Chinese shipyards capture 94% of global car carrier orders amid EV export boom
-  - [korea] SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T01:02:49+00:00",
+      "published_utc": "2026-12-30T01:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
