@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T04:22:51.820264+00:00",
- "collected_at_utc": "2026-12-30T04:22:51.820264+00:00",
+ "generated_at_utc": "2026-12-30T04:32:54.064453+00:00",
+ "collected_at_utc": "2026-12-30T04:32:54.064453+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
-  "china": 983,
+  "japan": 1071,
+  "china": 982,
   "taiwan": 289,
-  "korea": 656
+  "korea": 658
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T04:02:02+00:00"
+   "newest": "2026-12-30T04:30:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T04:18:40+00:00"
+   "newest": "2026-12-30T04:29:41+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T02:49:03+00:00"
+   "newest": "2026-12-30T03:39:32+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T04:21:32+00:00"
+   "newest": "2026-12-30T04:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-30T01:28:05+00:00"
+   "newest": "2026-12-30T04:20:30+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1309
+  "ked_global": 1310
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+   "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+   "published_utc": "2026-12-30T04:30:20+00:00",
+   "title_original": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8db2f267d76e8fe3"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korea selects 10 won-yuan direct trading market makers for 2027",
+   "url": "https://www.koreaherald.com/article/10984181",
+   "published_utc": "2026-12-30T04:29:41+00:00",
+   "title_original": "S. Korea selects 10 won-yuan direct trading market makers for 2027",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6cdde930313cf649"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -3920,6 +3954,24 @@
    "live_wire": false,
    "manual": false,
    "id": "4e54a7a78acb6ce0"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "중앙뉴스",
+   "title_en": "The Bank of Korea does not mention interest rate hikes or cuts in next year’s monetary policy direction.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lMW9JVUNHNHI2R20wVWZYNEM5eXNlNWVReFZCSHpGZFR1ZzBqLTRGU05OR29LVEFISEFyci1IOGZNSE1zTzgyZGpSbzF3OUpxUXhpSGVJY2Nlb250TnI1YlBKR1M1LVYxbExQMdIBcEFVX3lxTFB6WUlYbExsRHpzRVFxOUYyMS1iV0dJeS0zOEk4UUswU2FqYW5VN3E3a1U2ODZrV1FhRHlWRzQ3LThOc0NFb1F2aE1lZWMyTTN4QU9tZ1N2VjhvZzBSdmQ3ck5ONnh1eUVUdmdYZHJram4?oc=5",
+   "published_utc": "2026-12-28T09:04:39+00:00",
+   "title_original": "한은, 내년 통화정책 방향에 금리 인상·인하 언급 안 해",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b170b0b32f2ac275"
   },
   {
    "source_id": "kantei_jnews",
@@ -52044,59 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5a4d297194d1f21d"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Citi sees USD/JPY intervention likely below 164 level",
-   "url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995",
-   "published_utc": "2026-12-08T10:39:03+00:00",
-   "title_original": "Citi sees USD/JPY intervention likely below 164 level",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "da9eed496fe8e8e0"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Philips shares fall as UBS flags China, inflation risks to earnings",
-   "url": "https://www.investing.com/news/stock-market-news/philips-shares-fall-as-ubs-flags-china-inflation-risks-to-earnings-5072967",
-   "published_utc": "2026-12-08T10:29:05+00:00",
-   "title_original": "Philips shares fall as UBS flags China, inflation risks to earnings",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7de2422c0530e8e5"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment related | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTOEw4aW9LM3U1Rl9Nd2NTeS16c0FPYzNZRWlpdG56cHI4NE9pbXNscG01WXRkTFlnN0hZa0VVTDJWX3ZQaTFfNnRHLUczVHRNWXJ2WnBvVWtDMEtZMHFr?oc=5",
-   "published_utc": "2026-12-08T10:27:00+00:00",
-   "title_original": "日本技術出口擬變嚴增列電池、半導體設備相關| 國際",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "48e4a0055719e0b8"
   },
   {
    "source_id": "manual_ia",

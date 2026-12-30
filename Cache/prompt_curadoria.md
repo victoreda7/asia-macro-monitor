@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T04:22:51.820264+00:00
+Última coleta: 2026-12-30T04:32:54.064453+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          983
+  🇯🇵 Japão          1071
+  🇨🇳 China          982
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  656
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year
+  - [korea] S. Korea selects 10 won-yuan direct trading market makers for 2027
   - [korea] [Top 10 news] Chip boom ushers in $1 trillion export era
   - [china] China's yuan hits 3-week high as central bank fixing breaches key threshold
   - [korea] Korea Western Power (KOWEPO) President Lee Jung-bok: “Not a Single Person Should Be Outside the Bounds of Safe
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised
   - [china] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
   - [japan] Japanese paper industry fears steel sector's fate as China imports surge
-  - [korea] SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter
-  - [japan] In November, the Bank of Japan announced that there were 154,200 individual deposit accounts with 100 million 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T04:22:52+00:00",
+      "published_utc": "2026-12-30T04:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
