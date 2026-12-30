@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T05:22:50.264845+00:00
+Última coleta: 2026-12-30T05:32:51.785905+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
   - [china] How China’s illicit Nvidia chip trade intersects with its AI industry
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
   - [korea] “If the Bank of Korea further increases the base interest rate, the interest burden will increase to 13 trilli
   - [korea] Today's Reports: Shinhan Cuts Samsung, SK Hynix Price Targets 29%, 37%
-  - [japan] "Looking for a new home with two women and a cat" The contents of the "ideal home" they acquired by renovating
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T05:22:50+00:00",
+      "published_utc": "2026-12-30T05:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
