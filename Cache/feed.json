@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T23:32:50.364593+00:00",
- "collected_at_utc": "2026-12-30T23:32:50.364593+00:00",
+ "generated_at_utc": "2026-12-30T23:42:51.464906+00:00",
+ "collected_at_utc": "2026-12-30T23:42:51.464906+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1070,
-  "china": 975,
+  "china": 974,
   "taiwan": 294,
-  "korea": 661
+  "korea": 662
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T23:15:58+00:00"
+   "newest": "2026-12-30T23:37:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T21:42:03+00:00"
+   "newest": "2026-12-29T08:14:48+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T23:21:00+00:00"
+   "newest": "2026-12-30T23:39:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-31T08:00:00+09:00"
+   "newest": "2026-12-31T08:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1426
+  "ked_global": 1427
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4850PR:0-south-korea-inflation-quickens-to-2-7-in-2026-keeps-policy-tightening-bias-alive/",
+   "published_utc": "2026-12-30T23:30:18+00:00",
+   "title_original": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2723b1da965d81a0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1304,23 +1322,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bdbe76e7f203d13d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's diesel exports to surge in January, gasoline to dip, sources say",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W074:0-china-s-diesel-exports-to-surge-in-january-gasoline-to-dip-sources-say/",
-   "published_utc": "2026-12-30T09:05:49+00:00",
-   "title_original": "China's diesel exports to surge in January, gasoline to dip, sources say",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c7d20a11cdf487cc"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -7410,6 +7411,25 @@
    "id": "c7bbfc48ac0c3b69"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "테크데일리",
+   "title_en": "Bank of Korea, simultaneous management of prices and financial stability in 2027... Strengthening response to AI and digital currency",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51bGxkVGx6SGd1eDJweFppMjVNWFdSMnVTaU9pNEhoNEotamlsdDZwV0xvbHo5TmYtRWMtakc3SXhUX0VpVWxPN0tTNjZkR0k3b1ZGVTRpSVY2WHNhLVZuRW9aQmRPT251aWFLeDJ30gFyQVVfeXFMT1BOZWcwc3Zmak1lZldGdTM2bUpxMXNZUHlrcUlRMVkzQlFlT2ZseU9WMzktUmV4TURZUmdKUnVza3NycWE2Y0M2R3FTb19GTkhHWFNoQ2d3NlM1WkJrYk9sWVdrbWlWX1UxZDIwUFc1aGlR?oc=5",
+   "published_utc": "2026-12-27T20:47:45+00:00",
+   "title_original": "한국은행, 2027년 물가·금융안정 동시 관리… AI·디지털화폐 대응 강화",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ad1b1fdf87114b62"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
@@ -12760,10 +12780,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
-   "published_utc": "2026-12-24T13:43:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12774,7 +12794,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01e70fc5ac34ebf8"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52068,23 +52088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "819e0f782f8a05d1"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
-   "url": "https://www.investing.com/news/economy-news/south-korean-won-remains-undervalued-despite-rally-to-a-twoyear-high-sp-economist-says-5075056",
-   "published_utc": "2026-12-09T01:54:23+00:00",
-   "title_original": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4976d0f033674c37"
   },
   {
    "source_id": "manual_ia",

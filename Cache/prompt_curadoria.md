@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T23:32:50.364593+00:00
+Última coleta: 2026-12-30T23:42:51.464906+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          975
+  🇨🇳 China          974
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  661
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive
   - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
   - [korea] South Korea's Annual Inflation Accelerates in 2026
   - [korea] South Korea Dec headline inflation at 2.9%, beats forecasts
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
   - [korea] SK Hynix sobe após acordo de US$ 6,94 bi com ASML para ampliar capacidade de IA
   - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
-  - [china] China's State Council appoints, removes officials
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T23:32:50+00:00",
+      "published_utc": "2026-12-30T23:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
