@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T13:02:52.952621+00:00
+Última coleta: 2026-12-30T13:13:10.700792+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          979
-  🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  662
+  🇯🇵 Japão          1070
+  🇨🇳 China          978
+  🇹🇼 Taiwan         291
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says
   - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
   - [korea] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal
   - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares
   - [korea] Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year
   - [china] Year in Review: China’s Clean-Energy Giants Go Beyond Exports
-  - [japan] Japan's Nikkei completes 20% annual surge as yen, JGBs tumble
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T13:02:53+00:00",
+      "published_utc": "2026-12-30T13:13:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
