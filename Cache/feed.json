@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T07:32:50.972742+00:00",
- "collected_at_utc": "2026-12-30T07:32:50.972742+00:00",
+ "generated_at_utc": "2026-12-30T07:42:54.084069+00:00",
+ "collected_at_utc": "2026-12-30T07:42:54.084069+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1074,
-  "china": 978,
+  "china": 977,
   "taiwan": 288,
-  "korea": 660
+  "korea": 661
  },
- "elapsed_s": 35.4,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-30T07:24:21+00:00"
+   "newest": "2026-12-30T07:24:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T05:39:11+00:00"
+   "newest": "2026-12-30T06:49:03+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T07:20:41+00:00"
+   "newest": "2026-12-30T07:41:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1328
+  "ked_global": 1329
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4840HR:0-hanmi-semiconductor-to-divest-40-billion-won-worth-of-own-shares/",
+   "published_utc": "2026-12-30T07:23:51+00:00",
+   "title_original": "Hanmi Semiconductor To Divest 40 Billion Won Worth Of Own Shares",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b9e3c8609a0331db"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -1119,6 +1136,24 @@
    "live_wire": false,
    "manual": false,
    "id": "386d70f0ce4caafe"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank launched a 211.5 billion yuan overnight reverse repurchase operation today, with a net investment of 108.5 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZaW1Fc2RHakpheEx6dndWbHpEdDRQZlBnNVliNUJUWGlOSFFDYWdxUzVFcC1PbHBNY2dXOHhzdkdTSUNnT0pYcUY3aGswR1VETXpF?oc=5",
+   "published_utc": "2026-12-30T01:22:23+00:00",
+   "title_original": "央行今日开展2115亿元隔夜逆回购操作，净投放1085亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7acd9853fb07b150"
   },
   {
    "source_id": "tradingview_live",
@@ -2242,7 +2277,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2253,7 +2288,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8e63950a433bbab9"
+   "id": "bed0f66a5b6652f7"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8281,8 +8316,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -8295,7 +8330,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -8316,8 +8351,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -8330,7 +8365,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -8651,8 +8686,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -8667,7 +8702,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8791,8 +8826,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -8806,7 +8841,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9110,8 +9145,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9125,7 +9160,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9162,8 +9197,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9177,7 +9212,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11058,8 +11093,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11073,7 +11108,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52059,40 +52094,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7a7734b99fdaee4f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/TOP NVIDIA CHIPS TO CHINA MILITARY",
-   "url": "https://www.tradingview.com/news/macenews:2920f5a78094b:0-us-doj-unseals-indictments-of-three-fugitives-one-a-usa-citizen-accused-of-diverting-megaspeed-servers-w-top-nvidia-chips-to-china-military/",
-   "published_utc": "2026-12-08T16:50:00+00:00",
-   "title_original": "US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/TOP NVIDIA CHIPS TO CHINA MILITARY",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "30902db39f1afb3a"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
-   "url": "https://www.investing.com/news/stock-market-news/doj-accuses-megaspeed-associate-of-diverting-nvidia-ai-chips-to-china--ap-5074256",
-   "published_utc": "2026-12-08T16:20:27+00:00",
-   "title_original": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "37a8a1060ed4a666"
   },
   {
    "source_id": "manual_ia",
