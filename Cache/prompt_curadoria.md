@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T02:12:51.197784+00:00
+Última coleta: 2026-12-30T02:22:48.958223+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
+  🇯🇵 Japão          1072
   🇨🇳 China          982
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  656
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Loo
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
+  - [korea] “If the Bank of Korea further increases the base interest rate, the interest burden will increase to 13 trilli
   - [japan] "Looking for a new home with two women and a cat" The contents of the "ideal home" they acquired by renovating
   - [korea] Key facts: SK hynix reports 104.6T won revenue, 83.3T won profit; starts HBM4E production
   - [china] Soybeans rally as Chinese demand eases fears of trade tensions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
   - [china] China makes progress in recording, review of fiscal and budgetary matters
   - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
-  - [china] China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T02:12:51+00:00",
+      "published_utc": "2026-12-30T02:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
