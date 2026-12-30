@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T00:22:51.427294+00:00
+Última coleta: 2026-12-30T00:32:57.003017+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
   - [japan] "Looking for a new home with two women and a cat" The contents of the "ideal home" they acquired by renovating
   - [korea] Key facts: SK hynix reports 104.6T won revenue, 83.3T won profit; starts HBM4E production
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain
   - [china] Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers
   - [japan] Food prices to increase by March next year for about 3 times the number of items Will be brought forward befor
-  - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T00:22:52+00:00",
+      "published_utc": "2026-12-30T00:32:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
