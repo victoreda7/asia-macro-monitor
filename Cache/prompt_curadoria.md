@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T20:32:52.909129+00:00
+Última coleta: 2026-12-30T20:42:52.605767+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          982
+  🇯🇵 Japão          1069
+  🇨🇳 China          980
   🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
+  - [japan] Quarterly New Year's Gift Stock Ranking ① "Next fiscal year's profit increase rate & next fiscal year's profit
+  - [japan] Computers and smartphones: Should you buy now or wait? Even with a 60% price cut for SSDs, they're about twice
   - [korea] SK Hynix in spotlight as BofA cuts estimates on weak China demand
   - [japan] Financial normalization will not end with the Bank of Japan's interest rate hike alone; the "negative legacy" 
   - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)
   - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
-  - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
-  - [china] Chinese exporters face choice as India tariffs phone cases: relocate or lose out?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T20:32:53+00:00",
+      "published_utc": "2026-12-30T20:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
