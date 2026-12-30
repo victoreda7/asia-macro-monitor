@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T17:03:14.166753+00:00",
- "collected_at_utc": "2026-12-30T17:03:14.166753+00:00",
+ "generated_at_utc": "2026-12-30T17:12:54.788650+00:00",
+ "collected_at_utc": "2026-12-30T17:12:54.788650+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 979,
+  "japan": 1067,
+  "china": 980,
   "taiwan": 292,
   "korea": 661
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T16:46:00+00:00"
+   "newest": "2026-12-30T17:06:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T16:59:50+00:00"
+   "newest": "2026-12-30T17:04:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1386
+  "ked_global": 1387
  },
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Year in Review: Flexible Work and AI Reshape China’s Employment Debate",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWhteWR4Q2RCeVdpWDVKN0hzZ1NPallrTW1YWHJjNFVlUjBlNDFSSXl1emxsTHdDa092a3FOQ1NzY3RmM0N0VDlNbmJ1YWtzRFRiRUZJY09uMmMtd285dEx5N3VJbDVJWXBiRlJjZTRmdVlFcEpBQTZ5aUlnci1BdFZjNEpvSlNvM0IzYTlwX285NXdaUHUwekhuM0F0a2kyVVNpN25FdW55enhoYUNVdHRWeEdGbkNMd1FBT1dIYTI?oc=5",
+   "published_utc": "2026-12-30T17:06:00+00:00",
+   "title_original": "Year in Review: Flexible Work and AI Reshape China’s Employment Debate",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b9ecf63f54c2ef3f"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -52071,23 +52088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "23995a22d6e1f858"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Why the Bank of Japan communicated its interest rate hike policy to the government (Hiroyuki Kubota) - Expert",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVC1SMWI1Tl9yVVQxc2JzMFNaSmxMZzMtY2lZSkxQdnZZV0FfVHo0VHBvNEFudVVBZGVDckdZbGcwOTdoZnBzMU02UndwcVdwWmZmY3JXWlpVRkxuSlQwWldqVF9WTk45eldMM2NDaHZYaWpHWTJiSkZhOURLZlVTR2N4M0ZjTUV0?oc=5",
-   "published_utc": "2026-12-09T00:39:13+00:00",
-   "title_original": "日銀が利上げ方針を政府に伝えた理由（久保田博幸） - エキスパート",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "add66be893c53116"
   },
   {
    "source_id": "manual_ia",
