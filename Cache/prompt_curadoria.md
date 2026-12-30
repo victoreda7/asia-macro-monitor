@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T01:12:52.432365+00:00
+Última coleta: 2026-12-30T01:22:53.017768+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1075
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
+  - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
   - [taiwan] Taiwan's high-end PCB shipments, prices rise as AI demand grows
   - [japan] Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Loo
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest rate hike? Is the yen weak? [Mr. Daisuke Karakama] | Business | Toyo Keizai Online
   - [korea] The 435 Trillion Won Battle in Nvidia’s Shadow: Samsung or SK Hynix?
   - [china] China manterá política de comércio de bens de consumo em 2027, diz órgão estatal de planejamento
-  - [china] Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T01:12:53+00:00",
+      "published_utc": "2026-12-30T01:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
