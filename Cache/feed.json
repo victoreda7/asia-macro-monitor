@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T03:52:50.796485+00:00",
- "collected_at_utc": "2026-12-30T03:52:50.796485+00:00",
+ "generated_at_utc": "2026-12-30T04:03:55.219339+00:00",
+ "collected_at_utc": "2026-12-30T04:03:55.219339+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 289,
   "korea": 656
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 97.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T01:00:00+00:00"
+   "newest": "2026-12-29T15:02:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T03:48:22+00:00"
+   "newest": "2026-12-30T03:48:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T14:52:51+00:00"
+   "newest": "2026-12-29T17:34:49+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T02:07:40+00:00"
+   "newest": "2026-12-30T03:58:02+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T14:00:15+00:00"
+   "newest": "2026-12-30T03:53:02+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T03:48:54+00:00"
+   "newest": "2026-12-30T04:00:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T21:08:40+00:00"
+   "newest": "2026-12-30T00:11:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T00:27:20+00:00"
+   "newest": "2026-12-29T22:00:02+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1306
+  "ked_global": 1307
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan hits 3-week high as central bank fixing breaches key threshold",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N485046:0-china-s-yuan-hits-3-week-high-as-central-bank-fixing-breaches-key-threshold/",
+   "published_utc": "2026-12-30T03:55:21+00:00",
+   "title_original": "China's yuan hits 3-week high as central bank fixing breaches key threshold",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bda80da80bb852d0"
+  },
   {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
@@ -52078,24 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c735d8ff2020e91d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Dosya Haber",
-   "title_en": "The People's Bank of China launched 242.5 billion yuan of overnight reverse repos to fully meet the needs of primary dealers",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TcW50NEd6Z3JnQVFaN2ZQNk5QWF9aZUVEOW9SNzdoVVJuaEN2R2pLbE9jeFE2UFdQMllTMHdzUFl3bkttYk5XcjRKY2JjcVh1MFZ5aXpDUjFMcVpYUVlkVTVfMkJsSm8?oc=5",
-   "published_utc": "2026-12-08T10:02:00+00:00",
-   "title_original": "中国央行开展2425亿元隔夜逆回购 全额满足一级交易商需求",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "83e46ca38e1e0d77"
   },
   {
    "source_id": "manual_ia",
