@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T21:02:53.864701+00:00",
- "collected_at_utc": "2026-12-30T21:02:53.864701+00:00",
+ "generated_at_utc": "2026-12-30T21:13:08.796431+00:00",
+ "collected_at_utc": "2026-12-30T21:13:08.796431+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 979,
+  "japan": 1071,
+  "china": 977,
   "taiwan": 291,
-  "korea": 660
+  "korea": 661
  },
- "elapsed_s": 34.6,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T20:54:23+00:00"
+   "newest": "2026-12-30T21:11:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-29T21:42:03+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 56,
-   "error": "",
-   "newest": "2026-12-30T10:47:48+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 58,
-   "error": "",
-   "newest": "2026-12-30T20:24:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:05:44+00:00"
+   "newest": "2026-12-30T01:42:55+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T19:43:16+00:00"
+   "newest": "2026-12-30T20:02:24+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T18:56:31+00:00"
+   "newest": "2026-12-30T20:45:30+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T20:31:34+00:00"
+   "newest": "2026-12-30T21:09:19+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T21:02:26+00:00"
+   "newest": "2026-12-30T21:12:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T19:50:31+00:00"
+   "newest": "2026-12-30T21:11:08+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:10:12+00:00"
+   "newest": "2026-12-30T06:09:25+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,48 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1411
+  "ked_global": 1412,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Is there a fear of accelerating price increases? Behind the scenes of the record-high 151 trillion yen budget in the first year of the Takaichi administration's \"aggressive fiscal policy\" The signature policy of \"money-grubbing\"... \"Boom-dependent\" tax revenue increase is a tailwind (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41NG5JQ3c2UkMtX2VxSlhiWWd2QnF1X0JFbDBaT2xRNjlVd0xpSjg0akM1ZGRPQXNFc0dwSGZWVmtTbThoUk1aRVpzLXZXSXdQR0NIX0RWbUwzUHl6LXRIakhZYUFDNlNMMjhXaGx6Y2pJYm1CV3VwcWNacm9OcWc?oc=5",
+   "published_utc": "2026-12-30T21:11:08+00:00",
+   "title_original": "物価高加速の恐れも?高市政権“積極財政”元年・過去最大151兆円予算の舞台裏 「金食い虫」の看板政策…“ブーム頼み”税収増が追い風に（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "27dbe2d9f2ea87b1"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "North Korea Leader Kim Jong Un To Russia's Putin: Positive Development Of Relation And Expanding It Into New Sphere Is Of Utmost Importance - KCNA",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46501Q:0-north-korea-leader-kim-jong-un-to-russia-s-putin-positive-development-of-relation-and-expanding-it-into-new-sphere-is-of-utmost-importance-kcna/",
+   "published_utc": "2026-12-30T21:07:44+00:00",
+   "title_original": "North Korea Leader Kim Jong Un To Russia's Putin: Positive Development Of Relation And Expanding It Into New Sphere Is Of Utmost Importance - KCNA",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4a7e8bec336aecf6"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -1408,24 +1447,6 @@
    "id": "43d98a7b08b0bafd"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
-   "url": "https://www.tradingview.com/news/stocktwits:10b288663094b:0-china-says-us-chip-curbs-could-hurt-taiwan-s-chip-supply-chain-tsm-nvda-gain-overnight-in-relief-pump/",
-   "published_utc": "2026-12-30T07:41:39+00:00",
-   "title_original": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "beb8e784b7ba65ee"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Seoul shares sink over 1% on chip curbs, Cuba strikes on last trading day of year",
@@ -1734,24 +1755,6 @@
    "id": "13f4a9237de42326"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Sb0NjY200eVJpc2lRdGF5S0JBV2dIRWFBSUczNlZPendPbkRVX3hKRHYwVzh2ZG16elBKS0gwbnZiRjlfcEw3ZFp3cjZybVpfbGtWWG1JZVE4QWdZYmMwUmQ3WXN5dw?oc=5",
-   "published_utc": "2026-12-30T03:05:44+00:00",
-   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "20bf208884b01fce"
-  },
-  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
@@ -1920,6 +1923,24 @@
    "live_wire": false,
    "manual": false,
    "id": "663d7d0a00c7bdff"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sOGdPNDFkTDVuRmotTHVQWDlGZHJrWW9CMkNZbm13eVNXUHB2d1JiaEdQX0p0V0diU3hJWWRUQkw4MDRjODJpYTBQc01JR0hNODlPQ1hHR0tpVUNaMEVUS1BUdXpKbGRI?oc=5",
+   "published_utc": "2026-12-30T01:42:55+00:00",
+   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "29337587d3c9802a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -13249,6 +13270,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-24T09:31:47+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: A 200 billion yuan MLF operation will be carried out on December 25 with a term of 1 year",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWU5OelFGbjUwcmlXQm1qVUluT3ItcHVtR05QWTQ2Zmt6Njl0VzlZRmQ0OEw3MHE4S1V4b2p6eHp2aGV3djdIaHR2aWdmSW5qN3M4Y2ZMMmtZZ29CNVAwNQ?oc=5",
@@ -13281,24 +13320,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EWDJLV3lpaGtxemhlREhCTTMxTmd1czlPbGpKeVc3a01pRWpXdGFCYzY5RFN0bnk0QmtCZmVDOE4tMHM3MS1KYUJPejJOYnFOb1M0b1RxT05hb0lVeGd5UEQ2NVI4dktTSEw3WnBHZC1Vdw?oc=5",
-   "published_utc": "2026-12-24T09:26:00+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c5e1fd5f5538ee1"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52067,24 +52088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c6d584d55d3ed21"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42M0kxLUFOWWF1QTYyOE1kSl96aXFOZnFIUERBZ1ZBS1E2OE5sN2pHVm1ObnFrYVZwRzZSdlpuUG45M0dWU2tkeXo5YVIzdjFKcFYxdlpTSkJ0Rkl4eEY0ZkQxT21GUGww?oc=5",
-   "published_utc": "2026-12-09T01:31:48+00:00",
-   "title_original": "12月9日央行开展2425亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a1c9a4df044d4ad"
   },
   {
    "source_id": "manual_ia",
