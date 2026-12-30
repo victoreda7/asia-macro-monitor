@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T14:12:58.187007+00:00",
- "collected_at_utc": "2026-12-30T14:12:58.187007+00:00",
+ "generated_at_utc": "2026-12-30T14:22:53.219828+00:00",
+ "collected_at_utc": "2026-12-30T14:22:53.219828+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 979,
+  "japan": 1072,
+  "china": 978,
   "taiwan": 291,
-  "korea": 660
+  "korea": 659
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T14:08:02+00:00"
+   "newest": "2026-12-30T14:20:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T10:53:03+00:00"
+   "newest": "2026-12-30T14:04:51+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T14:12:06+00:00"
+   "newest": "2026-12-30T14:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T13:53:00+00:00"
+   "newest": "2026-12-30T14:15:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1369
+  "ked_global": 1370
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230002495:0-dollar-swiss-franc-yen-rise-on-safe-haven-demand-in-holiday-thinned-trade-update/",
+   "published_utc": "2026-12-30T14:16:00+00:00",
+   "title_original": "Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9a4095422f78a24c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Quartr",
@@ -1599,23 +1616,6 @@
    "id": "153ff5babb693ea9"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China issues $6 billion in special bonds for goods trade-in funds",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N42J02G:0-china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/",
-   "published_utc": "2026-12-30T02:46:53+00:00",
-   "title_original": "China issues $6 billion in special bonds for goods trade-in funds",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5e4eb0b3c9275dbb"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Chinese chip designers CVA, XTX jump in Hong Kong trading debuts",
@@ -1665,6 +1665,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c679fed52f998a37"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1poYjNjUGNoODU2UlB6VkZHdDRtQTFTVHRabXJUY3Q0cnprZkhkazd3UEtXYW5XQW5FU3o4RlJENXFVNEtlYlB5TVIzSS00ZWRWa0pzZHkyQ2MxM3VKNndXNXJjSXpiQmYyV1o2U3ZDdUNlQ1h2QzVSb0ZPaVdnWUY4MlM4eDNwRV82N0pnRkZLTE9SRVJlbGU5cGd5ZUIyY0luV2JseDk?oc=5",
+   "published_utc": "2026-12-30T02:12:47+00:00",
+   "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "85f828b43121c98a"
   },
   {
    "source_id": "gn_jp_investing",
@@ -2860,7 +2877,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2871,7 +2888,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8e63950a433bbab9"
+   "id": "bed0f66a5b6652f7"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8967,8 +8984,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -8981,7 +8998,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -9002,8 +9019,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9016,7 +9033,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9337,8 +9354,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9353,7 +9370,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9477,8 +9494,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9492,7 +9509,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9796,8 +9813,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9811,7 +9828,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9848,8 +9865,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9863,7 +9880,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11744,8 +11761,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11759,7 +11776,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12380,10 +12397,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "东方财富",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
-   "published_utc": "2026-12-24T13:21:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
+   "published_utc": "2026-12-24T13:43:59+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12394,7 +12411,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53079260b94fdeb6"
+   "id": "01e70fc5ac34ebf8"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52073,23 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf6ea5a547888664"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "South Korea calls Trump's chip policy 'contradictory'",
-   "url": "https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory",
-   "published_utc": "2026-12-09T00:12:42.007162+00:00",
-   "title_original": "South Korea calls Trump's chip policy 'contradictory'",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "689d00cb13de0593"
   },
   {
    "source_id": "manual_ia",
