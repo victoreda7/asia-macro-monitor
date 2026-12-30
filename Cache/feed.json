@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T00:52:53.661810+00:00",
- "collected_at_utc": "2026-12-30T00:52:53.661810+00:00",
+ "generated_at_utc": "2026-12-30T01:02:49.459414+00:00",
+ "collected_at_utc": "2026-12-30T01:02:49.459414+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1075,
   "china": 982,
-  "taiwan": 285,
-  "korea": 658
+  "taiwan": 287,
+  "korea": 656
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -25,7 +25,7 @@
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 49,
+   "count": 48,
    "error": "",
    "newest": "2026-12-29T08:50:00+09:00"
   },
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T00:16:51+00:00"
+   "newest": "2026-12-29T00:16:56+00:00"
   },
   {
    "source_id": "ft",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-29T22:00:17+00:00"
+   "newest": "2026-12-30T00:40:04+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T00:42:19+00:00"
+   "newest": "2026-12-30T00:59:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T21:24:24+00:00"
+   "newest": "2026-12-30T00:42:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T00:41:16+00:00"
+   "newest": "2026-12-30T01:01:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1287
+  "ked_global": 1288
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M",
+   "url": "https://www.tradingview.com/news/tradingview:f10b4ce673321:0-key-facts-tsmc-reportedly-plans-2027-wafer-hikes-goldman-lifts-target-ark-buys-roughly-9m/",
+   "published_utc": "2026-12-30T01:00:00+00:00",
+   "title_original": "Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c34343d7561a940c"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -455,8 +472,8 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth rate is negative (Diamond Online)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFhfU0F5b3FzdlZLaDZDem5BTEtwQVpjV0k2Z2lRVFNBd3VxdmFQTE91Wm8xWVhoUGlDUWdjdFNNOVozS29mR2lNSXVPcE8yLXR2X1k2amd2b0w4YjBGZHk5ZVRGbGZENURGZjNCZjdKMHdUWktzZ05CMms2Z1htS3FsNV9EYV8z?oc=5",
-   "published_utc": "2026-12-29T23:04:37+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmNhOFhxd08tOHJCNVRqOXd6SnUwSDYyaUwxMjJkWkF1bmlLNTFBRG9iZGdXYVY5clY0UU54NjhvQXFRaFRWSjBuQW52a0xFSWFUSkkzWEowVlN3NGRYdVJoX09MV0VScG1KdWZydWNENUcxM1Y1TDQ3THJEbURiRmlLS2RzOUpi?oc=5",
+   "published_utc": "2026-12-29T23:11:19+00:00",
    "title_original": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
    "region": "japan",
    "topics": [
@@ -467,7 +484,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9447ffc809182f86"
+   "id": "701cc310e75ebd5c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2204,6 +2221,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f5bdca630404e6f5"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN29pNjEzN1VyMkdNVUVWYndvaVc1WFZGeEZrdmU3NnRnVnVlaUZLX0VBQTRGb1BEWGpvcEZCM3RpZ2QzX2hsS09FQm9ISl95WEVXOHkzM0lsbFd3UHJjTUxXamZfZFNxczRiTGRwb1FLM0RuMjVCZzBDcy1nbEZfc2JIQmMxalkw?oc=5",
+   "published_utc": "2026-12-29T00:16:56+00:00",
+   "title_original": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7a3a9edc60af3e0f"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4851,7 +4885,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Monetary tightening: “Still a long way off” Bank of Japan members, opinions from December meeting (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObF93LWY3eXh1SXc2X3RIdjdlUzNHQUx1bzA2YVFIX1QtMVpSYXNLQ2YtY3pGbUhSSUtJdWtrZFBmSEV5VHpiSHZUN2hqS3hpbTJIb0FKOVJMc2hpVE5MX1pBNzhpWHBicVFaV21kS3JBeUtxdmlqWnptbnRZRDBDeVk3a0FTd1dLWm9PVXV3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wa0gxbl8ycFpFdlpjejBydXMycEcxbzZKNEp2djlkaENqcjBwMTFwRW1UTVVzQmhGZEtQZ1M1aU9fUDFXbnpPajlEOTR6bDRuMHlqVGNKLVdiM2V4MjY3S2k4Nl8yX01UbDVhSlRkenp0U0RtcDBTOWREZmdnTFE?oc=5",
    "published_utc": "2026-12-28T00:46:27+00:00",
    "title_original": "金融引き締め「まだ距離」 日銀委員、12月会合意見（共同通信）",
    "region": "japan",
@@ -4862,7 +4896,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8c631ef2de476829"
+   "id": "3096ac7740672161"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -7285,8 +7319,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -7299,7 +7333,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -7320,8 +7354,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -7334,7 +7368,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -7655,8 +7689,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -7671,7 +7705,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7795,8 +7829,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -7810,7 +7844,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -8114,8 +8148,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -8129,7 +8163,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -8166,8 +8200,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -8181,7 +8215,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -10062,8 +10096,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -10077,7 +10111,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52066,40 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1928c402c4f64783"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "아주경제",
-   "title_en": "Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PMjFiSzVVRVVLaXFWMlNjLTVnc2VPWXMydWRvbXhiX09WaVE3QlE5SEJKdkEyajljVHZTUmZ0dWlGNlVzUjBSUFByRHVXYml5M3JOeHZLRTJvUdIBWEFVX3lxTE9xc0c3djB4d05neHdWUzV4aHB2Z1hFUTZBekxDVHpyRlhaeXlvcGpTTjVrSnEzT3BJYnM2V3M4eWR6UmwxcDVxc0ZKdlZYSXVnYzFzZnNjNWQ?oc=5",
-   "published_utc": "2026-12-08T06:43:26+00:00",
-   "title_original": "美 금리 인상 초읽기…한은 독자적 긴축 이어가나",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9166f1093fefc87d"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "LG Energy Solution restarts most plants as cyber threat rattles manufacturers",
-   "url": "https://www.koreaherald.com/article/10962826",
-   "published_utc": "2026-12-08T06:40:08+00:00",
-   "title_original": "LG Energy Solution restarts most plants as cyber threat rattles manufacturers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "19201a0a1caccf7e"
   },
   {
    "source_id": "manual_ia",

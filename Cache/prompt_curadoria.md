@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T00:52:53.661810+00:00
+Última coleta: 2026-12-30T01:02:49.459414+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1075
   🇨🇳 China          982
-  🇹🇼 Taiwan         285
-  🇰🇷 Coreia do Sul  658
+  🇹🇼 Taiwan         287
+  🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
   - [japan] Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Loo
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [korea] South Korea's Solid Export Growth Likely Continued in December, Poll Shows — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance
   - [china] Chinese shipyards capture 94% of global car carrier orders amid EV export boom
   - [korea] SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain
-  - [china] Transuite.org Subsidiary Partners to Develop China EV Charging Stations, Targeting Up to 100,000 Chargers
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T00:52:54+00:00",
+      "published_utc": "2026-12-30T01:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
