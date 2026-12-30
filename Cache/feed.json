@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-30T02:32:48.482297+00:00",
- "collected_at_utc": "2026-12-30T02:32:48.482297+00:00",
+ "generated_at_utc": "2026-12-30T02:43:05.776981+00:00",
+ "collected_at_utc": "2026-12-30T02:43:05.776981+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 289,
   "korea": 657
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -43,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T15:02:00+00:00"
+   "newest": "2026-12-30T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T02:12:15+00:00"
+   "newest": "2026-12-30T02:32:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +107,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T02:09:46+00:00"
+   "newest": "2026-12-30T02:30:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T17:27:30+00:00"
+   "newest": "2026-12-29T17:34:49+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-29T08:14:48+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-30T10:47:48+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-29T21:15:30+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T02:31:29+00:00"
+   "newest": "2026-12-30T02:41:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1297
+  "ked_global": 1298,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -590,7 +592,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Looking back on real estate, finance, taxation, asset management, and inheritance in 2026",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSVjR6RGxmWjlDOGpsbzUwYWF2RHd3cWtLQ2pXXy1OTFpYOG11NGlSdThMTzcxZ0VrTmJGVk1PWldXNVVBQWNFTXlBYnBobXNyMkNUdHd3a2tuU2ZqV0I3cHVpY3dtbmxPMndIaWpOdHQwVUZjNnVId21YM18zUlU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTN2WWVPVVBUX3Q1OGxYN1JGT3B6ZlVQMjFqVFZXeXllWHdPMF93SUVHWklpSDRTQkltVGFSS0FNRnphRnI1VmlyenY2T2V2WkYyU1dlamFIaUhNZ0VwY3IzaVFfQnpMd05UMVJZa3NJOWtLX3RFSDJsdnVZVVlLZHY0cEdLdng2?oc=5",
    "published_utc": "2026-12-30T00:30:37+00:00",
    "title_original": "日銀の利上げに不動産価格の上昇、住宅ローン減税・iDeCoの拡充も…2026年の不動産・金融・税制・資産運用・相続を振り返る",
    "region": "japan",
@@ -603,7 +605,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "95b8e35a7cf6a47e"
+   "id": "25dbdfc894fc9d22"
   },
   {
    "source_id": "tradingview_live",
@@ -727,24 +729,6 @@
    "id": "d937767b0fbc0750"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth rate is negative (Diamond Online)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
-   "published_utc": "2026-12-29T22:47:36+00:00",
-   "title_original": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "27c7a1cbdbe60584"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Kiwoom Securities: “Earnings at Emart’s Key Subsidiaries Expected to Rebound”... Price Target Raised",
@@ -760,6 +744,24 @@
    "live_wire": false,
    "manual": false,
    "id": "20f457bb2fbfcc12"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth rate is negative (Diamond Online)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFhfU0F5b3FzdlZLaDZDem5BTEtwQVpjV0k2Z2lRVFNBd3VxdmFQTE91Wm8xWVhoUGlDUWdjdFNNOVozS29mR2lNSXVPcE8yLXR2X1k2amd2b0w4YjBGZHk5ZVRGbGZENURGZjNCZjdKMHdUWktzZ05CMms2Z1htS3FsNV9EYV8z?oc=5",
+   "published_utc": "2026-12-29T22:42:17+00:00",
+   "title_original": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9447ffc809182f86"
   },
   {
    "source_id": "scmp_business",
