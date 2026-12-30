@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T04:12:50.020856+00:00
+Última coleta: 2026-12-30T04:22:51.820264+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          984
+  🇯🇵 Japão          1072
+  🇨🇳 China          983
   🇹🇼 Taiwan         289
   🇰🇷 Coreia do Sul  656
 
 ## O que já está no feed (não repita)
 
+  - [korea] [Top 10 news] Chip boom ushers in $1 trillion export era
   - [china] China's yuan hits 3-week high as central bank fixing breaches key threshold
   - [korea] Korea Western Power (KOWEPO) President Lee Jung-bok: “Not a Single Person Should Be Outside the Bounds of Safe
   - [japan] [Japanese stocks in 2027] Mr. Musha declares! The AI ​​bubble ``collapse theory'' is a ``lie'' / KIOXIA will `
@@ -36,6 +37,7 @@ Total: 3000 manchetes
   - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
   - [china] Central Bank: On December 30, it launched a 211.5 billion yuan overnight reverse repurchase operation_Stock Ma
   - [china] Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts
+  - [japan] How Japan got 10 times more of a key rare earth than China says it exported
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
   - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japanese paper industry fears steel sector's fate as China imports surge
   - [korea] SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter
   - [japan] In November, the Bank of Japan announced that there were 154,200 individual deposit accounts with 100 million 
-  - [japan] The reason why the interest rate market is quiet despite the expansion of the national debt...The déjà vu-like
-  - [japan] Why is the food consumption tax set at 1% instead of "zero"? Behind the scenes of Prime Minister Takaichi's ha
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T04:12:50+00:00",
+      "published_utc": "2026-12-30T04:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
