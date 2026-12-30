@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T10:42:50.424758+00:00
+Última coleta: 2026-12-30T10:53:04.159554+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          974
+  🇯🇵 Japão          1072
+  🇨🇳 China          975
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  665
+  🇰🇷 Coreia do Sul  663
 
 ## O que já está no feed (não repita)
 
@@ -53,10 +53,10 @@ Total: 3000 manchetes
   - [china] Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report
   - [japan] Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble
   - [korea] Samsung, SK hynix chiefs dominate Korean executives' stock awards
+  - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
   - [korea] Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill
   - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
-  - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T10:42:50+00:00",
+      "published_utc": "2026-12-30T10:53:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
