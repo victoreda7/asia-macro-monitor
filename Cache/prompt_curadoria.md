@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T01:42:52.470136+00:00
+Última coleta: 2026-12-30T01:52:50.559895+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
-  🇨🇳 China          981
-  🇹🇼 Taiwan         290
+  🇯🇵 Japão          1073
+  🇨🇳 China          983
+  🇹🇼 Taiwan         289
   🇰🇷 Coreia do Sul  655
 
 ## O que já está no feed (não repita)
 
+  - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
   - [japan] Yen Nears Previous Intervention Zone — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY211.5 BLN VIA O/N REVERSE REPO WEDS
   - [china] China's yuan guidance fix breaches key threshold for first time since 2022
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6998 WEDS VS 6.7002
+  - [china] The central bank launched a 211.5 billion yuan reverse repurchase operation, with a net investment of 108.5 bi
   - [japan] Japan food price hikes to triple in early 2027
   - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Feihe Says Subsidiary Subscribes Citic Bank Wealth Management Product For RMB500 Million
   - [taiwan] Trump’s remarks raise concerns in Taiwan over US policy shift
   - [korea] Korea's ‘anti-stock price suppression’ law to cover subsidiaries, sub-subsidiaries to prevent loopholes
-  - [taiwan] Taiwan customs seeks foster families for 9 Labrador puppies
-  - [china] Soybeans steady as Chinese demand tempers fears of trade tensions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T01:42:53+00:00",
+      "published_utc": "2026-12-30T01:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
