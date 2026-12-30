@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T09:12:52.129723+00:00",
- "collected_at_utc": "2026-12-30T09:12:52.129723+00:00",
+ "generated_at_utc": "2026-12-30T09:22:49.727158+00:00",
+ "collected_at_utc": "2026-12-30T09:22:49.727158+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
-  "china": 975,
-  "taiwan": 289,
+  "japan": 1069,
+  "china": 976,
+  "taiwan": 290,
   "korea": 665
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T08:15:00+00:00"
+   "newest": "2026-12-30T09:10:53+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T09:05:16+00:00"
+   "newest": "2026-12-30T09:06:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T08:48:23+00:00"
+   "newest": "2026-12-30T09:04:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T07:14:07+00:00"
+   "newest": "2026-12-30T09:17:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T04:48:32+00:00"
+   "newest": "2026-12-30T08:30:17+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T05:51:08+00:00"
+   "newest": "2026-12-30T03:00:16+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T09:02:48+00:00"
+   "newest": "2026-12-30T09:20:25+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T08:37:05+00:00"
+   "newest": "2026-12-30T08:39:33+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1338
+  "ked_global": 1339
  },
  "items": [
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wQ05UYzhxVUhBcXluLVlWSHY5MlhsMFFHZUV0TzhaYWpBQ3ZBcFR1SXlyMWJ6Uml5aGNkREJLMWg0VlRSeUV5OEhiSkFSMGZuRUpWSjZvbDM3ZnIzdlM2ZEc0Wm9NQndodUhZ?oc=5",
+   "published_utc": "2026-12-30T09:10:53+00:00",
+   "title_original": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bdbe76e7f203d13d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's diesel exports to surge in January, gasoline to dip, sources say",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W074:0-china-s-diesel-exports-to-surge-in-january-gasoline-to-dip-sources-say/",
+   "published_utc": "2026-12-30T09:05:49+00:00",
+   "title_original": "China's diesel exports to surge in January, gasoline to dip, sources say",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c7d20a11cdf487cc"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -846,6 +880,23 @@
    "id": "8934d475f9ed990d"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHRjbHNBOWlnVnJaNmx3ODA0M0YtMndaQktQM1RSenkwTVZEZXRTY2NjNVcwR1FWQ0JYUVpMdEJPTlhVZTNyaTZnOWcwTUNDSW9mbmRWUnlNUzNwVXQ2QlAzMnA3b1pER3BUeHFlVUpMM2NGN2Z6aGlVVVYtZGpsRDNQR2ttZlNNeHNQVXBodGVVN2RDZUNzYlNEV3JnX1RCWllWazZLc3hFWXUyN1psNTNJRVNrRlVPcUtkRHRXVE4?oc=5",
+   "published_utc": "2026-12-30T05:23:53+00:00",
+   "title_original": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a9e5b23c0195ba47"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Investors turn selective on Japan tech supply chain in volatile AI trading",
@@ -929,23 +980,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62949b3d01f817ae"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHRjbHNBOWlnVnJaNmx3ODA0M0YtMndaQktQM1RSenkwTVZEZXRTY2NjNVcwR1FWQ0JYUVpMdEJPTlhVZTNyaTZnOWcwTUNDSW9mbmRWUnlNUzNwVXQ2QlAzMnA3b1pER3BUeHFlVUpMM2NGN2Z6aGlVVVYtZGpsRDNQR2ttZlNNeHNQVXBodGVVN2RDZUNzYlNEV3JnX1RCWllWazZLc3hFWXUyN1psNTNJRVNrRlVPcUtkRHRXVE4?oc=5",
-   "published_utc": "2026-12-30T04:41:15+00:00",
-   "title_original": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a9e5b23c0195ba47"
   },
   {
    "source_id": "korea_herald_biz",
@@ -52061,41 +52095,6 @@
    "live_wire": true,
    "manual": false,
    "id": "71356073c28ccccf"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Funding sources for defense costs: A plan to look ahead without increasing taxes for the time being, government considering",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698",
-   "published_utc": "2026-12-08T21:18:00+00:00",
-   "title_original": "防衛費の財源 当面は増税せず見通しつける案 政府検討",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a93870682ae1cb12"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Ruling party seeks vote on consumption tax reduction bill on the 11th, intensifying battle over end of session",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88701",
-   "published_utc": "2026-12-08T21:17:00+00:00",
-   "title_original": "与党 消費税減税法案 11日の採決模索 会期末にらみ攻防激化へ",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1fc01353d0224e79"
   },
   {
    "source_id": "manual_ia",

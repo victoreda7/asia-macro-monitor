@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T09:12:52.129723+00:00
+Última coleta: 2026-12-30T09:22:49.727158+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          975
-  🇹🇼 Taiwan         289
+  🇯🇵 Japão          1069
+  🇨🇳 China          976
+  🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
+  - [china] China's diesel exports to surge in January, gasoline to dip, sources say
   - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
   - [korea] Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report
   - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
@@ -46,17 +48,15 @@ Total: 3000 manchetes
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
   - [korea] Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill
   - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
+  - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
   - [china] China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits
   - [china] How China’s illicit Nvidia chip trade intersects with its AI industry
   - [china] China blames Taiwan for betraying its own interests over US chip bill
-  - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
   - [korea] S. Korea selects 10 won-yuan direct trading market makers for 2027
   - [korea] [Top 10 news] Chip boom ushers in $1 trillion export era
   - [china] China's yuan hits 3-week high as central bank fixing breaches key threshold
-  - [korea] Korea Western Power (KOWEPO) President Lee Jung-bok: “Not a Single Person Should Be Outside the Bounds of Safe
-  - [china] China offers first-time EV buyers 12% subsidy to revive slowing car market
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T09:12:52+00:00",
+      "published_utc": "2026-12-30T09:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
