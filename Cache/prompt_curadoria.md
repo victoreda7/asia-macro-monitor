@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T15:02:50.450477+00:00
+Última coleta: 2026-12-30T15:12:52.630803+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          977
+  🇨🇳 China          978
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  663
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
@@ -44,6 +44,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
   - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
+  - [china] Chinese exporters face choice as India tariffs phone cases: relocate or lose out?
   - [japan] 10-year fixed home loan interest rate cut by 3 banks
   - [china] Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender
   - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese banks tighten payment controls after AI-powered cyberattacks, sources say
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
   - [taiwan] Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027
-  - [china] China's New Auto Subsidies Likely to Favor Mass-Market EV Makers — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T15:02:50+00:00",
+      "published_utc": "2026-12-30T15:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

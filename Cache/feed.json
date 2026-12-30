@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-30T15:02:50.450477+00:00",
- "collected_at_utc": "2026-12-30T15:02:50.450477+00:00",
+ "generated_at_utc": "2026-12-30T15:12:52.630803+00:00",
+ "collected_at_utc": "2026-12-30T15:12:52.630803+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1069,
-  "china": 977,
+  "china": 978,
   "taiwan": 291,
-  "korea": 663
+  "korea": 662
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T11:00:52+00:00"
+   "newest": "2026-12-30T11:51:24+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:00:16+00:00"
+   "newest": "2026-12-30T09:30:08+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T15:00:59+00:00"
+   "newest": "2026-12-30T15:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1374
+  "ked_global": 1375
  },
  "items": [
   {
@@ -804,6 +804,23 @@
    "live_wire": false,
    "manual": false,
    "id": "176bce85c2519feb"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Chinese exporters face choice as India tariffs phone cases: relocate or lose out?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFBmRjA3VjZDTjEzcFNuT1FXSTJvSU1idG9PT3JSRVJ5TzZTZ3JDV01pTFRUdjN4R2VpV0ExM2hKN01oNGdyQWRRVDV6dDJUbFFVYjJYSU9PSHptUk5iM0ZYM093eHNRbGx1ZU5MS0lmZ0RfRy1scWpyQjg3NmIzNlIzRWh1Q1FHMUVxcWJBQnIyNk1jSGJPTG9qTGQyR21JV3dvY1F0UmlLYXZIeDFjWU9GUExyMFc1aXlEcmlxaDJGVGR1S0o4dnZDWVBQTTNpeWVYNTVCRUVNOEHSAdsBQVVfeXFMTjhHOTNnZEtvNFZXem5wQmZzZWg1X1A5b2JmdV9lM1EwUUd5TVpPOWhROEtBR290dVFXZVZnZzRUNjRuX0lnY0R3UU9fMlFUMm03N1dXeTVHTGRzcDFXS3hjTmR1SzNtTHdjSjJqbkI5RjhLSGFkOVA1dHh4cVMxaTdZejVmREFWb1JlTm9GSUZKVW5FcURMOGwwMUhWWU5lN0l6cUx3TVpRSFpDTmVxc05KR0pia0dVZXJXUWNOSTNHWmQtelBlVkVQOWhMNWItbjRZdV9iaHhPdDdr?oc=5",
+   "published_utc": "2026-12-30T09:30:08+00:00",
+   "title_original": "Chinese exporters face choice as India tariffs phone cases: relocate or lose out?",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "34075d909dd53547"
   },
   {
    "source_id": "yahoo_business",
@@ -2893,7 +2910,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank releases new signals at this regular meeting, leaving room for RRR and interest rate cuts.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTklybkpzTWd1NVZSTVRVSHhtMC03cDVWQldhZW9HcFpETmVSTWU2WmZhZ1FKN1hFSWp3Y3pteXBBdlBXWW04Z0c1VWlsWXRZU0JNdnplbEFhU0pObzBPV2FCaHBtYkp5OFR1UlA1ZGxVVlE2Qnd0bEZuUHRHMk5ES1QwbjA2UFdh?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kNTczNC1RcmszWklSUXVTY1d4UW5GanVaRGxoa2QyTkI1Sjc2OWNWZXZLQkE0SUoxblZQdW0yZmVpZm1UVkowdDRlSmxoUXhnWlE?oc=5",
    "published_utc": "2026-12-29T07:42:35+00:00",
    "title_original": "央行这场例会释放新信号 保留降准降息操作空间",
    "region": "china",
@@ -2904,7 +2921,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bed0f66a5b6652f7"
+   "id": "8e63950a433bbab9"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -40534,6 +40551,23 @@
    "id": "aecf326bf16ee6e8"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK purchases 350 kg of domestically produced gold for 1st time",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9id2Q3MW16cDBTSHhEQUxKTzg4UDVxT3I1eVhnVXB1V2t3dXk0ZkVUU2hDTnVOSWtwdEt1RTEyZUdQLUlCV0pkTUhSck50TTYxTDd6Zm9Mb0hPdw?oc=5",
+   "published_utc": "2026-12-14T09:00:11+00:00",
+   "title_original": "BOK purchases 350 kg of domestically produced gold for 1st time",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "28e2d0f7f6a585ef"
+  },
+  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Japan’s Takaichi pushes through controversial food tax cut",
@@ -40759,23 +40793,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7bf4886766658982"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK purchases 350 kg of domestically produced gold for 1st time",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9id2Q3MW16cDBTSHhEQUxKTzg4UDVxT3I1eVhnVXB1V2t3dXk0ZkVUU2hDTnVOSWtwdEt1RTEyZUdQLUlCV0pkTUhSck50TTYxTDd6Zm9Mb0hPdw?oc=5",
-   "published_utc": "2026-12-14T08:00:00+00:00",
-   "title_original": "BOK purchases 350 kg of domestically produced gold for 1st time",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "28e2d0f7f6a585ef"
   },
   {
    "source_id": "gn_jp_investing",
@@ -52073,23 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "237fe7b5612e1773"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister",
-   "url": "https://www.koreaherald.com/article/10963468",
-   "published_utc": "2026-12-09T00:31:30+00:00",
-   "title_original": "Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "686e75fee062458d"
   },
   {
    "source_id": "manual_ia",
