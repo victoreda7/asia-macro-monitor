@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T05:52:48.689584+00:00",
- "collected_at_utc": "2026-12-30T05:52:48.689584+00:00",
+ "generated_at_utc": "2026-12-30T06:02:51.645196+00:00",
+ "collected_at_utc": "2026-12-30T06:02:51.645196+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1074,
-  "china": 981,
+  "japan": 1073,
+  "china": 982,
   "taiwan": 288,
   "korea": 657
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T05:28:03+00:00"
+   "newest": "2026-12-30T05:42:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T02:23:10+00:00"
+   "newest": "2026-12-30T04:46:51+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:47:25+00:00"
+   "newest": "2026-12-30T05:25:21+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T04:23:18+00:00"
+   "newest": "2026-12-30T05:25:21+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T05:49:43+00:00"
+   "newest": "2026-12-30T06:01:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T05:45:17+00:00"
+   "newest": "2026-12-30T05:45:38+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1318
+  "ked_global": 1319
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+   "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
+   "published_utc": "2026-12-30T06:02:49.855530+00:00",
+   "title_original": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f251ad69413cc3ed"
+  },
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "BYD and Chinese EV stocks rally on Beijing's new subsidies",
+   "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
+   "published_utc": "2026-12-30T06:02:49.855530+00:00",
+   "title_original": "BYD and Chinese EV stocks rally on Beijing's new subsidies",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7ac6bd27c3fb4323"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
+   "url": "https://www.tradingview.com/news/seekingalpha:415471bf0094b:0-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china-report/",
+   "published_utc": "2026-12-30T05:54:30+00:00",
+   "title_original": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a8d625c63cc2f596"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -382,8 +433,8 @@
    "id": "5ce7c605c29247bb"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
    "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
    "published_utc": "2026-12-30T05:42:36+00:00",
@@ -394,9 +445,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "c452d49b38cbf892"
+   "id": "2669ebe42692b9ea"
   },
   {
    "source_id": "investing_econ",
@@ -1928,6 +1979,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f9d11c9d5f1028f6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "South Korea reviews income tax categories to reduce burden due to price rise (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmhTYzAzaXdWWnVYSmptenBkNUVUWXNSaTJnclpFTm0zUTBiSjVuTkxxamM5MTc2RTIzT1JJblE2QWVsODJHSVNmM1h1T1pXbWpVaEpXR3MtWVNHb25aSndzem81VXZFLVVMeWxvTUxsRk03MEwyby1ZbzI3VTlwVUZXcksySEJDcFIwS1l3?oc=5",
+   "published_utc": "2026-12-29T08:09:04+00:00",
+   "title_original": "韓国、所得税の課税区分見直し 物価上昇で負担軽減策 (ロイター)",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "edb24c8b74d9db4c"
   },
   {
    "source_id": "tradingview_live",
@@ -52025,75 +52093,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a7e13d85bc5bd216"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5",
-   "published_utc": "2026-12-08T13:00:44+00:00",
-   "title_original": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dc0f5b4422cb2681"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xd01UM1d0UGdjRVRFTGF0XzFDVmZPTkt0WjBnODMxN3R2Rm1yR1ZkaktOWUFpWU1GamcxZWZZZ0JVeGF0YUlURGY4WG5hNUJwRlRVRXJVUXIxS3hmbWc?oc=5",
-   "published_utc": "2026-12-08T12:52:00+00:00",
-   "title_original": "出口未能抵銷內需衰退中國車市可能12年最差| 兩岸",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2753add11885ed35"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Japan's Q3 real GDP shrinks 0.8 pct in downward revision",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LZ29wWVVRckswdEM0UFI0WEhhREVsTUVhZGhnV2xjYkk2ZVI5Y09RUkF4N0Z3dGliQU1vSUJWU0lLcmt6WVNiTG9Kb0RrQWt6d3JLLTZxV3hiWHlJZW1VeHpKZno2eGt5MXhZZWdRMWNURlpBNXR0LUQyYlA?oc=5",
-   "published_utc": "2026-12-08T12:49:15+00:00",
-   "title_original": "Japan's Q3 real GDP shrinks 0.8 pct in downward revision",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "337292be9be3a3b7"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "Bank of Korea head defends raising rates in face of AI boom",
-   "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f",
-   "published_utc": "2026-12-08T12:42:10+00:00",
-   "title_original": "Bank of Korea head defends raising rates in face of AI boom",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c99dda7f651ebdb4"
   },
   {
    "source_id": "manual_ia",

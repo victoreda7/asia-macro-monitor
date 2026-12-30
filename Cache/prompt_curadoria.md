@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T05:52:48.689584+00:00
+Última coleta: 2026-12-30T06:02:51.645196+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
-  🇨🇳 China          981
+  🇯🇵 Japão          1073
+  🇨🇳 China          982
   🇹🇼 Taiwan         288
   🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [china] China's GDP growth to decelerate to 4.4% in 2027, economists say
+  - [china] BYD and Chinese EV stocks rally on Beijing's new subsidies
+  - [china] Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report
   - [japan] Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble
   - [korea] Samsung, SK hynix chiefs dominate Korean executives' stock awards
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
   - [taiwan] Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms
   - [taiwan] Taiwan's high-end PCB shipments, prices rise as AI demand grows
-  - [japan] Bank of Japan interest rate hike, rise in real estate prices, mortgage tax cuts, and expansion of iDeCo... Loo
-  - [korea] (2nd LD) Industrial output rebounds in Nov.; retail sales, facility investment down
-  - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T05:52:48+00:00",
+      "published_utc": "2026-12-30T06:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
