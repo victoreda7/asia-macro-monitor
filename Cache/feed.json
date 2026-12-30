@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T04:32:54.064453+00:00",
- "collected_at_utc": "2026-12-30T04:32:54.064453+00:00",
+ "generated_at_utc": "2026-12-30T04:42:49.098930+00:00",
+ "collected_at_utc": "2026-12-30T04:42:49.098930+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 289,
   "korea": 658
  },
- "elapsed_s": 34.6,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-29T22:11:11+00:00"
+   "newest": "2026-12-30T04:30:20+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T04:29:41+00:00"
+   "newest": "2026-12-30T04:36:22+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T01:41:15+00:00"
+   "newest": "2026-12-30T04:35:40+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T04:30:00+00:00"
+   "newest": "2026-12-30T04:41:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,12 +343,12 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1310
+  "ked_global": 1311
  },
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
    "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
    "published_utc": "2026-12-30T04:30:20+00:00",
@@ -359,9 +359,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "8db2f267d76e8fe3"
+   "id": "d9ca3cb7c634e35c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -897,6 +897,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6352b04e36e4f9d7"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Today's Reports: Shinhan Cuts Samsung, SK Hynix Price Targets 29%, 37%",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LZHJ6SjdCZEJyRnNmMWFDUW9mdXZmZ3I1d1lvV0NpaGFHOWZ1T0RIcnVSMmJ5WHZRY2lNeUpJaFBHWmJPdjRhLW5lM2Zsa0E?oc=5",
+   "published_utc": "2026-12-30T00:02:21+00:00",
+   "title_original": "Today's Reports: Shinhan Cuts Samsung, SK Hynix Price Targets 29%, 37%",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c6d8be3434b57e2d"
   },
   {
    "source_id": "toyo_keizai",
@@ -52079,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e40be59b98f8a650"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Apgujeong Apartments Sell 1.8 Billion Won Below Peak; Namsan Town Sets Record at 1.9 Billion Won ... Seoul Home Prices End 94-Week Rise [Property Briefing]",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NalV0WUsyUE5yQmVYZ2VSWUYtMFBpcGVYLWlNMVY0RGE2cG91dXI0elRXVnoxMFN2b1lxUG5fTFFrZHF4NlM2NWwxbnFaS1QyWDRrVUtB?oc=5",
-   "published_utc": "2026-12-08T10:49:56+00:00",
-   "title_original": "Apgujeong Apartments Sell 1.8 Billion Won Below Peak; Namsan Town Sets Record at 1.9 Billion Won ... Seoul Home Prices End 94-Week Rise [Property Briefing]",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5a4d297194d1f21d"
   },
   {
    "source_id": "manual_ia",
