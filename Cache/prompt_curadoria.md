@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T04:52:51.026870+00:00
+Última coleta: 2026-12-30T05:02:51.146061+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China blames Taiwan for betraying its own interests over US chip bill
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year
   - [korea] S. Korea selects 10 won-yuan direct trading market makers for 2027
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: SK hynix reports 104.6T won revenue, 83.3T won profit; starts HBM4E production
   - [china] Soybeans rally as Chinese demand eases fears of trade tensions
   - [china] To protect liquidity during the New Year, the central bank launched a 200 billion yuan seven-day reverse repur
-  - [japan] The Bank of Japan’s “mysterious theory” of accelerating interest rate hikes even though the real GDP growth ra
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T04:52:51+00:00",
+      "published_utc": "2026-12-30T05:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
