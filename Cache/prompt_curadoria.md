@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T11:12:51.579925+00:00
+Última coleta: 2026-12-30T11:22:52.122643+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          975
+  🇯🇵 Japão          1073
+  🇨🇳 China          976
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  662
+  🇰🇷 Coreia do Sul  660
 
 ## O que já está no feed (não repita)
 
@@ -26,10 +26,12 @@ Total: 3000 manchetes
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
   - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
   - [japan] 10-year fixed home loan interest rate cut by 3 banks
+  - [china] Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender
   - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
   - [china] China's diesel exports to surge in January, gasoline to dip, sources say
   - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
   - [korea] Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report
+  - [japan] Fukusei trading value increases for 4th consecutive year due to Dainakukai and Bank of Japan's monetary policy
   - [japan] Fukusei trading value increases for 4 consecutive years due to Dainakukai, Bank of Japan's monetary policy (Ky
   - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Nikkei set for more than 20% annual gain as yen, JGBs tumble
   - [korea] Samsung, SK hynix chiefs dominate Korean executives' stock awards
   - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade
-  - [korea] Despite ‘Tailwinds’ From $1 Trillion in Exports, Mid-Sized Firms Still Feel the Chill
-  - [china] China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T11:12:52+00:00",
+      "published_utc": "2026-12-30T11:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
