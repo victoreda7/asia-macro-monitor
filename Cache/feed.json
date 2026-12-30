@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T22:53:04.517955+00:00",
- "collected_at_utc": "2026-12-30T22:53:04.517955+00:00",
+ "generated_at_utc": "2026-12-30T23:04:42.093436+00:00",
+ "collected_at_utc": "2026-12-30T23:04:42.093436+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 294,
   "korea": 660
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 145.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T22:32:01+00:00"
+   "newest": "2026-12-30T23:00:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T22:51:47+00:00"
+   "newest": "2026-12-30T23:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T18:13:15+00:00"
+   "newest": "2026-12-30T21:16:38+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1422
+  "ked_global": 1423
  },
  "items": [
   {
@@ -22584,6 +22584,24 @@
    "id": "74ff259e5eca1f59"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
+   "published_utc": "2026-12-21T08:00:00+00:00",
+   "title_original": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d747811e69f4b1e"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Central bank warns of growing risks facing Taiwan's AI sector",
@@ -23837,24 +23855,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7f422d9432d4b8a7"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
-   "published_utc": "2026-12-20T23:51:00+00:00",
-   "title_original": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d747811e69f4b1e"
   },
   {
    "source_id": "gn_tw_digitimes",
