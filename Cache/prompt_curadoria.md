@@ -7,23 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T09:33:06.997739+00:00
+Última coleta: 2026-12-30T09:43:11.715404+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          974
+  🇯🇵 Japão          1071
+  🇨🇳 China          973
   🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
-  - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
-  - [japan] 住宅ローン10年固定 3行金利下げ
+  - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
+  - [japan] 10-year fixed home loan interest rate cut by 3 banks
   - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
   - [china] China's diesel exports to surge in January, gasoline to dip, sources say
   - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
   - [korea] Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report
+  - [japan] Fukusei trading value increases for 4 consecutive years due to Dainakukai, Bank of Japan's monetary policy (Ky
   - [korea] SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028
   - [korea] South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion
   - [taiwan] Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
   - [china] China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits
   - [china] How China’s illicit Nvidia chip trade intersects with its AI industry
-  - [china] China blames Taiwan for betraying its own interests over US chip bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T09:33:07+00:00",
+      "published_utc": "2026-12-30T09:43:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

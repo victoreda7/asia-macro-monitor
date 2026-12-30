@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T09:33:06.997739+00:00",
- "collected_at_utc": "2026-12-30T09:33:06.997739+00:00",
+ "generated_at_utc": "2026-12-30T09:43:11.715404+00:00",
+ "collected_at_utc": "2026-12-30T09:43:11.715404+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 974,
+  "japan": 1071,
+  "china": 973,
   "taiwan": 290,
   "korea": 666
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 53.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:22:00+00:00"
+   "newest": "2026-12-30T09:07:58+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-30T09:31:14+00:00"
+   "newest": "2026-12-30T09:35:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-29T08:14:48+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-30T10:47:48+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-30T18:08:01+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T09:32:01+00:00"
+   "newest": "2026-12-30T09:40:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T07:12:13+00:00"
+   "newest": "2026-12-30T08:48:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,11 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1340,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 1341
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230001135:0-sk-hynix-to-buy-about-7-billion-of-equipment-from-asml/",
+   "published_utc": "2026-12-30T09:37:00+00:00",
+   "title_original": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fea790e88d5f3984"
+  },
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
@@ -366,26 +381,9 @@
    "id": "176bce85c2519feb"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-   "url": "https://www.tradingview.com/news/DJN_DN20261230000901:0-sk-hynix-to-buy-about-7-billion-of-equipment-from-asml/",
-   "published_utc": "2026-12-30T09:22:00+00:00",
-   "title_original": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a928b0fe95126678"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
-   "title_en": "住宅ローン10年固定 3行金利下げ",
+   "title_en": "10-year fixed home loan interest rate cut by 3 banks",
    "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
    "published_utc": "2026-12-30T09:21:30+00:00",
    "title_original": "住宅ローン10年固定 3行金利下げ",
@@ -395,7 +393,7 @@
     "property"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "3bdcb482daef8c21"
@@ -468,6 +466,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f3dc7605c81047d8"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Fukusei trading value increases for 4 consecutive years due to Dainakukai, Bank of Japan's monetary policy (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yUlcwMmFiMWNCLWFLMFoycmxmNlpRQXFNU2NSdU9Zenh5MUlScTVDX290NXQ1Z0tpSi1TWDlpMmZnVTE0M2Y4QjB5ZEQ5OWpwQk1oNjBtbDAyaDBTbHczR1djeThQbkdqQUZpUFEzcVY2UDA3YUlnRU9DSjIwX0k?oc=5",
+   "published_utc": "2026-12-30T08:48:16+00:00",
+   "title_original": "福証売買代金、4年連続増 大納会、日銀の金融政策で（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e0af6f28f46f9f5"
   },
   {
    "source_id": "investing_live",
@@ -8610,8 +8626,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -8624,7 +8640,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -8645,8 +8661,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -8659,7 +8675,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -8980,8 +8996,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -8996,7 +9012,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9120,8 +9136,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9135,7 +9151,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -9439,8 +9455,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -9454,7 +9470,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9491,8 +9507,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -9506,7 +9522,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -11387,8 +11403,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -11402,7 +11418,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12230,24 +12246,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9dd55c64555eef41"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T12:03:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "gn_kr_ked",
@@ -14284,6 +14282,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -52081,23 +52097,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ef4090c6abeb52f1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208006002:0-u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-wsj/",
-   "published_utc": "2026-12-08T22:46:00+00:00",
-   "title_original": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3b0c8d37d201271e"
   },
   {
    "source_id": "manual_ia",
