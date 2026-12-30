@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T03:02:49.410295+00:00
+Última coleta: 2026-12-30T03:12:53.843308+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          983
+  🇯🇵 Japão          1073
+  🇨🇳 China          984
   🇹🇼 Taiwan         289
-  🇰🇷 Coreia do Sul  656
+  🇰🇷 Coreia do Sul  654
 
 ## O que já está no feed (não repita)
 
+  - [china] China's budgetary spending on health tops 10 trillion yuan in 2021-2025
+  - [japan] Dollar's Gains Vs Yen Has Been Capped This Year — Market Talk
   - [china] China to Subsidize New Electric Cars and Pickups to Boost Sales
+  - [china] China issues $6 billion in special bonds for goods trade-in funds
   - [china] Chinese chip designers CVA, XTX jump in Hong Kong trading debuts
   - [korea] Retail sales rise 2.1 pct in Nov. on delivery demand
   - [china] On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.
@@ -28,6 +31,7 @@ Total: 3000 manchetes
   - [china] The central bank launched a 211.5 billion yuan reverse repurchase operation, with a net investment of 108.5 bi
   - [japan] Japan food price hikes to triple in early 2027
   - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
+  - [china] Central Bank: On December 30, it launched a 211.5 billion yuan overnight reverse repurchase operation_Stock Ma
   - [china] Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts
   - [taiwan] Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M
   - [china] CX Daily: China’s GPU Rental Firms Face Growing Risks From New U.S. Chip Curbs
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] CXMT’s five-year market impact on Samsung, SK Hynix and Micron
   - [japan] Japan's paper industry fears repeat of steel crisis as China imports surge
   - [japan] Japan business leaders more bullish on economic growth than 3 months ago: poll
-  - [japan] Japan business leaders more bullish on economic growth than 6 months ago: poll
-  - [china] Soybeans rally as Chinese demand tempers fears of trade tensions
-  - [japan] In November, the Bank of Japan announced that there were 154,200 individual savings accounts with 100 million 
-  - [china] China makes progress in recording, review of fiscal and budgetary matters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T03:02:49+00:00",
+      "published_utc": "2026-12-30T03:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
