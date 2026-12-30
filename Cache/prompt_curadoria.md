@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T09:52:51.817147+00:00
+Última coleta: 2026-12-30T10:02:59.874795+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          973
+  🇯🇵 Japão          1072
+  🇨🇳 China          972
   🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [japan] Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)
   - [korea] SK Hynix to spend $7B on ASML equipment to boost AI chip output
   - [korea] SK Hynix to Buy About $7 Billion of Equipment From ASML
   - [china] Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asian FX: Yen nears intervention levels as dollar heads for decade-best year By Investing.com
   - [japan] Investors turn selective on Japan tech supply chain in volatile AI trading
   - [china] China Unveils Fresh Subsidies for Electric Vehicle Buyers
-  - [china] China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T09:52:52+00:00",
+      "published_utc": "2026-12-30T10:03:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
