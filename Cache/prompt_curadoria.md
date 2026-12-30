@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T16:42:53.231527+00:00
+Última coleta: 2026-12-30T16:52:52.374289+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          978
+  🇨🇳 China          979
   🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  662
+  🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [china] China Tightens Corporate Payment Controls After AI-Assisted Thefts
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hyn
   - [korea] SK Hynix Sends a $7 Billion Signal to ASML Stock Investors
   - [korea] ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
   - [china] China's diesel exports to surge in January, gasoline to dip, sources say
   - [china] Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts
-  - [korea] Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T16:42:53+00:00",
+      "published_utc": "2026-12-30T16:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
