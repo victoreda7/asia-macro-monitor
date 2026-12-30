@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T07:02:49.672953+00:00
+Última coleta: 2026-12-30T07:12:51.686121+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          981
+  🇯🇵 Japão          1073
+  🇨🇳 China          980
   🇹🇼 Taiwan         288
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [china] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Cur
+  - [japan] Dollar near 22-month high before Fed minutes; yen firms in thin trade By Reuters
   - [korea] Limited Spillovers From Chip Boom May Keep Bank of Korea on Hold — Market Talk
   - [taiwan] Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland
   - [china] China's GDP growth to decelerate to 4.4% in 2027, economists say
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6998 WEDS VS 6.7002
   - [china] The central bank launched a 211.5 billion yuan reverse repurchase operation, with a net investment of 108.5 bi
   - [japan] Japan food price hikes to triple in early 2027
-  - [korea] Industrial output rebounds in Nov.; retail sales, facility investment down
-  - [china] Central Bank: On December 30, it launched a 211.5 billion yuan overnight reverse repurchase operation_Stock Ma
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T07:02:49+00:00",
+      "published_utc": "2026-12-30T07:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
