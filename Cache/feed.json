@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T06:52:51.345201+00:00",
- "collected_at_utc": "2026-12-31T06:52:51.345201+00:00",
+ "generated_at_utc": "2026-12-31T07:03:15.764207+00:00",
+ "collected_at_utc": "2026-12-31T07:03:15.764207+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1060,
-  "china": 978,
+  "japan": 1059,
+  "china": 979,
   "taiwan": 295,
   "korea": 667
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 57.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:19:00+00:00"
+   "newest": "2026-12-31T06:40:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 213,
    "error": "",
    "newest": "2026-12-31T06:15:06+00:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 49,
+   "count": 51,
    "error": "",
-   "newest": "2026-12-31T13:37:06+08:00"
+   "newest": "2026-12-31T13:54:11+08:00"
   },
   {
    "source_id": "investing_live",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:54:10+00:00"
+   "newest": "2026-12-31T05:59:06+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T06:42:00+00:00"
+   "newest": "2026-12-31T07:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T15:22:15+00:00"
+   "newest": "2026-12-31T06:49:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:02:28+00:00"
+   "newest": "2026-12-31T06:41:53+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-31T06:30:34+00:00"
+   "newest": "2026-12-31T06:57:25+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1471
+  "ked_global": 1472
  },
  "items": [
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China extends tariff suspension on certain Canadian imports through 2028",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90dG9VYjJBNTFfVmVieDducTZJa2VrM0ptbHRMUERYa2o0ODFTRHVJaENPd2ctX3dhR3FHTUdQVGJBSko2WGpVXzgzUWNhVjBUdG5kaFpiZVlZZUFRRGRxTHVraEJGa054UUJmU0pXMnpUT0F5a1ZZbElfV0c?oc=5",
+   "published_utc": "2026-12-31T06:49:00+00:00",
+   "title_original": "China extends tariff suspension on certain Canadian imports through 2028",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f199e80b9fa5a67a"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -52074,23 +52091,6 @@
    "live_wire": false,
    "manual": false,
    "id": "40aeaf0fdd4b76c7"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU29KLUVla1FoQjlUVTFrd2FPU0RwdGpTSFVlMnBLRDBuMzlhRDFRNHVFX2ZUbTFjb2c1czA5VUQ4ZC10NExYa0ttR0dnbVdsWjJNTi01cW9hc294anF6QVlnTGpuaVVzRDRRNGtkc1lGV2tJb3pnMndRV2dxWFZYUzdfanlGZFgtZ1l3SlhKMjJZdXAyYVlsT3hZN1Q0OXprajRxOFlxaw?oc=5",
-   "published_utc": "2026-12-09T08:54:06+00:00",
-   "title_original": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "40f59b5fb4beb387"
   },
   {
    "source_id": "manual_ia",

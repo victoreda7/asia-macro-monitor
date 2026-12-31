@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T06:52:51.345201+00:00
+Última coleta: 2026-12-31T07:03:15.764207+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
-  🇨🇳 China          978
+  🇯🇵 Japão          1059
+  🇨🇳 China          979
   🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
+  - [china] China extends tariff suspension on certain Canadian imports through 2028
   - [japan] Imports of sheep attracting attention as the “fourth meat” increase
   - [china] China Manufacturing Activity Continues To Shrink
   - [china] Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 993.5 billion yuan overnight reverse repurchase operation
   - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
-  - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T06:52:51+00:00",
+      "published_utc": "2026-12-31T07:03:16+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
