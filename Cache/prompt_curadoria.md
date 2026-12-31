@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T16:03:29.056435+00:00
+Última coleta: 2026-12-31T16:12:53.894810+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Alibaba’s Chip Unit Targets Telecom Sales Ahead of Listing
   - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
   - [japan] Prime Minister Takaichi’s New Year’s impressions: “The first year of responsible and proactive fiscal policy”
   - [china] Chinese premier chairs State Council executive meeting
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Manufacturing Activity Continues To Shrink
   - [china] Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff
   - [japan] Japan job experience game app developer seeks growth in Southeast Asia
-  - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T16:03:29+00:00",
+      "published_utc": "2026-12-31T16:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
