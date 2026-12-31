@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T00:53:08.706541+00:00",
- "collected_at_utc": "2026-12-31T00:53:08.706541+00:00",
+ "generated_at_utc": "2026-12-31T01:03:04.140342+00:00",
+ "collected_at_utc": "2026-12-31T01:03:04.140342+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
+  "japan": 1068,
   "china": 972,
-  "taiwan": 293,
+  "taiwan": 294,
   "korea": 666
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T00:45:27+00:00"
+   "newest": "2026-12-31T00:45:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T00:50:00+00:00"
+   "newest": "2026-12-31T01:01:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-31T09:30:00+09:00"
+   "newest": "2026-12-31T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1435
+  "ked_global": 1436
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "url": "https://www.tradingview.com/news/tradingview:3eccb779c0ec8:0-key-facts-tsmc-revenue-rose-63-5-ark-added-shares-plans-texas-plant/",
+   "published_utc": "2026-12-31T01:00:00+00:00",
+   "title_original": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e99f8764b8edfe54"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -12918,10 +12935,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "东方财富",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
-   "published_utc": "2026-12-24T13:21:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
+   "published_utc": "2026-12-24T13:43:59+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -12932,7 +12949,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53079260b94fdeb6"
+   "id": "01e70fc5ac34ebf8"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52071,23 +52088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "321f21cca6adcd90"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88908",
-   "published_utc": "2026-12-09T03:53:00+00:00",
-   "title_original": "三井住友信託銀行 住宅ローンの「5年ルール」など廃止へ",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7d48bf59ec92cd66"
   },
   {
    "source_id": "manual_ia",
