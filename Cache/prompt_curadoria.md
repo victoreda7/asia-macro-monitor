@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T03:12:51.395097+00:00
+Última coleta: 2026-12-31T03:22:50.597883+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1065
-  🇨🇳 China          974
+  🇯🇵 Japão          1064
+  🇨🇳 China          975
   🇹🇼 Taiwan         294
   🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
   - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
   - [china] Operation status of China Purchasing Managers Index in December 2026
   - [china] Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market D
+  - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 993.5 billion yuan overnight reverse repurchase operation
   - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
   - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?
   - [japan] ``Countries where you can travel cheaply and comfortably even with a weak yen'' A 50-year-old woman visited tw
   - [japan] Is there a fear of accelerating price increases? Behind the scenes of the record-high 151 trillion yen budget 
-  - [korea] North Korea Leader Kim Jong Un To Russia's Putin: Positive Development Of Relation And Expanding It Into New S
-  - [japan] A weight loss facility that charges 300,000 yen for 3 months has been withdrawn after 10 years of deficit... S
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T03:12:51+00:00",
+      "published_utc": "2026-12-31T03:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
