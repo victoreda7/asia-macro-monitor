@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T10:22:53.306769+00:00
+Última coleta: 2026-12-31T10:32:59.103469+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
-  🇨🇳 China          985
-  🇹🇼 Taiwan         293
+  🇨🇳 China          984
+  🇹🇼 Taiwan         294
   🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
+  - [china] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO
   - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
   - [japan] Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen
-  - [china] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO
+  - [korea] BOK buys record US$18 bln in market-smoothing operations in Q3
   - [china] China to raise euro weighting above US dollar in 2027 yuan basket adjustment
   - [china] ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [taiwan] AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2
   - [china] Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved
-  - [china] The unexpired balance of MLF of the People's Bank of China remains at 7 trillion yuan, and the next maturity w
-  - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T10:22:53+00:00",
+      "published_utc": "2026-12-31T10:32:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

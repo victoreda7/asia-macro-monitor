@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T10:22:53.306769+00:00",
- "collected_at_utc": "2026-12-31T10:22:53.306769+00:00",
+ "generated_at_utc": "2026-12-31T10:32:59.103469+00:00",
+ "collected_at_utc": "2026-12-31T10:32:59.103469+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1054,
-  "china": 985,
-  "taiwan": 293,
+  "china": 984,
+  "taiwan": 294,
   "korea": 668
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T10:18:21+00:00"
+   "newest": "2026-12-31T10:18:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T10:00:20+00:00"
+   "newest": "2026-12-31T10:18:21+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T07:21:10+00:00"
+   "newest": "2026-12-31T10:31:51+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T10:22:08+00:00"
+   "newest": "2026-12-31T10:31:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:29:54+00:00"
+   "newest": "2026-12-31T10:06:27+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1493
+  "ked_global": 1494
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "London Stock Exchange",
+   "title_en": "REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets",
+   "url": "https://www.tradingview.com/news/reuters.com,2026-12-31:newsml_RSe3261Ja:0-reg-hon-hai-prec-ind-co-subsidiary-acquires-real-estate-use-rights-assets/",
+   "published_utc": "2026-12-31T10:23:47+00:00",
+   "title_original": "REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets",
+   "region": "taiwan",
+   "topics": [
+    "fiscal",
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "34ee212c234b68eb"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+   "url": "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559",
+   "published_utc": "2026-12-31T10:12:59+00:00",
+   "title_original": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "df5b05f10c9f0d53"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
@@ -382,21 +417,21 @@
    "id": "b85c213c7ba4c873"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4860EK:0-chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo/",
-   "published_utc": "2026-12-31T10:05:44+00:00",
-   "title_original": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-   "region": "china",
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK buys record US$18 bln in market-smoothing operations in Q3",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02NTh0bFNuaW15N1pCbUVOcW5oeWVtWkhrUTZ0WC0zdUR3VGJiQS1MMTdfY0ZVUHpKLU1rVHFTTDM3djdHWTRuZnAxV2tvQ2JNRU4xRDRQZzFZdw?oc=5",
+   "published_utc": "2026-12-31T10:06:27+00:00",
+   "title_original": "BOK buys record US$18 bln in market-smoothing operations in Q3",
+   "region": "korea",
    "topics": [
-    "industrial"
+    "monetary"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "8e1727b5be1d4ca4"
+   "id": "f4c4f03c225a4076"
   },
   {
    "source_id": "tradingview_live",
@@ -729,7 +764,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,000 → 2,040,000 yen” by “0.7% → 2%”!? However, “deposit transfer” will result in a loss of 1,600 yen in fees…Confirmed the impact on mortgages etc. (Financial Field)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1R0QXU5eEowdEVfWHhhdFVQMXFQOE52a2g0ZG1qSC1CT2E0QkdkeTE5UlcyeDhFaGljUlBsdmZqNks2eU5Bb1ExSnVxSG01YW1RRzlMRDF6aDFIc2dmQzNOU2hScjVFRmlIUm9XbFpkQnBvNmdjaXF4Ujh4aVBFXzN0bThDcGE4SC1LOUNR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNak8yMUotN2dVaE82TEpVc0xtNUdvZHBmWmNrVk1WY2hyNXpIeWlyN2tzNFAtcElKZmJxWW5tc1pDM2JVSFJoVGFZZDZsMUJUdjVrVWV0alg5TE52OWhLb2xVYjdUQ2swZTNNOHg5TlJRVnowMnpyTWFLMHg5NWxTVHdxaG9zM05HaXdyRWFB?oc=5",
    "published_utc": "2026-12-31T06:00:16+00:00",
    "title_original": "【日銀】年内「3度目の利上げ」を決定！「預金200万円」は“0.7％→2％”で「201万→204万円」に!? ただし“預け替え”で手数料1600円の損も…住宅ローンなどへの影響も確認 (ファイナンシャルフィールド)",
    "region": "japan",
@@ -742,7 +777,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "54416a99e60aa593"
+   "id": "f7959829cd68f259"
   },
   {
    "source_id": "tradingview_live",
@@ -9072,7 +9107,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "동아일보",
    "title_en": "“If the base interest rate rises by 0.75% point, the annual interest of self-employed people increases by 5.8 trillion won.”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
    "published_utc": "2026-12-27T09:27:00+00:00",
    "title_original": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
    "region": "korea",
@@ -9083,7 +9118,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3f83e0ec0d9c2253"
+   "id": "73a0eda5ff5e71b5"
   },
   {
    "source_id": "gn_kr_mk",
@@ -10665,8 +10700,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -10679,7 +10714,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -10700,8 +10735,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -10714,7 +10749,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -11035,8 +11070,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -11051,7 +11086,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -11175,8 +11210,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -11190,7 +11225,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -11494,8 +11529,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -11509,7 +11544,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -11546,8 +11581,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -11561,7 +11596,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -13460,8 +13495,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -13475,7 +13510,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52058,41 +52093,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4414fbb8a58f6898"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "'Draconian' U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209004850:0-draconian-u-s-rules-aimed-at-choking-chinese-ai-hit-chip-equipment-stocks-wsj/",
-   "published_utc": "2026-12-09T14:41:00+00:00",
-   "title_original": "'Draconian' U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "08c533d71a198780"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한양경제",
-   "title_en": "The outlook for the US Federal Reserve's interest rate hike in December is favorable... The impact of the domestic stock market and the Bank of Korea’s monetary policy",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVGxlZFB3eWZZNmRhUG55eFp2MFdMcHhoMDBXaUhfUGJLZ1BMTk41dFRLMTg3XzloQzNNTHlEM3BnSWVjbDVMUTJzamxqUmY4UVFIS3hSYVpidWRiSlk0a1hwb09yT3JWYzNkanNVYUtCdw?oc=5",
-   "published_utc": "2026-12-09T13:56:50+00:00",
-   "title_original": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1cf346d8a8b4b47b"
   },
   {
    "source_id": "manual_ia",
