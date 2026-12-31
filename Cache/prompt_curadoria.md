@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T17:02:50.488310+00:00
+Última coleta: 2026-12-31T17:12:46.437565+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
-  🇨🇳 China          982
-  🇹🇼 Taiwan         294
+  🇨🇳 China          981
+  🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
   - [china] China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives
+  - [china] China passes financial sector law to tighten oversight, protect investors
+  - [taiwan] What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?
   - [china] Alibaba’s Chip Unit Targets Telecom Sales Ahead of Listing
   - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
   - [japan] Prime Minister Takaichi’s New Year’s impressions: “The first year of responsible and proactive fiscal policy”
@@ -46,7 +48,6 @@ Total: 3000 manchetes
   - [china] Year in Review: China’s Consumer Market Hits the Subsidy Wall
   - [china] China to raise euro weighting above dollar in 2027 yuan basket adjustment
   - [china] Shanghai Junshi Biosciences Signs Licensing Agreement With Fosun Pharma Subsidiary
-  - [china] China passes financial sector law to tighten oversight, protect investors
   - [china] China's fuel exports swing towards diesel as Asian markets adjust
   - [korea] Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply
   - [korea] Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China extends tariff suspension on certain Canadian imports through 2028
   - [japan] Imports of sheep attracting attention as the “fourth meat” increase
   - [china] China Manufacturing Activity Continues To Shrink
-  - [china] Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T17:02:50+00:00",
+      "published_utc": "2026-12-31T17:12:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

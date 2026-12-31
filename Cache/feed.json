@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T17:02:50.488310+00:00",
- "collected_at_utc": "2026-12-31T17:02:50.488310+00:00",
+ "generated_at_utc": "2026-12-31T17:12:46.437565+00:00",
+ "collected_at_utc": "2026-12-31T17:12:46.437565+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 982,
-  "taiwan": 294,
+  "china": 981,
+  "taiwan": 295,
   "korea": 668
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T23:48:27+00:00"
+   "newest": "2026-12-31T16:41:00+00:00"
   },
   {
    "source_id": "ft",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T16:42:59+00:00"
+   "newest": "2026-12-31T16:54:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T16:18:20+00:00"
+   "newest": "2026-12-31T16:48:18+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T17:01:00+00:00"
+   "newest": "2026-12-31T17:11:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1534
+  "ked_global": 1535
  },
  "items": [
   {
@@ -362,6 +362,40 @@
    "live_wire": true,
    "manual": false,
    "id": "449e135aea06f72c"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China passes financial sector law to tighten oversight, protect investors",
+   "url": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+   "published_utc": "2026-12-31T16:48:30+00:00",
+   "title_original": "China passes financial sector law to tighten oversight, protect investors",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "55e8fdfbfefb71b4"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ254cFRkcVp1Yy1ERzRocE8xYlU0MWllTjdqVTI0ZkZwOW9VT3pTTFotaklkSFBXVm94Y2VkVlJMYzIwQkllXzlRdUM3WFdFeEZBQWQwZHpXSE9taHJIYzRwV1RvZndNbXczbk94MFVLX0FOS1N2MjN6ZTlleE9fNTNqZW9FcUhIWmpCQTRQbGF6NGV5Unhj?oc=5",
+   "published_utc": "2026-12-31T16:41:00+00:00",
+   "title_original": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd4a341aabd6d641"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -847,23 +881,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3b9666232c118193"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China passes financial sector law to tighten oversight, protect investors",
-   "url": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
-   "published_utc": "2026-12-31T08:42:21+00:00",
-   "title_original": "China passes financial sector law to tighten oversight, protect investors",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "55e8fdfbfefb71b4"
   },
   {
    "source_id": "tradingview_live",
@@ -1769,7 +1786,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2h5UzE5ZWdVa3NhaWM5QlIxTWlaby1FMUZrMG9JSXVuZEpqQ3pRendCck9lT3d2UGc3MTk4eGxiQ3VBbk9YRXhiWXdxajJ0SFlGWDI2SDNFaG84WHNwRGZyX0x5ZngtM3hob2Jfc2Naa3FfTFJPTU1oN1RQOHdqR1dDdE0tS24wc0J2d2ZxUTVVenhtR004c3hnVXZMdXdOOGRTaUZMLVAtQ2xvNEJQZmtjMFA?oc=5",
    "published_utc": "2026-12-31T00:12:00+00:00",
@@ -11013,8 +11030,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11027,7 +11044,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11048,8 +11065,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11062,7 +11079,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52080,23 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ade2d8d6e277cdeb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANCE SEMICONDUCTORS; NEED TO ENFORCE RULES",
-   "url": "https://www.tradingview.com/news/macenews:e9a5772d7094b:0-us-state-dept-s-rubio-q-a-shouldn-t-surprise-anyone-that-china-and-other-countries-want-access-to-most-advance-semiconductors-need-to-enforce-rules/",
-   "published_utc": "2026-12-09T18:19:00+00:00",
-   "title_original": "US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANCE SEMICONDUCTORS; NEED TO ENFORCE RULES",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c862830daba6568d"
   },
   {
    "source_id": "manual_ia",
