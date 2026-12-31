@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T09:12:50.150016+00:00
+Última coleta: 2026-12-31T09:22:48.969517+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1057
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Shanghai Junshi Biosciences Signs Licensing Agreement With Fosun Pharma Subsidiary
   - [china] China passes financial sector law to tighten oversight, protect investors
   - [china] China's fuel exports swing towards diesel as Asian markets adjust
   - [korea] Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s factory sector extends contraction in December, PMI shows
   - [china] China’s LNG Imports Set For Eight-Year Low as War Curbs Demand
   - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation, with a net investment o
-  - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T09:12:50+00:00",
+      "published_utc": "2026-12-31T09:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
