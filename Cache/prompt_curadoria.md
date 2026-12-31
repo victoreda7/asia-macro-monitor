@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T02:07:38.026688+00:00
+Última coleta: 2026-12-31T02:12:50.381576+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
   🇨🇳 China          971
-  🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  669
+  🇹🇼 Taiwan         295
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
   - [china] China’s factory sector extends contraction in December, PMI shows
   - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
   - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
-  - [china] China Tightens Corporate Payment Controls After AI-Assisted Thefts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T02:07:38+00:00",
+      "published_utc": "2026-12-31T02:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
