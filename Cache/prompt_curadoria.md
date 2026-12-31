@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T19:12:47.504119+00:00
+Última coleta: 2026-12-31T19:22:53.414690+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [china] China May Wait to See If Trump Enforces AI Chip Law
   - [taiwan] The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accur
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
+  - [china] The central bank launched 993.5 billion yuan in overnight reverse repurchase, and the New Year's Eve funds end
   - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
   - [japan] Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen
   - [korea] BOK buys record US$18 bln in market-smoothing operations in Q3
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief
   - [china] Key facts: NVIDIA expects 75% growth; China chip sales hit $2.4B; margin outlook 71% to 72%
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
-  - [korea] S. Korean won logs 8.5 pct gain against US dollar in 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T19:12:47+00:00",
+      "published_utc": "2026-12-31T19:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
