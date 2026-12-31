@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T07:22:50.360630+00:00",
- "collected_at_utc": "2026-12-31T07:22:50.360630+00:00",
+ "generated_at_utc": "2026-12-31T07:32:53.166646+00:00",
+ "collected_at_utc": "2026-12-31T07:32:53.166646+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1058,
-  "china": 980,
+  "china": 979,
   "taiwan": 295,
-  "korea": 667
+  "korea": 668
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T07:18:55+00:00"
+   "newest": "2026-12-31T07:24:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T06:12:26+00:00"
+   "newest": "2026-12-31T07:24:21+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T02:00:36+00:00"
+   "newest": "2026-12-30T12:00:06+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T07:20:00+00:00"
+   "newest": "2026-12-31T07:31:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1475
+  "ked_global": 1476
  },
  "items": [
   {
@@ -747,7 +747,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "The unexpired balance of MLF of the People's Bank of China remains at 7 trillion yuan, and the next maturity will be 900 billion yuan on January 23 next year.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wQzh3dW9OdnBxQWxrOFd0Z1lPdG1hT1RkQXV2bGp1UGZrN290SnA0UHc4Q1o5bE9uQk1NQXl3NFRBeHJ1Y3MxVm93dzBlVlRMZGVRbWlIZ3g2YmNWTWZPamNhcGJkaUtNd09RLVAteVBudXJSODFJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tb01YeTN1enpoOHFQaWlrNUpaakZhSzh4MDQ5TlhSOUs4ZEhSYXJSU0M1RVJnOFU3ZUY0WmxrTTROOHpadWpQTGFINU95VnBNZkNWTGFWMGxfMmVEM09TMmxnSWVEQW9xTjk2S1RCcEFVYWo3VUNn?oc=5",
    "published_utc": "2026-12-31T03:14:52+00:00",
    "title_original": "中国央行MLF未到期余额维持70,000亿元，下次到期明年1月23日规模9,000亿",
    "region": "china",
@@ -759,7 +759,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4d7894ac7835adbf"
+   "id": "2ef8e6e4d532005f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -8945,6 +8945,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b066b5b88de89ba4"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "데일리바이트",
+   "title_en": "The Bank of Korea raised two letters, but will interest rates rise further next year?",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2xETXhQRld6NUczZmRjNFhKR0RFMDVmR1pfdUotbk5PQ0JmRTdfQzF6NkFoR1NaSDMxeFo5SC1pXzd2U1hvYUs2QWx5RUtDbUlJckVTMUtlb01XZWxieXlEU0txRHNCSFhJeElsTlB6SGsxWEdSSDlEX09FdURHaGs1aEZRTkQ0Y1ZXb1MzNlVINEJSMWdpMHdZeExNemhkTVl2Y3FvYkNBbml4ZTJ3ZDF0X05GeVNNQnU2cEMyWFhPbDRWbjRrMw?oc=5",
+   "published_utc": "2026-12-27T06:13:08+00:00",
+   "title_original": "인상 두 글자 뺀 한은, 내년 금리는 더 오를까?",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4555f4816afa8b88"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52073,23 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dbc70d6653ea5934"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "China/Hong Kong stock market closes = decline due to decline in policy expectations, weak price statistics also discourage (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94SzEyNTFrS1M2cWFENXEtcFItZ2hlT01KSHVhc2hKV2dPb3JYeUVUQUZmVEQwVDIzZTczU0tFYjM3MTBhemF2OHEtUW54YjR3NnZkS2xLam9lSFBxY0hfRHZuVV9DU2J5WEJiOW1LRm94NC1DNlp4OGNYM1Zfblk?oc=5",
-   "published_utc": "2026-12-09T09:17:10+00:00",
-   "title_original": "中国・香港株式市場・大引け＝政策期待後退で下落、弱い物価統計も嫌気（ロイター）",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4a6f40d99234629d"
   },
   {
    "source_id": "manual_ia",
