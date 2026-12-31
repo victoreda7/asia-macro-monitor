@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T16:52:50.336722+00:00",
- "collected_at_utc": "2026-12-31T16:52:50.336722+00:00",
+ "generated_at_utc": "2026-12-31T17:02:50.488310+00:00",
+ "collected_at_utc": "2026-12-31T17:02:50.488310+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 981,
+  "china": 982,
   "taiwan": 294,
-  "korea": 669
+  "korea": 668
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,17 +73,17 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 60,
+   "count": 42,
    "error": "",
-   "newest": "2026-12-31T21:21:41+08:00"
+   "newest": "2027-01-01T00:15:49+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-31T16:42:59+00:00"
+   "newest": "2026-12-31T17:02:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:46:50+00:00"
+   "newest": "2026-12-31T16:41:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T16:52:11+00:00"
+   "newest": "2026-12-31T17:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1533
+  "ked_global": 1534
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives",
+   "url": "https://www.tradingview.com/news/seekingalpha:44bb63739094b:0-china-s-response-to-export-controls-is-a-wild-card-but-ai-demand-is-unchanged-ives/",
+   "published_utc": "2026-12-31T16:55:57+00:00",
+   "title_original": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "449e135aea06f72c"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -1802,23 +1819,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a59a7edf9e499f45"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops",
-   "url": "https://www.tradingview.com/news/tradingview:75663f662abd0:0-key-facts-samsung-apple-accepts-about-30-dram-hike-brokers-cut-targets-ddr5-average-drops/",
-   "published_utc": "2026-12-31T00:00:00+00:00",
-   "title_original": "Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4eebdff8acf9501b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -11013,8 +11013,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11027,7 +11027,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -11048,8 +11048,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11062,7 +11062,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -23146,23 +23146,6 @@
    "id": "f9e30605a7872ddf"
   },
   {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Protest against reported BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZeHNTRlVKbmtCM1FFbm1hVTNkZ1pZVExWbUJQdmh1V2NjS29xcUdfa1FTenE2VURPM1pUNEpacVktbFVtM3FZSmNLM3hrMXFXSDNSNmNPNy03UQ?oc=5",
-   "published_utc": "2026-12-22T00:59:12+00:00",
-   "title_original": "Protest against reported BOK relocation",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34abd19d386963c2"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "US lawmakers vote for sweeping controls on AI chip exports to China",
@@ -29487,6 +29470,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ecdafd6ac389baa6"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Protest against reported BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XT3VtVmZvYW5Ram1DQjRBaV9XblhHeTd3eG5BT1pZSjI4cFlTRllMblZWWE4yVXBObzZxODJfRWJuVTJrc0pUOXotQ3JobVFTTFFRdldUS0E1Zw?oc=5",
+   "published_utc": "2026-12-18T08:00:00+00:00",
+   "title_original": "Protest against reported BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b468d48584b4f946"
   },
   {
    "source_id": "nhk_economy",
