@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T00:12:53.585740+00:00
+Última coleta: 2026-12-31T00:22:50.904556+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
   - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
   - [korea] Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund
+  - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
   - [korea] South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive
   - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
   - [korea] South Korea Inflation Speeds Up, Testing Bank of Korea After Three Rate Hikes
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Issues New Rules to Curb Food Delivery Subsidy Competition
   - [japan] Record number of re-imported cars Improved quality
   - [china] Is China’s return to US coal a demand rebound, or just a chip in trade bargaining?
-  - [japan] Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T00:12:53+00:00",
+      "published_utc": "2026-12-31T00:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
