@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T03:02:51.065471+00:00
+Última coleta: 2026-12-31T03:12:51.395097+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1065
-  🇨🇳 China          972
+  🇨🇳 China          974
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  669
+  🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
+  - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
   - [korea] Tax revenue down W1.2t in Nov. on lower VAT collection
   - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Is there a fear of accelerating price increases? Behind the scenes of the record-high 151 trillion yen budget 
   - [korea] North Korea Leader Kim Jong Un To Russia's Putin: Positive Development Of Relation And Expanding It Into New S
   - [japan] A weight loss facility that charges 300,000 yen for 3 months has been withdrawn after 10 years of deficit... S
-  - [korea] [Seven major events that shook the Korean economy in 2026] The Bank of Korea stopped cutting its base interest
-  - [japan] Quarterly New Year's Gift Stock Ranking ① "Next fiscal year's profit increase rate & next fiscal year's profit
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T03:02:51+00:00",
+      "published_utc": "2026-12-31T03:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

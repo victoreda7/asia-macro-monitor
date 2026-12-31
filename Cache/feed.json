@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T03:02:51.065471+00:00",
- "collected_at_utc": "2026-12-31T03:02:51.065471+00:00",
+ "generated_at_utc": "2026-12-31T03:12:51.395097+00:00",
+ "collected_at_utc": "2026-12-31T03:12:51.395097+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1065,
-  "china": 972,
+  "china": 974,
   "taiwan": 294,
-  "korea": 669
+  "korea": 667
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T02:45:51+00:00"
+   "newest": "2026-12-31T03:06:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T02:53:04+00:00"
+   "newest": "2026-12-31T03:07:28+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:00:06+00:00"
+   "newest": "2026-12-31T02:00:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T02:58:05+00:00"
+   "newest": "2026-12-31T03:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1448
+  "ked_global": 1449
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Retail Sales Could Rebound Moderately in 2027 — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261230005616:0-china-s-retail-sales-could-rebound-moderately-in-2027-market-talk/",
+   "published_utc": "2026-12-31T03:09:00+00:00",
+   "title_original": "China's Retail Sales Could Rebound Moderately in 2027 — Market Talk",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c47fd66765028c39"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47000J:0-china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/",
+   "published_utc": "2026-12-31T02:58:48+00:00",
+   "title_original": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e4a708c007db69e8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
@@ -52056,40 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f2eb72c8f5426435"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "데일리e뉴스",
-   "title_en": "NH Nonghyup Bank increases term deposit interest rate by 0.1%p... Deposit interest rate hike competition heats up",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ic1ZIN3VzVDdPWVdqMXh6M3hUWFlndnk3VW1QbTVuVHRHMXZWS2JVSG5NYU0wNnRTLWd6dUZhSHQ4VkxZWGs4NnE4UE5lUGxEc01FMTNSWmdUbS1NQTg2Z0lhT3RodmxYNURWNTVtOA?oc=5",
-   "published_utc": "2026-12-09T06:14:46+00:00",
-   "title_original": "NH농협은행, 정기예금 금리 0.1%p 인상…예금금리 인상 경쟁 불 붙었다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b7a359dc2ad7ec2c"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "S. Korea's Q3 real GDP growth revised up to 1.1 pct quarter-on-quarter",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IX1NVaW1nc1dhQXd5NldjZXBhX1RyUTNWSzdTT3R0OUMxQmI0ekRpLWYtQUxDbVNETzA0S2dJR2RCbVRTeTU0VElTcVpEZUR4X1duaHA3enA1MHZpcUFNSEh5TkN4bGxCX0FmOHQ5Ty1YRjF3MHByaVhEUXg?oc=5",
-   "published_utc": "2026-12-09T06:14:15+00:00",
-   "title_original": "S. Korea's Q3 real GDP growth revised up to 1.1 pct quarter-on-quarter",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d737040694135011"
   },
   {
    "source_id": "manual_ia",
