@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T01:03:04.140342+00:00
+Última coleta: 2026-12-31T01:12:46.846061+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          972
+  🇨🇳 China          970
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  666
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
   - [taiwan] Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant
+  - [korea] South Korea inflation surges more than estimated, makes case for further monetary tightening
   - [korea] S. Korea CPI inflation quickens in Dec, keeping pressure on central bank
   - [korea] S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
   - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update
   - [china] YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations
   - [korea] Apple agrees to pay Samsung 30% more for mobile memory chips: report
-  - [china] China Issues New Rules to Curb Food Delivery Subsidy Competition
-  - [japan] Record number of re-imported cars Improved quality
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T01:03:04+00:00",
+      "published_utc": "2026-12-31T01:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
