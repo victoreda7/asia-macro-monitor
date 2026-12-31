@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T08:02:48.692627+00:00",
- "collected_at_utc": "2026-12-31T08:02:48.692627+00:00",
+ "generated_at_utc": "2026-12-31T08:12:51.129945+00:00",
+ "collected_at_utc": "2026-12-31T08:12:51.129945+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 295,
   "korea": 668
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 213,
    "error": "",
    "newest": "2026-12-31T06:15:06+00:00"
   },
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T07:52:53+00:00"
+   "newest": "2026-12-31T08:00:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-31T16:57:15+09:00"
+   "newest": "2026-12-31T16:57:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T08:01:00+00:00"
+   "newest": "2026-12-31T08:11:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:18:21+00:00"
+   "newest": "2026-12-31T00:16:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1479
+  "ked_global": 1480
  },
  "items": [
   {
@@ -535,6 +535,25 @@
    "live_wire": false,
    "manual": false,
    "id": "d80cd8237885fade"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,000 → 2,040,000 yen” by “0.7% → 2%”!? However, “deposit transfer” will result in a loss of 1,600 yen in fees…Confirmed the impact on mortgages etc. (Financial Field)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNak8yMUotN2dVaE82TEpVc0xtNUdvZHBmWmNrVk1WY2hyNXpIeWlyN2tzNFAtcElKZmJxWW5tc1pDM2JVSFJoVGFZZDZsMUJUdjVrVWV0alg5TE52OWhLb2xVYjdUQ2swZTNNOHg5TlJRVnowMnpyTWFLMHg5NWxTVHdxaG9zM05HaXdyRWFB?oc=5",
+   "published_utc": "2026-12-31T06:00:16+00:00",
+   "title_original": "【日銀】年内「3度目の利上げ」を決定！「預金200万円」は“0.7％→2％”で「201万→204万円」に!? ただし“預け替え”で手数料1600円の損も…住宅ローンなどへの影響も確認 (ファイナンシャルフィールド)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f7959829cd68f259"
   },
   {
    "source_id": "tradingview_live",
@@ -23730,6 +23749,23 @@
    "id": "8d747811e69f4b1e"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2VoYnJPVldxUEdmS3FyQWdZMXBHaTNLc1NqMjlyanlCLVVQOUtRTldTMmxMSXdHM2M3QlZBQ1YwYWFyZG1pbUlfU1dPeDdaTWxSaVB2WHVobktjNkpZbEl3bHNlemFZQnlVZ1RxRWpabGxidHdJSm1pVnpZOXhMWnNQeU1vYXdNVWdWMGhObXJjanh4MGpwX3JYOEpCWUFuWXhnS3hObjRqSk1kdTh2N2dtRGZuMlBNN05uNEdB?oc=5",
+   "published_utc": "2026-12-21T08:00:00+00:00",
+   "title_original": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "da932ae8406e2cd6"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Central bank warns of growing risks facing Taiwan's AI sector",
@@ -24424,23 +24460,6 @@
    "live_wire": false,
    "manual": false,
    "id": "885a407384030fda"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2VoYnJPVldxUEdmS3FyQWdZMXBHaTNLc1NqMjlyanlCLVVQOUtRTldTMmxMSXdHM2M3QlZBQ1YwYWFyZG1pbUlfU1dPeDdaTWxSaVB2WHVobktjNkpZbEl3bHNlemFZQnlVZ1RxRWpabGxidHdJSm1pVnpZOXhMWnNQeU1vYXdNVWdWMGhObXJjanh4MGpwX3JYOEpCWUFuWXhnS3hObjRqSk1kdTh2N2dtRGZuMlBNN05uNEdB?oc=5",
-   "published_utc": "2026-12-21T03:54:00+00:00",
-   "title_original": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "da932ae8406e2cd6"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -52073,23 +52092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "39181d14bf7801a0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Domestic Demand For Japanese Bonds Could Rise, Lifting Yen — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209002157:0-domestic-demand-for-japanese-bonds-could-rise-lifting-yen-market-talk/",
-   "published_utc": "2026-12-09T09:58:00+00:00",
-   "title_original": "Domestic Demand For Japanese Bonds Could Rise, Lifting Yen — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2e499019c9447996"
   },
   {
    "source_id": "manual_ia",

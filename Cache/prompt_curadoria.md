@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T08:02:48.692627+00:00
+Última coleta: 2026-12-31T08:12:51.129945+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [china] China Manufacturing Activity Continues To Shrink
   - [china] Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff
   - [japan] Japan job experience game app developer seeks growth in Southeast Asia
+  - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
   - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
   - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
   - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
   - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T08:02:48+00:00",
+      "published_utc": "2026-12-31T08:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
