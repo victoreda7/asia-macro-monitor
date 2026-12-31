@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T21:02:47.242414+00:00
+Última coleta: 2026-12-31T21:12:51.350153+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          981
+  🇯🇵 Japão          1059
+  🇨🇳 China          980
   🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency
   - [japan] Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency
   - [japan] Takaichi's reelection bid tested by inflation, local elections, scandals
   - [china] China passes financial sector law to tighten oversight, protect investors
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's fuel exports swing towards diesel as Asian markets adjust
   - [korea] Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply
   - [korea] Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief
-  - [china] Key facts: NVIDIA expects 75% growth; China chip sales hit $2.4B; margin outlook 71% to 72%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T21:02:47+00:00",
+      "published_utc": "2026-12-31T21:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
