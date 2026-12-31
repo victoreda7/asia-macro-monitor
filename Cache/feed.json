@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T02:12:50.381576+00:00",
- "collected_at_utc": "2026-12-31T02:12:50.381576+00:00",
+ "generated_at_utc": "2026-12-31T02:22:52.666639+00:00",
+ "collected_at_utc": "2026-12-31T02:22:52.666639+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T02:06:21+00:00"
+   "newest": "2026-12-31T02:13:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T01:48:42+00:00"
+   "newest": "2026-12-31T02:12:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T22:04:56+00:00"
+   "newest": "2026-12-30T20:02:24+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T02:11:00+00:00"
+   "newest": "2026-12-31T02:20:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1443
+  "ked_global": 1444
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restrictions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48601E:0/",
+   "published_utc": "2026-12-31T02:12:45+00:00",
+   "title_original": "Dados mostram que China depende de equipamentos estrangeiros para fabricar chips diante da iminência de restrições dos EUA",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "688b9b706bf8bc59"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China’s factory sector extends contraction in December, PMI shows",
+   "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
+   "published_utc": "2026-12-31T02:12:19+00:00",
+   "title_original": "China’s factory sector extends contraction in December, PMI shows",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "67097f91069d418d"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -362,23 +396,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7296a42aa3090b12"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China’s factory sector extends contraction in December, PMI shows",
-   "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
-   "published_utc": "2026-12-31T01:48:42+00:00",
-   "title_original": "China’s factory sector extends contraction in December, PMI shows",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "67097f91069d418d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6772,7 +6789,7 @@
    "id": "1ca149ed843d9c46"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
@@ -6786,7 +6803,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "623acd90515a10a0"
+   "id": "fc7753ae542897e1"
   },
   {
    "source_id": "nhk_economy",
@@ -52072,24 +52089,6 @@
    "live_wire": false,
    "manual": false,
    "id": "466663e64ea6e39c"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3FoZ2FMRXdhRDZxZmJaaExuRGpwTllqTXJYRk8xQV91c1ZwelZnMWUtZU44VG9zTE15UVRRTE1NZGlqUU9iTW5nbE9iRmU3dVhhbWlmajFnMjFSYlR3ZVhScENCcGphWEVwaXJCaHlUUXdtQ1FNQVlzaHdkMlRjeTFQUVc5Y09ZTno0c0Y5NzBqa2I1RktYaXhSVU8xcHJJaG5nMmhhXzBYZWtLNzVyQ1AxNF9fNjltOGF4NGZmOGxXVzdn0gHEAUFVX3lxTE9EbGREMS1OMjFJdHBDWnNjbFdvclBWOG9DVkM2S1gwUUJsQWkwc1FmUFdEaEZCdS1sY1BNYVg1a1k1bHY2ckNQZ00xZkJVLW1FNkxLQTV1OC13LXNIMkVCWkhoOVlSbWNJZldiYVlTcVVudzlWblRwaGQ0ZFZzOWl6S2ZWUnJ5Tk5pQmtlajE2MnE3SkJTT0ttT0ZacjYtN3NseDBhN2t6YVB5N0ZocWpaeElITE1GV3VyT29JdWRCbWFGTTA?oc=5",
-   "published_utc": "2026-12-09T05:12:35+00:00",
-   "title_original": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c0457db801e5423d"
   },
   {
    "source_id": "manual_ia",

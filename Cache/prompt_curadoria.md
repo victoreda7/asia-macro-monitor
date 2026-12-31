@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T02:12:50.381576+00:00
+Última coleta: 2026-12-31T02:22:52.666639+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
@@ -17,8 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
+  - [china] Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restriction
   - [china] China’s factory sector extends contraction in December, PMI shows
+  - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
   - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Financial normalization will not end with the Bank of Japan's interest rate hike alone; the "negative legacy" 
   - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
   - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
-  - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T02:12:50+00:00",
+      "published_utc": "2026-12-31T02:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
