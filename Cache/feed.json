@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T07:52:54.350327+00:00",
- "collected_at_utc": "2026-12-31T07:52:54.350327+00:00",
+ "generated_at_utc": "2026-12-31T08:02:48.692627+00:00",
+ "collected_at_utc": "2026-12-31T08:02:48.692627+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 295,
   "korea": 668
  },
- "elapsed_s": 35.4,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:40:00+00:00"
+   "newest": "2026-12-31T07:52:30+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T07:42:34+00:00"
+   "newest": "2026-12-31T07:52:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-31T11:26:09+09:00"
+   "newest": "2026-12-31T16:57:15+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:42:44+00:00"
+   "newest": "2026-12-31T06:48:38+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T07:49:05+00:00"
+   "newest": "2026-12-31T08:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T00:16:01+00:00"
+   "newest": "2026-12-31T06:18:21+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T04:57:00+00:00"
+   "newest": "2026-12-31T07:47:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1478
+  "ked_global": 1479
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply",
+   "url": "https://www.tradingview.com/news/tradingview:36d87f6f8f511:0-key-facts-apple-revenue-up-15-samsung-dram-bill-up-about-30-iphone-duo-demand-beat-supply/",
+   "published_utc": "2026-12-31T08:00:00+00:00",
+   "title_original": "Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "561c350424a26676"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief",
+   "url": "https://www.tradingview.com/news/tradingview:13c8d2477f2ed:0-key-facts-asml-sk-hynix-plans-buy-bill-may-align-allies-dutch-lawmakers-seek-china-relief/",
+   "published_utc": "2026-12-31T08:00:00+00:00",
+   "title_original": "Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d0eaf084e4ac8f08"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: NVIDIA expects 75% growth; China chip sales hit $2.4B; margin outlook 71% to 72%",
+   "url": "https://www.tradingview.com/news/tradingview:698634fe658f0:0-key-facts-nvidia-expects-75-growth-china-chip-sales-hit-2-4b-margin-outlook-71-to-72/",
+   "published_utc": "2026-12-31T08:00:00+00:00",
+   "title_original": "Key facts: NVIDIA expects 75% growth; China chip sales hit $2.4B; margin outlook 71% to 72%",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4c22f468e9d144c5"
+  },
   {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
@@ -52039,57 +52090,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2e499019c9447996"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Sanhe Tongfei Refrigeration Plans To Invest About 650 Million Yuan In Project",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0O5:0-sanhe-tongfei-refrigeration-plans-to-invest-about-650-million-yuan-in-project/",
-   "published_utc": "2026-12-09T09:55:23+00:00",
-   "title_original": "Sanhe Tongfei Refrigeration Plans To Invest About 650 Million Yuan In Project",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a8c55b4ea317a6bc"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix shelves sale of stake in China packaging plant",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVloyOU1aT2tWcFNNZzRvbjRrd3hMSWtOUENZbWdiOU9EcW4yS1FmTnlfdlV1aGJoN2x3WVVnRmVjeno0TDY4aHB3S1J2eVU1OFl5Wm1qR19QWmlyUFZUVjN4MzRxUTAyTUdWX1hsUTRfZFVXbXdhc0R2ZHlsVVgzV0UtYW55cUcwZEpkb2EySmxJZw?oc=5",
-   "published_utc": "2026-12-09T09:29:49+00:00",
-   "title_original": "SK Hynix shelves sale of stake in China packaging plant",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "794f21608c718d17"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸셜뉴스",
-   "title_en": "Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the year”",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQ3NBMlVHVmg4MmQyN3dNV19pQlMyOUVWV1hEUm1wRi1KeXRsQ0FzRHRZT1poWVBFYWdBaTZ0RTE5Z3o5VzRxZnppY3NHYkhuVjVJVlRKU0ZvUQ?oc=5",
-   "published_utc": "2026-12-09T09:18:17+00:00",
-   "title_original": "씨티, 내년 한은 기준금리 3.50% 전망…\"연말까지 유지\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dbc70d6653ea5934"
   },
   {
    "source_id": "manual_ia",
