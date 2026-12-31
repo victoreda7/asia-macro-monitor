@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T02:22:52.666639+00:00
+Última coleta: 2026-12-31T02:32:48.783783+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
+  🇯🇵 Japão          1065
   🇨🇳 China          971
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  668
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
+  - [korea] Tax revenue down W1.2t in Nov. on lower VAT collection
+  - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
   - [china] Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restriction
   - [china] China’s factory sector extends contraction in December, PMI shows
   - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
@@ -26,6 +29,7 @@ Total: 3000 manchetes
   - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
   - [china] Operation status of China Purchasing Managers Index in December 2026
   - [china] Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market D
+  - [china] The central bank launches 993.5 billion yuan overnight reverse repurchase operation
   - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
   - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
   - [taiwan] Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] [Seven major events that shook the Korean economy in 2026] The Bank of Korea stopped cutting its base interest
   - [japan] Quarterly New Year's Gift Stock Ranking ① "Next fiscal year's profit increase rate & next fiscal year's profit
   - [japan] Computers and smartphones: Should you buy now or wait? Even with a 60% price cut for SSDs, they're about twice
-  - [korea] SK Hynix in spotlight as BofA cuts estimates on weak China demand
-  - [japan] Financial normalization will not end with the Bank of Japan's interest rate hike alone; the "negative legacy" 
-  - [korea] SK Hynix's ASML Deal Isn't Micron's Only Problem — Barrons.com
-  - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T02:22:53+00:00",
+      "published_utc": "2026-12-31T02:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
