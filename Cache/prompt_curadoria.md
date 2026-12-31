@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T01:32:53.596684+00:00
+Última coleta: 2026-12-31T01:42:53.867456+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          968
+  🇯🇵 Japão          1067
+  🇨🇳 China          970
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  670
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998
+  - [china] China's factory sector extends contraction in December, PMI shows
+  - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
+  - [china] Operation status of China Purchasing Managers Index in December 2026
   - [china] Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market D
   - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
   - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
   - [china] China Tightens Corporate Payment Controls After AI-Assisted Thefts
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hyn
-  - [korea] SK Hynix Sends a $7 Billion Signal to ASML Stock Investors
-  - [korea] ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix
-  - [taiwan] Wedbush Has a bullish Message For TSMC Stock Investors
-  - [china] China fires off new EV subsidies to spark demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T01:32:54+00:00",
+      "published_utc": "2026-12-31T01:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T01:32:53.596684+00:00",
- "collected_at_utc": "2026-12-31T01:32:53.596684+00:00",
+ "generated_at_utc": "2026-12-31T01:42:53.867456+00:00",
+ "collected_at_utc": "2026-12-31T01:42:53.867456+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 968,
+  "japan": 1067,
+  "china": 970,
   "taiwan": 294,
-  "korea": 670
+  "korea": 669
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T09:57:00+00:00"
+   "newest": "2026-12-30T11:31:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T01:12:37+00:00"
+   "newest": "2026-12-31T01:30:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T09:57:53+00:00"
+   "newest": "2026-12-31T01:30:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T01:32:13+00:00"
+   "newest": "2026-12-31T01:41:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T21:16:38+00:00"
+   "newest": "2026-12-31T00:16:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:04:50+00:00"
+   "newest": "2026-12-31T01:25:29+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1439
+  "ked_global": 1440
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS",
+   "url": "https://www.tradingview.com/news/dpa_afx:206d805767e7f:0-china-pboc-conducts-cny993-5-bln-via-o-n-reverse-repo-thurs/",
+   "published_utc": "2026-12-31T01:37:00+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f76db4250a00d453"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -362,6 +379,57 @@
    "live_wire": true,
    "manual": false,
    "id": "ceb7fd22e2482bb2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's factory sector extends contraction in December, PMI shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47000W:0-china-s-factory-sector-extends-contraction-in-december-pmi-shows/",
+   "published_utc": "2026-12-31T01:31:09+00:00",
+   "title_original": "China's factory sector extends contraction in December, PMI shows",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0e19f673d09e24a9"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, interprets the China Purchasing Managers Index in December 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6WXV1YldKakZ0ZDhKdWNoVjFhaWhWdUxnbmFlTDl5MkdFaHFmQTE1aTNLZFdLZkFTS3k4YWZiNm9hMXY1SURwXzZqWHJlbFdhMTNzbFZBTlEwdHZnMjhHbXRXMGZFOTVtMTc0NndmSQ?oc=5",
+   "published_utc": "2026-12-31T01:30:00+00:00",
+   "title_original": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "835957a84369d39f"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Operation status of China Purchasing Managers Index in December 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOUc1azU5eXFOV1VHakxiSk1nTEFTc2U1dGQxWVBISFg1YWJwZEt3alVfZFJKTzhwWVozajlxMC1WNUpzZG05NllkWHdibV9Ob2N5dVFQR2JPa05tTEg4SFhJdkZPdUJRT0lKYWR4SQ?oc=5",
+   "published_utc": "2026-12-31T01:30:00+00:00",
+   "title_original": "2026年12月中国采购经理指数运行情况",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "13af8f93be58c3e7"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1109,7 +1177,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Issues New Rules to Curb Food Delivery Subsidy Competition",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDhkeERiSEMzUk1YNmt4WWVVVXU1OXBDYVktVnkzMERRQmROa3J0cC1uYTM0RjlDWGVPOF9CMGxOOFhWTjdKSmNSM3lYaVhZcTVPUWpZVHB0TjF5Zk5lRUh6WEZHTGk0QlFaazZHeU10UlJycjVvZl9WMS1QSkNRc3RHcTk4T0Q2c0xQdjZfbHlmTGhLc0tndW1SbW44TGxkVWtSTXVKT0d3SkhmOGdXY3pnNFZHQQ?oc=5",
    "published_utc": "2026-12-30T13:34:41+00:00",
@@ -9627,8 +9695,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -9641,7 +9709,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -9662,8 +9730,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9676,7 +9744,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -9997,8 +10065,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -10013,7 +10081,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -10137,8 +10205,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -10152,7 +10220,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -10456,8 +10524,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -10471,7 +10539,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10508,8 +10576,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -10523,7 +10591,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -12422,8 +12490,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -12437,7 +12505,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13058,10 +13126,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRW1yVVlucWdVNVlLU1FDMGNwNWF1RW1mdHRXVWVHcWsyR3ZEd2txdHNxQXhUWUhsZzdqYVVscWVES1N0dTFuVVJNMmRza1NwR2VaWXVpOVJseWVwbnhmMEp6RQ?oc=5",
-   "published_utc": "2026-12-24T13:43:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -13072,7 +13140,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01e70fc5ac34ebf8"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52021,75 +52089,6 @@
    "live_wire": false,
    "manual": false,
    "id": "672ed0c5204096b5"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Five opposition parties in the House of Councilors: Consumption tax reduction bill: “Debate has not deepened, further deliberation”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88934",
-   "published_utc": "2026-12-09T04:56:00+00:00",
-   "title_original": "参議院 野党5党 消費税減税法案“議論深まらず さらに審議を”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d281738a8a7aab3e"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China battles economic pessimism as deflationary pressure persists",
-   "url": "https://asia.nikkei.com/economy/china-battles-economic-pessimism-as-deflationary-pressure-persists",
-   "published_utc": "2026-12-09T04:52:43.154481+00:00",
-   "title_original": "China battles economic pessimism as deflationary pressure persists",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b910fb0affd1c3b7"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027",
-   "url": "https://www.koreaherald.com/article/10964017",
-   "published_utc": "2026-12-09T04:52:18+00:00",
-   "title_original": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bfbbc885a609cec9"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China CPI inflation cools as expected in Nov, PPI growth slows",
-   "url": "https://www.investing.com/news/economic-indicators/china-cpi-inflation-cools-as-expected-in-nov-ppi-growth-slows-5075201",
-   "published_utc": "2026-12-09T04:40:05+00:00",
-   "title_original": "China CPI inflation cools as expected in Nov, PPI growth slows",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0531812b7e86c862"
   },
   {
    "source_id": "manual_ia",
