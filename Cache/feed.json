@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T12:43:03.267137+00:00",
- "collected_at_utc": "2026-12-31T12:43:03.267137+00:00",
+ "generated_at_utc": "2026-12-31T12:52:49.347730+00:00",
+ "collected_at_utc": "2026-12-31T12:52:49.347730+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 295,
   "korea": 669
  },
- "elapsed_s": 48.2,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-31T12:23:06+00:00"
+   "newest": "2026-12-31T12:43:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T12:18:55+00:00"
+   "newest": "2026-12-31T12:43:08+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-29T08:14:48+00:00"
+   "newest": "2026-12-31T00:23:41+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:46:50+00:00"
+   "newest": "2026-12-31T07:55:32+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T12:41:38+00:00"
+   "newest": "2026-12-31T12:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1507
+  "ked_global": 1508
  },
  "items": [
   {
@@ -537,6 +537,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8e1727b5be1d4ca4"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
+   "published_utc": "2026-12-31T10:05:25+00:00",
+   "title_original": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7de5afb892159830"
   },
   {
    "source_id": "tradingview_live",
@@ -2353,23 +2370,6 @@
    "id": "1e4c309e67f40559"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Set to Start With Measured Retaliation Over US Chip Curbs",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
-   "published_utc": "2026-12-30T12:00:00+00:00",
-   "title_original": "China Set to Start With Measured Retaliation Over US Chip Curbs",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7de5afb892159830"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Invezz",
    "title_en": "SK Hynix sobe após acordo de US$ 6,94 bi com ASML para ampliar capacidade de IA",
@@ -3951,6 +3951,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8328a7c8438417a9"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Baggage delays hit Taoyuan airport amid staffing crunch",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JR21SSzNWTV9VUmhXNW1mVk4zYTFkeHloNGhnel9kb0RBWFZSTkJCWnlVZi1aTERNUHdrRWZvMjFHMUFZMkJidnBhMmg0Z190endmNVJ6Tk4yRU5HR2FheFJVYjFVMWRPazh5bUt3dzVqOUliQS15Vld3?oc=5",
+   "published_utc": "2026-12-29T16:00:00+00:00",
+   "title_original": "Baggage delays hit Taoyuan airport amid staffing crunch",
+   "region": "taiwan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0dfef6d1397f704f"
   },
   {
    "source_id": "tradingview_live",
@@ -52077,23 +52094,6 @@
    "live_wire": false,
    "manual": false,
    "id": "55d7ea2918fa0dab"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Exports at near-record highs",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhSU5KQzluODV2dkxPSTFTeF9MS0tldTZUQmVtS0tsOXBpR0gxb2N3NHgxYWtPcGZ0U3g3VjdCckhrX25LbWlyeTQtM2dIak9VWUZBUFRNYnlySkxDNE9TbjV6ajVuM0J4ZF9nZkVzMXUtdHlSeEE?oc=5",
-   "published_utc": "2026-12-09T16:00:00+00:00",
-   "title_original": "Exports at near-record highs",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "efb50ca9809f12c3"
   },
   {
    "source_id": "manual_ia",

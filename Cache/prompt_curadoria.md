@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T12:43:03.267137+00:00
+Última coleta: 2026-12-31T12:52:49.347730+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen
   - [korea] BOK buys record US$18 bln in market-smoothing operations in Q3
   - [china] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO
+  - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
   - [china] China to raise euro weighting above US dollar in 2027 yuan basket adjustment
   - [china] ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
   - [china] China Extends Tariff Relief on Canada Under Deal With Carney
   - [japan] Toshikoshi Soba - The story behind soaring prices
-  - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T12:43:03+00:00",
+      "published_utc": "2026-12-31T12:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
