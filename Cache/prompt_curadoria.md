@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T01:42:53.867456+00:00
+Última coleta: 2026-12-31T01:53:06.263099+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          970
+  🇯🇵 Japão          1066
+  🇨🇳 China          971
   🇹🇼 Taiwan         294
   🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998
   - [china] China's factory sector extends contraction in December, PMI shows
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Midday Need to Know: Oracle secures financing for AI chips, Apple agrees to price hike for Samsung & more
   - [china] Year in Review: Flexible Work and AI Reshape China’s Employment Debate
   - [china] China Tightens Corporate Payment Controls After AI-Assisted Thefts
-  - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Results of Adjourned Meeting - 3x SK Hyn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T01:42:54+00:00",
+      "published_utc": "2026-12-31T01:53:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

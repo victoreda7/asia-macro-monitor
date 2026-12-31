@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T01:42:53.867456+00:00",
- "collected_at_utc": "2026-12-31T01:42:53.867456+00:00",
+ "generated_at_utc": "2026-12-31T01:53:06.263099+00:00",
+ "collected_at_utc": "2026-12-31T01:53:06.263099+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 970,
+  "japan": 1066,
+  "china": 971,
   "taiwan": 294,
   "korea": 669
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T11:31:00+00:00"
+   "newest": "2026-12-30T09:57:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T01:30:50+00:00"
+   "newest": "2026-12-31T01:47:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T01:10:15+00:00"
+   "newest": "2026-12-31T01:44:52+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:27:02+00:00"
+   "newest": "2026-12-29T16:40:30+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -177,9 +177,9 @@
    "source_id": "nhk_politics",
    "name": "NHK 政治",
    "ok": true,
-   "count": 56,
+   "count": 57,
    "error": "",
-   "newest": "2026-12-30T10:47:48+09:00"
+   "newest": "2026-12-31T10:42:41+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:26:35+00:00"
+   "newest": "2026-12-31T01:43:14+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T01:41:19+00:00"
+   "newest": "2026-12-31T01:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T00:16:01+00:00"
+   "newest": "2026-12-30T21:16:38+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T23:57:31+00:00"
+   "newest": "2026-12-30T23:49:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:25:29+00:00"
+   "newest": "2026-12-31T01:42:34+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1440
+  "ked_global": 1441
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bndhdnBxcV9JM0NqcU0ydzhtUGdkQnZlRksyeVhkalNyOG5aaW9SckI1VEg2andQcGw2LXItTTAzQ0ZxbFhtS2NkWkNRc2R1U2p0MUl6cUV6ZW9lalZ4Z0huWWxyS0Zq?oc=5",
+   "published_utc": "2026-12-31T01:43:14+00:00",
+   "title_original": "12月31日央行开展9935亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4f210ddbd57b5a64"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -942,7 +960,7 @@
    "source_name": "Yahoo!ニュース",
    "title_en": "Financial normalization will not end with the Bank of Japan's interest rate hike alone; the \"negative legacy\" of unprecedented easing and the reason why we should hurry up with \"quantitative tightening\"",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSkZXdGoxRkpvcW9KX3A5eWxCQUUzMW9wZU4tOEFveG9pLV9VMGNqQ2FYbEtaUkYtM0pzLWhpVDRjdUJMT0NjMVBoV0FVb0ppRWtzWGthbGpJLUhUWFVOc21mZnpNOE1weTJ5akdUSnpLcFgzcjJTbmVRQm9zZmc?oc=5",
-   "published_utc": "2026-12-30T19:19:06+00:00",
+   "published_utc": "2026-12-30T19:12:16+00:00",
    "title_original": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由",
    "region": "japan",
    "topics": [
@@ -52072,23 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "eeb1d0d69dda215a"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "Japan protests to Lutnick as row over $550bn funding escalates",
-   "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0",
-   "published_utc": "2026-12-09T05:00:23+00:00",
-   "title_original": "Japan protests to Lutnick as row over $550bn funding escalates",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "672ed0c5204096b5"
   },
   {
    "source_id": "manual_ia",
