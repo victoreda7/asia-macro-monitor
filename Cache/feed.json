@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T18:02:47.536865+00:00",
- "collected_at_utc": "2026-12-31T18:02:47.536865+00:00",
+ "generated_at_utc": "2026-12-31T18:13:02.618999+00:00",
+ "collected_at_utc": "2026-12-31T18:13:02.618999+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1056,
+  "japan": 1057,
   "china": 982,
   "taiwan": 295,
-  "korea": 667
+  "korea": 666
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 41.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "HTTP 502",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T17:45:02+00:00"
+   "newest": "2026-12-31T18:01:07+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T17:43:42+00:00"
+   "newest": "2026-12-31T17:48:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -265,9 +265,9 @@
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
-   "count": 398,
+   "count": 399,
    "error": "",
-   "newest": "2026-12-31T18:01:00+00:00"
+   "newest": "2026-12-31T18:09:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1540
+  "ked_global": 1541
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
+   "published_utc": "2026-12-31T18:13:01.535163+00:00",
+   "title_original": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fb525f1f1e592e7d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -52080,23 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "31387de080418091"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K1IQ:0-bmo-seeks-to-grow-em-currency-trading-with-push-in-brazil-korea-bloomberg-news/",
-   "published_utc": "2026-12-09T18:46:49+00:00",
-   "title_original": "BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b1e21de2612ccdd4"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T18:02:47.536865+00:00
+Última coleta: 2026-12-31T18:13:02.618999+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
+  🇯🇵 Japão          1057
   🇨🇳 China          982
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  667
+  🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [japan] Takaichi's reelection bid tested by inflation, local elections, scandals
   - [china] China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives
   - [china] China passes financial sector law to tighten oversight, protect investors
   - [taiwan] What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
   - [korea] S. Korean won logs 8.5 pct gain against US dollar in 2026
   - [china] China extends tariff suspension on certain Canadian imports through 2028
-  - [japan] Imports of sheep attracting attention as the “fourth meat” increase
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T18:02:47+00:00",
+      "published_utc": "2026-12-31T18:13:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
