@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T14:52:50.016034+00:00
+Última coleta: 2026-12-31T15:02:49.405891+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
-  🇨🇳 China          980
+  🇨🇳 China          981
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  670
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
   - [china] China strips Politburo member under investigation of parliamentary post
+  - [china] China's AI Dreams Hit Foreign-Equipment Wall and a Spare-Part Crisis as US Export Curbs Loom: Report
   - [china] Chinese premier chairs State Council executive meeting
   - [korea] Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December
   - [korea] Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
   - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
   - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
-  - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T14:52:50+00:00",
+      "published_utc": "2026-12-31T15:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
