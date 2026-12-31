@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T05:04:47.098789+00:00
+Última coleta: 2026-12-31T05:12:50.994059+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1061
-  🇨🇳 China          977
+  🇨🇳 China          976
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  667
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
+  - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
   - [japan] Toshikoshi Soba - The story behind soaring prices
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
   - [china] China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive
   - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
   - [korea] South Korea Inflation Speeds Up, Testing Bank of Korea After Three Rate Hikes
-  - [korea] South Korea's Annual Inflation Accelerates in 2026
-  - [korea] South Korea Dec headline inflation at 2.9%, beats forecasts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T05:04:47+00:00",
+      "published_utc": "2026-12-31T05:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

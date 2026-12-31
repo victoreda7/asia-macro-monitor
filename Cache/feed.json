@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T05:04:47.098789+00:00",
- "collected_at_utc": "2026-12-31T05:04:47.098789+00:00",
+ "generated_at_utc": "2026-12-31T05:12:50.994059+00:00",
+ "collected_at_utc": "2026-12-31T05:12:50.994059+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1061,
-  "china": 977,
+  "china": 976,
   "taiwan": 295,
-  "korea": 667
+  "korea": 668
  },
- "elapsed_s": 151.4,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T09:57:00+00:00"
+   "newest": "2026-12-31T02:47:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T04:58:26+00:00"
+   "newest": "2026-12-31T05:05:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T00:02:00+00:00"
+   "newest": "2026-12-31T05:06:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T04:45:11+00:00"
+   "newest": "2026-12-31T05:09:23+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T15:22:15+00:00"
+   "newest": "2026-12-30T16:26:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T04:43:55+00:00"
+   "newest": "2026-12-31T04:56:25+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1460
+  "ked_global": 1461
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention",
+   "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+   "published_utc": "2026-12-31T05:05:42+00:00",
+   "title_original": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f4a6f97a924da072"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend of core prices (JoongAng Ilbo Japanese version)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XcE9rbjI2ZmVQMG94Zk9ydnBqQTdXR0FuME0yNW43VTh5UDdIQnNaMnVya1lwdFI5LWxmWGhteXVhQUlxcTZUV2RkcF90MGhVazFKZDZrSmxWang3R0pWMkM4VEsxUnEtdmk1ajYzc05rNUFyQmtoc1FOZ1QyaVE?oc=5",
+   "published_utc": "2026-12-31T04:56:25+00:00",
+   "title_original": "韓国、石油価格を抑え今年の物価上昇率2．7％…問題はコア物価の上昇傾向（中央日報日本語版）",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f2630d7ab014ec47"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -2464,6 +2498,24 @@
    "id": "42295822871376e5"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Sb0NjY200eVJpc2lRdGF5S0JBV2dIRWFBSUczNlZPendPbkRVX3hKRHYwVzh2ZG16elBKS0gwbnZiRjlfcEw3ZFp3cjZybVpfbGtWWG1JZVE4QWdZYmMwUmQ3WXN5dw?oc=5",
+   "published_utc": "2026-12-30T03:05:44+00:00",
+   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "20bf208884b01fce"
+  },
+  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
@@ -2632,24 +2684,6 @@
    "live_wire": false,
    "manual": false,
    "id": "663d7d0a00c7bdff"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oc3NuTTNzcFRhUmhtUFVNWEZwZnZFaElaa29RZ3RKVmFaUHJrVTc2MUV3RGFTVDd3TTFYZFZKUjl6QTNsR2twc2VDNVJ2QVBZeVNUdjZQRExZRE5oMlZ2WGFfaEQ?oc=5",
-   "published_utc": "2026-12-30T01:42:55+00:00",
-   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "39d8defc3be06e2f"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52055,40 +52089,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e09ea124963fa204"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock prices fall, sell orders mainly related to semiconductors",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88841",
-   "published_utc": "2026-12-09T07:17:07+00:00",
-   "title_original": "株価 値下がり 半導体関連中心に売り注文",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "059a2aff851e1586"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82emxHYUEzZ3czRlhyd1FuOGo5Q1pOeEJnb254cjE0WUN4YTBpR3BXNUMxYTBscUc1MjF0QzRreUZaUUZtVlFrSVpaZE5QWHhGNFE?oc=5",
-   "published_utc": "2026-12-09T07:09:24+00:00",
-   "title_original": "China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2af3f6c81c0923d0"
   },
   {
    "source_id": "manual_ia",
