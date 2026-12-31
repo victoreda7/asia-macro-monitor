@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T04:32:51.561008+00:00
+Última coleta: 2026-12-31T04:42:48.311895+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1061
@@ -18,8 +18,8 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
+  - [china] China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains
   - [china] SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, 
-  - [china] China's yuan poised for best year since 2020 as exports, FX inflows fuel gains
   - [korea] Inflation rises to three-year high of 2.7%
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [taiwan] AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T04:32:51+00:00",
+      "published_utc": "2026-12-31T04:42:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

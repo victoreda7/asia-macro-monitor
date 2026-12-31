@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T04:32:51.561008+00:00",
- "collected_at_utc": "2026-12-31T04:32:51.561008+00:00",
+ "generated_at_utc": "2026-12-31T04:42:48.311895+00:00",
+ "collected_at_utc": "2026-12-31T04:42:48.311895+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 295,
   "korea": 667
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T04:20:50+00:00"
+   "newest": "2026-12-31T04:36:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T03:59:05+00:00"
+   "newest": "2026-12-31T04:20:50+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T04:29:00+00:00"
+   "newest": "2026-12-31T04:40:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1457
+  "ked_global": 1458
  },
  "items": [
   {
@@ -364,6 +364,24 @@
    "id": "8165f3e22877d347"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+   "url": "https://www.investing.com/news/economy-news/chinas-yuan-poised-for-best-year-since-2020-as-exports-fx-inflows-fuel-gains-5108455",
+   "published_utc": "2026-12-31T04:18:16+00:00",
+   "title_original": "China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "86c61711f267ad06"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
@@ -379,24 +397,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ff28f6a95c613a4a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48603V:0-china-s-yuan-poised-for-best-year-since-2020-as-exports-fx-inflows-fuel-gains/",
-   "published_utc": "2026-12-31T04:10:18+00:00",
-   "title_original": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "04db7f57c3c4175b"
   },
   {
    "source_id": "korea_herald_biz",
@@ -3433,7 +3433,7 @@
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "Chinese shipyards capture 94% of global car carrier orders amid EV export boom",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWndUTkh3bWJrX3NaLS1WZGt3TnhXeU92UVFoZkNyYnJrYUxPLWdOeDJsd2hzY2ZYM2VNVjVYbE1kYVUxU3EweTZiZE0zYjhyYkpzbGFBM3VjckpOendGcUMtT2ZQQ2ZfUEhzS3lmRnVsY3FwaWIwdE52S0c2SjRjcF9kT1dDaVdtNWxDOEpSQ0F0b28tRHZUTjV5X3RYaUhVTjM5ZVJlZWlEMkdUWXplZ3Fjd3RVRW5EQU9Jak82M0VlV1J5VmJBZGhpUlEzM1N2a0FaaGRR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWndUTkh3bWJrX3NaLS1WZGt3TnhXeU92UVFoZkNyYnJrYUxPLWdOeDJsd2hzY2ZYM2VNVjVYbE1kYVUxU3EweTZiZE0zYjhyYkpzbGFBM3VjckpOendGcUMtT2ZQQ2ZfUEhzS3lmRnVsY3FwaWIwdE52S0c2SjRjcF9kT1dDaVdtNWxDOEpSQ0F0b28tRHZUTjV5X3RYaUhVTjM5ZVJlZWlEMkdUWXplZ3Fjd3RVRW5EQU9Jak82M0VlV1J5VmJBZGhpUlEzM1N2a0FaaGRR0gHWAUFVX3lxTE5YN2h2R014c1lpUkpLRmdzWWFxdzRIamNaUGNoRVJlT2pva215WFlUQ2Vrd3JvQ2xIWlhQR2lvNzRGMU5fNmRha2pTS0dOakowbnBzaWZGMUpocnJLU25HUGhZNXFxNnNWR1dka1pDbzJQdHpnMHdwQ3R5ZEpiYzJFYTNSaFlta1hFU1EwbW9ZUjVlNUE3cXVMaElDdGx6OHBlYWQ0Nmoyc09lTF92X21NM1IzX2wtc0U1MkFpMFEtS0JOM01HZWEtTktLc2wxLU5MSDhJZ2c?oc=5",
    "published_utc": "2026-12-29T11:30:08+00:00",
    "title_original": "Chinese shipyards capture 94% of global car carrier orders amid EV export boom",
    "region": "china",
@@ -3444,7 +3444,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "fe92b9607e03b1cb"
+   "id": "50ce11980f160c96"
   },
   {
    "source_id": "tradingview_live",
@@ -8449,7 +8449,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "동아일보",
    "title_en": "“If the base interest rate rises by 0.75% point, the annual interest of self-employed people increases by 5.8 trillion won.”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlE?oc=5",
    "published_utc": "2026-12-27T09:27:00+00:00",
    "title_original": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
    "region": "korea",
@@ -8460,7 +8460,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "73a0eda5ff5e71b5"
+   "id": "3f83e0ec0d9c2253"
   },
   {
    "source_id": "gn_kr_mk",
