@@ -7,22 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T10:43:03.963593+00:00
+Última coleta: 2026-12-31T10:52:52.583367+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
-  🇨🇳 China          984
-  🇹🇼 Taiwan         294
+  🇨🇳 China          983
+  🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accur
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
-  - [china] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO
   - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
   - [japan] Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen
   - [korea] BOK buys record US$18 bln in market-smoothing operations in Q3
-  - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
+  - [china] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO
   - [china] China to raise euro weighting above US dollar in 2027 yuan basket adjustment
   - [china] ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T10:43:04+00:00",
+      "published_utc": "2026-12-31T10:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

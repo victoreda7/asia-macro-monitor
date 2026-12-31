@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T10:43:03.963593+00:00",
- "collected_at_utc": "2026-12-31T10:43:03.963593+00:00",
+ "generated_at_utc": "2026-12-31T10:52:52.583367+00:00",
+ "collected_at_utc": "2026-12-31T10:52:52.583367+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1054,
-  "china": 984,
-  "taiwan": 294,
+  "china": 983,
+  "taiwan": 295,
   "korea": 668
  },
- "elapsed_s": 50.4,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T10:05:25+00:00"
+   "newest": "2026-12-31T07:29:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T10:40:03+00:00"
+   "newest": "2026-12-31T10:46:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T10:18:21+00:00"
+   "newest": "2026-12-31T10:39:27+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:11:01+00:00"
+   "newest": "2026-12-31T09:46:50+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T10:41:35+00:00"
+   "newest": "2026-12-31T10:50:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:49:00+00:00"
+   "newest": "2026-12-31T10:41:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T10:00:36+00:00"
+   "newest": "2026-12-31T10:18:38+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T10:06:27+00:00"
+   "newest": "2026-12-31T05:29:54+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:05:00+00:00"
+   "newest": "2026-12-31T10:30:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T07:55:52+00:00"
+   "newest": "2026-12-31T10:10:03+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1495
+  "ked_global": 1496
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accuracy of import and export management |",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORWFUSnpNRVlZYXhUY2lUQUU2SnB2Si00dVVwLU4xdzYxR0wzYVRsNDU0N0NZd2dTUnhPX0pmbXJJcUhESl9xb3NuQ1V3RzdfWVBUeGQ0X2VBMVJCTmc?oc=5",
+   "published_utc": "2026-12-31T10:30:00+00:00",
+   "title_original": "經部新增無人機零組件專屬貨號提升進出口管理精準度| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2e7b9cea944ec1cd"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "London Stock Exchange",
@@ -363,23 +380,6 @@
    "live_wire": true,
    "manual": false,
    "id": "34ee212c234b68eb"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-   "url": "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559",
-   "published_utc": "2026-12-31T10:12:59+00:00",
-   "title_original": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "df5b05f10c9f0d53"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -434,21 +434,21 @@
    "id": "f4c4f03c225a4076"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Set to Start With Measured Retaliation Over US Chip Curbs",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
-   "published_utc": "2026-12-31T10:05:25+00:00",
-   "title_original": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4860EK:0-chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo/",
+   "published_utc": "2026-12-31T10:05:44+00:00",
+   "title_original": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
    "region": "china",
    "topics": [
     "industrial"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": false,
+   "live_wire": true,
    "manual": false,
-   "id": "7de5afb892159830"
+   "id": "8e1727b5be1d4ca4"
   },
   {
    "source_id": "tradingview_live",
@@ -2263,6 +2263,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1e4c309e67f40559"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
+   "published_utc": "2026-12-30T12:00:00+00:00",
+   "title_original": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7de5afb892159830"
   },
   {
    "source_id": "tradingview_live",
@@ -9107,7 +9124,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "동아일보",
    "title_en": "“If the base interest rate rises by 0.75% point, the annual interest of self-employed people increases by 5.8 trillion won.”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlE?oc=5",
    "published_utc": "2026-12-27T09:27:00+00:00",
    "title_original": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
    "region": "korea",
@@ -9118,7 +9135,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "73a0eda5ff5e71b5"
+   "id": "3f83e0ec0d9c2253"
   },
   {
    "source_id": "gn_kr_mk",
@@ -10700,8 +10717,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -10714,7 +10731,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -10735,8 +10752,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -10749,7 +10766,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -11070,8 +11087,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -11086,7 +11103,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -11210,8 +11227,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -11225,7 +11242,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -11529,8 +11546,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -11544,7 +11561,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -11581,8 +11598,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -11596,7 +11613,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -13495,8 +13512,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -13510,7 +13527,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52076,23 +52093,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1e7a05b3279ce18a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209004974:0-megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-wsj/",
-   "published_utc": "2026-12-09T14:57:00+00:00",
-   "title_original": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4414fbb8a58f6898"
   },
   {
    "source_id": "manual_ia",
