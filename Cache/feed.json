@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T18:23:02.938385+00:00",
- "collected_at_utc": "2026-12-31T18:23:02.938385+00:00",
+ "generated_at_utc": "2026-12-31T18:32:49.373278+00:00",
+ "collected_at_utc": "2026-12-31T18:32:49.373278+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1057,
-  "china": 982,
-  "taiwan": 295,
+  "china": 981,
+  "taiwan": 296,
   "korea": 666
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 35.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -97,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T18:01:07+00:00"
+   "newest": "2026-12-31T18:06:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T17:48:38+00:00"
+   "newest": "2026-12-31T18:06:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-29T08:14:48+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 32,
+   "error": "",
+   "newest": "2027-01-01T00:04:15+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "newest": "2027-01-01T00:05:32+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:46:50+00:00"
+   "newest": "2026-12-31T17:43:03+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -265,9 +265,9 @@
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
-   "count": 399,
+   "count": 400,
    "error": "",
-   "newest": "2026-12-31T18:21:19+00:00"
+   "newest": "2026-12-31T18:24:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T12:18:16+00:00"
+   "newest": "2026-12-31T15:19:57+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1542,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 1543
  },
  "items": [
   {
@@ -366,6 +364,23 @@
    "id": "fb525f1f1e592e7d"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China passes financial sector law to tighten oversight, protect investors",
+   "url": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+   "published_utc": "2026-12-31T18:06:26+00:00",
+   "title_original": "China passes financial sector law to tighten oversight, protect investors",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "55e8fdfbfefb71b4"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives",
@@ -381,23 +396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "449e135aea06f72c"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China passes financial sector law to tighten oversight, protect investors",
-   "url": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
-   "published_utc": "2026-12-31T16:48:30+00:00",
-   "title_original": "China passes financial sector law to tighten oversight, protect investors",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "55e8fdfbfefb71b4"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -1889,6 +1887,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27f5e05554284f33"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTFhXYkhweEUwWmtiMVBSamNZbGU5eDVCaXU2bXpsVGdQMVY3S2NMVjBLZWxOM2hPYlcyUWI2eENxSEUtM1lqdTBBdllXSXh5VFNrZkMyZXJOOHlUcV91NUFRUklaRTJDcHZMY05CZExOSk5KbFlkc3YyOXR0S0RGNWQ0aVBhSTZmanUzYjBoUUtmYjZrOGc?oc=5",
+   "published_utc": "2026-12-30T23:50:38+00:00",
+   "title_original": "Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "348b5c06e2e680d3"
   },
   {
    "source_id": "investing_econ",
@@ -52082,23 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6de3b3db98925ca9"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
-   "published_utc": "2026-12-09T18:47:14+00:00",
-   "title_original": "Rubio Calls for Review of AI Chip Diversion to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "31387de080418091"
   },
   {
    "source_id": "manual_ia",
