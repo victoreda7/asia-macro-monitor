@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T03:22:50.597883+00:00
+Última coleta: 2026-12-31T03:32:48.069428+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
-  🇨🇳 China          975
+  🇨🇳 China          976
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  667
+  🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [china] China's consumer subsidy boom fades, leaving demand problem unsolved
   - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
   - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
   - [korea] SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?
   - [japan] ``Countries where you can travel cheaply and comfortably even with a weak yen'' A 50-year-old woman visited tw
-  - [japan] Is there a fear of accelerating price increases? Behind the scenes of the record-high 151 trillion yen budget 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T03:22:51+00:00",
+      "published_utc": "2026-12-31T03:32:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
