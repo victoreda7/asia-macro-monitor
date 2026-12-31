@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T05:42:51.052770+00:00
+Última coleta: 2026-12-31T05:52:47.676209+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
-  🇨🇳 China          977
+  🇨🇳 China          978
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  669
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
   - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
   - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
   - [korea] Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund
   - [korea] Korea's annual consumer price rises 2.7% in 2026 = Oil prices soar due to Middle East conflict
-  - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T05:42:51+00:00",
+      "published_utc": "2026-12-31T05:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
