@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T09:32:50.436778+00:00",
- "collected_at_utc": "2026-12-31T09:32:50.436778+00:00",
+ "generated_at_utc": "2026-12-31T09:42:51.494424+00:00",
+ "collected_at_utc": "2026-12-31T09:42:51.494424+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1056,
-  "china": 981,
-  "taiwan": 295,
-  "korea": 668
+  "japan": 1055,
+  "china": 983,
+  "taiwan": 293,
+  "korea": 669
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:26:00+00:00"
+   "newest": "2026-12-31T09:38:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2026-12-31T09:24:24+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T09:30:00+00:00"
+   "newest": "2026-12-31T09:41:21+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-31T07:40:00+00:00"
+   "newest": "2026-12-31T09:34:34+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1488
+  "ked_global": 1489
  },
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ3plcmI1UXpKOFVEcGRuZ0U1WFFmSFNJNjVtTmhjdlhsMkdXZTh6VUg5V2gyWC12YWZEN2loWm54S2R3ZG1zXzVsWEVxQ01IZWJZd1NDSWpqcFhMU0VzY0hoR0J4ZHVRd1paY01McFdKMkRTTGViVWpsRGpZeEp3d1Qxd0ZoT29tUFUtNjBfbmpRSnNtNC04NzV1dkI0SUh1X0Jxa0RZdWdOa0dUU3A1SEN5TXdxbE1YbzRrdEE3ZkE5bzNwd1E?oc=5",
+   "published_utc": "2026-12-31T09:38:00+00:00",
+   "title_original": "Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5ba42d76c982b5a"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -362,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "296b3b007345bac7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China to raise euro weighting above dollar in 2027 yuan basket adjustment",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46J01Y:0-china-to-raise-euro-weighting-above-dollar-in-2027-yuan-basket-adjustment/",
+   "published_utc": "2026-12-31T09:21:29+00:00",
+   "title_original": "China to raise euro weighting above dollar in 2027 yuan basket adjustment",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ac988d3b9112c1c7"
   },
   {
    "source_id": "tradingview_live",
@@ -1281,6 +1315,24 @@
    "live_wire": true,
    "manual": false,
    "id": "d1d5ad25e2434bb6"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2h5UzE5ZWdVa3NhaWM5QlIxTWlaby1FMUZrMG9JSXVuZEpqQ3pRendCck9lT3d2UGc3MTk4eGxiQ3VBbk9YRXhiWXdxajJ0SFlGWDI2SDNFaG84WHNwRGZyX0x5ZngtM3hob2Jfc2Naa3FfTFJPTU1oN1RQOHdqR1dDdE0tS24wc0J2d2ZxUTVVenhtR004c3hnVXZMdXdOOGRTaUZMLVAtQ2xvNEJQZmtjMFA?oc=5",
+   "published_utc": "2026-12-31T00:12:00+00:00",
+   "title_original": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f5b8e2180534d0"
   },
   {
    "source_id": "investing_live",
@@ -52040,58 +52092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "587347ed0afbe8a7"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
-   "url": "https://focustaiwan.tw/business/202612090019",
-   "published_utc": "2026-12-09T11:16:15+00:00",
-   "title_original": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "16df47babce06c71"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209002556:0-yomiuri-team-from-japan-s-ruling-party-to-urge-roadmap-for-tokenizing-jgbs/",
-   "published_utc": "2026-12-09T11:03:00+00:00",
-   "title_original": "Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d5b3e6590d2ecdd6"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Ministry of Finance: Imports and exports are expected to jump three levels throughout the year. Next year’s exports will challenge 40 reds in a row.",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zTm1MNXE3RWZaUW94QjExVUp3MXQ0cXZjajMzcHpoemFURWlULWtGRDVncmEtU1FWeERfbjAxam5kbF9GZlpMWHp4ZGpNNTBqa3ZJT2FnTEZBWjh2TkE?oc=5",
-   "published_utc": "2026-12-09T10:59:00+00:00",
-   "title_original": "財部：全年進出口可望三級跳 明年出口挑戰連40紅",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a01b314daadb68ca"
   },
   {
    "source_id": "manual_ia",

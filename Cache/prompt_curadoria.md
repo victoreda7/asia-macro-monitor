@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T09:32:50.436778+00:00
+Última coleta: 2026-12-31T09:42:51.494424+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
-  🇨🇳 China          981
-  🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  668
+  🇯🇵 Japão          1055
+  🇨🇳 China          983
+  🇹🇼 Taiwan         293
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
   - [china] Year in Review: China’s Consumer Market Hits the Subsidy Wall
+  - [china] China to raise euro weighting above dollar in 2027 yuan basket adjustment
   - [china] Shanghai Junshi Biosciences Signs Licensing Agreement With Fosun Pharma Subsidiary
   - [china] China passes financial sector law to tighten oversight, protect investors
   - [china] China's fuel exports swing towards diesel as Asian markets adjust
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Tax revenue down W1.2t in Nov. on lower VAT collection
   - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
   - [china] Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restriction
-  - [china] China’s factory sector extends contraction in December, PMI shows
-  - [china] China’s LNG Imports Set For Eight-Year Low as War Curbs Demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T09:32:50+00:00",
+      "published_utc": "2026-12-31T09:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
