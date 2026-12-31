@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T09:52:50.356609+00:00
+Última coleta: 2026-12-31T10:02:51.618141+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
-  🇨🇳 China          983
+  🇯🇵 Japão          1054
+  🇨🇳 China          985
   🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  669
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
+  - [china] China to raise euro weighting above US dollar in 2027 yuan basket adjustment
+  - [china] ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
   - [china] Year in Review: China’s Consumer Market Hits the Subsidy Wall
   - [china] China to raise euro weighting above dollar in 2027 yuan basket adjustment
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
   - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
   - [korea] Tax revenue down W1.2t in Nov. on lower VAT collection
-  - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
-  - [china] Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restriction
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T09:52:50+00:00",
+      "published_utc": "2026-12-31T10:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
