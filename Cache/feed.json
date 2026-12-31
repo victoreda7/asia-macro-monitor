@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T15:42:59.799139+00:00",
- "collected_at_utc": "2026-12-31T15:42:59.799139+00:00",
+ "generated_at_utc": "2026-12-31T15:52:47.276719+00:00",
+ "collected_at_utc": "2026-12-31T15:52:47.276719+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 294,
   "korea": 669
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T15:35:59+00:00"
+   "newest": "2026-12-31T15:43:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T15:42:10+00:00"
+   "newest": "2026-12-31T15:49:39+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1526
+  "ked_global": 1527
  },
  "items": [
   {
@@ -1819,6 +1819,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27f5e05554284f33"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank has successively carried out reverse repurchase operations of different maturities to ensure stable funding for the new year.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6ZTBpczQwMU5SQnlmaWRRYVRoLVdyZEQ1UFRQQzJVMFRhaTVSQ1dxbnBGbGZvZFZ2Z2l3Q1ItYTExSkVpTmJER3pXNGZhSkFQQktNUlUweVh2dklkYnZWTHBWZHR2OW1sc3BXLWZOeHF3aW5lM3I0QQ?oc=5",
+   "published_utc": "2026-12-30T23:54:00+00:00",
+   "title_original": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5328a9886d214011"
   },
   {
    "source_id": "investing_econ",
@@ -4654,23 +4671,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fdb172ed8e349333"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank has successively carried out reverse repurchase operations of different maturities to ensure stable funding for the new year.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6WkxUVVZ3bU0xal93WWZLTll4OHhEaTUxTmQxRnJQWmx1X3pPT3dITHNEV0tiUEV5Q19KRDE2NnZ4TmYwcWxKYkloN0h6VmJOa3ZfVUNFS1ZzVk1nTkhNRFZ2MDRkZw?oc=5",
-   "published_utc": "2026-12-29T08:00:00+00:00",
-   "title_original": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e83b4678b897203"
   },
   {
    "source_id": "yahoo_business",
