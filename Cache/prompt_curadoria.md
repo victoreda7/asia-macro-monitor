@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T12:03:26.477147+00:00
+Última coleta: 2026-12-31T12:12:53.279059+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] China's chipmakers remain reliant on foreign equipment as US export curbs loom: report
   - [taiwan] Zhibang was confirmed not to be subject to US export controls, thanking Taiwan and the US for their help in cl
   - [japan] Yomiuri: Skylark CEO Warns Japan's Consumption Tax Cut Could Spark a Restaurant Survival Race
+  - [china] China May Wait to See If Trump Enforces AI Chip Law
   - [taiwan] The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accur
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
   - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Extends Tariff Relief on Canada Under Deal With Carney
   - [japan] Toshikoshi Soba - The story behind soaring prices
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
-  - [china] China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T12:03:26+00:00",
+      "published_utc": "2026-12-31T12:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
