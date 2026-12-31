@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T15:02:49.405891+00:00
+Última coleta: 2026-12-31T15:12:49.969634+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -17,9 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
+  - [japan] Prime Minister Takaichi’s New Year’s impressions: “The first year of responsible and proactive fiscal policy”
+  - [china] Chinese premier chairs State Council executive meeting
   - [china] China strips Politburo member under investigation of parliamentary post
   - [china] China's AI Dreams Hit Foreign-Equipment Wall and a Spare-Part Crisis as US Export Curbs Loom: Report
-  - [china] Chinese premier chairs State Council executive meeting
   - [korea] Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December
   - [korea] Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips
   - [china] What horses, rubber and engineers taught China about supply chains
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff
   - [japan] Japan job experience game app developer seeks growth in Southeast Asia
   - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
-  - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
-  - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T15:02:49+00:00",
+      "published_utc": "2026-12-31T15:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

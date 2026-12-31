@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T15:02:49.405891+00:00",
- "collected_at_utc": "2026-12-31T15:02:49.405891+00:00",
+ "generated_at_utc": "2026-12-31T15:12:49.969634+00:00",
+ "collected_at_utc": "2026-12-31T15:12:49.969634+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 294,
   "korea": 669
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 35.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T14:54:30+00:00"
+   "newest": "2026-12-31T15:09:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T14:42:18+00:00"
+   "newest": "2026-12-31T14:54:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -177,17 +177,17 @@
    "source_id": "nhk_politics",
    "name": "NHK 政治",
    "ok": true,
-   "count": 57,
+   "count": 32,
    "error": "",
-   "newest": "2026-12-31T10:42:00+09:00"
+   "newest": "2027-01-01T00:04:15+09:00"
   },
   {
    "source_id": "nhk_economy",
    "name": "NHK 経済",
    "ok": true,
-   "count": 60,
+   "count": 35,
    "error": "",
-   "newest": "2026-12-31T21:04:50+09:00"
+   "newest": "2027-01-01T00:05:32+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T15:02:00+00:00"
+   "newest": "2026-12-31T15:11:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T13:40:00+00:00"
+   "newest": "2026-12-31T14:50:16+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T10:18:38+00:00"
+   "newest": "2026-12-31T15:07:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T13:18:00+00:00"
+   "newest": "2026-12-31T14:52:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,63 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1521
+  "ked_global": 1522
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''... ``Creating a Japan where people can feel the fruits of economic growth in their daily lives'' (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhRVlESlRKNkVKcnE5ZUpqN1dBR2lSTGVBQXdVSW82bkRpN0ZERnd4bVcxVlNQWTFBTUFaeDhjYmMzS2c0WkpXVjJrb2RPNHRGZXNCQUJJZjRqOGhSbUNVbUpKS09xbi1taFhNdUtVYU4yOFByQ3RQSDZGVlllVGs?oc=5",
+   "published_utc": "2026-12-31T15:07:07+00:00",
+   "title_original": "高市首相が年頭所感「責任ある積極財政元年」…「暮らしの中で経済成長の果実を実感できる日本をつくる」（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0651a9d04ea205f"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Prime Minister Takaichi’s New Year’s impressions: “The first year of responsible and proactive fiscal policy”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
+   "published_utc": "2026-12-31T15:03:06+00:00",
+   "title_original": "高市首相 年頭所感“責任ある積極財政元年”",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8ea620576028bea"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbkhHV0RPd3YtajlPY3hUTnJySV9na2lvWFZxMzVjcEcxYzhDeWtiNFdmeFJTYU52c2t2WVM1TUNkQ3NSeF9zVkVaMkVNaDctV250MzhvRFU2WEpselpCLWtrbnBWMWctUDYzeUk0QWlRVWFzeUR6NVJyNWI?oc=5",
+   "published_utc": "2026-12-31T14:50:16+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e9340a12dea7029a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -379,23 +433,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e41600bef2e11ea6"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MS1QR3ZVQTFGcFNnYW1fUU5OZzZPSS1CNG9RNXl5SkRlY0ZkS2VzLUNLVlJ3RU5OWU16R01hd1pKbEpwNmV4T0FxNmdWU2lTbU05ekVDQzhDT19vdmlLRHIxVngzanVTT25fLTg2T0Rha2FGbmczWjV2LVA?oc=5",
-   "published_utc": "2026-12-31T13:40:00+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce6d00f68aac2a3d"
   },
   {
    "source_id": "tradingview_live",
@@ -10959,8 +10996,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -10973,7 +11010,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -10994,8 +11031,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11008,7 +11045,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52060,40 +52097,6 @@
    "live_wire": true,
    "manual": false,
    "id": "632b9fe0160125fb"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "US keeps defense spending pressure on Japan, eyeing China's rise",
-   "url": "https://asia.nikkei.com/politics/defense/us-keeps-defense-spending-pressure-on-japan-eyeing-china-s-rise",
-   "published_utc": "2026-12-09T18:03:15.727544+00:00",
-   "title_original": "US keeps defense spending pressure on Japan, eyeing China's rise",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "02cce8dfbf6f9357"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
-   "published_utc": "2026-12-09T17:50:14+00:00",
-   "title_original": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b96d90f67d7179ed"
   },
   {
    "source_id": "manual_ia",
