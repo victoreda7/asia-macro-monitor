@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T05:32:57.561248+00:00
+Última coleta: 2026-12-31T05:42:51.052770+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
-  🇨🇳 China          976
+  🇯🇵 Japão          1059
+  🇨🇳 China          977
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  668
+  🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
+  - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
   - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
   - [japan] Toshikoshi Soba - The story behind soaring prices
@@ -27,6 +29,7 @@ Total: 3000 manchetes
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [taiwan] AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2
   - [china] Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved
+  - [china] The unexpired balance of MLF of the People's Bank of China remains at 7 trillion yuan, and the next maturity w
   - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
   - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
   - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund
   - [korea] Korea's annual consumer price rises 2.7% in 2026 = Oil prices soar due to Middle East conflict
   - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
-  - [korea] South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive
-  - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
-  - [korea] South Korea Inflation Speeds Up, Testing Bank of Korea After Three Rate Hikes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T05:32:57+00:00",
+      "published_utc": "2026-12-31T05:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
