@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T09:22:48.969517+00:00",
- "collected_at_utc": "2026-12-31T09:22:48.969517+00:00",
+ "generated_at_utc": "2026-12-31T09:32:50.436778+00:00",
+ "collected_at_utc": "2026-12-31T09:32:50.436778+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1057,
-  "china": 980,
+  "japan": 1056,
+  "china": 981,
   "taiwan": 295,
   "korea": 668
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T02:00:00+00:00"
+   "newest": "2026-12-31T09:26:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T09:06:24+00:00"
+   "newest": "2026-12-31T09:24:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-31T16:57:00+09:00"
+   "newest": "2026-12-31T18:24:32+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T09:21:40+00:00"
+   "newest": "2026-12-31T09:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1487
+  "ked_global": 1488
  },
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Year in Review: China’s Consumer Market Hits the Subsidy Wall",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1ZnUmpvaVljOFc5M2NWMjlWb0o0Zko1cTJFWlVGV0xDcHVSMzBsVDNJcXJwNTNUd0YtLUNTUXFTWnFQc3pSdHp1Nkl6eVZ6cGRNdjhZQXk1ZDlpYUl5c2h0MDNBN194aWJiUndfSEMxb2U1S3ctcFpyY0lqMmxZMlNWTnVtZnRlLXdXVGsyQTF3cE9PZ3NSc3kxQXl0NFpqLXhHN0laMTZ4aURGZ0JUMlVWaVo?oc=5",
+   "published_utc": "2026-12-31T09:26:00+00:00",
+   "title_original": "Year in Review: China’s Consumer Market Hits the Subsidy Wall",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "296b3b007345bac7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -52075,23 +52092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a01b314daadb68ca"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209002268:0-yomiuri-japan-s-defense-ministry-seeks-9-5-billion-yen-to-support-industry/",
-   "published_utc": "2026-12-09T10:14:00+00:00",
-   "title_original": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b5cef95727ef0837"
   },
   {
    "source_id": "manual_ia",
