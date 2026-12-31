@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T10:12:49.857477+00:00",
- "collected_at_utc": "2026-12-31T10:12:49.857477+00:00",
+ "generated_at_utc": "2026-12-31T10:22:53.306769+00:00",
+ "collected_at_utc": "2026-12-31T10:22:53.306769+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 293,
   "korea": 668
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T10:02:03+00:00"
+   "newest": "2026-12-31T10:18:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:01:00+00:00"
+   "newest": "2026-12-31T10:10:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:14:52+00:00"
+   "newest": "2026-12-31T10:12:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T08:29:41+00:00"
+   "newest": "2026-12-31T09:21:33+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T10:01:08+00:00"
+   "newest": "2026-12-31T10:22:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-31T09:34:34+00:00"
+   "newest": "2026-12-31T10:12:40+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1492
+  "ked_global": 1493
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net investment this week was 775.5 billion yuan_Company News_Finance",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jVzJVYU1kSWpXMDhGSjRhak5JeVBySnZid0NfT1hENGtMNndIMDBMaEpQYXZpMTVDQjBUNUZnbDR6Q1pPZUtLUkE0MklYa0Nrb2o1YWZTcU54a3JmeGgtYg?oc=5",
+   "published_utc": "2026-12-31T10:12:00+00:00",
+   "title_original": "中国央行逆回购当日净投放7820亿元本周净投放7755亿元_公司新闻_财经",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f83c971889b17786"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen",
+   "url": "https://www.tradingview.com/news/DJN_DN20261231001223:0-yomiuri-daiwa-securities-group-to-raise-online-securities-backed-loan-cap-to-1-billion-yen/",
+   "published_utc": "2026-12-31T10:07:00+00:00",
+   "title_original": "Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b85c213c7ba4c873"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4860EK:0-chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo/",
+   "published_utc": "2026-12-31T10:05:44+00:00",
+   "title_original": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8e1727b5be1d4ca4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -677,7 +729,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,000 → 2,040,000 yen” by “0.7% → 2%”!? However, “deposit transfer” will result in a loss of 1,600 yen in fees…Confirmed the impact on mortgages etc. (Financial Field)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNak8yMUotN2dVaE82TEpVc0xtNUdvZHBmWmNrVk1WY2hyNXpIeWlyN2tzNFAtcElKZmJxWW5tc1pDM2JVSFJoVGFZZDZsMUJUdjVrVWV0alg5TE52OWhLb2xVYjdUQ2swZTNNOHg5TlJRVnowMnpyTWFLMHg5NWxTVHdxaG9zM05HaXdyRWFB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1R0QXU5eEowdEVfWHhhdFVQMXFQOE52a2g0ZG1qSC1CT2E0QkdkeTE5UlcyeDhFaGljUlBsdmZqNks2eU5Bb1ExSnVxSG01YW1RRzlMRDF6aDFIc2dmQzNOU2hScjVFRmlIUm9XbFpkQnBvNmdjaXF4Ujh4aVBFXzN0bThDcGE4SC1LOUNR?oc=5",
    "published_utc": "2026-12-31T06:00:16+00:00",
    "title_original": "【日銀】年内「3度目の利上げ」を決定！「預金200万円」は“0.7％→2％”で「201万→204万円」に!? ただし“預け替え”で手数料1600円の損も…住宅ローンなどへの影響も確認 (ファイナンシャルフィールド)",
    "region": "japan",
@@ -690,7 +742,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "f7959829cd68f259"
+   "id": "54416a99e60aa593"
   },
   {
    "source_id": "tradingview_live",
@@ -1350,6 +1402,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d1d5ad25e2434bb6"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(3rd LD) S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uUmZhOFptRDBtMXI3a3BncFlvTjZkN0JIcTN5STd1Yzk3ZUxkbGs4WGVvcVM2SUtVQXZqbG5kWmhlcmlMbXl5eldhWGpvVGxwSXVGUTVHUFFGQQ?oc=5",
+   "published_utc": "2026-12-31T00:41:17+00:00",
+   "title_original": "(3rd LD) S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c4a673bc8a76c5d"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52024,75 +52093,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1cf346d8a8b4b47b"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
-   "published_utc": "2026-12-09T13:45:25+00:00",
-   "title_original": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bfa01d8ceec53d2a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Battery manufacturer LG Energy Solution resumes operations at all factories after cyber attack",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K0IA:0/",
-   "published_utc": "2026-12-09T13:37:18+00:00",
-   "title_original": "Fabricante de baterias LG Energy Solution retoma operações em todas as fábricas após ataque cibernético",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "f2452f4712576390"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Falls Amid Global Central Bank Rate Tightening Risks",
-   "url": "https://www.tradingview.com/news/dpa_afx:2059b6c4b2356:0-yen-falls-amid-global-central-bank-rate-tightening-risks/",
-   "published_utc": "2026-12-09T13:36:27+00:00",
-   "title_original": "Yen Falls Amid Global Central Bank Rate Tightening Risks",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e892d654dee75644"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209004231_20261209004231:0-eu-proposes-emergency-kill-switch-cutoff-to-counter-chinese-imports-wsj/",
-   "published_utc": "2026-12-09T13:35:00+00:00",
-   "title_original": "EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3ec48e579a4e7436"
   },
   {
    "source_id": "manual_ia",

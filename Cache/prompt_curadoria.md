@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T10:12:49.857477+00:00
+Última coleta: 2026-12-31T10:22:53.306769+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
@@ -17,6 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
+  - [japan] Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen
+  - [china] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO
   - [china] China to raise euro weighting above US dollar in 2027 yuan basket adjustment
   - [china] ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved
   - [china] The unexpired balance of MLF of the People's Bank of China remains at 7 trillion yuan, and the next maturity w
   - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
-  - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
-  - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
-  - [korea] Tax revenue down W1.2t in Nov. on lower VAT collection
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T10:12:50+00:00",
+      "published_utc": "2026-12-31T10:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
