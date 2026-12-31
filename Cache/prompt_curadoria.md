@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T04:03:07.698141+00:00
+Última coleta: 2026-12-31T04:13:11.109809+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
-  🇨🇳 China          975
+  🇨🇳 China          976
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  667
+  🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [china] China's yuan poised for best year since 2020 as exports, FX inflows fuel gains
   - [korea] Inflation rises to three-year high of 2.7%
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [taiwan] AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Li Auto Subsidiary Mahexin Technology Receives Additional RMB 200 Million Investment
   - [china] China PMI Data Due On Thursday
   - [taiwan] Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia
-  - [korea] ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T04:03:07+00:00",
+      "published_utc": "2026-12-31T04:13:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

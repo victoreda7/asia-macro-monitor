@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T04:03:07.698141+00:00",
- "collected_at_utc": "2026-12-31T04:03:07.698141+00:00",
+ "generated_at_utc": "2026-12-31T04:13:11.109809+00:00",
+ "collected_at_utc": "2026-12-31T04:13:11.109809+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1063,
-  "china": 975,
+  "china": 976,
   "taiwan": 295,
-  "korea": 667
+  "korea": 666
  },
- "elapsed_s": 52.1,
+ "elapsed_s": 34.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T03:48:32+00:00"
+   "newest": "2026-12-31T03:59:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:00:06+00:00"
+   "newest": "2026-12-31T02:00:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T04:00:35+00:00"
+   "newest": "2026-12-31T04:10:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T00:16:01+00:00"
+   "newest": "2026-12-30T21:16:38+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:42:34+00:00"
+   "newest": "2026-12-31T04:05:47+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1454
+  "ked_global": 1455
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48603V:0-china-s-yuan-poised-for-best-year-since-2020-as-exports-fx-inflows-fuel-gains/",
+   "published_utc": "2026-12-31T04:10:18+00:00",
+   "title_original": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "04db7f57c3c4175b"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -52074,23 +52092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "efac9862fa60b99e"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "SB Seonbo Wins $70 Million Export Tower as Exports More Than Triple in Two Years",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CT0x4UWVONzh0TlM1Y3hEdmxjcHYtUnp5dllVbF9SRVoxb3FuOHpjODJwdXRpV29mMU96MDhhXzlXdWJnakJnYjBjV1dXeVpSenc?oc=5",
-   "published_utc": "2026-12-09T06:28:27+00:00",
-   "title_original": "SB Seonbo Wins $70 Million Export Tower as Exports More Than Triple in Two Years",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dd13c53073f193c4"
   },
   {
    "source_id": "manual_ia",
