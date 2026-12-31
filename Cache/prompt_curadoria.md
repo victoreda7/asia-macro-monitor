@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T13:32:49.856963+00:00
+Última coleta: 2026-12-31T13:43:16.416321+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
-  🇨🇳 China          981
+  🇨🇳 China          979
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  669
+  🇰🇷 Coreia do Sul  671
 
 ## O que já está no feed (não repita)
 
+  - [korea] Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December
+  - [korea] Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips
   - [china] What horses, rubber and engineers taught China about supply chains
   - [japan] Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk
   - [china] China's chipmakers remain reliant on foreign equipment as US export curbs loom: report
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
   - [china] European consumers turn away from Chinese smartphones
   - [korea] South Korea suppresses oil prices, resulting in 2.7% price increase this year...The problem is the rising tren
-  - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
-  - [china] China Extends Tariff Relief on Canada Under Deal With Carney
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T13:32:50+00:00",
+      "published_utc": "2026-12-31T13:43:16+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
