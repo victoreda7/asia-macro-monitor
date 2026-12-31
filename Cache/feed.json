@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T06:12:50.248087+00:00",
- "collected_at_utc": "2026-12-31T06:12:50.248087+00:00",
+ "generated_at_utc": "2026-12-31T06:22:49.954294+00:00",
+ "collected_at_utc": "2026-12-31T06:22:49.954294+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 295,
   "korea": 666
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 212,
    "error": "",
-   "newest": "2026-12-31T05:00:28+00:00"
+   "newest": "2026-12-31T06:15:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T06:07:20+00:00"
+   "newest": "2026-12-31T06:12:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:24:59+00:00"
+   "newest": "2026-12-31T06:13:25+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:59:28+00:00"
+   "newest": "2026-12-31T05:19:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:59:28+00:00"
+   "newest": "2026-12-31T05:11:01+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T06:11:56+00:00"
+   "newest": "2026-12-31T06:22:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1467
+  "ked_global": 1468
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "China Manufacturing Activity Continues To Shrink",
+   "url": "https://www.tradingview.com/news/dpa_afx:cd2e52ea8cd4c:0-china-manufacturing-activity-continues-to-shrink/",
+   "published_utc": "2026-12-31T06:18:10+00:00",
+   "title_original": "China Manufacturing Activity Continues To Shrink",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "10159b481784362c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -2639,24 +2656,6 @@
    "id": "42295822871376e5"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Sb0NjY200eVJpc2lRdGF5S0JBV2dIRWFBSUczNlZPendPbkRVX3hKRHYwVzh2ZG16elBKS0gwbnZiRjlfcEw3ZFp3cjZybVpfbGtWWG1JZVE4QWdZYmMwUmQ3WXN5dw?oc=5",
-   "published_utc": "2026-12-30T03:05:44+00:00",
-   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "20bf208884b01fce"
-  },
-  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
@@ -2825,6 +2824,24 @@
    "live_wire": false,
    "manual": false,
    "id": "663d7d0a00c7bdff"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 30, the central bank launched a 211.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oc3NuTTNzcFRhUmhtUFVNWEZwZnZFaElaa29RZ3RKVmFaUHJrVTc2MUV3RGFTVDd3TTFYZFZKUjl6QTNsR2twc2VDNVJ2QVBZeVNUdjZQRExZRE5oMlZ2WGFfaEQ?oc=5",
+   "published_utc": "2026-12-30T01:42:55+00:00",
+   "title_original": "12月30日央行开展2115亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "39d8defc3be06e2f"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52073,23 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9d0cc59e74b84e5c"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "US House set to consider defense bill with new China chip restrictions",
-   "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
-   "published_utc": "2026-12-09T08:24:21+00:00",
-   "title_original": "US House set to consider defense bill with new China chip restrictions",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7e534a82a51a6c93"
   },
   {
    "source_id": "manual_ia",
