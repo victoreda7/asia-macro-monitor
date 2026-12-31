@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T05:52:47.676209+00:00
+Última coleta: 2026-12-31T06:02:52.241892+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          978
+  🇯🇵 Japão          1060
+  🇨🇳 China          979
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  668
+  🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan job experience game app developer seeks growth in Southeast Asia
   - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
   - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
   - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
+  - [china] European consumers turn away from Chinese smartphones
   - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
   - [japan] Toshikoshi Soba - The story behind soaring prices
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] S. Korea CPI inflation quickens in Dec, keeping pressure on central bank
   - [korea] S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
   - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
-  - [korea] Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund
-  - [korea] Korea's annual consumer price rises 2.7% in 2026 = Oil prices soar due to Middle East conflict
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T05:52:48+00:00",
+      "published_utc": "2026-12-31T06:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
