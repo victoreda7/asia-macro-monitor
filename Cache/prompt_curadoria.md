@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T02:32:48.783783+00:00
+Última coleta: 2026-12-31T02:42:50.141461+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1065
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
   - [china] Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restriction
   - [china] China’s factory sector extends contraction in December, PMI shows
+  - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation, with a net investment o
   - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
   - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY993.5 BLN VIA O/N REVERSE REPO THURS
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] A weight loss facility that charges 300,000 yen for 3 months has been withdrawn after 10 years of deficit... S
   - [korea] [Seven major events that shook the Korean economy in 2026] The Bank of Korea stopped cutting its base interest
   - [japan] Quarterly New Year's Gift Stock Ranking ① "Next fiscal year's profit increase rate & next fiscal year's profit
-  - [japan] Computers and smartphones: Should you buy now or wait? Even with a 60% price cut for SSDs, they're about twice
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T02:32:49+00:00",
+      "published_utc": "2026-12-31T02:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
