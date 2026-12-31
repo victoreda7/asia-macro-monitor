@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T03:52:53.421504+00:00
+Última coleta: 2026-12-31T04:03:07.698141+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          976
-  🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  666
+  🇯🇵 Japão          1063
+  🇨🇳 China          975
+  🇹🇼 Taiwan         295
+  🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
-  - [china] China's consumer subsidy boom fades, leaving demand problem unsolved
+  - [korea] Inflation rises to three-year high of 2.7%
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
+  - [taiwan] AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2
+  - [china] Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved
   - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
   - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
   - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China PMI Data Due On Thursday
   - [taiwan] Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia
   - [korea] ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
-  - [korea] SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?
-  - [japan] ``Countries where you can travel cheaply and comfortably even with a weak yen'' A 50-year-old woman visited tw
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T03:52:53+00:00",
+      "published_utc": "2026-12-31T04:03:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

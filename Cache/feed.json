@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T03:52:53.421504+00:00",
- "collected_at_utc": "2026-12-31T03:52:53.421504+00:00",
+ "generated_at_utc": "2026-12-31T04:03:07.698141+00:00",
+ "collected_at_utc": "2026-12-31T04:03:07.698141+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 976,
-  "taiwan": 294,
-  "korea": 666
+  "japan": 1063,
+  "china": 975,
+  "taiwan": 295,
+  "korea": 667
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 52.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 42,
+   "count": 47,
    "error": "",
-   "newest": "2026-12-31T09:12:45+08:00"
+   "newest": "2026-12-31T11:50:00+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T03:42:35+00:00"
+   "newest": "2026-12-31T03:48:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T03:24:44+00:00"
+   "newest": "2026-12-31T03:54:17+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T03:13:39+00:00"
+   "newest": "2026-12-31T03:42:35+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T03:07:28+00:00"
+   "newest": "2026-12-31T03:56:16+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T02:00:36+00:00"
+   "newest": "2026-12-30T12:00:06+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T03:51:00+00:00"
+   "newest": "2026-12-31T04:00:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T21:16:38+00:00"
+   "newest": "2026-12-31T00:16:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:19:00+00:00"
+   "newest": "2026-12-31T03:50:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,32 +343,32 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1453
+  "ked_global": 1454
  },
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's consumer subsidy boom fades, leaving demand problem unsolved",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48508R:0-china-s-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved/",
-   "published_utc": "2026-12-31T03:30:27+00:00",
-   "title_original": "China's consumer subsidy boom fades, leaving demand problem unsolved",
-   "region": "china",
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Inflation rises to three-year high of 2.7%",
+   "url": "https://www.koreaherald.com/article/10985303",
+   "published_utc": "2026-12-31T03:56:16+00:00",
+   "title_original": "Inflation rises to three-year high of 2.7%",
+   "region": "korea",
    "topics": [
-    "fiscal"
+    "inflation"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "cc0444a4971306a5"
+   "id": "8a150a36f8604108"
   },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
    "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
-   "published_utc": "2026-12-31T03:24:44+00:00",
+   "published_utc": "2026-12-31T03:54:17+00:00",
    "title_original": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
    "region": "china",
    "topics": [
@@ -379,6 +379,41 @@
    "live_wire": false,
    "manual": false,
    "id": "d8b8d71327ccadd6"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBibDJOX3dtSGVFZHh3TElPNXhCZ0NOZzNwZXNXUWxvSmNzS0hfb2RsZnRYWlpFa2ZqbDZmWXRYWW9HcWVaenRGLXliUk43N3BYRUg5UDFXVmdCN0owSVE?oc=5",
+   "published_utc": "2026-12-31T03:50:00+00:00",
+   "title_original": "AI狂熱退燒及升息陰影籠罩 全球股市震盪迎接2027年",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3ddae56385909f2f"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved",
+   "url": "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450",
+   "published_utc": "2026-12-31T03:42:22+00:00",
+   "title_original": "Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c7a6844a5e11a957"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52056,42 +52091,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dd13c53073f193c4"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Various upside risks to prices, interest rate hikes affect stability at 2% level - Bank of Japan Governor Ueda (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKQ2Q1RHotQnlmcEZaWC1VUmhabXJCM2xlcnFmTVRYSjNUc0hlUS1GWXloYTlwUUVqTlpiZk5vbU1vbVluUUFSdXJjTG5paHFJLTA4NVBER2NreWx2UllLeUEzdHJ6VmlsdWRnR0Y3SEpvd2ZPd2pyUktXaDFocTg?oc=5",
-   "published_utc": "2026-12-09T06:27:27+00:00",
-   "title_original": "物価に様々な上振れリスク、利上げが2％水準での安定に作用＝植田日銀総裁（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3c3a457d7e746e89"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Tech over stimulus: why China may delay pro-business pivot until after congress",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR3hhdlZUTkZSRHBDVkFTV0hSM2RZVWh4dWhyUnZIaU8xRGFKVThMTkdLY3BrZzlFUGdqTnVOM2xLclE4ei1jS3VxVC05RGF0SW9vZ2t4YXd4V25kNDBjbFI0SU54Z0t3RWZTT1FCS21XanpkMzNvQmV2czJld3dlOTNjMEFuZFBVR28wLVlBR19TbXJfb3lDd0NVMjcwUEdIR0JkQlVGNFh0RzYxQWJodDNYMDI1aTA2a05OTGRtaVVtUDB3NC1IR2J6Y0lTZ2FGX2pjQXlHMFbSAdgBQVVfeXFMTUsxTGdSaGh6S0FKM01BTnByYkxEM0I3RVllc29rNjRfMzhjRDQ1cGlOMVNQTmxFZnV5MXFNdzNPTGpmdTVpUWRQcHZ6TjFqSWhfSWF3RmpiVC1rZzhYSEJoVDNkcG1xV3BiWTkzMlBqd1R3VmNQRGdQOUVqNXpvbGE3a2NmNWp0c05VeTdXV0JQUXlNZ0Jsa2tSaVFZUV9xQ0tyckhVZVptS1ZCc0tDUWVjUmpPcEJpc0ctdU1OdVlfQmdVMlNxbW9wRzlPNW5LdUdFcmVwWFFa?oc=5",
-   "published_utc": "2026-12-09T06:19:01+00:00",
-   "title_original": "Tech over stimulus: why China may delay pro-business pivot until after congress",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9f9263669ea6d18d"
   },
   {
    "source_id": "manual_ia",
