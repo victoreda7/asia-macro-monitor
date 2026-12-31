@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T11:42:47.418700+00:00",
- "collected_at_utc": "2026-12-31T11:42:47.418700+00:00",
+ "generated_at_utc": "2026-12-31T11:52:51.733841+00:00",
+ "collected_at_utc": "2026-12-31T11:52:51.733841+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1055,
-  "china": 982,
-  "taiwan": 294,
+  "japan": 1056,
+  "china": 980,
+  "taiwan": 295,
   "korea": 669
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 213,
+   "count": 214,
    "error": "",
-   "newest": "2026-12-31T09:49:40+00:00"
+   "newest": "2026-12-31T11:00:07+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-31T11:38:26+00:00"
+   "newest": "2026-12-31T11:46:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T11:07:02+00:00"
+   "newest": "2026-12-31T11:38:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T11:41:34+00:00"
+   "newest": "2026-12-31T11:50:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T09:18:44+00:00"
+   "newest": "2026-12-31T06:18:21+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T10:30:00+00:00"
+   "newest": "2026-12-31T11:34:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1501
+  "ked_global": 1502
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261231001574:0-yen-weakness-keeps-expectations-of-possible-boj-intervention-alive-market-talk/",
+   "published_utc": "2026-12-31T11:47:00+00:00",
+   "title_original": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f2ec73c362271a13"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -363,6 +381,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a5e94ee739405f2e"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Zhibang was confirmed not to be subject to US export controls, thanking Taiwan and the US for their help in clarifying | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NTVVxaWZHRDdWOThwc0wzeUZicWFEQTJNTGhoM0puVzVXWDhHNl8za1lFc09iTHhJNWgycGU0dUVLTm5ScHVzSDR1R0sycU1taUs2R3JtMWxmbGxFSkE?oc=5",
+   "published_utc": "2026-12-31T11:34:00+00:00",
+   "title_original": "智邦獲確認不適用美出口管制感謝台美協助釐清| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0fcc0df48d0cdf5"
   },
   {
    "source_id": "tradingview_live",
@@ -10771,8 +10806,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -10785,7 +10820,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -10806,8 +10841,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -10820,7 +10855,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -11141,8 +11176,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -11157,7 +11192,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -11281,8 +11316,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -11296,7 +11331,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -11600,8 +11635,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -11615,7 +11650,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -11652,8 +11687,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -11667,7 +11702,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -13566,8 +13601,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -13581,7 +13616,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52060,42 +52095,6 @@
    "live_wire": false,
    "manual": false,
    "id": "508d1cf343672bfd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36kr",
-   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond? -36 krypton",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaF90dXQweUxOMlZVNXU2S0R2U0VtcU85SVVoV3JNOFBzNDV5MUxqVnhRWURMemdib2QzZjRIQXFoazRZaFUyV0tidTVvTjdx?oc=5",
-   "published_utc": "2026-12-09T15:44:00+00:00",
-   "title_original": "美联储加息，中国货币政策如何应对？-36氪",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d8c2530e09d340bb"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36氪",
-   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond?",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwWGhLR3lyVzNjVnQ2b1JjcjNnM3ZOeWkwSVpabzFHZDZOR0Z6akJWSkJoR2NfOHU0YTdLcGtyOXQ5SlhHQVRBdGFkUmlqUQ?oc=5",
-   "published_utc": "2026-12-09T15:44:00+00:00",
-   "title_original": "美联储加息，中国货币政策如何应对？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3e2f21c3f6a4c9d7"
   },
   {
    "source_id": "manual_ia",

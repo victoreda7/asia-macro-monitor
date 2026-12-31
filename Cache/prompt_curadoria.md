@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T11:42:47.418700+00:00
+Última coleta: 2026-12-31T11:52:51.733841+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
-  🇨🇳 China          982
-  🇹🇼 Taiwan         294
+  🇯🇵 Japão          1056
+  🇨🇳 China          980
+  🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk
   - [china] China's chipmakers remain reliant on foreign equipment as US export curbs loom: report
+  - [taiwan] Zhibang was confirmed not to be subject to US export controls, thanking Taiwan and the US for their help in cl
   - [japan] Yomiuri: Skylark CEO Warns Japan's Consumption Tax Cut Could Spark a Restaurant Survival Race
   - [taiwan] The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accur
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Toshikoshi Soba - The story behind soaring prices
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
   - [china] China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains
-  - [china] SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, 
-  - [korea] Inflation rises to three-year high of 2.7%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T11:42:47+00:00",
+      "published_utc": "2026-12-31T11:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
