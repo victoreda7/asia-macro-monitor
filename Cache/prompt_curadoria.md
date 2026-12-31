@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T07:12:50.621166+00:00
+Última coleta: 2026-12-31T07:14:51.227765+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
@@ -30,6 +30,7 @@ Total: 3000 manchetes
   - [china] European consumers turn away from Chinese smartphones
   - [korea] South Korea suppresses oil prices, resulting in 2.7% price increase this year...The problem is the rising tren
   - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
+  - [china] China Extends Tariff Relief on Canada Under Deal With Carney
   - [japan] Toshikoshi Soba - The story behind soaring prices
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
   - [china] China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market D
   - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launches 993.5 billion yuan overnight reverse repurchase operation
-  - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T07:12:50+00:00",
+      "published_utc": "2026-12-31T07:14:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
