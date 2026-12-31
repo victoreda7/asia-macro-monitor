@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T01:22:50.526160+00:00
+Última coleta: 2026-12-31T01:32:53.596684+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          970
+  🇨🇳 China          968
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  668
+  🇰🇷 Coreia do Sul  670
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998
+  - [china] Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market D
+  - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
   - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
   - [taiwan] Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant
   - [korea] South Korea inflation surges more than estimated, makes case for further monetary tightening
@@ -24,6 +27,7 @@ Total: 3000 manchetes
   - [korea] S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
   - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
   - [korea] Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund
+  - [korea] Korea's annual consumer price rises 2.7% in 2026 = Oil prices soar due to Middle East conflict
   - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
   - [korea] South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive
   - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix
   - [taiwan] Wedbush Has a bullish Message For TSMC Stock Investors
   - [china] China fires off new EV subsidies to spark demand
-  - [china] (China Economic Roundtable) China to tap consumption, investment to boost domestic demand
-  - [japan] Dollar, Swiss Franc, Yen Rise on Safe-Haven Demand in Holiday-Thinned Trade — Update
-  - [china] YRD: A CNY 4.01 billion allowance drove a steep loss amid a shift to asset-light operations
-  - [korea] Apple agrees to pay Samsung 30% more for mobile memory chips: report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T01:22:50+00:00",
+      "published_utc": "2026-12-31T01:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

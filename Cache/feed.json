@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T01:22:50.526160+00:00",
- "collected_at_utc": "2026-12-31T01:22:50.526160+00:00",
+ "generated_at_utc": "2026-12-31T01:32:53.596684+00:00",
+ "collected_at_utc": "2026-12-31T01:32:53.596684+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 970,
+  "china": 968,
   "taiwan": 294,
-  "korea": 668
+  "korea": 670
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T23:48:27+00:00"
+   "newest": "2026-12-30T09:10:53+00:00"
   },
   {
    "source_id": "ft",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T11:31:00+00:00"
+   "newest": "2026-12-30T09:57:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T03:05:44+00:00"
+   "newest": "2026-12-31T01:26:35+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T01:19:11+00:00"
+   "newest": "2026-12-31T01:32:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T23:49:01+00:00"
+   "newest": "2026-12-30T23:57:31+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,13 +339,66 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T21:00:00+00:00"
+   "newest": "2026-12-31T01:15:27+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1438
+  "ked_global": 1439
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998",
+   "url": "https://www.tradingview.com/news/dpa_afx:dbb5fb3c857fb:0-china-sets-yuan-central-parity-at-6-6988-thurs-vs-6-6998/",
+   "published_utc": "2026-12-31T01:32:13+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.6988 THURS VS 6.6998",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ceb7fd22e2482bb2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market Direct",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94VGgwOC1XTm5NcEJmSnhtWEVuSmFIWERneExuUmpabE91N181QnIxcXpKYzdfdVNZUVZaQm1qcE5kS1dfT2M2M2pzS1JVRjNMak5SR1dTdDdqSlFQV2RHa1Jn?oc=5",
+   "published_utc": "2026-12-31T01:26:35+00:00",
+   "title_original": "央行：12月31日开展了9935亿元隔夜逆回购操作_股市直击",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "08585ad98d39ac7a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일일보",
+   "title_en": "The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hike",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45ZnpVb2J4dnBEWjF1ZU9fbHFWbWI3VzhmbklQQy1VX0RteXZtUktLOEZqdXJUcEVrZ0FEekFhamI2TUJUWjNZVTJHZm5lMmtrNFc1bDhURU1LMmFqb2l1RF9DNDU?oc=5",
+   "published_utc": "2026-12-31T01:15:27+00:00",
+   "title_original": "한은 “1월 물가도 3% 내외 오름세”…높아지는 금리인상 가능성",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d96859ff7ca1d91d"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -467,6 +520,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e2a8b5ec58c333a4"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Korea's annual consumer price rises 2.7% in 2026 = Oil prices soar due to Middle East conflict",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4LVE2dUgyRGlvUnZjVDdVXzB0Y0JTVF9yaEVRdF82VHVmejAtQy1zbi03dG9yLXpFYzR6d2hWcEtHaWw0bUt5YVo3VGtSTEh3ZE5zd3V0dWZUSEhGVUJkUXJZcERkOUs1emVLNWRpS0hCWTFPN1hScjBXamtRUVU?oc=5",
+   "published_utc": "2026-12-30T23:57:31+00:00",
+   "title_original": "韓国26年の年間消費者物価 2.7％上昇＝中東紛争で石油価格急騰",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "27f5e05554284f33"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1960,6 +2030,23 @@
    "live_wire": false,
    "manual": false,
    "id": "13f4a9237de42326"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2t0MU9jWHJjUWM4NERKUk5wMmtkQmZKS1VJTVNkVjVsRzRpU3Qybk43Z29SbUhDcnh5ZGtaX0RoMUlzMDFld05GV1gtU1p0anVnTVFlNGRRRkR3MGQwTEF2S1pvRzNnYWxNM2wtSVB1TW9jWmNZZkpXY0l1bzgtdHpiaFZKSGZPOXdLQVhYTzM?oc=5",
+   "published_utc": "2026-12-30T03:26:09+00:00",
+   "title_original": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "42295822871376e5"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -52003,92 +52090,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0531812b7e86c862"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "China Consumer Price Index rose 0.6% in November, positive for 14 consecutive months Fuel prices continue to rise (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iSDdkSEJXZEdiLTVRS2Y1cldEUVZKWTVjTHpWLVRlZmlEbnVMWnBsdktPOW1iZ3lJTXFYSmRnbXc3azNhc3VtcGtxNVFWRjNmajRIUDl4Q1N5UEs2X1dwRFFObjU5NlNXSUpSLUZwOENaWGhiZ0dybF9uZWVKQVE?oc=5",
-   "published_utc": "2026-12-09T04:37:14+00:00",
-   "title_original": "中国 11月消費者物価指数0.6％上昇 14か月連続プラス 燃料価格の上昇続く（TBS NEWS DIG Powered by JNN）",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aaee09c70f5d7fc3"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "자본시장뉴스",
-   "title_en": "President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2%",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRFU3QmFjZDNmLURDbUFfdzBJaVhsVV9YQ29Zc3B5MXpzTGJ1NGVWRlgyQi1EVFNaYXhfanFhNTJrSENoRnJGZlVZcTRBenphTTFTb1pSUC12RlFmZWJCUHpWR3d0QUU?oc=5",
-   "published_utc": "2026-12-09T04:32:45+00:00",
-   "title_original": "신현송 총재 \"K자형 경제\"…물가 2% 확신까지 긴축 유지",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a6bb1d55d61d210c"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
-   "published_utc": "2026-12-09T04:30:24+00:00",
-   "title_original": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "27e6cba8ee2789fe"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
-   "published_utc": "2026-12-09T04:13:54+00:00",
-   "title_original": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79bf1ae26d2be51f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "China's November prices rise by 0.6%, growth rate shrinking as energy prices remain high and domestic demand continues to be affected (Sankei Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2MnZaUDBabFRMNWlJT2h3aWI0OEtRZXJKOEo2QlpIbU9URnJ3NGdPWjcxcXAtWE1jLW9rZlh5QVM3aVhyd0FFaEhuUTRmdHhPX2lYeHJ4MVctQXJQS19zVnFWbnBEalZheXBxTzA1dndxaUZEeEp3bEZXUU5ZMUU?oc=5",
-   "published_utc": "2026-12-09T04:10:13+00:00",
-   "title_original": "中国、11月物価は0.6％上昇 伸び率縮小 エネ価格高止まりも内需低迷の影響続く（産経新聞）",
-   "region": "china",
-   "topics": [
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1c8222b3392551b"
   },
   {
    "source_id": "manual_ia",
