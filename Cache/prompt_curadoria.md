@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T03:32:48.069428+00:00
+Última coleta: 2026-12-31T03:42:52.164065+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
@@ -18,9 +18,9 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] China's consumer subsidy boom fades, leaving demand problem unsolved
+  - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [japan] [Interest rates in 2026] The Bank of Japan has raised interest rates three times, bringing long-term interest 
   - [china] China's Retail Sales Could Rebound Moderately in 2027 — Market Talk
-  - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
   - [korea] Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearl
   - [korea] Tax revenue down W1.2t in Nov. on lower VAT collection
   - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T03:32:48+00:00",
+      "published_utc": "2026-12-31T03:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
