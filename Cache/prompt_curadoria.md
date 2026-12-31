@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T11:22:53.108101+00:00
+Última coleta: 2026-12-31T11:36:29.530922+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1054
-  🇨🇳 China          982
+  🇯🇵 Japão          1055
+  🇨🇳 China          981
   🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  669
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yomiuri: Skylark CEO Warns Japan's Consumption Tax Cut Could Spark a Restaurant Survival Race
   - [taiwan] The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accur
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
   - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, 
   - [korea] Inflation rises to three-year high of 2.7%
   - [china] China extends tariff suspensions on Canadian farm, seafood goods through 2028
-  - [taiwan] AI craze subsides and the shadow of interest rate hikes looms, global stock markets are turbulent to welcome 2
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T11:22:53+00:00",
+      "published_utc": "2026-12-31T11:36:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
