@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T06:02:52.241892+00:00
+Última coleta: 2026-12-31T06:12:50.248087+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -17,7 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff
   - [japan] Japan job experience game app developer seeks growth in Southeast Asia
+  - [japan] [Bank of Japan] Decided on “third interest rate hike” within the year! “Deposit 2 million yen” becomes “2,010,
   - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
   - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
   - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant
   - [korea] South Korea inflation surges more than estimated, makes case for further monetary tightening
   - [korea] S. Korea CPI inflation quickens in Dec, keeping pressure on central bank
-  - [korea] S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
-  - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T06:02:52+00:00",
+      "published_utc": "2026-12-31T06:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
