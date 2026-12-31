@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T04:22:52.875139+00:00",
- "collected_at_utc": "2026-12-31T04:22:52.875139+00:00",
+ "generated_at_utc": "2026-12-31T04:32:51.561008+00:00",
+ "collected_at_utc": "2026-12-31T04:32:51.561008+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1063,
-  "china": 976,
+  "japan": 1061,
+  "china": 977,
   "taiwan": 295,
-  "korea": 666
+  "korea": 667
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:10:10+00:00"
+   "newest": "2026-12-31T03:42:32+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:00:06+00:00"
+   "newest": "2026-12-31T02:00:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T04:10:18+00:00"
+   "newest": "2026-12-31T04:29:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T03:20:25+00:00"
+   "newest": "2026-12-31T04:18:24+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-30T13:33:11+00:00"
+   "newest": "2026-12-31T04:25:42+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:01:07+00:00"
+   "newest": "2026-12-31T04:30:00+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T04:05:47+00:00"
+   "newest": "2026-12-31T04:26:20+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1456
+  "ked_global": 1457
  },
  "items": [
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51LUFHWGI3d1dTREVMZVk5b2cxZmZCdE1oRW9UMmRaTF8zYjFRLUl4bFg4M2JNOWI5QTZBSGc4VWtfamxjcDl2S2JjNjVXZU44c2c?oc=5",
+   "published_utc": "2026-12-31T04:26:20+00:00",
+   "title_original": "“The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8165f3e22877d347"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+   "url": "https://www.tradingview.com/news/stocktwits:4a24180e4094b:0-spcx-ant-stocks-in-spotlight-futurum-ceo-says-anthropic-needs-spacex-right-now-this-is-like-china-us-rare-earths-and-chips/",
+   "published_utc": "2026-12-31T04:17:04+00:00",
+   "title_original": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ff28f6a95c613a4a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -52056,42 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3e2064a57af8908c"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ’s Ueda vows to keep raising rates to hit 2% inflation target",
-   "url": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
-   "published_utc": "2026-12-09T06:42:33+00:00",
-   "title_original": "BOJ’s Ueda vows to keep raising rates to hit 2% inflation target",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "231603b8d17fe7c0"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
-   "url": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440",
-   "published_utc": "2026-12-09T06:37:10+00:00",
-   "title_original": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "efac9862fa60b99e"
   },
   {
    "source_id": "manual_ia",
