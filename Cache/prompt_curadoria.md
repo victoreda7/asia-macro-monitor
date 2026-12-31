@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T07:42:51.701838+00:00
+Última coleta: 2026-12-31T07:52:54.350327+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
   - [korea] S. Korean won logs 8.5 pct gain against US dollar in 2026
   - [china] China extends tariff suspension on certain Canadian imports through 2028
   - [japan] Imports of sheep attracting attention as the “fourth meat” increase
@@ -27,7 +28,6 @@ Total: 3000 manchetes
   - [china] China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high
   - [china] Chinese copper stocks surge as U.S. tariff decision lifts metal prices
   - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
-  - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
   - [china] European consumers turn away from Chinese smartphones
   - [korea] South Korea suppresses oil prices, resulting in 2.7% price increase this year...The problem is the rising tren
   - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T07:42:52+00:00",
+      "published_utc": "2026-12-31T07:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
