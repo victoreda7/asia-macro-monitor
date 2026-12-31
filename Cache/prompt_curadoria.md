@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T07:14:51.227765+00:00
+Última coleta: 2026-12-31T07:22:50.360630+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          979
+  🇯🇵 Japão          1058
+  🇨🇳 China          980
   🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korean won logs 8.5 pct gain against US dollar in 2026
   - [china] China extends tariff suspension on certain Canadian imports through 2028
   - [japan] Imports of sheep attracting attention as the “fourth meat” increase
   - [china] China Manufacturing Activity Continues To Shrink
@@ -47,6 +48,7 @@ Total: 3000 manchetes
   - [korea] SK hynix to move key units into SK Group's Seoul office in 2028
   - [china] Data shows that China depends on foreign equipment to manufacture chips in the face of imminent US restriction
   - [china] China’s factory sector extends contraction in December, PMI shows
+  - [china] China’s LNG Imports Set For Eight-Year Low as War Curbs Demand
   - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation, with a net investment o
   - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
   - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
   - [china] Operation status of China Purchasing Managers Index in December 2026
   - [china] Central Bank: Launched 993.5 billion yuan overnight reverse repurchase operation on December 31_Stock Market D
-  - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation today
-  - [china] The central bank launches 993.5 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T07:14:51+00:00",
+      "published_utc": "2026-12-31T07:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

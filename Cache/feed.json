@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T07:14:51.227765+00:00",
- "collected_at_utc": "2026-12-31T07:14:51.227765+00:00",
+ "generated_at_utc": "2026-12-31T07:22:50.360630+00:00",
+ "collected_at_utc": "2026-12-31T07:22:50.360630+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1059,
-  "china": 979,
+  "japan": 1058,
+  "china": 980,
   "taiwan": 295,
   "korea": 667
  },
- "elapsed_s": 92.4,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T06:54:21+00:00"
+   "newest": "2026-12-31T07:18:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T05:13:13+00:00"
+   "newest": "2026-12-31T07:20:56+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-31T03:24:37+00:00"
+   "newest": "2026-12-31T07:21:10+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T07:11:00+00:00"
+   "newest": "2026-12-31T07:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1474
+  "ked_global": 1475
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korean won logs 8.5 pct gain against US dollar in 2026",
+   "url": "https://www.koreaherald.com/article/10985613",
+   "published_utc": "2026-12-31T07:20:56+00:00",
+   "title_original": "S. Korean won logs 8.5 pct gain against US dollar in 2026",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bc93a3b3c2c34c57"
+  },
   {
    "source_id": "gn_cn_xinhua",
    "source_name": "Xinhua",
@@ -863,6 +880,23 @@
    "live_wire": false,
    "manual": false,
    "id": "67097f91069d418d"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUlDQ2c4emtNVVp4V0dKZ0hTaGkxRFdhZUh1STlYZDBrQ1EwZVhDUmpqcGlsaUJXMHY1TTFodldXTXZKQXRGTUhob1ZCOURrRUtNY1k4ODFMTm9sTUxLeXpKQ2h1OGowR1cwc29RR3ZUM0hhS3A0bXYxQ1V4SjZKS185Yjg5Tkg3NEtMUnZhbkxpM0tEcGVic210a2k1QUxaWEFYVHAwOWxNdTMtM2RvNlVMTQ?oc=5",
+   "published_utc": "2026-12-31T02:12:00+00:00",
+   "title_original": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c265f3e73193e15d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52056,41 +52090,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4a6f40d99234629d"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Yen price declines due to expectations that interest rate hikes will accelerate in the US",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89190",
-   "published_utc": "2026-12-09T09:08:38+00:00",
-   "title_original": "円相場 値下がり 米で利上げペース早まるとの観測から",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1444febb91fdb86d"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "South Korea says chipmakers should decide on US investments",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjhPZTBndzRlaUN3RUZ0QlBaR1VMSGZmWU5IWmpLZEczVG9BN2RadHNNXzkyX2FYbUJkZ1JwdUl1RE90VWczclNTZ1BrVnZ2Sk5CTWdoM2RkUE5RQ0JwZEZJNXUyaXpUV1pFQy1DZ3BpNUJ3NlRDNVBfVnVEa0FvZWNPMUw5VllBMlgxWkdmakh6ZzBVSHR3elhxTndiNEZESjJvUzFzdUxNZw?oc=5",
-   "published_utc": "2026-12-09T09:06:16+00:00",
-   "title_original": "South Korea says chipmakers should decide on US investments",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6218ccb115b5e089"
   },
   {
    "source_id": "manual_ia",
