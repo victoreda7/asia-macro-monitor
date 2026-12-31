@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-30T23:53:16.637302+00:00
+Última coleta: 2026-12-31T00:03:02.937534+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
-  🇨🇳 China          974
-  🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  662
+  🇨🇳 China          972
+  🇹🇼 Taiwan         293
+  🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
+  - [korea] Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops
+  - [korea] Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund
   - [korea] South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive
   - [korea] South Korea's Annual Inflation Accelerates in 2026 — Update
   - [korea] South Korea's Annual Inflation Accelerates in 2026
@@ -29,6 +31,7 @@ Total: 3000 manchetes
   - [japan] Is there a fear of accelerating price increases? Behind the scenes of the record-high 151 trillion yen budget 
   - [korea] North Korea Leader Kim Jong Un To Russia's Putin: Positive Development Of Relation And Expanding It Into New S
   - [japan] A weight loss facility that charges 300,000 yen for 3 months has been withdrawn after 10 years of deficit... S
+  - [korea] [2026년 한국 경제 뒤흔든 7대 사건] 기준금리 인하 멈춘 한은, 하반기 세 차례 인상 '3.25%'
   - [japan] Quarterly New Year's Gift Stock Ranking ① "Next fiscal year's profit increase rate & next fiscal year's profit
   - [japan] Computers and smartphones: Should you buy now or wait? Even with a 60% price cut for SSDs, they're about twice
   - [korea] SK Hynix in spotlight as BofA cuts estimates on weak China demand
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese EV-Maker Stocks Rally on New Subsidies — WSJ
   - [korea] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal
   - [china] No panic over US chip ban as it may spur China’s breakthrough: state media
-  - [china] China Set to Start With Measured Retaliation Over US Chip Curbs
-  - [korea] SK Hynix sobe após acordo de US$ 6,94 bi com ASML para ampliar capacidade de IA
-  - [korea] SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-30T23:53:16+00:00",
+      "published_utc": "2026-12-31T00:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

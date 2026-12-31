@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-30T23:53:16.637302+00:00",
- "collected_at_utc": "2026-12-30T23:53:16.637302+00:00",
+ "generated_at_utc": "2026-12-31T00:03:02.937534+00:00",
+ "collected_at_utc": "2026-12-31T00:03:02.937534+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1070,
-  "china": 974,
-  "taiwan": 294,
-  "korea": 662
+  "china": 972,
+  "taiwan": 293,
+  "korea": 665
  },
- "elapsed_s": 59.0,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T09:10:53+00:00"
+   "newest": "2026-12-30T23:48:27+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-30T23:37:02+00:00"
+   "newest": "2026-12-30T23:49:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-30T22:06:25+00:00"
+   "newest": "2026-12-30T23:36:17+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-30T10:18:36+00:00"
+   "newest": "2026-12-30T23:59:39+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-30T23:52:00+00:00"
+   "newest": "2026-12-31T00:00:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T06:09:25+00:00"
+   "newest": "2026-12-30T06:10:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-31T08:30:00+09:00"
+   "newest": "2026-12-31T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,19 +339,53 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T00:16:00+00:00"
+   "newest": "2026-12-30T21:00:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1428
+  "ked_global": 1429
  },
  "items": [
   {
    "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_name": "TradingView",
+   "title_en": "Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops",
+   "url": "https://www.tradingview.com/news/tradingview:75663f662abd0:0-key-facts-samsung-apple-accepts-about-30-dram-hike-brokers-cut-targets-ddr5-average-drops/",
+   "published_utc": "2026-12-31T00:00:00+00:00",
+   "title_original": "Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4eebdff8acf9501b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund",
+   "url": "https://www.tradingview.com/news/tradingview:97e760093f470:0-key-facts-sk-hynix-plans-asml-equipment-buy-reports-q3-results-backs-ai-chip-fund/",
+   "published_utc": "2026-12-31T00:00:00+00:00",
+   "title_original": "Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e2a8b5ec58c333a4"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4850PR:0-south-korea-inflation-quickens-to-2-7-in-2026-keeps-policy-tightening-bias-alive/",
-   "published_utc": "2026-12-30T23:30:18+00:00",
+   "url": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353",
+   "published_utc": "2026-12-30T23:36:17+00:00",
    "title_original": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
    "region": "korea",
    "topics": [
@@ -360,9 +394,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "2723b1da965d81a0"
+   "id": "20d7249433747874"
   },
   {
    "source_id": "tradingview_live",
@@ -554,6 +588,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bf37ae94d0a23842"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "신아일보",
+   "title_en": "[2026년 한국 경제 뒤흔든 7대 사건] 기준금리 인하 멈춘 한은, 하반기 세 차례 인상 '3.25%'",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1VjNFJNZVE3RnZ2RVZfNUJDVGpVNTFhaVVwRTFHaUFRbi16YlNsQi1RdGtCczdNQVZRM1FhbUFRSElLUDVOc0tsVnozRUU3a3BRWjZXU2pLZk10MWZ3eFZES2pmQ0x3cWs0ZTI5cEc?oc=5",
+   "published_utc": "2026-12-30T21:00:00+00:00",
+   "title_original": "[2026년 한국 경제 뒤흔든 7대 사건] 기준금리 인하 멈춘 한은, 하반기 세 차례 인상 '3.25%'",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a68b84060f82243c"
   },
   {
    "source_id": "toyo_keizai",
@@ -1563,6 +1614,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d0a1a4537b7ef5d5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "Why Shinhan cut Samsung and SK Hynix price targets",
+   "url": "https://www.tradingview.com/news/invezz:bdbd7f3a1bc81:0/",
+   "published_utc": "2026-12-30T06:27:25+00:00",
+   "title_original": "Por que o Shinhan cortou as metas de preço da Samsung e da SK Hynix",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "330c40ab9105c129"
   },
   {
    "source_id": "nikkei_asia",
@@ -9366,8 +9434,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -9380,7 +9448,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -9401,8 +9469,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -9415,7 +9483,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -9736,8 +9804,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -9752,7 +9820,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b6b18b69adca5c2b"
+   "id": "a4384dda9b9b5b53"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -9876,8 +9944,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -9891,7 +9959,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b7e9748ea94deca2"
+   "id": "cf569629fc73af8f"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -10195,8 +10263,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -10210,7 +10278,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10247,8 +10315,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -10262,7 +10330,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -12161,8 +12229,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -12176,7 +12244,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -22656,6 +22724,24 @@
    "id": "74ff259e5eca1f59"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
+   "published_utc": "2026-12-21T08:00:00+00:00",
+   "title_original": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d747811e69f4b1e"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Central bank warns of growing risks facing Taiwan's AI sector",
@@ -23909,24 +23995,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7f422d9432d4b8a7"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
-   "published_utc": "2026-12-20T23:51:00+00:00",
-   "title_original": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d747811e69f4b1e"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52018,76 +52086,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9dfd779aa1257bb6"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "China November consumer price index falls 1% for 5th consecutive month",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88834",
-   "published_utc": "2026-12-09T03:06:00+00:00",
-   "title_original": "中国 11月消費者物価指数 5か月連続で1%下回る",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff718f647ff0ef83"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan advances radiation-resistant chips as AI computing heads into space",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFMzcUx5S2dVcElUNjhjUXZIVlo4ODBKUjFXY0tvTjMwUFZzQ0tUcl9YUnZNWFVFVE5JVDRLQjllQ21NNnZJeVpLNU5OU194VkZ0Tzc1VmsteHNZenJ0S1pXdzZfeVVVUzVNajhaS08wWlRVODN6UG1VMnd2T2xGUEx2YnVQcm5UYmJ2Xy1BME9oMU9Bc3c?oc=5",
-   "published_utc": "2026-12-09T02:45:00+00:00",
-   "title_original": "Taiwan advances radiation-resistant chips as AI computing heads into space",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3f4635a14d69802f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ocTZ1V05YOXV0emQtLTdrV1pmNUpoSWZHMDRiRVE3WHV3Vjh1TWhlTlpRRHpFc0VqMzVGLTJoamNROUF4RHZYdURjQXRWUFp1YXpFRkhMVElrNWZHa1lLMjRRZW5RMVNIWVhpSmlkenVUanB5QnFtQnNrRjZDR00?oc=5",
-   "published_utc": "2026-12-09T02:37:00+00:00",
-   "title_original": "中国11月物価0.6％上昇 14カ月連続プラスも伸び率縮小（共同通信）",
-   "region": "china",
-   "topics": [
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "78f8b4e3b4afb9e5"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjeHk4aHRKbWFCRFlqUW9MQmpZdDhUMnE4UGNFZjNfVnU1Ny14OE9VMXJzNGo5b29TNUo4UE9kV21tR2JERmg3bTlLcjBrWkd5M3c?oc=5",
-   "published_utc": "2026-12-09T02:17:14+00:00",
-   "title_original": "South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread",
-   "region": "korea",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "71e659b13eab94ea"
   },
   {
    "source_id": "manual_ia",
