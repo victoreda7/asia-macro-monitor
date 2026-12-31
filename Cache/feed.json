@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T06:22:49.954294+00:00",
- "collected_at_utc": "2026-12-31T06:22:49.954294+00:00",
+ "generated_at_utc": "2026-12-31T06:32:53.606743+00:00",
+ "collected_at_utc": "2026-12-31T06:32:53.606743+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1060,
-  "china": 979,
+  "japan": 1059,
+  "china": 978,
   "taiwan": 295,
-  "korea": 666
+  "korea": 668
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 35.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 213,
    "error": "",
    "newest": "2026-12-31T06:15:06+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-31T06:12:26+00:00"
+   "newest": "2026-12-31T06:18:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T05:12:21+00:00"
+   "newest": "2026-12-31T06:18:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T05:36:19+00:00"
+   "newest": "2026-12-31T06:12:26+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T20:45:30+00:00"
+   "newest": "2026-12-31T04:51:21+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T02:00:36+00:00"
+   "newest": "2026-12-31T04:32:41+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T06:22:08+00:00"
+   "newest": "2026-12-31T06:30:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T00:16:01+00:00"
+   "newest": "2026-12-31T03:17:30+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1468
+  "ked_global": 1469
  },
  "items": [
   {
@@ -502,6 +502,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c47c6b6d202b9f75"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "South Korea suppresses oil prices, resulting in 2.7% price increase this year...The problem is the rising trend of core prices (JoongAng Ilbo Japanese version)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHVUa3V0QjU3Yjg0UVJyWGRaUVcxR1ZIZV9EM2FUMnVBUmxQN3ZWM015LWdDVGxqRTRJa0U1eU40dk9ySDIwNXdxS3laYklrLXU2MW5IWWRiZXFkSkRYT2YzWmxMc1hjU1I3N284b2M4ZjdIckRiblRBd1BNTmhvd0U0QjA5Tndyc3FvU1pR?oc=5",
+   "published_utc": "2026-12-31T04:56:25+00:00",
+   "title_original": "韓国、石油価格を抑え今年の物価上昇率2．7％…問題はコア物価の上昇傾向 (中央日報日本語版)",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ece2b909356d6481"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7046,6 +7063,24 @@
    "id": "3f71f84573811437"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "THE NEWS",
+   "title_en": "Bank of Korea, prudent management of base interest rate in 2027... Comprehensive consideration of inflation pressure, household debt, etc.",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XQnhuOXN3ZTBvb1hZTEJCcmhNNG4wbUhUVU1mNUstYzhNUnk5TWIyaTloWXptX0prc0xmaGozZTdUcVlDLTYyWjhad0lJRmZyMDhvbVlJNVlyenl1bHZRSU9qUi1HbWk4Tl9r0gFvQVVfeXFMTnQteDcweWFMeExFX1EyRWdoa0pBc1MyaHRkeld6bkNOZUdwMjAxRVE3SVNnRjIxdmxRNVdiVllvd2pFWFVyM2pOa0hZZS12dDB0S1ZhSVlmRUM2Z3N4aU9VRnVaWFFCTlNLcE56anhr?oc=5",
+   "published_utc": "2026-12-28T03:19:18+00:00",
+   "title_original": "한은, 2027년 기준금리 신중 운용…물가 상승 압력·가계부채 등 종합 고려",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "493db4243d442de6"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "经济观察网",
    "title_en": "The central bank launches 56 billion yuan overnight reverse repurchase operation",
@@ -10234,8 +10269,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -10248,7 +10283,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -10269,8 +10304,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -10283,7 +10318,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -10604,8 +10639,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -10620,7 +10655,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -10744,8 +10779,8 @@
    "id": "32bd91e1ed631943"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -10759,7 +10794,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -11063,8 +11098,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -11078,7 +11113,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -11115,8 +11150,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -11130,7 +11165,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -13029,8 +13064,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -13044,7 +13079,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52056,40 +52091,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2f2869842488dc53"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
-   "url": "https://www.investing.com/news/economy-news/boj-seen-raising-rates-to-2-by-september-excentral-bank-executive-says-5075605",
-   "published_utc": "2026-12-09T08:36:42+00:00",
-   "title_original": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c39dca05ed4e61fd"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-   "published_utc": "2026-12-09T08:28:39+00:00",
-   "title_original": "China’s Producer Inflation Cools for First Time in Four Months",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9d0cc59e74b84e5c"
   },
   {
    "source_id": "manual_ia",

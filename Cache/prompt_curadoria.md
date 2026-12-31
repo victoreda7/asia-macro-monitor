@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T06:22:49.954294+00:00
+Última coleta: 2026-12-31T06:32:53.606743+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
-  🇨🇳 China          979
+  🇯🇵 Japão          1059
+  🇨🇳 China          978
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  666
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [korea] Union workers at BOK, other institutions hold rally to protest gov't relocation plan
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
   - [china] European consumers turn away from Chinese smartphones
+  - [korea] South Korea suppresses oil prices, resulting in 2.7% price increase this year...The problem is the rising tren
   - [korea] South Korea suppresses oil prices, this year's price increase rate is 2.7%...The problem is the rising trend o
   - [japan] Toshikoshi Soba - The story behind soaring prices
   - [korea] “The BOK Leaves, but State-Run Banks Stay?”; Unions at Six Institutions Targeted for Relocation Unite
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “Prices also rose by around 3% in January”… Increasing possibility of interest rate hi
   - [korea] BOK expects consumer prices to rise around 3 pct in Jan.
   - [taiwan] Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant
-  - [korea] South Korea inflation surges more than estimated, makes case for further monetary tightening
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T06:22:50+00:00",
+      "published_utc": "2026-12-31T06:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
