@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T08:42:51.526457+00:00
+Última coleta: 2026-12-31T08:53:01.806837+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1057
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China passes financial sector law to tighten oversight, protect investors
   - [china] China's fuel exports swing towards diesel as Asian markets adjust
   - [korea] Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply
   - [korea] Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s LNG Imports Set For Eight-Year Low as War Curbs Demand
   - [china] The central bank launched a 993.5 billion yuan overnight reverse repurchase operation, with a net investment o
   - [taiwan] To stabilize the price of eel fry and take into account the needs of the breeding industry, the eel fry export
-  - [china] On December 31, the central bank launched a 993.5 billion yuan overnight reverse repurchase operation.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T08:42:51+00:00",
+      "published_utc": "2026-12-31T08:53:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
