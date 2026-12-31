@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T18:52:49.487278+00:00
+Última coleta: 2026-12-31T19:02:49.765026+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
+  🇯🇵 Japão          1058
   🇨🇳 China          981
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  666
+  🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
   - [japan] Takaichi's reelection bid tested by inflation, local elections, scandals
   - [china] China passes financial sector law to tighten oversight, protect investors
+  - [japan] QUICK SPARK: Japan Opens Door to 9 Tema ETFs Covering Semiconductors, AI, Next-Gen Tech
   - [china] China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives
   - [taiwan] What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?
   - [china] Alibaba’s Chip Unit Targets Telecom Sales Ahead of Listing
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: NVIDIA expects 75% growth; China chip sales hit $2.4B; margin outlook 71% to 72%
   - [japan] Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention
   - [korea] S. Korean won logs 8.5 pct gain against US dollar in 2026
-  - [china] China extends tariff suspension on certain Canadian imports through 2028
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T18:52:49+00:00",
+      "published_utc": "2026-12-31T19:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

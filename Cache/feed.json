@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-31T18:52:49.487278+00:00",
- "collected_at_utc": "2026-12-31T18:52:49.487278+00:00",
+ "generated_at_utc": "2026-12-31T19:02:49.765026+00:00",
+ "collected_at_utc": "2026-12-31T19:02:49.765026+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1057,
+  "japan": 1058,
   "china": 981,
   "taiwan": 296,
-  "korea": 666
+  "korea": 665
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T14:26:22+00:00"
+   "newest": "2026-12-31T15:00:01+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T14:17:04+00:00"
+   "newest": "2026-12-31T11:11:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-31T18:51:00+00:00"
+   "newest": "2026-12-31T19:00:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1545
+  "ked_global": 1546
  },
  "items": [
   {
@@ -379,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "55e8fdfbfefb71b4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "QUICK SPARK: Japan Opens Door to 9 Tema ETFs Covering Semiconductors, AI, Next-Gen Tech",
+   "url": "https://www.tradingview.com/news/benzinga:a5c7b6c97094b:0-quick-spark-japan-opens-door-to-9-tema-etfs-covering-semiconductors-ai-next-gen-tech/",
+   "published_utc": "2026-12-31T17:52:48+00:00",
+   "title_original": "QUICK SPARK: Japan Opens Door to 9 Tema ETFs Covering Semiconductors, AI, Next-Gen Tech",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bd18269f6eff229a"
   },
   {
    "source_id": "tradingview_live",
@@ -1782,24 +1799,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e99f8764b8edfe54"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "South Korea inflation surges more than estimated, makes case for further monetary tightening",
-   "url": "https://www.tradingview.com/news/cnbctv:d8ca9b66c094b:0/",
-   "published_utc": "2026-12-31T00:59:43+00:00",
-   "title_original": "South Korea inflation surges more than estimated, makes case for further monetary tightening",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d1d5ad25e2434bb6"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -11081,8 +11080,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11095,7 +11094,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -11116,8 +11115,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11130,7 +11129,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
