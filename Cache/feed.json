@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T14:22:45.901186+00:00",
- "collected_at_utc": "2027-01-01T14:22:45.901186+00:00",
+ "generated_at_utc": "2027-01-01T14:32:47.445817+00:00",
+ "collected_at_utc": "2027-01-01T14:32:47.445817+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1040,
-  "china": 985,
-  "taiwan": 299,
-  "korea": 676
+  "japan": 1039,
+  "china": 988,
+  "taiwan": 298,
+  "korea": 675
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
    "newest": "2027-01-01T14:12:21+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T14:19:49+00:00"
+   "newest": "2027-01-01T14:32:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1665
+  "ked_global": 1666
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US restrictions on chips for China expected to become law and could reignite trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N48703M:0/",
+   "published_utc": "2027-01-01T14:28:27+00:00",
+   "title_original": "Restrições dos EUA a chips para a China devem virar lei e podem reacender tensões comerciais",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "36d53d7e7a4c171a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L6N4850MH:0-us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
+   "published_utc": "2027-01-01T14:27:55+00:00",
+   "title_original": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6f1d02e297bf07e2"
+  },
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
@@ -2528,6 +2564,24 @@
    "live_wire": false,
    "manual": false,
    "id": "348b5c06e2e680d3"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Huawei to double AI chip shipments in 2027, but China may not have the memory",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM0VqWFgtY0FpeTRMLWRlblQxV2N3bGtDakZ6clNDcmhZekdsWmJVcHRYcjBBVW5hRU1ZSjBMWHVXdHc4blltQU9WMEZEQ1dNX2FUOG9PNFVjeGFBSHJaejhDY0dFbXBlUkh2QzFaOThxSGoyUXZPNUNQSEpmZkgtWnRTMXRDaXluU3B4UWdR?oc=5",
+   "published_utc": "2026-12-30T23:46:31+00:00",
+   "title_original": "Huawei to double AI chip shipments in 2027, but China may not have the memory",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c690591bc69c1557"
   },
   {
    "source_id": "investing_econ",
@@ -52045,57 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe6ba5045f23a3c9"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Broadcom leans further on AI chips as it forecasts another quarter of rapid growth",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHRmWnc1VzFNREFveVhYY1dpRU1ZYWlYaDdLUlJhaEdndldUUDlrTk14TXQ2TlhCUVNPdlNBTmVSYi1XbTkyQUdxWDJXWmdkVGNfRW4tVXFKMjJ5Q1lpY09PMlNvS3RxQ2pPR0lJSEhyZldfSFREM1BjaHdkTTZCa0VXbE41OHdrejItUjUxVQ?oc=5",
-   "published_utc": "2026-12-10T00:38:10+00:00",
-   "title_original": "Broadcom leans further on AI chips as it forecasts another quarter of rapid growth",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "01cb8dbb339346bf"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVRscDNZcGNqMXpZMUVNOW5EMHd1d0JQemZRUGUwdHVicTdsUXM5MVQ0dURvRXNxMk1qUWVTa2dDbGxYMUNQeWVUTXZSbkYyMjlyUnd4RzVxWkUxTU0xYW1HLVJCZzJvci1wMDZDN3ZyN3JyTnl3czk5YWRYNG82N2F5SzY?oc=5",
-   "published_utc": "2026-12-10T00:28:33+00:00",
-   "title_original": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0ffccf0b43726403"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Corporate price index rose 7.7% in November, reflecting rising prices of petroleum-related products",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89360",
-   "published_utc": "2026-12-10T00:23:00+00:00",
-   "title_original": "企業物価指数 11月は7.7％上昇 石油関連製品の値上がりを反映",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "370f3bcdaaa0353a"
   },
   {
    "source_id": "manual_ia",
