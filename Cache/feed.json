@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T08:52:47.300056+00:00",
- "collected_at_utc": "2027-01-01T08:52:47.300056+00:00",
+ "generated_at_utc": "2027-01-01T09:03:21.619582+00:00",
+ "collected_at_utc": "2027-01-01T09:03:21.619582+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 297,
   "korea": 677
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 69.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2027-01-01T08:18:42+00:00"
+   "newest": "2027-01-01T08:52:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T07:07:00+00:00"
+   "newest": "2027-01-01T08:47:06+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T05:42:48+00:00"
+   "newest": "2027-01-01T08:42:53+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T08:50:54+00:00"
+   "newest": "2027-01-01T09:01:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T08:33:24+00:00"
+   "newest": "2027-01-01T08:36:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1631
+  "ked_global": 1632
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
+   "published_utc": "2027-01-01T08:47:06+00:00",
+   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79b289756d36c902"
+  },
   {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
@@ -418,23 +435,6 @@
    "id": "f7ffb0235900784a"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
-   "published_utc": "2027-01-01T05:26:51+00:00",
-   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79b289756d36c902"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
@@ -470,7 +470,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczlBb3JKQjVmS040VUs5NGRkM3ZqLU9lVzVfa3Fmb01STlRWZ0RwQ1VTc0Njc0tER3FuRUlBaGk1YjVfZl9Rb3RkSEtKSjRITmVBR3RlVlU2NGxRNEszQ1RWaDV5ZHJyR3lXT2laWlhkZVR0d1FLLW15OEtualVpQ29qS2hPVnpxZ2dDZkhQb1MweGxfMmVnNUp5dWxhUEV1bDdRUkdMSnNwOVRYb0RaR0R1c1N3cFdhS0JBUFNMc2ZvNVBXWlQw?oc=5",
    "published_utc": "2027-01-01T02:53:00+00:00",

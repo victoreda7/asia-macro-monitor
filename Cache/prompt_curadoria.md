@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T08:52:47.300056+00:00
+Última coleta: 2027-01-01T09:03:21.619582+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1047
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [korea] South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge
   - [china] Key facts: AMD revenue up 45%, adjusted EPS up 74%; China shipments expected immaterial in 2027
   - [korea] Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments
   - [korea] (3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
-  - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
   - [japan] Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T08:52:47+00:00",
+      "published_utc": "2027-01-01T09:03:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
