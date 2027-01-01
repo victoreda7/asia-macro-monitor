@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T08:32:45.996754+00:00",
- "collected_at_utc": "2027-01-01T08:32:45.996754+00:00",
+ "generated_at_utc": "2027-01-01T08:42:45.530226+00:00",
+ "collected_at_utc": "2027-01-01T08:42:45.530226+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1048,
+  "japan": 1047,
   "china": 979,
   "taiwan": 297,
-  "korea": 676
+  "korea": 677
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2027-01-01T08:00:28+00:00"
+   "newest": "2027-01-01T08:18:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2027-01-01T02:48:24+00:00"
+   "newest": "2027-01-01T08:18:42+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -177,9 +177,9 @@
    "source_id": "nhk_politics",
    "name": "NHK 政治",
    "ok": true,
-   "count": 33,
+   "count": 34,
    "error": "",
-   "newest": "2027-01-01T15:56:31+09:00"
+   "newest": "2027-01-01T17:39:08+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2027-01-01T08:02:05+00:00"
+   "newest": "2027-01-01T08:35:11+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T01:55:00+00:00"
+   "newest": "2026-12-31T20:32:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T08:15:25+00:00"
+   "newest": "2027-01-01T08:25:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1629
+  "ked_global": 1630
  },
  "items": [
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIT3FHZGV5REs2VFBhMkUyeEU3SjNjMFV2LVlCSzdMZlBpU09KS091V2xNeVZuTTBHalgtM09lMnpTekpGazMyUDhyNlVLQlZKMmc?oc=5",
+   "published_utc": "2027-01-01T08:25:19+00:00",
+   "title_original": "South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c0c8172767b8a5aa"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -11621,8 +11639,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11635,7 +11653,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11656,8 +11674,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11670,7 +11688,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52081,23 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5ec7034e957d030d"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
-   "published_utc": "2026-12-09T23:34:52+00:00",
-   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6579a3f21386d63"
   },
   {
    "source_id": "manual_ia",

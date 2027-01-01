@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T08:32:45.996754+00:00
+Última coleta: 2027-01-01T08:42:45.530226+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1048
+  🇯🇵 Japão          1047
   🇨🇳 China          979
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  676
+  🇰🇷 Coreia do Sul  677
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge
   - [china] Key facts: AMD revenue up 45%, adjusted EPS up 74%; China shipments expected immaterial in 2027
   - [korea] Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments
   - [korea] (3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips
   - [china] What horses, rubber and engineers taught China about supply chains
   - [japan] Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk
-  - [china] China's chipmakers remain reliant on foreign equipment as US export curbs loom: report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T08:32:46+00:00",
+      "published_utc": "2027-01-01T08:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
