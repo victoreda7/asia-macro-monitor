@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T03:33:25.492815+00:00",
- "collected_at_utc": "2027-01-01T03:33:25.492815+00:00",
+ "generated_at_utc": "2027-01-01T03:42:46.060084+00:00",
+ "collected_at_utc": "2027-01-01T03:42:46.060084+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 297,
   "korea": 677
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 45,
+   "count": 46,
    "error": "",
-   "newest": "2027-01-01T10:20:05+08:00"
+   "newest": "2027-01-01T11:14:08+08:00"
   },
   {
    "source_id": "investing_live",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:29:54+00:00"
+   "newest": "2027-01-01T01:24:29+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1599
+  "ked_global": 1600
  },
  "items": [
   {
@@ -417,6 +417,24 @@
    "id": "ceb3c4ba77335774"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3V4S1Z4a1MwYzB0b0NCN21UUGVfelRvS1c3OFBtYU85V2JzV0F0U0pObWxhZVpEQlhVbUphUFpEbUlCVjl0dm41ZEZZbmo2THBSSEQzY2V0MU9ra1pycDNGWnlPb0x6WlRPWXYxaWZpTFBXZjg5VWRfVjFnandkZVAxX0E?oc=5",
+   "published_utc": "2027-01-01T01:24:29+00:00",
+   "title_original": "(2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f7c3f88fd56083d7"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
@@ -435,11 +453,11 @@
    "id": "b5e6ce45b5b9be03"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
    "title_en": "South Korea exports post best year in more than half a century on AI boom",
-   "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
-   "published_utc": "2027-01-01T01:06:21+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N487002:0-south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/",
+   "published_utc": "2027-01-01T01:04:04+00:00",
    "title_original": "South Korea exports post best year in more than half a century on AI boom",
    "region": "korea",
    "topics": [
@@ -449,7 +467,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "ca513f53358a214c"
+   "id": "ee1153929209f263"
   },
   {
    "source_id": "tradingview_live",
@@ -52077,23 +52095,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f73aaebc45a62381"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "매일경제",
-   "title_en": "US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Korea raise it further next year?",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
-   "published_utc": "2026-12-09T22:23:50+00:00",
-   "title_original": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "39d62b90ba18c0df"
   },
   {
    "source_id": "manual_ia",
