@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T10:42:47.170782+00:00",
- "collected_at_utc": "2027-01-01T10:42:47.170782+00:00",
+ "generated_at_utc": "2027-01-01T10:52:45.725757+00:00",
+ "collected_at_utc": "2027-01-01T10:52:45.725757+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 299,
   "korea": 676
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2027-01-01T10:30:21+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T10:41:23+00:00"
+   "newest": "2027-01-01T10:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T21:53:00+00:00"
+   "newest": "2027-01-01T10:43:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1643
+  "ked_global": 1644
  },
  "items": [
   {
@@ -7598,24 +7598,6 @@
    "id": "311de4865f2c2e82"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wRDAxZjEtODZGaHlFWmZZNWVmVjdEeHVHZE5xejJ6UVFjY214Z1VRRzU0a3lCUlNRdVJ6bVNhWFlLekR1UlJkTkZuOFV0clJPVkhRSnVBVjlTZFg5S1ZMaWJuTjVxazJEdng4TVB2a3dIQQ?oc=5",
-   "published_utc": "2026-12-28T09:17:00+00:00",
-   "title_original": "央行将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f2e5d52cedede374"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Trump will not sign China AI chip bill but will let it become law By Reuters",
@@ -7683,6 +7665,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b170b0b32f2ac275"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdlJlV3FrTFd2MTB1V0ppWlJ6NGhWbUpDUHAwMkpoYzBpOWhTU1BVSU1QWUVPU2FkV21zSk5HUWJBNzJHdFNDRGRmSVJfN000YWtN?oc=5",
+   "published_utc": "2026-12-28T09:02:30+00:00",
+   "title_original": "央行将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8ef5e13eeb580364"
   },
   {
    "source_id": "kantei_jnews",
