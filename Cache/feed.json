@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T11:22:46.431575+00:00",
- "collected_at_utc": "2027-01-01T11:22:46.431575+00:00",
+ "generated_at_utc": "2027-01-01T11:32:47.514209+00:00",
+ "collected_at_utc": "2027-01-01T11:32:47.514209+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 299,
   "korea": 676
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T08:47:06+00:00"
+   "newest": "2027-01-01T11:26:51+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T11:19:44+00:00"
+   "newest": "2027-01-01T11:29:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1647
+  "ked_global": 1648
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
+   "published_utc": "2027-01-01T11:26:51+00:00",
+   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79b289756d36c902"
+  },
   {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
@@ -396,23 +413,6 @@
    "live_wire": true,
    "manual": false,
    "id": "55f00adb4c4e4dc5"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
-   "published_utc": "2027-01-01T08:47:06+00:00",
-   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79b289756d36c902"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5555,6 +5555,23 @@
    "id": "0e5ab39fe3044fcd"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Protest against BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HUXRjNTZuVThYaGFhRTFLNDhrb2xzS28xcXUzT2xrYXprMkJfeGYzS3p3dVdXLWlndG96UGlwNUpuVmpvNkhFUUpEbGFTU2p6bVczaDJMZEtxWUhTbno4aUlVUFRCSlFleFQ2ZEJVaTNhRFFwYnFn?oc=5",
+   "published_utc": "2026-12-29T07:17:01+00:00",
+   "title_original": "Protest against BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "edc8f26a4b43b329"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
@@ -6483,7 +6500,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
    "published_utc": "2026-12-28T21:19:43+00:00",
@@ -8309,23 +8326,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad879fb75cb09fc2"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Protest against BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95QzEzdjgyTmkxR2hta0hSSUJUcGNja1otUW1vNWNFd0RqTGhzQXo0X1Vacmt1ZzJtTDRoUC1LNEhuejZSbktobXVpMFpXUW80VjgyaUJPeXVpTUQ3V196M2hJWFVpaU0yaFpnYXExbUxIMjcyT3pJ?oc=5",
-   "published_utc": "2026-12-28T05:27:32+00:00",
-   "title_original": "Protest against BOK relocation",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1307fe98d0e845b4"
   },
   {
    "source_id": "gn_tw_cna",
@@ -11758,8 +11758,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11772,7 +11772,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11793,8 +11793,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11807,7 +11807,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",

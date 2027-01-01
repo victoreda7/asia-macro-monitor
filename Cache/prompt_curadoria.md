@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T11:22:46.431575+00:00
+Última coleta: 2027-01-01T11:32:47.514209+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1041
@@ -17,10 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [taiwan] Taiwan dollar slumps almost 5% against U.S. dollar in 2026
   - [china] China calls on AI developers to ‘control extreme risks’
   - [china] Morningstar names its top China auto stock as 2027 EV subsidies extended
-  - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [korea] South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge
   - [china] Chinese court declares Evergrande onshore unit bankrupt
   - [china] Key facts: AMD revenue up 45%, adjusted EPS up 74%; China shipments expected immaterial in 2027
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T11:22:46+00:00",
+      "published_utc": "2027-01-01T11:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
