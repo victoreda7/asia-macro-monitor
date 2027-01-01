@@ -7,22 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T17:22:47.041282+00:00
+Última coleta: 2027-01-01T17:33:08.005615+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1039
+  🇯🇵 Japão          1040
   🇨🇳 China          988
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  676
+  🇰🇷 Coreia do Sul  675
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
+  - [japan] 「日銀 37年ぶり 3回」の検索結果
   - [japan] Sony, Hitachi, others join to nurture Japanese chip design engineers
   - [china] US restrictions on chip exports to China are expected to become law, which could spark new trade tensions
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [china] US restrictions on chips for China expected to become law and could reignite trade tensions
   - [china] ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads
-  - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [taiwan] Taiwan dollar slumps almost 5% against U.S. dollar in 2026
   - [china] China calls on AI developers to ‘control extreme risks’
   - [china] Morningstar names its top China auto stock as 2027 EV subsidies extended
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency
   - [japan] Takaichi's reelection bid tested by inflation, local elections, scandals
   - [china] China passes financial sector law to tighten oversight, protect investors
-  - [japan] QUICK SPARK: Japan Opens Door to 9 Tema ETFs Covering Semiconductors, AI, Next-Gen Tech
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T17:22:47+00:00",
+      "published_utc": "2027-01-01T17:33:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

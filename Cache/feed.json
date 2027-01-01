@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2027-01-01T17:22:47.041282+00:00",
- "collected_at_utc": "2027-01-01T17:22:47.041282+00:00",
+ "generated_at_utc": "2027-01-01T17:33:08.005615+00:00",
+ "collected_at_utc": "2027-01-01T17:33:08.005615+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1039,
+  "japan": 1040,
   "china": 988,
   "taiwan": 297,
-  "korea": 676
+  "korea": 675
  },
  "elapsed_s": 34.3,
  "sources": [
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T11:41:00+00:00"
+   "newest": "2027-01-01T17:26:51+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T15:01:02+00:00"
+   "newest": "2027-01-01T17:13:59+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T17:00:00+00:00"
+   "newest": "2027-01-01T17:17:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T16:18:43+00:00"
+   "newest": "2027-01-01T16:12:21+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1683
+  "ked_global": 1684
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
+   "published_utc": "2027-01-01T17:26:51+00:00",
+   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79b289756d36c902"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "「日銀 37年ぶり 3回」の検索結果",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDVXenp3RkgxYWgwYnNfWWlMaDVtTExUMUp4bWtucW81Ym92czNxU3dNSlVFaVJ2cTRQSkZ3Ym9BSk93dFEwTkR6clNiMlgzU3FkOU9kc0hqTklxVEVHQzU2RlRwTjZfdXFDZnE4QTd0eTNXU1dhYjktQ2U0NGo3QzA2WXc3cFJXckFKRGw0VWpDdk14OTM1YQ?oc=5",
+   "published_utc": "2027-01-01T16:12:21+00:00",
+   "title_original": "「日銀 37年ぶり 3回」の検索結果",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "68caf690643fcea1"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -433,23 +467,6 @@
    "live_wire": false,
    "manual": false,
    "id": "089c59572fc1a849"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
-   "published_utc": "2027-01-01T11:26:51+00:00",
-   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79b289756d36c902"
   },
   {
    "source_id": "focus_taiwan",
@@ -52083,23 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b2c07ab10ad2644c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "공공뉴스",
-   "title_en": "Austerity wave in the US... Interest rate burden placed on the Bank of Korea",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZUzhrTk5hQk9wbzVlTlE3Q25iemxoRmtmaXVhR21UVEphNzVtTDBNNXpoVXo4eG5zNllvUjRXNTE0bV9Xa2J3aDBuSjk5cVNXQmdGdHM3WEpoTjFjZHpWWGc3T2V4U3JGUFHSAW5BVV95cUxOUDBKUGZ0dm5ET3NfT3pFNTdkVmM5QVd3UVlRTDRMWWs5Z1RGd25MNUd4b0V2d3VndzFTM1Ayd2p0UDFJbm9mZG44WnkzSnJ4bUc4aHUycGRZam1CSFIwWXVyMnJWVS0wY011VHlWUQ?oc=5",
-   "published_utc": "2026-12-10T00:59:27+00:00",
-   "title_original": "미국發 긴축 파고...한은에 쏠린 금리 부담",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b8505699b6624067"
   },
   {
    "source_id": "manual_ia",
