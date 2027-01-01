@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T22:52:50.360109+00:00
+Última coleta: 2027-01-01T23:03:52.974783+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1038
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
+  - [japan] [January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on "government bond
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [japan] Search results for "Bank of Japan 3 times for the first time in 37 years"
   - [japan] Sony, Hitachi, others join to nurture Japanese chip design engineers
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency
   - [korea] [Forecast of the 5 largest financial presidents] ② “Interest rates are likely to rise 1-2 more times… Exchange
   - [japan] Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency
-  - [japan] Takaichi's reelection bid tested by inflation, local elections, scandals
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T22:52:50+00:00",
+      "published_utc": "2027-01-01T23:03:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
