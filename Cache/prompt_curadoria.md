@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T13:52:45.839997+00:00
+Última coleta: 2027-01-01T14:02:46.989467+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1041
-  🇨🇳 China          984
+  🇯🇵 Japão          1040
+  🇨🇳 China          985
   🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
+  - [china] ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [taiwan] Taiwan dollar slumps almost 5% against U.S. dollar in 2026
   - [china] China calls on AI developers to ‘control extreme risks’
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Alibaba’s Chip Unit Targets Telecom Sales Ahead of Listing
   - [japan] Prime Minister Takaichi’s New Year’s impressions: “The first year of responsible and proactive fiscal policy”
   - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
-  - [china] ‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T13:52:46+00:00",
+      "published_utc": "2027-01-01T14:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
