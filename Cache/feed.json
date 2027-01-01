@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T09:52:55.446306+00:00",
- "collected_at_utc": "2027-01-01T09:52:55.446306+00:00",
+ "generated_at_utc": "2027-01-01T10:02:46.626251+00:00",
+ "collected_at_utc": "2027-01-01T10:02:46.626251+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1044,
   "china": 981,
-  "taiwan": 298,
-  "korea": 677
+  "taiwan": 299,
+  "korea": 676
  },
- "elapsed_s": 32.6,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T08:56:00+00:00"
+   "newest": "2027-01-01T09:22:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2027-01-01T09:03:53+00:00"
+   "newest": "2027-01-01T09:48:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2027-01-01T08:18:42+00:00"
+   "newest": "2027-01-01T09:48:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T09:52:01+00:00"
+   "newest": "2027-01-01T10:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1637
+  "ked_global": 1638
  },
  "items": [
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Taiwan dollar slumps almost 5% against U.S. dollar in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtVnhvdmJxV2JDSFlBREd1XzlINXZKX1lGQ0NOSlBBTkVaNnRfUE1sMXZHd2dreHp4NkhMV1J5cDh5ZnhVb2VOVEdud0VjRXh6TzM1QTFXcw?oc=5",
+   "published_utc": "2027-01-01T09:22:00+00:00",
+   "title_original": "Taiwan dollar slumps almost 5% against U.S. dollar in 2026",
+   "region": "taiwan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e31c89f02cb1cc8f"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -11690,8 +11707,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11704,7 +11721,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -11725,8 +11742,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11739,7 +11756,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
@@ -52082,23 +52099,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8ac8041557630fa9"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "서울경제TV",
-   "title_en": "U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
-   "published_utc": "2026-12-09T23:56:00+00:00",
-   "title_original": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "76b449b8fb6c119a"
   },
   {
    "source_id": "manual_ia",
