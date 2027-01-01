@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T10:12:45.488797+00:00",
- "collected_at_utc": "2027-01-01T10:12:45.488797+00:00",
+ "generated_at_utc": "2027-01-01T10:22:46.442183+00:00",
+ "collected_at_utc": "2027-01-01T10:22:46.442183+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1043,
-  "china": 982,
+  "japan": 1042,
+  "china": 983,
   "taiwan": 299,
   "korea": 676
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T08:56:00+00:00"
+   "newest": "2027-01-01T09:22:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T10:11:25+00:00"
+   "newest": "2027-01-01T10:20:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1640
+  "ked_global": 1641
  },
  "items": [
   {
@@ -431,6 +431,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c0c8172767b8a5aa"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Chinese court declares Evergrande onshore unit bankrupt",
+   "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc",
+   "published_utc": "2027-01-01T08:16:17+00:00",
+   "title_original": "Chinese court declares Evergrande onshore unit bankrupt",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "47acc1dca6744e1a"
   },
   {
    "source_id": "tradingview_live",
@@ -11724,8 +11741,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11738,7 +11755,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11759,8 +11776,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11773,7 +11790,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52081,24 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RajctSDJOcmR6T19SRzMxM0tsLUNkaFRDUWZYUlFCcW1wS3lKbHJoMjdRYmwtRzFOQmtxdHVwWVB4OFVmOXZTenVMNEdWaTFvb2M3alZpRTJRdnNtMzFSTHFJUkxuWVVzYk0zeHlTMkNJeUg5MEdPeDR4b0tTQ2c?oc=5",
-   "published_utc": "2026-12-10T00:02:57+00:00",
-   "title_original": "11月の企業物価、7．7％上昇 日銀（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "99d1bcbdf07a1751"
   },
   {
    "source_id": "manual_ia",
