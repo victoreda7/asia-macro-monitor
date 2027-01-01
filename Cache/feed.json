@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T17:12:48.407974+00:00",
- "collected_at_utc": "2027-01-01T17:12:48.407974+00:00",
+ "generated_at_utc": "2027-01-01T17:22:47.041282+00:00",
+ "collected_at_utc": "2027-01-01T17:22:47.041282+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1040,
+  "japan": 1039,
   "china": 988,
   "taiwan": 297,
-  "korea": 675
+  "korea": 676
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T15:22:48+00:00"
+   "newest": "2027-01-01T12:22:30+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1682
+  "ked_global": 1683
  },
  "items": [
   {
@@ -9907,6 +9907,24 @@
    "live_wire": true,
    "manual": false,
    "id": "e70a9da2fbecb575"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "아시아경제",
+   "title_en": "The Bank of Korea said, “Decision will be made considering next year’s base interest rate, prices, growth trends, and financial stability.”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkekt3MG9GdGpxbUo5SHBOeEhZa09GXzltS3RSeVJ6d0hSb1h0eXQ5ODFCeThXTDRRYk81OGFSeEFCWmpfWHRIR0xDMFd2MEpraEdRemlKWHNKTzRDTlZDXw?oc=5",
+   "published_utc": "2026-12-27T21:41:00+00:00",
+   "title_original": "한은 \"내년 기준금리, 물가 및 성장흐름·금융안정 종합 고려해 결정\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8fa0ee1b0b2dd24c"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52082,23 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b8505699b6624067"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
-   "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
-   "published_utc": "2026-12-10T00:54:19+00:00",
-   "title_original": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a043d5ab72314781"
   },
   {
    "source_id": "manual_ia",
