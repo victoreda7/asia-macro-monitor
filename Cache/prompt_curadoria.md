@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-31T23:52:48.495989+00:00
+Última coleta: 2027-01-01T00:02:48.214530+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
+  🇯🇵 Japão          1055
   🇨🇳 China          982
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  665
+  🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
+  - [korea] Key facts: Apple reportedly agreed to pay Samsung about 30% more for memory chips; neither company publicly co
+  - [korea] Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years
   - [japan] BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut
   - [china] India is happy to manufacture for the West – but it won’t cut China out
   - [japan] Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
   - [china] Year in Review: China’s Consumer Market Hits the Subsidy Wall
   - [china] China to raise euro weighting above dollar in 2027 yuan basket adjustment
-  - [china] Shanghai Junshi Biosciences Signs Licensing Agreement With Fosun Pharma Subsidiary
-  - [china] China's fuel exports swing towards diesel as Asian markets adjust
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-31T23:52:48+00:00",
+      "published_utc": "2027-01-01T00:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
