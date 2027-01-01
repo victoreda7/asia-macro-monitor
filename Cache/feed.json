@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T01:03:09.605154+00:00",
- "collected_at_utc": "2027-01-01T01:03:09.605154+00:00",
+ "generated_at_utc": "2027-01-01T01:12:53.182437+00:00",
+ "collected_at_utc": "2027-01-01T01:12:53.182437+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1052,
+  "japan": 1051,
   "china": 980,
   "taiwan": 296,
-  "korea": 672
+  "korea": 673
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T16:07:00+00:00"
+   "newest": "2027-01-01T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
    "newest": "2027-01-01T00:48:24+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T01:01:00+00:00"
+   "newest": "2027-01-01T01:09:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T00:10:46+00:00"
+   "newest": "2026-12-31T10:06:27+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-01T09:30:00+09:00"
+   "newest": "2027-01-01T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:55:36+00:00"
+   "newest": "2026-12-31T01:15:27+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1583
+  "ked_global": 1584
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea exports post best year in more than half a century on AI boom",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N487002:0-south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/",
+   "published_utc": "2027-01-01T01:04:04+00:00",
+   "title_original": "South Korea exports post best year in more than half a century on AI boom",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ee1153929209f263"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -11307,8 +11324,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11321,7 +11338,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11342,8 +11359,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11356,7 +11373,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52076,23 +52093,6 @@
    "live_wire": false,
    "manual": false,
    "id": "14fa4dc2ce6f5de8"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Aozora Bank is back from a huge deficit...President Omi reveals a growth strategy and unique profit model different from megabanks and regional banks | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966867?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-09T21:00:00+00:00",
-   "title_original": "巨額赤字から復活のあおぞら銀行…大見社長が明かすメガバンクや地銀とは異なる成長戦略と独自の収益モデル | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "573ae6e0dbdce15b"
   },
   {
    "source_id": "manual_ia",
