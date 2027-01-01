@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2027-01-01T10:07:41.851085+00:00",
- "collected_at_utc": "2027-01-01T10:07:41.851085+00:00",
+ "generated_at_utc": "2027-01-01T10:12:45.488797+00:00",
+ "collected_at_utc": "2027-01-01T10:12:45.488797+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1044,
-  "china": 981,
+  "japan": 1043,
+  "china": 982,
   "taiwan": 299,
   "korea": 676
  },
@@ -18,7 +18,7 @@
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 217,
    "error": "",
-   "newest": "2027-01-01T05:00:19+00:00"
+   "newest": "2027-01-01T09:18:00+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,15 +67,15 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T09:22:00+00:00"
+   "newest": "2026-12-31T08:56:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 56,
    "error": "",
-   "newest": "2027-01-01T15:50:28+08:00"
+   "newest": "2027-01-01T17:59:38+08:00"
   },
   {
    "source_id": "investing_live",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T04:19:07+00:00"
+   "newest": "2026-12-31T18:46:26+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T10:04:37+00:00"
+   "newest": "2027-01-01T10:11:25+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,15 +343,15 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1639
+  "ked_global": 1640
  },
  "items": [
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan dollar slumps almost 5% against U.S. dollar in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtVnhvdmJxV2JDSFlBREd1XzlINXZKX1lGQ0NOSlBBTkVaNnRfUE1sMXZHd2dreHp4NkhMV1J5cDh5ZnhVb2VOVEdud0VjRXh6TzM1QTFXcw?oc=5",
-   "published_utc": "2027-01-01T09:22:00+00:00",
+   "url": "https://focustaiwan.tw/business/202701010014",
+   "published_utc": "2027-01-01T09:22:33+00:00",
    "title_original": "Taiwan dollar slumps almost 5% against U.S. dollar in 2026",
    "region": "taiwan",
    "topics": [
@@ -361,7 +361,24 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "e31c89f02cb1cc8f"
+   "id": "d556b4b64c5aa8fe"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China calls on AI developers to ‘control extreme risks’",
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946",
+   "published_utc": "2027-01-01T09:18:00+00:00",
+   "title_original": "China calls on AI developers to ‘control extreme risks’",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5299e547e973dd7"
   },
   {
    "source_id": "investing_live",
@@ -52082,23 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "99d1bcbdf07a1751"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan PPI rises more than expected in Nov to 4-mth high",
-   "url": "https://www.investing.com/news/economic-indicators/japan-ppi-rises-more-than-expected-in-nov-to-4mth-high-5077860",
-   "published_utc": "2026-12-10T00:00:23+00:00",
-   "title_original": "Japan PPI rises more than expected in Nov to 4-mth high",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8ac8041557630fa9"
   },
   {
    "source_id": "manual_ia",

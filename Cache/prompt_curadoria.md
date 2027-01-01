@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T10:07:41.851085+00:00
+Última coleta: 2027-01-01T10:12:45.488797+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1044
-  🇨🇳 China          981
+  🇯🇵 Japão          1043
+  🇨🇳 China          982
   🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
   - [taiwan] Taiwan dollar slumps almost 5% against U.S. dollar in 2026
+  - [china] China calls on AI developers to ‘control extreme risks’
   - [china] Morningstar names its top China auto stock as 2027 EV subsidies extended
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [korea] South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese premier chairs State Council executive meeting
   - [china] China strips Politburo member under investigation of parliamentary post
   - [china] China's AI Dreams Hit Foreign-Equipment Wall and a Spare-Part Crisis as US Export Curbs Loom: Report
-  - [korea] Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T10:07:42+00:00",
+      "published_utc": "2027-01-01T10:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
