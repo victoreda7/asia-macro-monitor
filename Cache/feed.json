@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T14:52:46.696977+00:00",
- "collected_at_utc": "2027-01-01T14:52:46.696977+00:00",
+ "generated_at_utc": "2027-01-01T15:04:22.612870+00:00",
+ "collected_at_utc": "2027-01-01T15:04:22.612870+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 298,
   "korea": 674
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 129.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2027-01-01T14:12:21+00:00"
+   "newest": "2027-01-01T14:36:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T11:36:34+00:00"
+   "newest": "2026-12-31T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T14:50:53+00:00"
+   "newest": "2027-01-01T15:02:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1668
+  "ked_global": 1669
  },
  "items": [
   {
@@ -365,6 +365,24 @@
    "id": "cd3a735388711bd7"
   },
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+   "published_utc": "2027-01-01T14:36:31+00:00",
+   "title_original": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8de4e18cd6db2291"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "US restrictions on chips for China expected to become law and could reignite trade tensions",
@@ -381,24 +399,6 @@
    "live_wire": true,
    "manual": false,
    "id": "36d53d7e7a4c171a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L6N4850MH:0-us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
-   "published_utc": "2027-01-01T14:27:55+00:00",
-   "title_original": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f1d02e297bf07e2"
   },
   {
    "source_id": "scmp_business",
@@ -11864,8 +11864,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11878,7 +11878,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11899,8 +11899,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11913,7 +11913,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
