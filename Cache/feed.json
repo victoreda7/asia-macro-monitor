@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T04:52:46.044839+00:00",
- "collected_at_utc": "2027-01-01T04:52:46.044839+00:00",
+ "generated_at_utc": "2027-01-01T05:02:46.569034+00:00",
+ "collected_at_utc": "2027-01-01T05:02:46.569034+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 297,
   "korea": 677
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 46,
+   "count": 49,
    "error": "",
-   "newest": "2027-01-01T11:14:08+08:00"
+   "newest": "2027-01-01T12:35:18+08:00"
   },
   {
    "source_id": "investing_live",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2027-01-01T02:52:55+00:00"
+   "newest": "2027-01-01T04:54:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:27:02+00:00"
+   "newest": "2026-12-31T23:01:30+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T02:10:27+00:00"
+   "newest": "2027-01-01T02:17:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T04:00:42+00:00"
+   "newest": "2027-01-01T04:52:19+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T04:45:07+00:00"
+   "newest": "2027-01-01T05:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:29:54+00:00"
+   "newest": "2027-01-01T00:10:46+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T04:07:07+00:00"
+   "newest": "2027-01-01T04:48:41+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1607
+  "ked_global": 1608
  },
  "items": [
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "url": "https://focustaiwan.tw/politics/202701010007",
+   "published_utc": "2027-01-01T04:19:13+00:00",
+   "title_original": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c2c39cedec2d6833"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -2235,6 +2252,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27f5e05554284f33"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank has successively carried out reverse repurchase operations of different maturities to ensure stable funding for the new year.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6ZTBpczQwMU5SQnlmaWRRYVRoLVdyZEQ1UFRQQzJVMFRhaTVSQ1dxbnBGbGZvZFZ2Z2l3Q1ItYTExSkVpTmJER3pXNGZhSkFQQktNUlUweVh2dklkYnZWTHBWZHR2OW1sc3BXLWZOeHF3aW5lM3I0QQ?oc=5",
+   "published_utc": "2026-12-30T23:54:00+00:00",
+   "title_original": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5328a9886d214011"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5139,23 +5173,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fdb172ed8e349333"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank has successively carried out reverse repurchase operations of different maturities to ensure stable funding for the new year.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6WkxUVVZ3bU0xal93WWZLTll4OHhEaTUxTmQxRnJQWmx1X3pPT3dITHNEV0tiUEV5Q19KRDE2NnZ4TmYwcWxKYkloN0h6VmJOa3ZfVUNFS1ZzVk1nTkhNRFZ2MDRkZw?oc=5",
-   "published_utc": "2026-12-29T08:00:00+00:00",
-   "title_original": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e83b4678b897203"
   },
   {
    "source_id": "yahoo_business",
@@ -10124,6 +10141,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0a53a281281c0b1b"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한겨레",
+   "title_en": "The Bank of Korea maintains monetary tightening in the new year... Suggestion of further increase in base interest rate",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LYU42YXlQTm5nNWZvYTU3SFRwWEY1bWo2T3c5c1BZSTgyZWdYY1R3Zjd3OTBTN1cyVmEtd3A1ZzhXcWRiOHMwVHZZQlN0bW0xa3NteHAxWUZJWEZwZDVtTWdyUURnMkFIVjRYQlB6OGc1dw?oc=5",
+   "published_utc": "2026-12-27T05:52:00+00:00",
+   "title_original": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1b0771cbd2c2a2db"
   },
   {
    "source_id": "gn_tw_cna",
@@ -52061,40 +52095,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4257e5929fc17f5c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81SFlLTEFDMXFJWWN1U19MRTZhN1pLd2habF9Ta2pTRmd2bFBTTUdCZlNOUmdnVHJTYVZHdUpGUEpzUWVHbjNQSUVfN0xEQXN3Q0lQUFdnakhldE5VU2sxNtIBeEFVX3lxTFBCMC0wd1FvUWdDeHphYkRyYVRUNnA4N3FYODJzYWIzd1ExNjZ6UDRFOUJPb1dSblhKVElNZGFDUmI0b3MyX09QcUVrOUtBV1VtTmtMWE90S1gycjdTOFdnQlZjYXJBMGdWTFRyejNwaWVTbkhaYW5pVg?oc=5",
-   "published_utc": "2026-12-09T22:36:14+00:00",
-   "title_original": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0889f27f71e1ff5f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Could Be Material",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K1NN:0-nvidia-says-potential-fines-penalties-related-to-taiwan-export-control-compliance-matter-are-possible-and-could-be-material/",
-   "published_utc": "2026-12-09T22:27:38+00:00",
-   "title_original": "Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Could Be Material",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f73aaebc45a62381"
   },
   {
    "source_id": "manual_ia",

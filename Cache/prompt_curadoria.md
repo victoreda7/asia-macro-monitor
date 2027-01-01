@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T04:52:46.044839+00:00
+Última coleta: 2027-01-01T05:02:46.569034+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1047
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
   - [korea] Korea's monthly exports hit $141.3b in December on record chip sales
   - [korea] South Korea's Exports Hit Record in 2026 on Chip Boom — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Facing US tariff threats, Beijing and Ottawa deepen trade truce through 2028
   - [taiwan] The Ministry of Economic Affairs has added exclusive product numbers for drone components to improve the accur
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
-  - [china] The central bank launched 993.5 billion yuan in overnight reverse repurchase, and the New Year's Eve funds end
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T04:52:46+00:00",
+      "published_utc": "2027-01-01T05:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
