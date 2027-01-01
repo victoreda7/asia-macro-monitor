@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2027-01-01T20:32:47.995090+00:00",
- "collected_at_utc": "2027-01-01T20:32:47.995090+00:00",
+ "generated_at_utc": "2027-01-01T20:42:46.778110+00:00",
+ "collected_at_utc": "2027-01-01T20:42:46.778110+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 297,
   "korea": 675
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,14 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -91,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-01T19:11:44+00:00"
+   "newest": "2027-01-01T20:32:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T17:24:20+00:00"
+   "newest": "2027-01-01T20:39:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -228,6 +220,14 @@
    "count": 30,
    "error": "",
    "newest": "2027-01-01T15:05:15+00:00"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2027-01-01T01:05:51+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-02T05:15:00+09:00"
+   "newest": "2027-01-02T05:35:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,8 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1703,
-  "gn_kr_reuters": 1
+  "ked_global": 1704
  },
  "items": [
   {
