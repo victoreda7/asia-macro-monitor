@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T03:52:46.375587+00:00",
- "collected_at_utc": "2027-01-01T03:52:46.375587+00:00",
+ "generated_at_utc": "2027-01-01T04:02:50.302957+00:00",
+ "collected_at_utc": "2027-01-01T04:02:50.302957+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 297,
   "korea": 677
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2027-01-01T03:18:19+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2027-01-01T03:12:06+00:00"
+   "newest": "2027-01-01T03:58:20+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T03:49:37+00:00"
+   "newest": "2027-01-01T03:59:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1601
+  "ked_global": 1602
  },
  "items": [
   {
@@ -2235,6 +2235,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27f5e05554284f33"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank has successively carried out reverse repurchase operations of different maturities to ensure stable funding for the new year.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6ZTBpczQwMU5SQnlmaWRRYVRoLVdyZEQ1UFRQQzJVMFRhaTVSQ1dxbnBGbGZvZFZ2Z2l3Q1ItYTExSkVpTmJER3pXNGZhSkFQQktNUlUweVh2dklkYnZWTHBWZHR2OW1sc3BXLWZOeHF3aW5lM3I0QQ?oc=5",
+   "published_utc": "2026-12-30T23:54:00+00:00",
+   "title_original": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5328a9886d214011"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5139,23 +5156,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fdb172ed8e349333"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank has successively carried out reverse repurchase operations of different maturities to ensure stable funding for the new year.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6WkxUVVZ3bU0xal93WWZLTll4OHhEaTUxTmQxRnJQWmx1X3pPT3dITHNEV0tiUEV5Q19KRDE2NnZ4TmYwcWxKYkloN0h6VmJOa3ZfVUNFS1ZzVk1nTkhNRFZ2MDRkZw?oc=5",
-   "published_utc": "2026-12-29T08:00:00+00:00",
-   "title_original": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e83b4678b897203"
   },
   {
    "source_id": "yahoo_business",
@@ -11481,8 +11481,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11495,7 +11495,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11516,8 +11516,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11530,7 +11530,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
