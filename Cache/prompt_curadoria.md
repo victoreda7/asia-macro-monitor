@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T20:52:45.874242+00:00
+Última coleta: 2027-01-01T21:02:45.922887+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1040
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [japan] Search results for "Bank of Japan 3 times for the first time in 37 years"
   - [japan] Sony, Hitachi, others join to nurture Japanese chip design engineers
   - [china] US restrictions on chip exports to China are expected to become law, which could spark new trade tensions
-  - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [china] US restrictions on chips for China expected to become law and could reignite trade tensions
   - [china] ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads
   - [taiwan] Taiwan dollar slumps almost 5% against U.S. dollar in 2026
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T20:52:46+00:00",
+      "published_utc": "2027-01-01T21:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
