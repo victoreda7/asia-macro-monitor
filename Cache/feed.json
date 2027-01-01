@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2027-01-01T02:02:48.699595+00:00",
- "collected_at_utc": "2027-01-01T02:02:48.699595+00:00",
+ "generated_at_utc": "2027-01-01T02:12:47.067882+00:00",
+ "collected_at_utc": "2027-01-01T02:12:47.067882+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1049,
+  "japan": 1048,
   "china": 980,
   "taiwan": 297,
-  "korea": 674
+  "korea": 675
  },
  "elapsed_s": 33.7,
  "sources": [
@@ -18,7 +18,7 @@
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 215,
+   "count": 216,
    "error": "",
-   "newest": "2027-01-01T00:09:43+00:00"
+   "newest": "2027-01-01T01:00:17+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T00:47:09+00:00"
+   "newest": "2026-12-31T19:03:45+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T02:00:00+00:00"
+   "newest": "2027-01-01T02:11:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T20:32:00+00:00"
+   "newest": "2027-01-01T01:55:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-01T10:00:00+09:00"
+   "newest": "2027-01-01T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T23:48:30+00:00"
+   "newest": "2026-12-31T10:59:30+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1589
+  "ked_global": 1590
  },
  "items": [
   {
@@ -1073,6 +1073,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d3b640ef14e00ca9"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "[Photo] Jo Bok-rae and Yoon Byung-hee Pose Side by Side",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zQzh0Mk1iejV2OEFIcEdma0U4cWp5SXhTQTlhMG13RW1JMi03aDBtNW5zNmM1UFV6MXo2SmdGQWxncHlZcVh3WF9vM2w1R01z?oc=5",
+   "published_utc": "2026-12-31T09:51:21+00:00",
+   "title_original": "[Photo] Jo Bok-rae and Yoon Byung-hee Pose Side by Side",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce0dbc775d237745"
   },
   {
    "source_id": "tradingview_live",
@@ -2080,7 +2097,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2h5UzE5ZWdVa3NhaWM5QlIxTWlaby1FMUZrMG9JSXVuZEpqQ3pRendCck9lT3d2UGc3MTk4eGxiQ3VBbk9YRXhiWXdxajJ0SFlGWDI2SDNFaG84WHNwRGZyX0x5ZngtM3hob2Jfc2Naa3FfTFJPTU1oN1RQOHdqR1dDdE0tS24wc0J2d2ZxUTVVenhtR004c3hnVXZMdXdOOGRTaUZMLVAtQ2xvNEJQZmtjMFA?oc=5",
    "published_utc": "2026-12-31T00:12:00+00:00",
@@ -3780,7 +3797,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
    "published_utc": "2026-12-30T02:49:00+00:00",
@@ -52075,24 +52092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aeab22ee0b8f0a6b"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3pfaGt4VjRqOTVEY3NFV3BHTVI0RGR2VnpUN3lNRlFnMVB4N2R5MFZDNXM2QXVoRGwyZWg5d1JidDA0MUt4TTVLSGgwYzY3djYxbFV4Um5wN0p6QzEzRlpFUE14T05zdHAyMERkMnhiWEU3M0c5bW1jTk5LcnlPMHExOXRjRXM2elRMclRhcGJIdzh0d1VGQktCckd0QzMtYXpUQUtnU3dIYTNkdmQwdDR4cUIzUQ?oc=5",
-   "published_utc": "2026-12-09T21:48:24+00:00",
-   "title_original": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "170b4647ba2d3a5b"
   },
   {
    "source_id": "manual_ia",
