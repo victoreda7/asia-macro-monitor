@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T14:42:46.074650+00:00
+Última coleta: 2027-01-01T14:52:46.696977+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1039
-  🇨🇳 China          988
+  🇨🇳 China          989
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  675
+  🇰🇷 Coreia do Sul  674
 
 ## O que já está no feed (não repita)
 
+  - [china] US restrictions on chip exports to China are expected to become law, which could spark new trade tensions
   - [china] US restrictions on chips for China expected to become law and could reignite trade tensions
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [china] ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] QUICK SPARK: Japan Opens Door to 9 Tema ETFs Covering Semiconductors, AI, Next-Gen Tech
   - [china] China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives
   - [taiwan] What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?
-  - [china] Alibaba’s Chip Unit Targets Telecom Sales Ahead of Listing
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T14:42:46+00:00",
+      "published_utc": "2027-01-01T14:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

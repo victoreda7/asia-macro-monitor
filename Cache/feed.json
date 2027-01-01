@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T14:42:46.074650+00:00",
- "collected_at_utc": "2027-01-01T14:42:46.074650+00:00",
+ "generated_at_utc": "2027-01-01T14:52:46.696977+00:00",
+ "collected_at_utc": "2027-01-01T14:52:46.696977+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1039,
-  "china": 988,
+  "china": 989,
   "taiwan": 298,
-  "korea": 675
+  "korea": 674
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T14:41:07+00:00"
+   "newest": "2027-01-01T14:50:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1667
+  "ked_global": 1668
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US restrictions on chip exports to China are expected to become law, which could spark new trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L6N48703M:0/",
+   "published_utc": "2027-01-01T14:47:23+00:00",
+   "title_original": "Restrições dos EUA à exportação de chips para China devem se tornar lei, o que pode provocar novas tensões comerciais",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "cd3a735388711bd7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -7703,24 +7721,6 @@
    "id": "311de4865f2c2e82"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wRDAxZjEtODZGaHlFWmZZNWVmVjdEeHVHZE5xejJ6UVFjY214Z1VRRzU0a3lCUlNRdVJ6bVNhWFlLekR1UlJkTkZuOFV0clJPVkhRSnVBVjlTZFg5S1ZMaWJuTjVxazJEdng4TVB2a3dIQQ?oc=5",
-   "published_utc": "2026-12-28T09:17:00+00:00",
-   "title_original": "央行将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f2e5d52cedede374"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Trump will not sign China AI chip bill but will let it become law By Reuters",
@@ -7788,6 +7788,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b170b0b32f2ac275"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdlJlV3FrTFd2MTB1V0ppWlJ6NGhWbUpDUHAwMkpoYzBpOWhTU1BVSU1QWUVPU2FkV21zSk5HUWJBNzJHdFNDRGRmSVJfN000YWtN?oc=5",
+   "published_utc": "2026-12-28T09:02:30+00:00",
+   "title_original": "央行将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8ef5e13eeb580364"
   },
   {
    "source_id": "kantei_jnews",
@@ -52082,23 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1e83963f1ac5fee2"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Micron seeks HBM designers in Seoul",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFFhY0w0eGVhN3lSeEFJMjVNME80ZTVWN2JESGRtM2w2VGJYNFpDQ0UwYkU5cVV2T21KLXlVeU54S3E3NDRTbTdfdE0xZ1RwTWZJVDVDYm1MbTNQc2ZxMWREOXQwenh1UnVBSVRrd0lTVmpSVHd0NEI3UFhDUUFjUEpQZ29zME0zdWc?oc=5",
-   "published_utc": "2026-12-10T00:40:50+00:00",
-   "title_original": "Micron seeks HBM designers in Seoul",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fe6ba5045f23a3c9"
   },
   {
    "source_id": "manual_ia",
