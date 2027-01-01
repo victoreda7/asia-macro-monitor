@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T09:03:21.619582+00:00
+Última coleta: 2027-01-01T09:12:47.186091+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1047
-  🇨🇳 China          979
-  🇹🇼 Taiwan         297
+  🇯🇵 Japão          1044
+  🇨🇳 China          981
+  🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  677
 
 ## O que já está no feed (não repita)
 
+  - [china] Morningstar names its top China auto stock as 2027 EV subsidies extended
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [korea] South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge
   - [china] Key facts: AMD revenue up 45%, adjusted EPS up 74%; China shipments expected immaterial in 2027
   - [korea] Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments
+  - [taiwan] TSMC contributes 48% of Taiex's 9,871-point gain in 2026
   - [korea] (3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
   - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's AI Dreams Hit Foreign-Equipment Wall and a Spare-Part Crisis as US Export Curbs Loom: Report
   - [korea] Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December
   - [korea] Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips
-  - [china] What horses, rubber and engineers taught China about supply chains
-  - [japan] Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T09:03:21+00:00",
+      "published_utc": "2027-01-01T09:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

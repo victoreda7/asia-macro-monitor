@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2027-01-01T09:03:21.619582+00:00",
- "collected_at_utc": "2027-01-01T09:03:21.619582+00:00",
+ "generated_at_utc": "2027-01-01T09:12:47.186091+00:00",
+ "collected_at_utc": "2027-01-01T09:12:47.186091+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1047,
-  "china": 979,
-  "taiwan": 297,
+  "japan": 1044,
+  "china": 981,
+  "taiwan": 298,
   "korea": 677
  },
- "elapsed_s": 69.7,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -73,17 +73,17 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 51,
+   "count": 52,
    "error": "",
-   "newest": "2027-01-01T15:03:25+08:00"
+   "newest": "2027-01-01T15:50:28+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2027-01-01T08:52:26+00:00"
+   "newest": "2027-01-01T09:03:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T01:05:51+00:00"
+   "newest": "2027-01-01T08:06:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1632
+  "ked_global": 1633
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Morningstar names its top China auto stock as 2027 EV subsidies extended",
+   "url": "https://www.investing.com/news/pro/morningstar-names-its-top-china-auto-stock-as-2027-ev-subsidies-extended-432SI-5109643",
+   "published_utc": "2027-01-01T09:01:02+00:00",
+   "title_original": "Morningstar names its top China auto stock as 2027 EV subsidies extended",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "55f00adb4c4e4dc5"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -415,6 +432,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b3b297fe0405cc63"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026",
+   "url": "https://focustaiwan.tw/business/202701010012",
+   "published_utc": "2027-01-01T07:50:28+00:00",
+   "title_original": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce948929df78333c"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5059,6 +5093,23 @@
    "live_wire": true,
    "manual": false,
    "id": "39848fe713d42ac2"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5",
+   "published_utc": "2026-12-29T10:06:00+00:00",
+   "title_original": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "63900dbcede0e0b0"
   },
   {
    "source_id": "yahoo_business",
@@ -10533,9 +10584,9 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "마켓인",
+   "source_name": "이데일리",
    "title_en": "The price is high... The Bank of Korea removed ‘additional increase’ from next year’s interest rate management direction.",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93MUZBM2c0VXJ2ZlFNOWk3a2FWOWlBU01oRTlDdEJLclV1c0hpZk5NUXJVbGM0c0twcDNqNWlGOTVDWm0xTmVBSHpxcUIwYWkzQm1Ga2tRS2tjZHA1VDFlcEdidG8xQUdhS3FLbWt5QngtUHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTQ1NkY5SFBuQTJWc2ZEWHpmMkRUdUEzdUhqRm0xRl8yQ0JvNGxOSVhXb3JQbGxSX0F5SUFKNFFyM2NUVl81SFRhYTcwNmpNdVBxcDc1NFVITjBkNFBnRlJNVUNLOXd3N0lkVzBicklKaGhYQzdxbFJua1FlQVRnTw?oc=5",
    "published_utc": "2026-12-27T03:00:05+00:00",
    "title_original": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
    "region": "korea",
@@ -10547,7 +10598,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6e8f9965b7a23f47"
+   "id": "7e55d99791df7f64"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52048,57 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "76b449b8fb6c119a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%",
-   "url": "https://www.tradingview.com/news/macenews:c3ce1144a094b:0-japan-nov-producer-prices-0-6-m-m-2nd-straight-rise-oct-revised-up-to-1-0-median-forecast-0-3/",
-   "published_utc": "2026-12-09T23:53:00+00:00",
-   "title_original": "JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a0393059d9db555e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209010150:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
-   "published_utc": "2026-12-09T23:51:00+00:00",
-   "title_original": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b6b12834c6673b61"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Corporate Goods Price Index (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-   "published_utc": "2026-12-09T23:50:00+00:00",
-   "title_original": "Corporate Goods Price Index (Nov.)",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5ec7034e957d030d"
   },
   {
    "source_id": "manual_ia",
