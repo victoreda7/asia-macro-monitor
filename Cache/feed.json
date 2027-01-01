@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T21:52:46.563958+00:00",
- "collected_at_utc": "2027-01-01T21:52:46.563958+00:00",
+ "generated_at_utc": "2027-01-01T22:02:45.663720+00:00",
+ "collected_at_utc": "2027-01-01T22:02:45.663720+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1040,
+  "japan": 1039,
   "china": 988,
   "taiwan": 297,
-  "korea": 675
+  "korea": 676
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-01T20:51:02+00:00"
+   "newest": "2027-01-01T21:54:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T20:49:00+00:00"
+   "newest": "2027-01-01T21:17:09+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1711
+  "ked_global": 1712
  },
  "items": [
   {
@@ -9420,6 +9420,26 @@
    "live_wire": false,
    "manual": false,
    "id": "357a6fbdcb7d4ebc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "데일리매거진",
+   "title_en": "The Bank of Korea continues to exceed its inflation target for next year... Comprehensive consideration of base interest rate, ‘house price, household debt’, etc.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dndyLWF0ejNRY2xGQnkybUFjQno3bFlaM2Y3cmQ1VG54SUVRQ3dNbS15WWtKRnctZG94Z0dQcnJQMjVpRU1RcGhZLTdGenBiT1BHT0ZwUHExNlFfaXBvcnJnSENSNzE3dHhlVmxHV0NzSkdhWjhn?oc=5",
+   "published_utc": "2026-12-28T00:40:30+00:00",
+   "title_original": "한은, 내년 물가 목표치 상회 지속…기준금리, ′집값·가계부채′ 등 종합 고려",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "property",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "56b9f345a186f621"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52082,24 +52102,6 @@
    "live_wire": false,
    "manual": false,
    "id": "37721042422b54f3"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Curry price is 335 yen per meal, 35 yen lower than the peak due to normalization of rice prices. Approximately 80% of the decline is due to the drop in rice prices (Teikoku Databank)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzd0eXowLUJLOEpPYWhoanlxQkc3X2NNTDhJMG9JS1FEREJXTWZSYTVxRUk0cUx6eVlrelVHTk0xY0g4Tm9MREVJVktQUVVBTkl0OXhDX2tHRWlZNkZxc2ttSXR3TElUTkpvR3hXelI5WkZ2Z3NJYmticnJaX3kwa3VfTHIyRTRV?oc=5",
-   "published_utc": "2026-12-10T01:02:02+00:00",
-   "title_original": "カレー物価、1食335円 米価正常化で ピークから35円安 下落幅の約8割がコメ価格の値下がり分（帝国データバンク）",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d26388e1e2c359d"
   },
   {
    "source_id": "manual_ia",
