@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T07:52:46.273379+00:00
+Última coleta: 2027-01-01T08:03:05.930774+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1048
-  🇨🇳 China          979
+  🇨🇳 China          978
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  676
+  🇰🇷 Coreia do Sul  677
 
 ## O que já está no feed (não repita)
 
+  - [korea] Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments
   - [korea] (3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive — Market Talk
   - [china] China's chipmakers remain reliant on foreign equipment as US export curbs loom: report
   - [taiwan] Zhibang was confirmed not to be subject to US export controls, thanking Taiwan and the US for their help in cl
-  - [japan] Yomiuri: Skylark CEO Warns Japan's Consumption Tax Cut Could Spark a Restaurant Survival Race
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T07:52:46+00:00",
+      "published_utc": "2027-01-01T08:03:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T07:52:46.273379+00:00",
- "collected_at_utc": "2027-01-01T07:52:46.273379+00:00",
+ "generated_at_utc": "2027-01-01T08:03:05.930774+00:00",
+ "collected_at_utc": "2027-01-01T08:03:05.930774+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1048,
-  "china": 979,
+  "china": 978,
   "taiwan": 297,
-  "korea": 676
+  "korea": 677
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 52.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -25,7 +25,7 @@
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 48,
+   "count": 47,
    "error": "",
    "newest": "2026-12-30T11:00:00+09:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T07:50:55+00:00"
+   "newest": "2027-01-01T08:00:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T03:03:00+00:00"
+   "newest": "2027-01-01T01:55:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1625
+  "ked_global": 1626
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments",
+   "url": "https://www.tradingview.com/news/tradingview:0e851a359824b:0-key-facts-asml-s-7-billion-duv-order-from-sk-hynix-u-s-rules-threaten-china-shipments/",
+   "published_utc": "2027-01-01T08:00:00+00:00",
+   "title_original": "Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b3b297fe0405cc63"
+  },
   {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
@@ -52080,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "af611863e192652e"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-   "published_utc": "2026-12-09T23:01:30+00:00",
-   "title_original": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f3d504e417acfdd2"
   },
   {
    "source_id": "manual_ia",
