@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T03:22:56.561074+00:00
+Última coleta: 2027-01-01T03:33:25.492815+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1047
-  🇨🇳 China          980
+  🇨🇳 China          979
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  676
+  🇰🇷 Coreia do Sul  677
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] Korea's monthly exports hit $141.3b in December on record chip sales
   - [korea] South Korea's Exports Hit Record in 2026 on Chip Boom — WSJ
   - [korea] South Korea's consumer price inflation rate rises 2.7%, the highest level in three years...Oil prices rise due
+  - [korea] South Korea Exports Rise for 19th Month as Chip Boom Endures
   - [korea] South Korea exports post best year in more than half a century on AI boom
   - [korea] South Korea's Exports Hit Record $1.193 Trillion in 2026 on Chip Boom
   - [korea] S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary acquires real estate use rights assets
   - [china] The central bank launched 993.5 billion yuan in overnight reverse repurchase, and the New Year's Eve funds end
   - [china] The People's Bank of China's net investment in reverse repurchase was 782 billion yuan on the day, and its net
-  - [japan] Yomiuri: Daiwa Securities Group to Raise Online Securities-backed Loan Cap to 1 Billion Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T03:22:56+00:00",
+      "published_utc": "2027-01-01T03:33:25+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

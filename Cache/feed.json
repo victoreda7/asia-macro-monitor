@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2027-01-01T03:22:56.561074+00:00",
- "collected_at_utc": "2027-01-01T03:22:56.561074+00:00",
+ "generated_at_utc": "2027-01-01T03:33:25.492815+00:00",
+ "collected_at_utc": "2027-01-01T03:33:25.492815+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1047,
-  "china": 980,
+  "china": 979,
   "taiwan": 297,
-  "korea": 676
+  "korea": 677
  },
- "elapsed_s": 42.3,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "HTTP 502",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T18:30:37+00:00"
+   "newest": "2027-01-01T01:11:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2027-01-01T03:02:02+00:00"
+   "newest": "2027-01-01T03:18:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T00:15:14+00:00"
+   "newest": "2027-01-01T01:05:51+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T03:18:50+00:00"
+   "newest": "2027-01-01T03:25:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1598
+  "ked_global": 1599
  },
  "items": [
   {
@@ -415,6 +415,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ceb3c4ba77335774"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3RuX2J3MHhtby1WTXBDSDRPRnhCZ291ZzZQREVzczRWR0F6SEE5SEFoRFFyTmVLWjZOV2xjbWwzLU9kZ3VTZEZjNVNEYkJ0M2tmWTgxOTd5VXd6OFJLWXI1bEtOenpzaU8tWVcyc1NaV2pSUlg5bGp4c3BpMnNwNXFVYjdXZ3IxaTVGdUV3eTE3VUJTTkFnRHhkTGtJQ0JEU1FTdV9aelExNG45dEV4MU9B?oc=5",
+   "published_utc": "2027-01-01T01:11:00+00:00",
+   "title_original": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b5e6ce45b5b9be03"
   },
   {
    "source_id": "investing_live",
@@ -1077,7 +1095,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Set to Start With Measured Retaliation Over US Chip Curbs",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
    "published_utc": "2026-12-31T10:05:25+00:00",
@@ -52076,23 +52094,6 @@
    "live_wire": false,
    "manual": false,
    "id": "39d62b90ba18c0df"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nvidia Files Delayed Quarterly Report Amid Growing Governance Concerns, Chip Scrutiny in China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K1DN:0/",
-   "published_utc": "2026-12-09T22:05:24+00:00",
-   "title_original": "Nvidia apresenta relatório trimestral atrasado em meio a crescentes preocupações com a governança e ao escrutínio sobre chips na China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "4296b818146fd328"
   },
   {
    "source_id": "manual_ia",
