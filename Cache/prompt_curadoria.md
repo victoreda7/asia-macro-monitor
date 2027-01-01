@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T06:42:47.732429+00:00
+Última coleta: 2027-01-01T06:52:47.002532+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1047
+  🇯🇵 Japão          1048
   🇨🇳 China          979
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  677
+  🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
+  - [japan] Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy
   - [korea] Korea's monthly exports hit $141.3b in December on record chip sales
   - [korea] South Korea's Exports Hit Record in 2026 on Chip Boom — WSJ
   - [korea] South Korea's consumer price inflation rate rises 2.7%, the highest level in three years...Oil prices rise due
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's chipmakers remain reliant on foreign equipment as US export curbs loom: report
   - [taiwan] Zhibang was confirmed not to be subject to US export controls, thanking Taiwan and the US for their help in cl
   - [japan] Yomiuri: Skylark CEO Warns Japan's Consumption Tax Cut Could Spark a Restaurant Survival Race
-  - [china] Facing US tariff threats, Beijing and Ottawa deepen trade truce through 2028
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T06:42:48+00:00",
+      "published_utc": "2027-01-01T06:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

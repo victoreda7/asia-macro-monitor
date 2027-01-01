@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T06:42:47.732429+00:00",
- "collected_at_utc": "2027-01-01T06:42:47.732429+00:00",
+ "generated_at_utc": "2027-01-01T06:52:47.002532+00:00",
+ "collected_at_utc": "2027-01-01T06:52:47.002532+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1047,
+  "japan": 1048,
   "china": 979,
   "taiwan": 297,
-  "korea": 677
+  "korea": 676
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T06:38:39+00:00"
+   "newest": "2027-01-01T06:49:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T00:22:56+00:00"
+   "newest": "2027-01-01T03:20:18+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1618
+  "ked_global": 1619
  },
  "items": [
   {
@@ -414,6 +414,24 @@
    "live_wire": false,
    "manual": false,
    "id": "aab8b21db47c8c04"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczlBb3JKQjVmS040VUs5NGRkM3ZqLU9lVzVfa3Fmb01STlRWZ0RwQ1VTc0Njc0tER3FuRUlBaGk1YjVfZl9Rb3RkSEtKSjRITmVBR3RlVlU2NGxRNEszQ1RWaDV5ZHJyR3lXT2laWlhkZVR0d1FLLW15OEtualVpQ29qS2hPVnpxZ2dDZkhQb1MweGxfMmVnNUp5dWxhUEV1bDdRUkdMSnNwOVRYb0RaR0R1c1N3cFdhS0JBUFNMc2ZvNVBXWlQw?oc=5",
+   "published_utc": "2027-01-01T02:53:00+00:00",
+   "title_original": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "75d3e09128c643c3"
   },
   {
    "source_id": "korea_herald_biz",
@@ -11568,8 +11586,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11582,7 +11600,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11603,8 +11621,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11617,7 +11635,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52079,24 +52097,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f3d504e417acfdd2"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스로드",
-   "title_en": "The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening until prices converge to 2%”",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfc9IBb0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfcw?oc=5",
-   "published_utc": "2026-12-09T22:55:33+00:00",
-   "title_original": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1a03df490bf2794a"
   },
   {
    "source_id": "manual_ia",
