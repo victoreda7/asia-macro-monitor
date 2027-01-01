@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T22:12:45.816277+00:00",
- "collected_at_utc": "2027-01-01T22:12:45.816277+00:00",
+ "generated_at_utc": "2027-01-01T22:22:47.736303+00:00",
+ "collected_at_utc": "2027-01-01T22:22:47.736303+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1039,
+  "japan": 1038,
   "china": 988,
   "taiwan": 297,
-  "korea": 676
+  "korea": 677
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 35.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T13:50:00+00:00"
+   "newest": "2026-12-31T14:41:43+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T22:10:00+00:00"
+   "newest": "2027-01-01T22:13:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-02T07:00:00+09:00"
+   "newest": "2027-01-02T07:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:55:36+00:00"
+   "newest": "2026-12-31T21:01:02+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1713
+  "ked_global": 1714
  },
  "items": [
   {
@@ -989,6 +989,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8d1b72c356bb7294"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "[Forecast of the 5 largest financial presidents] ② “Interest rates are likely to rise 1-2 more times… Exchange rate in the 1,300 won range”",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
+   "published_utc": "2026-12-31T21:01:02+00:00",
+   "title_original": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ca9e9ab44de611e"
   },
   {
    "source_id": "nikkei_asia",
@@ -52084,24 +52102,6 @@
    "live_wire": false,
    "manual": false,
    "id": "521882ff636abef4"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Curry prices are 335 yen per meal, down 35 yen from the peak due to normalization of rice prices. Approximately 80% of the decline is due to the drop in rice prices (Teikoku Databank)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdDhzV1A2ZmY2QTBLbWE2M3F4OFNwZjc3LTF1RjFYR1JkMFlVUmNSN25yYzZOa1FVVmZnY3FwN1JZZlFnRmZGRU0yTjhyU1h0Q0I2WWZMekRZN1Vsckt6c2JKd2x5aXVyTUdmZmxWZnM5ZWVFNWc3Y0xMcUIzVGxXM2hyVER1Z2xlSm5pYVhn?oc=5",
-   "published_utc": "2026-12-10T01:02:02+00:00",
-   "title_original": "カレー物価、1食335円 米価正常化で ピークから35円安 下落幅の約8割がコメ価格の値下がり分 (帝国データバンク)",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "37721042422b54f3"
   },
   {
    "source_id": "manual_ia",
