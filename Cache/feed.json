@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T05:22:50.696657+00:00",
- "collected_at_utc": "2027-01-01T05:22:50.696657+00:00",
+ "generated_at_utc": "2027-01-01T05:32:54.436861+00:00",
+ "collected_at_utc": "2027-01-01T05:32:54.436861+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 297,
   "korea": 677
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 41.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "HTTP 502",
    "newest": ""
   },
   {
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T18:13:25+00:00"
+   "newest": "2027-01-01T05:26:51+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-30T12:27:02+00:00"
+   "newest": "2026-12-31T23:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1610
+  "ked_global": 1611
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mLWFqdGVNNVhWWnNTVGItbTRoa1RIaHBzT2F2NzdSRGNFXzJ0aE94U3NfblNYUWRWcjVWLUx2dVl6OU5jY1RLTTcxU2tXN2t4X1BRRlNpZlVTY2ZMNEplRUpScy1KUWstd0E?oc=5",
+   "published_utc": "2027-01-01T05:26:51+00:00",
+   "title_original": "South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79b289756d36c902"
+  },
   {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
@@ -595,7 +612,7 @@
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43c0FUMmctMGM0UXBleHp3Sk5qd1lybFpOaFAyQjRaZnZONnphYWhXcXZVbkxVR2J4MGFlNVV1SEN0R0FUZ3NpaGEyS0JYcnYyaTkyWVNDWkVLUQ?oc=5",
-   "published_utc": "2026-12-31T23:01:30+00:00",
+   "published_utc": "2026-12-31T23:01:00+00:00",
    "title_original": "BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut",
    "region": "japan",
    "topics": [
@@ -4125,6 +4142,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7acd9853fb07b150"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUEp4V1ZDNTZXUlowdzV0X2JYSmk4OGxXUjZLWDBJRFJjS3hCbjZ5UC0wa05HNWhCQU5GMWQ1QmZlSmRiYk5fU3dTYzU2REdwZzhqNU1VS0lYckdpbllSMGtKVF9LVDJmVFlNb3EzMm9PWGEwMV9KcEQyNjFTWHVxSy05Nm5yR0JlbENNSHd4bw?oc=5",
+   "published_utc": "2026-12-30T01:00:39+00:00",
+   "title_original": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "73bdfa27611eca27"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -11515,8 +11550,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11529,7 +11564,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11550,8 +11585,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11564,7 +11599,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52061,40 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c145e976c598762c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "OBC 뉴스",
-   "title_en": "The U.S. base interest rate enters the 4% range and will be raised twice more next year... The Bank of Korea's dilemma deepens",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zZW5JYzZtSGJwYjA5c1YyVDV4X3ZRZDF0MEpIZVdEckpwSjdOTmpyemNOZi1FSnE1aUJmcDVILXdGM3JneDgtN3U4VGhtNWN0VTVod1FTS1pETjlyV25XTVp2aVZNWlhmdFE?oc=5",
-   "published_utc": "2026-12-09T22:42:19+00:00",
-   "title_original": "美 기준금리 4%대 진입, 내년 두 차례 더 올린다…한은 딜레마 심화",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dcd48ae0f6d00554"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips",
-   "url": "https://www.investing.com/news/stock-market-news/samsung-makes-a-145-billion-bet-that-the-ai-bottleneck-is-no-longer-just-chips-5077736",
-   "published_utc": "2026-12-09T22:36:39+00:00",
-   "title_original": "Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4257e5929fc17f5c"
   },
   {
    "source_id": "manual_ia",
