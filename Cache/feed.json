@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T23:42:46.359731+00:00",
- "collected_at_utc": "2027-01-01T23:42:46.359731+00:00",
+ "generated_at_utc": "2027-01-01T23:53:00.097613+00:00",
+ "collected_at_utc": "2027-01-01T23:53:00.097613+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 296,
   "korea": 678
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 32.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-01T23:14:02+00:00"
+   "newest": "2027-01-01T23:33:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T13:50:00+00:00"
+   "newest": "2026-12-31T20:36:35+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T16:00:00+00:00"
+   "newest": "2027-01-01T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T23:17:36+00:00"
+   "newest": "2027-01-01T23:51:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T22:20:26+00:00"
+   "newest": "2027-01-01T22:38:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-02T08:30:00+09:00"
+   "newest": "2027-01-02T08:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1723
+  "ked_global": 1724
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on \"government bonds for individuals\" will not necessarily increase.January bonds will be announced on the 6th and offered from the 7th (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM2s1OHJVcWNUaEpVSGU4R1VSWDg4cld0S1hGMTVCM1NIUGFuQWtidE5LcElZcWdLZUlYajc1NHh3Ujkydjc0NzQwbmdsVUw0VlQ1bURzNG5BaFlfckgzbHJxMHdLLXNHYkdtSVRDSlpxQlM3eE01YXpHcl9oMzlBNmJOT1hwR19y?oc=5",
+   "published_utc": "2027-01-01T22:38:01+00:00",
+   "title_original": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "695c807ad8b96283"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -363,24 +381,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8de4e18cd6db2291"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on \"government bonds for individuals\" will not necessarily increase.January bonds will be announced on the 6th and offered from the 7th (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUtlV2ZlM2RuaElpUU9iMlEzZlA1REhicExpYXREODdZZDNjU0NpUWppb2lISmY2UEY2VDl5WUMwdnBKel9VYXFjZXhVbVVHT2RBZWhfbmtfMG1wV3Z3eG1NZ1F4V1k1aVN2a3BNeGVZVkdkMk5jUmltaFpFTldsaEJzM2tCdzl3?oc=5",
-   "published_utc": "2027-01-01T22:20:26+00:00",
-   "title_original": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ae544a52aac80bb8"
   },
   {
    "source_id": "gn_kr_ked",
