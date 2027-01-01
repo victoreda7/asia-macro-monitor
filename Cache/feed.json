@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T00:53:05.230457+00:00",
- "collected_at_utc": "2027-01-01T00:53:05.230457+00:00",
+ "generated_at_utc": "2027-01-01T01:03:09.605154+00:00",
+ "collected_at_utc": "2027-01-01T01:03:09.605154+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1053,
+  "japan": 1052,
   "china": 980,
   "taiwan": 296,
-  "korea": 671
+  "korea": 672
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2027-01-01T00:09:49+00:00"
+   "newest": "2027-01-01T00:48:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2027-01-01T00:06:22+00:00"
+   "newest": "2027-01-01T00:48:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T00:49:20+00:00"
+   "newest": "2027-01-01T01:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T10:06:27+00:00"
+   "newest": "2027-01-01T00:10:46+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1582
+  "ked_global": 1583
  },
  "items": [
   {
@@ -363,6 +363,24 @@
    "live_wire": true,
    "manual": false,
    "id": "6ff3a322d496179a"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3hpY084QWJKNl9iQ3IxbFQxS04tMFZsbVhqSzJnNDdsQ0h1UDZsVWVIOUQ0b2hmeVY0N3hhTmxjM3MteS1sSC1UbURIMmEyT2RiQkJxZnUxRFlWdVpHQ1RjRTBvZ2w0TU1uSEVNNEowUFNIOHNvSUMtX0VUV3g4NWh2Q2c?oc=5",
+   "published_utc": "2027-01-01T00:10:46+00:00",
+   "title_original": "S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e6549a0a7c2b889f"
   },
   {
    "source_id": "investing_live",
@@ -52075,27 +52093,6 @@
    "live_wire": false,
    "manual": false,
    "id": "573ae6e0dbdce15b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "What is the \"important statement\" hidden in the \"boring\" memoir of Bank of Japan Governor Kuroda? Why he “destroyed” his own economic policy with the consumption tax hike (Book review)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc0dBT3p3Qzdlbkp3dUZIVDkybU1aWVJlUEkxQkFlT0JfUzV0bEFEUnI2aEpURVpTenRxNk0yOVpEcmhuYU5ZbkdPSkZja0ZpSXVFdllTejJlOFNxVWJvT2QyNXROSm91QlUtS3Q2VkVSSDZXNVJyd3V2ZWVkQmM?oc=5",
-   "published_utc": "2026-12-09T21:00:00+00:00",
-   "title_original": "黒田前日銀総裁の“退屈な”回顧録に潜んでいた「重要な発言」とは？ 消費増税で自ら経済政策を“破壊した”理由（Bookレビュー）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "activity",
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ccb4015c655f7aa0"
   },
   {
    "source_id": "manual_ia",
