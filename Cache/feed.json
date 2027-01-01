@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T01:12:53.182437+00:00",
- "collected_at_utc": "2027-01-01T01:12:53.182437+00:00",
+ "generated_at_utc": "2027-01-01T01:22:47.734777+00:00",
+ "collected_at_utc": "2027-01-01T01:22:47.734777+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1051,
-  "china": 980,
+  "japan": 1050,
+  "china": 981,
   "taiwan": 296,
   "korea": 673
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2027-01-01T00:48:24+00:00"
+   "newest": "2027-01-01T01:08:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T00:15:14+00:00"
+   "newest": "2027-01-01T00:31:24+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T15:00:11+00:00"
+   "newest": "2026-12-31T20:39:45+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T23:36:00+00:00"
+   "newest": "2026-12-31T20:32:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,15 +343,15 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1584
+  "ked_global": 1585
  },
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "South Korea exports post best year in more than half a century on AI boom",
-   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N487002:0-south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/",
-   "published_utc": "2027-01-01T01:04:04+00:00",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+   "published_utc": "2027-01-01T01:06:21+00:00",
    "title_original": "South Korea exports post best year in more than half a century on AI boom",
    "region": "korea",
    "topics": [
@@ -361,7 +361,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "ee1153929209f263"
+   "id": "ca513f53358a214c"
   },
   {
    "source_id": "tradingview_live",
@@ -3280,6 +3280,23 @@
    "live_wire": false,
    "manual": false,
    "id": "390208d5eec75078"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China narrows 2027 trade-in subsidies amid fiscal caution and waning returns",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdTdvWXh1cDJyYW9qN1EzUXNTUndTQ0tGYWIwa1BCSS1WN0ttTy1CSDh0UlFaampZQ3YwaVAzSjNIdHR3MkQyUnZIeUNiZ2ZBNzh3ZU9rS0o3MVNsdGJZUVhVdTBwalY4ZEpJWVphbjFkcENCVDdObTktV1BQdTRRNzdUcW43THM0aW9wc3d5N1RhMU1yZ1hLMUIycmgwaVpKTjhVTWJuX0N3c1VaRVJDR0J3aFBpeGNEVHg3N3NCeWVqcVVuN1lPWNIByAFBVV95cUxPaDJ2ajNQV3dYWkR4VTNQSW1FV2NQaUl2NmtaMDVjb2JnRng0UFg4ZjlqYWg3ejBBSXlma090dEctVkh5eTAyeWJZTnpTNTFQczd3UDBQQkhFYUxva0ZWTFNMSXlWd012UGtMcElpRXNzWlVOclpHaWFQZk1oZjJQNEdnaU9NOTlROE1rS2tPNDU2dXpPTjhJQUxjRU1UXzc2TFlWcWprUERoYVNXeXFlRzc4a3FHbUoza29oUUhkRGVMbHhIb3lTbA?oc=5",
+   "published_utc": "2026-12-30T08:00:53+00:00",
+   "title_original": "China narrows 2027 trade-in subsidies amid fiscal caution and waning returns",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "687486e4dacaba35"
   },
   {
    "source_id": "investing_fx",
@@ -52076,23 +52093,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c7eae4eee57d0b06"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Earnings are at record highs, and major securities companies with strong financial results are being asked what their next move will be... Rising interest rates are good for \"bonds\" and \"banking business\" | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/967000?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-09T21:00:00+00:00",
-   "title_original": "業績は過去最高水準､好決算の大手証券に問われる｢次の一手｣…金利上昇で｢債券｣と｢銀行ビジネス｣に妙味 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "14fa4dc2ce6f5de8"
   },
   {
    "source_id": "manual_ia",
