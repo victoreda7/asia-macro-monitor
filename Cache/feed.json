@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-01T15:04:22.612870+00:00",
- "collected_at_utc": "2027-01-01T15:04:22.612870+00:00",
+ "generated_at_utc": "2027-01-01T15:12:49.018181+00:00",
+ "collected_at_utc": "2027-01-01T15:12:49.018181+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1039,
-  "china": 989,
+  "japan": 1040,
+  "china": 988,
   "taiwan": 298,
   "korea": 674
  },
- "elapsed_s": 129.4,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
    "newest": "2027-01-01T14:36:31+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T15:02:30+00:00"
+   "newest": "2027-01-01T15:12:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1669
+  "ked_global": 1670
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+   "url": "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers",
+   "published_utc": "2027-01-01T15:12:48.050247+00:00",
+   "title_original": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d056e1aa99245917"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1992,6 +2009,23 @@
    "live_wire": true,
    "manual": false,
    "id": "ff28f6a95c613a4a"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkVRYjBuMl9PeHZKR0VZN1pwcGhESjB3d29xeERXcHNtTld0NTluUVhadVU3RWROWmFGbWdzUHF6MmdkVVJkZlNCd29DcURmVGNFSzZUY2JFOUdUQTJEUXRXcTBzRkhCd25Pb3J6ZGM0SzVRa2lKSTVuUlJINkVnRHU3YjhjQQ?oc=5",
+   "published_utc": "2026-12-31T04:12:30+00:00",
+   "title_original": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc9e1913d3d826ac"
   },
   {
    "source_id": "korea_herald_biz",
@@ -7721,6 +7755,24 @@
    "id": "311de4865f2c2e82"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wRDAxZjEtODZGaHlFWmZZNWVmVjdEeHVHZE5xejJ6UVFjY214Z1VRRzU0a3lCUlNRdVJ6bVNhWFlLekR1UlJkTkZuOFV0clJPVkhRSnVBVjlTZFg5S1ZMaWJuTjVxazJEdng4TVB2a3dIQQ?oc=5",
+   "published_utc": "2026-12-28T09:17:00+00:00",
+   "title_original": "央行将开展2000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f2e5d52cedede374"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Trump will not sign China AI chip bill but will let it become law By Reuters",
@@ -7788,24 +7840,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b170b0b32f2ac275"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank will launch a 200 billion yuan 7-day reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdlJlV3FrTFd2MTB1V0ppWlJ6NGhWbUpDUHAwMkpoYzBpOWhTU1BVSU1QWUVPU2FkV21zSk5HUWJBNzJHdFNDRGRmSVJfN000YWtN?oc=5",
-   "published_utc": "2026-12-28T09:02:30+00:00",
-   "title_original": "央行将开展2000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ef5e13eeb580364"
   },
   {
    "source_id": "kantei_jnews",
@@ -52065,41 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "24d9d8689e6f502d"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Seoul stocks open sharply higher after Fed's rate hike",
-   "url": "https://www.koreaherald.com/article/10965039",
-   "published_utc": "2026-12-10T00:47:12+00:00",
-   "title_original": "Seoul stocks open sharply higher after Fed's rate hike",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4095b9638f633228"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vZVNsOHVBNTI1bXFJbm80SENaU1Itbk0zRk5ac3hzQmRvb0REamFxV05LWkZOQnJ3NDluV1ByRldMY0lRYklNX2ZHU2dvWDVFcUZWd0FXYk5xZFdoZU5CaVpPMlQ1Y1pkSWpSZGZ4ZGRNYUdJT0Rmaw?oc=5",
-   "published_utc": "2026-12-10T00:41:26+00:00",
-   "title_original": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e83963f1ac5fee2"
   },
   {
    "source_id": "manual_ia",
