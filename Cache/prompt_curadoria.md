@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T10:22:46.442183+00:00
+Última coleta: 2027-01-01T10:32:47.333011+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1042
-  🇨🇳 China          983
+  🇯🇵 Japão          1041
+  🇨🇳 China          984
   🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  676
 
@@ -44,6 +44,7 @@ Total: 3000 manchetes
   - [korea] Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years
   - [japan] BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut
   - [china] India is happy to manufacture for the West – but it won’t cut China out
+  - [china] China Sets Framework for Retaliation Against Financial Sanctions
   - [japan] Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency
   - [japan] Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency
   - [japan] Takaichi's reelection bid tested by inflation, local elections, scandals
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
   - [china] ‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs
   - [china] Chinese premier chairs State Council executive meeting
-  - [china] China strips Politburo member under investigation of parliamentary post
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T10:22:46+00:00",
+      "published_utc": "2027-01-01T10:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
