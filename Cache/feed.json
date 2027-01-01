@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T11:32:47.514209+00:00",
- "collected_at_utc": "2027-01-01T11:32:47.514209+00:00",
+ "generated_at_utc": "2027-01-01T11:43:07.059804+00:00",
+ "collected_at_utc": "2027-01-01T11:43:07.059804+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 299,
   "korea": 676
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 57,
+   "count": 59,
    "error": "",
-   "newest": "2027-01-01T18:27:41+08:00"
+   "newest": "2027-01-01T19:24:46+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-01T11:12:18+00:00"
+   "newest": "2027-01-01T11:30:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T11:26:51+00:00"
+   "newest": "2027-01-01T11:41:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T11:29:03+00:00"
+   "newest": "2027-01-01T11:40:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1648
+  "ked_global": 1649
  },
  "items": [
   {
@@ -4110,7 +4110,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
    "published_utc": "2026-12-30T02:49:00+00:00",
@@ -5553,23 +5553,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0e5ab39fe3044fcd"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Protest against BOK relocation",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HUXRjNTZuVThYaGFhRTFLNDhrb2xzS28xcXUzT2xrYXprMkJfeGYzS3p3dVdXLWlndG96UGlwNUpuVmpvNkhFUUpEbGFTU2p6bVczaDJMZEtxWUhTbno4aUlVUFRCSlFleFQ2ZEJVaTNhRFFwYnFn?oc=5",
-   "published_utc": "2026-12-29T07:17:01+00:00",
-   "title_original": "Protest against BOK relocation",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "edc8f26a4b43b329"
   },
   {
    "source_id": "focus_taiwan",
@@ -8326,6 +8309,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad879fb75cb09fc2"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Protest against BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95QzEzdjgyTmkxR2hta0hSSUJUcGNja1otUW1vNWNFd0RqTGhzQXo0X1Vacmt1ZzJtTDRoUC1LNEhuejZSbktobXVpMFpXUW80VjgyaUJPeXVpTUQ3V196M2hJWFVpaU0yaFpnYXExbUxIMjcyT3pJ?oc=5",
+   "published_utc": "2026-12-28T05:27:32+00:00",
+   "title_original": "Protest against BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1307fe98d0e845b4"
   },
   {
    "source_id": "gn_tw_cna",
@@ -11758,8 +11758,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11772,7 +11772,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7157f99ff4481df6"
+   "id": "740ca1efdbfb690b"
   },
   {
    "source_id": "tradingview_live",
@@ -11793,8 +11793,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11807,7 +11807,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4374352a0f5567bd"
+   "id": "b86d2ad859b72336"
   },
   {
    "source_id": "tradingview_live",
