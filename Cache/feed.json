@@ -1,18 +1,26 @@
 {
- "generated_at_utc": "2027-01-01T00:02:48.214530+00:00",
- "collected_at_utc": "2027-01-01T00:02:48.214530+00:00",
+ "generated_at_utc": "2027-01-01T00:13:06.770081+00:00",
+ "collected_at_utc": "2027-01-01T00:13:06.770081+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 37,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1055,
-  "china": 982,
+  "japan": 1053,
+  "china": 981,
   "taiwan": 296,
-  "korea": 667
+  "korea": 670
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 34.2,
  "sources": [
+  {
+   "source_id": "boj_whatsnew",
+   "name": "BOJ What's New (EN)",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (feed vazio ou ilegível) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
@@ -22,12 +30,20 @@
    "newest": ""
   },
   {
-   "source_id": "boj_whatsnew",
-   "name": "BOJ What's New (EN)",
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
    "ok": true,
-   "count": 49,
-   "error": "",
-   "newest": "2026-12-30T11:00:00+09:00"
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -59,7 +75,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-31T23:41:46+00:00"
+   "newest": "2027-01-01T00:09:43+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-31T23:54:15+00:00"
+   "newest": "2027-01-01T00:09:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +179,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T14:17:04+00:00"
+   "newest": "2026-12-31T11:11:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-31T23:33:16+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 32,
-   "error": "",
-   "newest": "2027-01-01T00:04:15+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 36,
-   "error": "",
-   "newest": "2027-01-01T07:24:14+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T19:24:51+00:00"
+   "newest": "2026-12-31T16:41:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T00:00:04+00:00"
+   "newest": "2027-01-01T00:10:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T05:29:54+00:00"
+   "newest": "2026-12-31T10:06:27+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-01T08:45:00+09:00"
+   "newest": "2027-01-01T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,50 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T01:15:27+00:00"
+   "newest": "2026-12-31T06:55:36+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1577
+  "boj_whatsnew": 1,
+  "ked_global": 1578,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "South Korea trade surplus hits record high in Dec on strong exports",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
+   "published_utc": "2027-01-01T00:09:49+00:00",
+   "title_original": "South Korea trade surplus hits record high in Dec on strong exports",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "16139799c4925163"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea December exports +103.3% y/y, beats forecasts",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_P8N46107X:0-south-korea-december-exports-103-3-y-y-beats-forecasts/",
+   "published_utc": "2027-01-01T00:00:04+00:00",
+   "title_original": "South Korea December exports +103.3% y/y, beats forecasts",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0fc77941f2a20651"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -1156,6 +1193,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bc93a3b3c2c34c57"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국경제",
+   "title_en": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
+   "published_utc": "2026-12-31T06:55:36+00:00",
+   "title_original": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bc30d459fdc3d46a"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -52044,59 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "043b6df2604b3391"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Yen hits 4-month low against dollar after Fed rate hike",
-   "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
-   "published_utc": "2026-12-09T20:32:58.944467+00:00",
-   "title_original": "Yen hits 4-month low against dollar after Fed rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "864b691407fca54b"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Tariffs, high raw material prices, Chinese competitors...Mazda President Katsuhiro Mogo talks about management that \"structurally lowers costs\" The true meaning of domestic production of over 700,000 units | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966838?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-09T20:30:00+00:00",
-   "title_original": "関税､原料高､中国勢…逆風下のマツダ･毛籠勝弘社長が語る｢原価を構造的に下げる｣経営 国内生産70万台以上の真意 | ビジネス | 東洋経済オンライン",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "81acc3d5b015ec0f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Fed chair expresses ``strong confidence'' in Bank of Japan governor's decision (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SR3VzT2s0b3ZwTlBjSWJSeXRvd0Q2N01qUnNVekE1ekFOWVhKRzlvSHhzb25LNXpfcmJjZG5qZWpiTEZCalVCbU9saVV0c0JuVWFhc1BCMWdKMFQtQVQ4R3RRWDNmanhQUFVlMUotVGZtaEo0U2t6S1kwd3hGSk0?oc=5",
-   "published_utc": "2026-12-09T20:19:08+00:00",
-   "title_original": "ＦＲＢ議長、日銀総裁の判断に「強い信頼」表明（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "523e2d4d62e53850"
   },
   {
    "source_id": "manual_ia",

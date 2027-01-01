@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T00:02:48.214530+00:00
+Última coleta: 2027-01-01T00:13:06.770081+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
-  🇨🇳 China          982
+  🇯🇵 Japão          1053
+  🇨🇳 China          981
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  667
+  🇰🇷 Coreia do Sul  670
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea trade surplus hits record high in Dec on strong exports
+  - [korea] South Korea December exports +103.3% y/y, beats forecasts
   - [korea] Key facts: Apple reportedly agreed to pay Samsung about 30% more for memory chips; neither company publicly co
   - [korea] Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years
   - [japan] BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China to raise euro weighting above US dollar in 2027 yuan basket adjustment
   - [china] ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says
   - [china] Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds
-  - [china] Year in Review: China’s Consumer Market Hits the Subsidy Wall
-  - [china] China to raise euro weighting above dollar in 2027 yuan basket adjustment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T00:02:48+00:00",
+      "published_utc": "2027-01-01T00:13:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
