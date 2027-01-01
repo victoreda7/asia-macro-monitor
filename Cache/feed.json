@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2027-01-01T00:13:06.770081+00:00",
- "collected_at_utc": "2027-01-01T00:13:06.770081+00:00",
+ "generated_at_utc": "2027-01-01T00:23:06.910800+00:00",
+ "collected_at_utc": "2027-01-01T00:23:06.910800+00:00",
  "degraded": false,
- "sources_ok": 37,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1053,
-  "china": 981,
+  "china": 980,
   "taiwan": 296,
-  "korea": 670
+  "korea": 671
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.2,
  "sources": [
-  {
-   "source_id": "boj_whatsnew",
-   "name": "BOJ What's New (EN)",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (feed vazio ou ilegível) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
@@ -30,20 +22,12 @@
    "newest": ""
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
+   "source_id": "boj_whatsnew",
+   "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
+   "count": 49,
+   "error": "",
+   "newest": "2026-12-30T11:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-31T23:54:15+00:00"
+   "newest": "2027-01-01T00:06:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-31T23:33:16+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 32,
+   "error": "",
+   "newest": "2027-01-01T00:04:15+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 36,
+   "error": "",
+   "newest": "2027-01-01T07:24:14+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T20:16:45+00:00"
+   "newest": "2027-01-01T00:15:14+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T16:41:14+00:00"
+   "newest": "2027-01-01T00:15:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T20:06:10+00:00"
+   "newest": "2027-01-01T00:15:14+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-01T00:10:51+00:00"
+   "newest": "2027-01-01T00:16:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T18:18:07+00:00"
+   "newest": "2026-12-31T21:19:32+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,16 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T06:55:36+00:00"
+   "newest": "2026-12-31T01:15:27+00:00"
   }
  ],
  "falhas_seguidas": {
-  "boj_whatsnew": 1,
-  "ked_global": 1578,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 1579
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Exports Hit Record $1.193 Trillion in 2026 on Chip Boom",
+   "url": "https://www.tradingview.com/news/DJN_DN20261231004588:0-south-korea-s-exports-hit-record-1-193-trillion-in-2026-on-chip-boom/",
+   "published_utc": "2027-01-01T00:16:00+00:00",
+   "title_original": "South Korea's Exports Hit Record $1.193 Trillion in 2026 on Chip Boom",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6ff3a322d496179a"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1197,7 +1212,7 @@
   {
    "source_id": "gn_kr_bok",
    "source_name": "한국경제",
-   "title_en": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+   "title_en": "The Bank of Korea maintains its austerity stance… Interest rates likely to rise 1-2 times",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
    "published_utc": "2026-12-31T06:55:36+00:00",
    "title_original": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
@@ -1206,7 +1221,7 @@
     "monetary"
    ],
    "lang_original": "ko",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "bc30d459fdc3d46a"
@@ -11274,8 +11289,8 @@
    "id": "c5f308d26bfefb56"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
    "published_utc": "2026-12-25T20:33:19+00:00",
@@ -11288,7 +11303,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "740ca1efdbfb690b"
+   "id": "7157f99ff4481df6"
   },
   {
    "source_id": "tradingview_live",
@@ -11309,8 +11324,8 @@
    "id": "1de1c52abe518457"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "published_utc": "2026-12-25T20:07:18+00:00",
@@ -11323,7 +11338,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b86d2ad859b72336"
+   "id": "4374352a0f5567bd"
   },
   {
    "source_id": "tradingview_live",
@@ -52081,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ccb4015c655f7aa0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机网易网",
-   "title_en": "The central bank lowered reserve requirements and interest rates, a shot in the arm!",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OSG1uSVB3cWJSWlZieVRzckRlSzQ1RUpRUEdibDZiOFJ5ZldrNmVOUkZOSFJlYllMWld4X1dzTmszTWFNMTRrMV9IcE1GRER1TThMeA?oc=5",
-   "published_utc": "2026-12-09T20:53:59+00:00",
-   "title_original": "央行降准又降息，强心针来了！",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "043b6df2604b3391"
   },
   {
    "source_id": "manual_ia",
