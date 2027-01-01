@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-01T00:23:06.910800+00:00
+Última coleta: 2027-01-01T00:32:52.873914+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1053
@@ -32,8 +32,8 @@ Total: 3000 manchetes
   - [china] China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives
   - [taiwan] What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?
   - [china] Alibaba’s Chip Unit Targets Telecom Sales Ahead of Listing
-  - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
   - [japan] Prime Minister Takaichi’s New Year’s impressions: “The first year of responsible and proactive fiscal policy”
+  - [japan] Prime Minister Takaichi's New Year's comments: ``The first year of responsible and proactive fiscal policy''..
   - [china] ‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs
   - [china] Chinese premier chairs State Council executive meeting
   - [china] China strips Politburo member under investigation of parliamentary post
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-01T00:23:07+00:00",
+      "published_utc": "2027-01-01T00:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
