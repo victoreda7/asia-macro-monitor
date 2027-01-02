@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T00:03:22.333496+00:00",
- "collected_at_utc": "2027-01-02T00:03:22.333496+00:00",
+ "generated_at_utc": "2027-01-02T00:12:45.855700+00:00",
+ "collected_at_utc": "2027-01-02T00:12:45.855700+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 296,
   "korea": 678
  },
- "elapsed_s": 67.7,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T22:20:26+00:00"
+   "newest": "2027-01-01T22:38:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-02T08:45:00+09:00"
+   "newest": "2027-01-02T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1725
+  "ked_global": 1726
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on \"government bonds for individuals\" will not necessarily increase.January bonds will be announced on the 6th and offered from the 7th (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM2s1OHJVcWNUaEpVSGU4R1VSWDg4cld0S1hGMTVCM1NIUGFuQWtidE5LcElZcWdLZUlYajc1NHh3Ujkydjc0NzQwbmdsVUw0VlQ1bURzNG5BaFlfckgzbHJxMHdLLXNHYkdtSVRDSlpxQlM3eE01YXpHcl9oMzlBNmJOT1hwR19y?oc=5",
+   "published_utc": "2027-01-01T22:38:01+00:00",
+   "title_original": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "695c807ad8b96283"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -363,24 +381,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8de4e18cd6db2291"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on \"government bonds for individuals\" will not necessarily increase.January bonds will be announced on the 6th and offered from the 7th (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUtlV2ZlM2RuaElpUU9iMlEzZlA1REhicExpYXREODdZZDNjU0NpUWppb2lISmY2UEY2VDl5WUMwdnBKel9VYXFjZXhVbVVHT2RBZWhfbmtfMG1wV3Z3eG1NZ1F4V1k1aVN2a3BNeGVZVkdkMk5jUmltaFpFTldsaEJzM2tCdzl3?oc=5",
-   "published_utc": "2027-01-01T22:20:26+00:00",
-   "title_original": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ae544a52aac80bb8"
   },
   {
    "source_id": "gn_kr_ked",
@@ -662,7 +662,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSW5zakJyM1R2TkktY2RyeElYdUFzekJfUFktR0M1S1FpdHo5Z2oxNENWNm5qLU1BS2VMZGZ3VGVqankwZmRIXzFBSU5EWFB4U3lhVUlNVXoxVzV2dzZhaW5HNDlma0hmX29tQ3BRTEtMUDdfY2hEdXU4WllIX09EYVJFQmo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MelBQTDlfTXRIb1c4Z1hxTGNyc2xDR1N2TVhGWThYNmZuQjkxMmd6M1ZtQk5kV2JSSjN0eE9WWl9kZmpBaDE3ZUo4aUpsdEU1T2dWa3dTTG52Zw?oc=5",
    "published_utc": "2027-01-01T05:39:21+00:00",
    "title_original": "(3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
    "region": "korea",
@@ -674,7 +674,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f7ffb0235900784a"
+   "id": "54de5979b4542035"
   },
   {
    "source_id": "focus_taiwan",
