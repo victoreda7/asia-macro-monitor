@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T11:42:46.051599+00:00
+Última coleta: 2027-01-02T11:52:45.884812+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1036
+  🇯🇵 Japão          1037
   🇨🇳 China          995
-  🇹🇼 Taiwan         298
+  🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  671
 
 ## O que já está no feed (não repita)
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [taiwan] ‘The TSMC of Korean real estate’: How Taewon CI&D turns buyer doubt into sellouts
   - [china] EUA restringem o acesso da China a chips de IA após escândalo envolvendo a Nvidia
   - [taiwan] Manufacturing sector in fast-growth mode still, but challenges loom: TIER
+  - [japan] Japan Adjusted Trade Balance
   - [japan] Komei representative Okamoto regarding consumption tax reduction “immediately take measures to prepare for the
   - [japan] Sales begin for the first time at department stores, increasing number of food lucky bags as prices continue t
   - [korea] Bank of Korea freezes base interest rate for 8 consecutive times... "Uncertainty still remains despite slowing
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
   - [japan] Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy
   - [korea] Korea's monthly exports hit $141.3b in December on record chip sales
-  - [korea] South Korea's Exports Hit Record in 2026 on Chip Boom — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T11:42:46+00:00",
+      "published_utc": "2027-01-02T11:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2027-01-02T11:42:46.051599+00:00",
- "collected_at_utc": "2027-01-02T11:42:46.051599+00:00",
+ "generated_at_utc": "2027-01-02T11:52:45.884812+00:00",
+ "collected_at_utc": "2027-01-02T11:52:45.884812+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1036,
+  "japan": 1037,
   "china": 995,
-  "taiwan": 298,
+  "taiwan": 297,
   "korea": 671
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2027-01-02T11:35:36+00:00"
+   "newest": "2027-01-02T11:09:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T21:28:45+00:00"
+   "newest": "2027-01-02T05:25:02+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T15:05:15+00:00"
+   "newest": "2027-01-02T11:01:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1797
+  "ked_global": 1798
  },
  "items": [
   {
@@ -502,6 +502,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e80e9887bb615d91"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan Adjusted Trade Balance",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWd0ZGM5VFo4VEp0aTFDX2tsN0ZaWHFXV3FxcGpBZjVlTWZ5VE04NHctTS1jZXpsT0hFeV92RnUzazZxbHltcFh4d2R5YWNZSi1WRlZKbmZXbXFOQ285UjM4Um1ocG1lSWw5OExROHdEQnlxZGZrc1BSZmVJV0pheWlYdFo?oc=5",
+   "published_utc": "2027-01-02T05:25:02+00:00",
+   "title_original": "Japan Adjusted Trade Balance",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bcbc8df7439b3461"
   },
   {
    "source_id": "nhk_politics",
@@ -52086,23 +52103,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f297e66606274b67"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervisory Commission to promote platform governance | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITjJkMl9HTFdsR1pLSGdybFcyYktsa3Z6T1hpdEpsYmU2WmZzUEI5M090cXk4SHlTUXBIS0MwdUpTNm1Kc091NEtHclR0RmxHQU1BdXBManl3TFRpMnc?oc=5",
-   "published_utc": "2026-12-10T03:55:00+00:00",
-   "title_original": "央行示警代幣化金融潛在風險將與金管會共促平台治理| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e95df378e827c2da"
   },
   {
    "source_id": "manual_ia",
