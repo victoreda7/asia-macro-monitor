@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T04:32:47.051691+00:00
+Última coleta: 2027-01-02T04:42:45.579245+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1039
+  🇯🇵 Japão          1040
   🇨🇳 China          985
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  678
+  🇰🇷 Coreia do Sul  677
 
 ## O que já está no feed (não repita)
 
+  - [japan] Komei representative Okamoto regarding consumption tax reduction “immediately take measures to prepare for the
   - [japan] Sales begin for the first time at department stores, increasing number of food lucky bags as prices continue t
   - [korea] SK hynix CEO warns against complacency as AI memory race heats up
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: Apple reportedly agreed to pay Samsung about 30% more for memory chips; neither company publicly co
   - [korea] Key facts: SK hynix starts HBM4E mass production; plans $6.9 billion ASML spend in 2 years
   - [japan] BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut
-  - [china] India is happy to manufacture for the West – but it won’t cut China out
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T04:32:47+00:00",
+      "published_utc": "2027-01-02T04:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
