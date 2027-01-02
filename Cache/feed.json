@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T02:02:45.943845+00:00",
- "collected_at_utc": "2027-01-02T02:02:45.943845+00:00",
+ "generated_at_utc": "2027-01-02T02:12:51.399933+00:00",
+ "collected_at_utc": "2027-01-02T02:12:51.399933+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 297,
   "korea": 678
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 39.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T01:40:04+00:00"
+   "newest": "2027-01-01T23:10:12+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T02:00:00+00:00"
+   "newest": "2027-01-02T02:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-02T10:00:00+09:00"
+   "newest": "2027-01-02T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1737
+  "ked_global": 1738
  },
  "items": [
   {
@@ -362,24 +362,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1dc936d1a525bae3"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-   "published_utc": "2027-01-01T22:36:19+00:00",
-   "title_original": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8de4e18cd6db2291"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -485,6 +467,24 @@
    "live_wire": true,
    "manual": false,
    "id": "36d53d7e7a4c171a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L6N4850MH:0-us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
+   "published_utc": "2027-01-01T14:27:55+00:00",
+   "title_original": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6f1d02e297bf07e2"
   },
   {
    "source_id": "scmp_business",
