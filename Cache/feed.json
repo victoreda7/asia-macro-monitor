@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T06:03:00.961597+00:00",
- "collected_at_utc": "2027-01-02T06:03:00.961597+00:00",
+ "generated_at_utc": "2027-01-02T06:12:47.104808+00:00",
+ "collected_at_utc": "2027-01-02T06:12:47.104808+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1040,
-  "china": 988,
+  "japan": 1039,
+  "china": 991,
   "taiwan": 297,
-  "korea": 675
+  "korea": 673
  },
- "elapsed_s": 48.1,
+ "elapsed_s": 35.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T10:05:40+00:00"
+   "newest": "2027-01-01T13:44:10+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 217,
+   "count": 218,
    "error": "",
-   "newest": "2027-01-01T23:02:04+00:00"
+   "newest": "2027-01-02T05:00:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T01:14:45+00:00"
+   "newest": "2027-01-02T05:49:06+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T06:02:07+00:00"
+   "newest": "2027-01-02T06:05:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T22:59:42+00:00"
+   "newest": "2027-01-02T06:07:40+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1762
+  "ked_global": 1763
  },
  "items": [
   {
@@ -2407,6 +2407,24 @@
    "live_wire": true,
    "manual": false,
    "id": "c47fd66765028c39"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财中社",
+   "title_en": "The central bank launched a 993.5 billion yuan overnight reverse repurchase operation with an interest rate of 1.25% and a net investment of 782 billion yuan.",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91dVBZd0otUzJTQ3oyb2JUdWN4blEySGtOYk1xdTg1QlAtS3VmWUUxWTN5TkY0czRvazJpWUNmRGctRURlbXhibWRlZFRCNDJkQ1huTG81VmtYZE5vQlZ5TkQwNjk?oc=5",
+   "published_utc": "2026-12-31T03:00:00+00:00",
+   "title_original": "央行开展9935亿元隔夜逆回购操作 利率1.25% 净投放7820亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9ce2c9b8a385587a"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -4908,6 +4926,24 @@
    "id": "5be2d1d94637f409"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "手机网易网",
+   "title_en": "The central bank launched a 103 billion yuan overnight reverse repurchase operation; the stock prices of 5 bank stocks hit a new high | Financial Morning Participation",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Kcm9MZUN5YUtUTy1Ja19TemdJX3lIVlJ4bVhmU0RIb2xYekdUQ3pZNHlRZG1TVlJjYnhtN0pYX21hT19zb1FGR2FmbE1MeFUzWm0zTF9TWk9jSmw0b2Noekt3?oc=5",
+   "published_utc": "2026-12-30T00:25:36+00:00",
+   "title_original": "央行开展1030亿元隔夜逆回购操作；5只银行股股价创新高｜金融早参",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "527f522b7cdf6781"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "뉴스투데이",
    "title_en": "“If the Bank of Korea further increases the base interest rate, the interest burden will increase to 13 trillion won.”",
@@ -6622,6 +6658,24 @@
    "live_wire": false,
    "manual": false,
    "id": "71e3ecf7ae4fa690"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中华网",
+   "title_en": "The central bank launches 200 billion yuan 7-day reverse repurchase operation to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RWHJWMWR5S1RXTlVVOFFvYzRPZWVVM04tN2hESktxVGxidjJydUk1LVFBa0VoMVFBOHZiUXhlVWlwY2huMExoNGdBZ0c2SnZuTEdTc3VpMjZ4YU9Vd192Um9RS0FyN05aU3BzYkJVR0o?oc=5",
+   "published_utc": "2026-12-29T02:37:32+00:00",
+   "title_original": "央行开展2000亿元7天期逆回购操作 保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "34e3bd3f5572165e"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -10619,24 +10673,6 @@
    "id": "1e14f34a218c0aa2"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEpGNzkzV0djZnVRU0JNb1ZQaDF4R1MwSjR2cUpOWVcyOFJ3YWJuT0JJZlNhWnhrbkVBV29nUlRaVlZ0STI0VFg1Z2ZmMGJUeDJTRlNHRG9JdEctWTMyMnJSNWlGLW5jSDYycjFFTkNkTEFsTnNRZXlvYVo5SUQ2N0RJZms?oc=5",
-   "published_utc": "2026-12-27T11:57:06+00:00",
-   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c5758a000e3b6b2e"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "[Breaking news] Miyazaki prefecture gubernatorial election exit poll results",
@@ -11822,6 +11858,24 @@
    "live_wire": true,
    "manual": false,
    "id": "b44d703489a598bc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1J4Rm5BNFpfaXZNSVhCaklJV0t5bElnby1yTUhsMk5VaGkzWk5BMXFwd0tRbXFUWmRrSWJBNWlwV3dROWR3eEhDQmI3UXRWTGMzc3VkQVo4dXRnYkJzV3dnOV84SFFyZjYxM2FnSTljSExQQXFqSWlIYk10d3g5TUtDbElUa05TcmdsOA?oc=5",
+   "published_utc": "2026-12-26T12:30:08+00:00",
+   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da507aa1ca537660"
   },
   {
    "source_id": "toyo_keizai",
@@ -52045,58 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f6a7cba427aa2529"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "전자신문",
-   "title_en": "[News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Korea to raise interest rates and shrinking domestic demand.",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VT1MycDNPM3h4SWpzMXVtRFZZNV9qRXFYcXFvbGd3cTkyTmVUY3BMaklGWXhNaFFUakRLWTNhRVZPQ2ZlbzY1SFM2Nng4dw?oc=5",
-   "published_utc": "2026-12-10T02:11:46+00:00",
-   "title_original": "[뉴스줌인] 한미 금리차 다시 1.00%p…한은 금리 인상 압박·내수 위축 우려 커진다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a50c75f62d49a26"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합인포맥스",
-   "title_en": "Deputy Governor of the Bank of Korea Kwon Min-soo \"US monetary policy will continue to tighten... Check market impact\" |",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyRms1TUVRUnkxc3ZlcldtUHZxNnR5UWtGNkVtem41MmtQQ1R5NzJFUnZ4ZXNLdGVlM2ZrUU8zYi1TamRnRFdNWVp4VjgtdDNMNmVXajB2NGFfbWpaeGR2TTNVR01KNW92WTJEenNIZGl0NVZX?oc=5",
-   "published_utc": "2026-12-10T02:08:09+00:00",
-   "title_original": "권민수 한은 부총재 \"美 통화정책 긴축 이어갈 것…시장 영향 점검\" |",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4d5a17f77dc2d6b"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
-   "published_utc": "2026-12-10T02:00:00+00:00",
-   "title_original": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "290f5bae017d8059"
   },
   {
    "source_id": "manual_ia",
