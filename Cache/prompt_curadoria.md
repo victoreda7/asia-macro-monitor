@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T06:53:04.296451+00:00
+Última coleta: 2027-01-02T07:02:45.575492+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1039
+  🇯🇵 Japão          1038
   🇨🇳 China          991
-  🇹🇼 Taiwan         297
+  🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  673
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] ‘The TSMC of Korean real estate’: How Taewon CI&D turns buyer doubt into sellouts
   - [china] EUA restringem o acesso da China a chips de IA após escândalo envolvendo a Nvidia
   - [taiwan] Manufacturing sector in fast-growth mode still, but challenges loom: TIER
   - [japan] Komei representative Okamoto regarding consumption tax reduction “immediately take measures to prepare for the
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
   - [korea] South Korea trade surplus hits record high in Dec on strong exports
   - [korea] South Korea December exports +103.3% y/y, beats forecasts
-  - [korea] Key facts: Apple reportedly agreed to pay Samsung about 30% more for memory chips; neither company publicly co
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T06:53:04+00:00",
+      "published_utc": "2027-01-02T07:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
