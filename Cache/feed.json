@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T07:12:45.155512+00:00",
- "collected_at_utc": "2027-01-02T07:12:45.155512+00:00",
+ "generated_at_utc": "2027-01-02T07:23:09.636575+00:00",
+ "collected_at_utc": "2027-01-02T07:23:09.636575+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1038,
-  "china": 991,
+  "china": 992,
   "taiwan": 298,
-  "korea": 673
+  "korea": 672
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T01:09:28+00:00"
+   "newest": "2027-01-01T15:05:15+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T07:09:00+00:00"
+   "newest": "2027-01-02T07:19:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T00:29:07+00:00"
+   "newest": "2027-01-02T03:29:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1769
+  "ked_global": 1770
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "China vows countermeasures over US car ban as Chinese exports surge",
+   "url": "https://www.tradingview.com/news/moodys:b054c89110c0e:0-china-vows-countermeasures-over-us-car-ban-as-chinese-exports-surge/",
+   "published_utc": "2027-01-02T07:19:10+00:00",
+   "title_original": "China vows countermeasures over US car ban as Chinese exports surge",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a07f40e4c6e1fee8"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -10691,24 +10708,6 @@
    "id": "1e14f34a218c0aa2"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEpGNzkzV0djZnVRU0JNb1ZQaDF4R1MwSjR2cUpOWVcyOFJ3YWJuT0JJZlNhWnhrbkVBV29nUlRaVlZ0STI0VFg1Z2ZmMGJUeDJTRlNHRG9JdEctWTMyMnJSNWlGLW5jSDYycjFFTkNkTEFsTnNRZXlvYVo5SUQ2N0RJZms?oc=5",
-   "published_utc": "2026-12-27T11:57:06+00:00",
-   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c5758a000e3b6b2e"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "[Breaking news] Miyazaki prefecture gubernatorial election exit poll results",
@@ -11894,6 +11893,24 @@
    "live_wire": true,
    "manual": false,
    "id": "b44d703489a598bc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1J4Rm5BNFpfaXZNSVhCaklJV0t5bElnby1yTUhsMk5VaGkzWk5BMXFwd0tRbXFUWmRrSWJBNWlwV3dROWR3eEhDQmI3UXRWTGMzc3VkQVo4dXRnYkJzV3dnOV84SFFyZjYxM2FnSTljSExQQXFqSWlIYk10d3g5TUtDbElUa05TcmdsOA?oc=5",
+   "published_utc": "2026-12-26T12:30:08+00:00",
+   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da507aa1ca537660"
   },
   {
    "source_id": "toyo_keizai",
@@ -52082,23 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6ea0534204f4eabf"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister",
-   "url": "https://www.koreaherald.com/article/10965311",
-   "published_utc": "2026-12-10T02:15:34+00:00",
-   "title_original": "S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce7b4e4e2b8d0bac"
   },
   {
    "source_id": "manual_ia",
