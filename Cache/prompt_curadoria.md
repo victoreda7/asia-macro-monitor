@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T02:52:46.785642+00:00
+Última coleta: 2027-01-02T03:02:46.856407+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1038
+  🇯🇵 Japão          1039
   🇨🇳 China          986
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  679
+  🇰🇷 Coreia do Sul  678
 
 ## O que já está no feed (não repita)
 
   - [korea] SK hynix CEO warns against complacency as AI memory race heats up
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [japan] [January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on "government bond
+  - [japan] Metaplanet Shareholders Approve Capital Reduction to 1 Yen, Moving 55.6 Billion Yen to Surplus
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
   - [japan] Search results for "Bank of Japan 3 times for the first time in 37 years"
   - [japan] Sony, Hitachi, others join to nurture Japanese chip design engineers
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BREAKING NEWS: Japan PM renews pledge to fight inflation in 2027 with consumption tax cut
   - [china] India is happy to manufacture for the West – but it won’t cut China out
   - [china] China Sets Framework for Retaliation Against Financial Sanctions
-  - [japan] Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T02:52:47+00:00",
+      "published_utc": "2027-01-02T03:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

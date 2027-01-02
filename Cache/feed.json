@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T02:52:46.785642+00:00",
- "collected_at_utc": "2027-01-02T02:52:46.785642+00:00",
+ "generated_at_utc": "2027-01-02T03:02:46.856407+00:00",
+ "collected_at_utc": "2027-01-02T03:02:46.856407+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1038,
+  "japan": 1039,
   "china": 986,
   "taiwan": 297,
-  "korea": 679
+  "korea": 678
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T22:45:17+00:00"
+   "newest": "2027-01-02T01:14:45+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T06:47:00+00:00"
+   "newest": "2027-01-02T01:14:45+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T02:26:00+00:00"
+   "newest": "2027-01-02T03:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T00:29:07+00:00"
+   "newest": "2027-01-01T21:27:57+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1742
+  "ked_global": 1743
  },
  "items": [
   {
@@ -398,6 +398,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fcc7222d0ac08e8e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Metaplanet Shareholders Approve Capital Reduction to 1 Yen, Moving 55.6 Billion Yen to Surplus",
+   "url": "https://www.tradingview.com/news/binance_news:901c8533b094b:0-metaplanet-shareholders-approve-capital-reduction-to-1-yen-moving-55-6-billion-yen-to-surplus/",
+   "published_utc": "2027-01-01T19:34:58+00:00",
+   "title_original": "Metaplanet Shareholders Approve Capital Reduction to 1 Yen, Moving 55.6 Billion Yen to Surplus",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8a599c80a4740bb0"
   },
   {
    "source_id": "gn_kr_ked",
@@ -52081,24 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7446d90ed0819a4d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "Queen 이코노미퀸",
-   "title_en": "US Federal Reserve raises interest rates to 4%... The Bank of Korea's monetary policy calculations have become more complex.",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGdIN2NjOVgtT0QxMXdwMkJlWGdvQXNOd0ViUHctdlhWXzN4MUE2WWVPYlREUmZqWTdKbU1jU0MyOXlqems3QVJqSVBBTjJndkNFYnMyRlQ1X3dUeVZ5YUVKSWlfVXo2eHZYdUZQZFFnU0QxTmRNTWpiRmJOU0ZxYXFfTHJYQ29RY1RkZzZrTnM?oc=5",
-   "published_utc": "2026-12-10T01:27:26+00:00",
-   "title_original": "美연준, 금리 4%대로 인상…한은 통화정책 셈법 더 복잡해졌다",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9ef0709582fccbef"
   },
   {
    "source_id": "manual_ia",
