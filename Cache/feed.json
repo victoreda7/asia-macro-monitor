@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2027-01-02T09:32:46.414394+00:00",
- "collected_at_utc": "2027-01-02T09:32:46.414394+00:00",
+ "generated_at_utc": "2027-01-02T09:43:09.903611+00:00",
+ "collected_at_utc": "2027-01-02T09:43:09.903611+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 298,
   "korea": 672
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -73,9 +89,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 47,
+   "count": 48,
    "error": "",
-   "newest": "2027-01-02T16:03:27+08:00"
+   "newest": "2027-01-02T17:13:30+08:00"
   },
   {
    "source_id": "investing_live",
@@ -91,7 +107,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2027-01-02T01:18:42+00:00"
+   "newest": "2027-01-02T09:18:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -174,22 +190,6 @@
    "newest": "2027-01-01T09:05:41+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 28,
-   "error": "",
-   "newest": "2027-01-02T13:35:31+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 39,
-   "error": "",
-   "newest": "2027-01-02T18:05:05+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T09:31:43+00:00"
+   "newest": "2027-01-02T09:39:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1783
+  "ked_global": 1784,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -16641,24 +16643,6 @@
    "id": "5c2b40a69bf21410"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
-   "published_utc": "2026-12-24T09:16:00+00:00",
-   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a66f8f7212a6abf"
-  },
-  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China urges US not to implement chip bill, confirms 6-month trade truce extension",
@@ -16955,6 +16939,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c29ffd91d142f9b3"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
+   "published_utc": "2026-12-24T08:00:00+00:00",
+   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a66f8f7212a6abf"
   },
   {
    "source_id": "gn_tw_digitimes",
