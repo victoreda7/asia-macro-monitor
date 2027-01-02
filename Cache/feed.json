@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T05:22:46.064147+00:00",
- "collected_at_utc": "2027-01-02T05:22:46.064147+00:00",
+ "generated_at_utc": "2027-01-02T05:33:02.305269+00:00",
+ "collected_at_utc": "2027-01-02T05:33:02.305269+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1040,
-  "china": 985,
+  "china": 986,
   "taiwan": 298,
-  "korea": 677
+  "korea": 676
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T13:44:10+00:00"
+   "newest": "2027-01-01T10:05:40+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T04:42:17+00:00"
+   "newest": "2027-01-02T05:27:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1758
+  "ked_global": 1759
  },
  "items": [
   {
@@ -6655,6 +6655,23 @@
    "live_wire": false,
    "manual": false,
    "id": "cce0d91626edef28"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "央行：12月29日开展了1030亿元隔夜逆回购操作",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hOXdXVjZRQVZEcnk3dHd0U0dCY1ZmdmxNa0FUbVdLZXBlb25iaF9OT0J6S1lLc0I3akc2TjRKZjZNajJrR2dHbzRiUDdxQ1NIYVRKU0ZxX1FjVHVsU3ZQRA?oc=5",
+   "published_utc": "2026-12-29T01:26:41+00:00",
+   "title_original": "央行：12月29日开展了1030亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "652439db26405427"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52078,23 +52095,6 @@
    "live_wire": false,
    "manual": false,
    "id": "eb1426fc71c0518f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "허프포스트코리아",
-   "title_en": "KOSPI rebounds despite US interest rate hike: Unlike the smiling stock market, the Bank of Korea has become deeply troubled.",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mRHR3TndJdVNHRlZtQmRxWkdEYXBKSEJ6ZlBJNlNWTzZPdWxJTGZ0OFFSMlhEeHlZalpjR1R1bmc5U1hXZzdBS0hmc0RtXzQ0WDE5blJ5NA?oc=5",
-   "published_utc": "2026-12-10T01:42:47+00:00",
-   "title_original": "미국 금리 인상에도 코스피는 반등 : 웃는 증시와 달리 한국은행은 고민 깊어졌다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e05c87aca3da1ee1"
   },
   {
    "source_id": "manual_ia",
