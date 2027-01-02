@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T12:03:04.750123+00:00",
- "collected_at_utc": "2027-01-02T12:03:04.750123+00:00",
+ "generated_at_utc": "2027-01-02T12:12:45.670495+00:00",
+ "collected_at_utc": "2027-01-02T12:12:45.670495+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1037,
-  "china": 995,
+  "japan": 1038,
+  "china": 994,
   "taiwan": 297,
   "korea": 671
  },
- "elapsed_s": 50.0,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 48,
+   "count": 51,
    "error": "",
-   "newest": "2027-01-02T17:13:30+08:00"
+   "newest": "2027-01-02T19:28:39+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T11:57:52+00:00"
+   "newest": "2027-01-02T12:03:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T06:17:02+00:00"
+   "newest": "2027-01-02T08:00:11+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T06:30:29+00:00"
+   "newest": "2027-01-02T09:32:44+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1799
+  "ked_global": 1800
  },
  "items": [
   {
@@ -485,23 +485,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a9abc4280a09280c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US restricts China's access to AI chips following Nvidia scandal",
-   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N488019:0-us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal/",
-   "published_utc": "2027-01-02T05:32:33+00:00",
-   "title_original": "US restricts China's access to AI chips following Nvidia scandal",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bb338ce92cd390ec"
   },
   {
    "source_id": "focus_taiwan",
@@ -5347,7 +5330,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "대한경제",
    "title_en": "[Looking back at the base interest rate in 2026] ① From 2.50% to 3.25%... Interest rate direction reversed in half a year",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GSUNWc01Geko5QS1ZSTFuLUZITjVJVHEzY1pWd0tBbXlVSHdKa0xEOGhVU0t3LWxUYVhXS0huTUNTdVhZcExqZ2JVY0JlcmVza0xISDBXdzl6QXJEMUhKendnWGRCQUpMTFZPMHBTdUtSaTA3X0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40cHYwTFpQbm5maTlKUkRnZTFMNlNQX0pzYmFhNEFveV83UlR2NDZjRFJvekREV2M2MWJNMDdmOFFyUER5eF9qVVZQMVpiNGJYRGsta2xIWW12UE1ELTI0RGZIS09jbENIbjVnTG1YYjYzUDQ?oc=5",
    "published_utc": "2026-12-29T21:20:25+00:00",
    "title_original": "[기준금리로 돌아본 2026년]①2.50%에서 3.25%까지…반년 만에 뒤집힌 금리 방향",
    "region": "korea",
@@ -5358,7 +5341,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d18ac158e3de1228"
+   "id": "1861e694882c93fa"
   },
   {
    "source_id": "tradingview_live",
@@ -16780,24 +16763,6 @@
    "id": "5c2b40a69bf21410"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
-   "published_utc": "2026-12-24T09:16:00+00:00",
-   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a66f8f7212a6abf"
-  },
-  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China urges US not to implement chip bill, confirms 6-month trade truce extension",
@@ -17094,6 +17059,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c29ffd91d142f9b3"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
+   "published_utc": "2026-12-24T08:00:00+00:00",
+   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a66f8f7212a6abf"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52102,6 +52085,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b83614080e4a5f8e"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 5-Year JGBs on December 10, 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261210.htm",
+   "published_utc": "2026-12-10T03:35:00+00:00",
+   "title_original": "Auction Result of 5-Year JGBs on December 10, 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ab60db58b1e35ea"
   },
   {
    "source_id": "manual_ia",
