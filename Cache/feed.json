@@ -1,24 +1,216 @@
 {
- "generated_at_utc": "2027-01-02T09:02:45.948578+00:00",
- "collected_at_utc": "2027-01-02T09:02:45.948578+00:00",
+ "generated_at_utc": "2027-01-02T09:16:40.157778+00:00",
+ "collected_at_utc": "2027-01-02T09:16:40.157778+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 16,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1037,
+  "japan": 1038,
   "china": 992,
   "taiwan": 298,
-  "korea": 673
+  "korea": 672
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 254.3,
  "sources": [
+  {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "name": "DIGITIMES",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "name": "Focus Taiwan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "name": "Investing Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "name": "NHK World EN",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "name": "PBoC 中文",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "name": "Reuters China",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "name": "Reuters Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_reuters",
+   "name": "Reuters Taiwan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "name": "SCMP Economy",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "name": "Yonhap",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -30,44 +222,12 @@
    "newest": "2026-12-30T11:00:00+09:00"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T13:44:10+00:00"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T02:30:00+00:00"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "name": "DIGITIMES",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T08:41:05+00:00"
-  },
-  {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
    "count": 218,
    "error": "",
    "newest": "2027-01-02T05:00:39+00:00"
-  },
-  {
-   "source_id": "gn_tw_focus",
-   "name": "Focus Taiwan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T05:29:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +243,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T08:36:22+00:00"
+   "newest": "2027-01-02T09:01:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -102,36 +262,12 @@
    "newest": "2026-12-31T22:57:37+00:00"
   },
   {
-   "source_id": "gn_jp_investing",
-   "name": "Investing Japan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-31T20:36:35+00:00"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T17:26:51+00:00"
-  },
-  {
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
    "count": 25,
    "error": "",
    "newest": "2027-01-01T00:00:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T07:00:01+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -142,36 +278,12 @@
    "newest": "2027-01-02T08:01:10+00:00"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T00:33:00+00:00"
-  },
-  {
    "source_id": "mof_jp",
    "name": "MOF Japan",
    "ok": true,
    "count": 60,
    "error": "",
    "newest": "2026-12-30T19:00:00+09:00"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T01:30:00+00:00"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "name": "NHK World EN",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T09:05:41+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -185,9 +297,9 @@
    "source_id": "nhk_economy",
    "name": "NHK 経済",
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": "",
-   "newest": "2027-01-02T16:02:14+09:00"
+   "newest": "2027-01-02T18:05:05+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -198,46 +310,6 @@
    "newest": ""
   },
   {
-   "source_id": "gn_cn_pboc",
-   "name": "PBoC 中文",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-31T09:08:00+00:00"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "name": "Reuters China",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T05:49:06+00:00"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "name": "Reuters Japan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T06:45:06+00:00"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T01:14:45+00:00"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "name": "Reuters Taiwan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T08:40:32+00:00"
-  },
-  {
    "source_id": "scmp_business",
    "name": "SCMP Business",
    "ok": true,
@@ -246,52 +318,12 @@
    "newest": "2027-01-02T06:45:36+00:00"
   },
   {
-   "source_id": "gn_cn_scmp",
-   "name": "SCMP Economy",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T06:17:02+00:00"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T16:00:00+00:00"
-  },
-  {
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T08:46:13+00:00"
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T06:30:29+00:00"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T04:11:00+00:00"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T05:00:52+00:00"
+   "newest": "2027-01-02T09:13:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,23 +331,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2027-01-02T07:05:37+00:00"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "name": "Yonhap",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-01T05:39:21+00:00"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T07:18:00+00:00"
+   "newest": "2027-01-02T09:03:10+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -324,28 +340,54 @@
    "count": 20,
    "error": "",
    "newest": "2027-01-02T12:00:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T07:52:25+00:00"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2027-01-02T02:38:17+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1780
+  "gn_asia_bloomberg": 1,
+  "gn_cn_caixin": 1,
+  "gn_tw_digitimes": 1,
+  "gn_tw_focus": 1,
+  "gn_jp_investing": 1,
+  "ked_global": 1781,
+  "gn_kr_ked": 1,
+  "gn_kr_herald": 1,
+  "gn_jp_kyodo": 1,
+  "gn_cn_nbs": 1,
+  "gn_jp_nhkworld": 1,
+  "gn_cn_pboc": 1,
+  "gn_cn_reuters": 1,
+  "gn_jp_reuters": 1,
+  "gn_kr_reuters": 1,
+  "gn_tw_reuters": 1,
+  "gn_cn_scmp": 1,
+  "gn_tw_taipeitimes": 1,
+  "gn_tw_udn": 1,
+  "gn_cn_xinhua": 1,
+  "gn_jp_yahoo": 1,
+  "gn_kr_yonhap": 1,
+  "gn_tw_cna": 1,
+  "gn_kr_mk": 1,
+  "gn_kr_bok": 1
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "[Iran situation] What is the impact on the Japanese economy? Accelerated depreciation of the yen will further increase prices",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00478",
+   "published_utc": "2027-01-02T09:05:05+00:00",
+   "title_original": "【イラン情勢】日本経済への影響は？円安加速でさらに物価高も",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b67f395033f27b39"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "bne Intellinews",
@@ -52083,24 +52125,6 @@
    "live_wire": false,
    "manual": false,
    "id": "98fe1816c15c8de1"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "스페셜경제",
-   "title_en": "Bank of Korea strengthens vigilance in domestic financial and foreign exchange markets due to additional U.S. tightening",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVllKbm5yVlBDWmRxeHhVbUpZLVIzd3Z2bFV0bTlkc3E4VnBYM09kYnd4SWZBNWJNWWZZRVd2MmdWLW1qU1Q1X281aVVyUkp2LTVJVTB4cnprTUl6dERtbmdQc2x1aklIRmVfdg?oc=5",
-   "published_utc": "2026-12-10T02:52:16+00:00",
-   "title_original": "한은, 미국 추가 긴축에 국내 금융·외환시장 경계 강화",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4717606547f4f88d"
   },
   {
    "source_id": "manual_ia",

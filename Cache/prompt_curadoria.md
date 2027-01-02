@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T09:02:45.948578+00:00
+Última coleta: 2027-01-02T09:16:40.157778+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1037
+  🇯🇵 Japão          1038
   🇨🇳 China          992
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  673
+  🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Iran situation] What is the impact on the Japanese economy? Accelerated depreciation of the yen will further 
   - [china] China vows countermeasures over US car ban as Chinese exports surge
   - [taiwan] ‘The TSMC of Korean real estate’: How Taewon CI&D turns buyer doubt into sellouts
   - [china] EUA restringem o acesso da China a chips de IA após escândalo envolvendo a Nvidia
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
   - [korea] South Korea Exports Rise for 19th Month as Chip Boom Endures
   - [korea] South Korea exports post best year in more than half a century on AI boom
-  - [korea] South Korea's Exports Hit Record $1.193 Trillion in 2026 on Chip Boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T09:02:46+00:00",
+      "published_utc": "2027-01-02T09:16:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
