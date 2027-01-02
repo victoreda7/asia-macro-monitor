@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T08:32:45.744631+00:00",
- "collected_at_utc": "2027-01-02T08:32:45.744631+00:00",
+ "generated_at_utc": "2027-01-02T08:42:45.832636+00:00",
+ "collected_at_utc": "2027-01-02T08:42:45.832636+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 298,
   "korea": 673
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2027-01-02T07:54:19+00:00"
+   "newest": "2027-01-02T08:24:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T09:05:41+00:00"
+   "newest": "2027-01-02T08:20:50+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T08:31:22+00:00"
+   "newest": "2027-01-02T08:38:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1777
+  "ked_global": 1778
  },
  "items": [
   {
@@ -1368,6 +1368,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a6e9075a0f7bf7b8"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Minister predicts 6-7 percent GDP growth",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdzFGMzF4VEQyZXNjTjFZdGxNUXlhUW9XeXplNFBiM1pSTGdEWTJiUXBUQ1ZjWlBiNWxxWkszSS1LQjZtZm9uTmg1SllTbHNlcGx0dmFqbTRMWmdzOWxZU0xmcV91NEpZbVhxVzZxcEg3T0kwSnc?oc=5",
+   "published_utc": "2026-12-31T16:00:00+00:00",
+   "title_original": "Minister predicts 6-7 percent GDP growth",
+   "region": "taiwan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff02b47273dbbec8"
   },
   {
    "source_id": "nhk_politics",
@@ -10778,6 +10795,24 @@
    "id": "1e14f34a218c0aa2"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEpGNzkzV0djZnVRU0JNb1ZQaDF4R1MwSjR2cUpOWVcyOFJ3YWJuT0JJZlNhWnhrbkVBV29nUlRaVlZ0STI0VFg1Z2ZmMGJUeDJTRlNHRG9JdEctWTMyMnJSNWlGLW5jSDYycjFFTkNkTEFsTnNRZXlvYVo5SUQ2N0RJZms?oc=5",
+   "published_utc": "2026-12-27T11:57:06+00:00",
+   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5758a000e3b6b2e"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "[Breaking news] Miyazaki prefecture gubernatorial election exit poll results",
@@ -11963,24 +11998,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b44d703489a598bc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1J4Rm5BNFpfaXZNSVhCaklJV0t5bElnby1yTUhsMk5VaGkzWk5BMXFwd0tRbXFUWmRrSWJBNWlwV3dROWR3eEhDQmI3UXRWTGMzc3VkQVo4dXRnYkJzV3dnOV84SFFyZjYxM2FnSTljSExQQXFqSWlIYk10d3g5TUtDbElUa05TcmdsOA?oc=5",
-   "published_utc": "2026-12-26T12:30:08+00:00",
-   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "da507aa1ca537660"
   },
   {
    "source_id": "toyo_keizai",
@@ -52084,23 +52101,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4717606547f4f88d"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Broadcom to prepay suppliers for wafers and memory through 2028",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzJRclJZbkZKUVpXRmxOWG0zUEVndFJnZGw4aVRZLTBsZ25UYmt4ZURfQTduWjM3VUk2SG1GTHZQWlBvTHFlNTBBeDBfUUp3dmdjT2JJTkx2MHRWRGllNENOYV9KMlIzRVdVQnZVWndmTF90NUU1STZtOVVka1JMLTRfdl82OXRtdFE?oc=5",
-   "published_utc": "2026-12-10T02:49:26+00:00",
-   "title_original": "Broadcom to prepay suppliers for wafers and memory through 2028",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c665010436baa539"
   },
   {
    "source_id": "manual_ia",
