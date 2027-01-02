@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T11:02:46.847113+00:00",
- "collected_at_utc": "2027-01-02T11:02:46.847113+00:00",
+ "generated_at_utc": "2027-01-02T11:13:09.628318+00:00",
+ "collected_at_utc": "2027-01-02T11:13:09.628318+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -18,7 +18,7 @@
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T10:54:24+00:00"
+   "newest": "2027-01-02T11:06:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T08:40:32+00:00"
+   "newest": "2027-01-02T10:38:51+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T11:01:16+00:00"
+   "newest": "2027-01-02T11:02:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1792
+  "ked_global": 1793
  },
  "items": [
   {
@@ -904,7 +904,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSW5zakJyM1R2TkktY2RyeElYdUFzekJfUFktR0M1S1FpdHo5Z2oxNENWNm5qLU1BS2VMZGZ3VGVqankwZmRIXzFBSU5EWFB4U3lhVUlNVXoxVzV2dzZhaW5HNDlma0hmX29tQ3BRTEtMUDdfY2hEdXU4WllIX09EYVJFQmo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MelBQTDlfTXRIb1c4Z1hxTGNyc2xDR1N2TVhGWThYNmZuQjkxMmd6M1ZtQk5kV2JSSjN0eE9WWl9kZmpBaDE3ZUo4aUpsdEU1T2dWa3dTTG52Zw?oc=5",
    "published_utc": "2027-01-01T05:39:21+00:00",
    "title_original": "(3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
    "region": "korea",
@@ -916,7 +916,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f7ffb0235900784a"
+   "id": "54de5979b4542035"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -1092,6 +1092,24 @@
    "live_wire": true,
    "manual": false,
    "id": "ee1153929209f263"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(LEAD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUVFFoLURDQldsZTU2cm5UYVZVQWdqMFRqSkFWWkVQeUtJdVVsX3ZheXcxQ0hkZmd0MmpZZDAzbkpsYlFVOG9iNnk0S1dZak5SOXlZdHd3dWxDZw?oc=5",
+   "published_utc": "2027-01-01T00:47:58+00:00",
+   "title_original": "(LEAD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "472853d3fdf756ab"
   },
   {
    "source_id": "tradingview_live",
@@ -52084,23 +52102,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ab60db58b1e35ea"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "딜사이트",
-   "title_en": "They say the base interest rates in the U.S. and Korea will rise further... Bond market weighs on falling interest rates",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01bjVQMGdNdmFmUU4xOHZTckJsMFktajU3MC0wV0RkV0hIcm9UR0dVM1c4N1VzelJxUDF2b3dUOEw1VFRJck9JcktTVng2bjQ?oc=5",
-   "published_utc": "2026-12-10T03:30:46+00:00",
-   "title_original": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d4f7b53dcb60ec9c"
   },
   {
    "source_id": "manual_ia",
