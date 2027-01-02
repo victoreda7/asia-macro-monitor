@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T08:03:54.327648+00:00",
- "collected_at_utc": "2027-01-02T08:03:54.327648+00:00",
+ "generated_at_utc": "2027-01-02T08:13:11.145821+00:00",
+ "collected_at_utc": "2027-01-02T08:13:11.145821+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1038,
+  "japan": 1037,
   "china": 992,
   "taiwan": 298,
-  "korea": 672
+  "korea": 673
  },
- "elapsed_s": 102.5,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T07:54:37+00:00"
+   "newest": "2027-01-02T08:00:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T15:05:15+00:00"
+   "newest": "2027-01-02T01:01:06+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T08:00:52+00:00"
+   "newest": "2027-01-02T08:10:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T00:29:07+00:00"
+   "newest": "2027-01-02T06:30:29+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1774
+  "ked_global": 1775
  },
  "items": [
   {
@@ -2238,7 +2238,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Extends Tariff Relief on Canada Under Deal With Carney",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFYnQzaTlCR1FjSGtlNUF3VnJCVm41Nk9MZWJzaVhDUVV1cnFoeld6cFBMVjl1ZnkwTXBtQ0xRN1ZMM1JRRDU0SXlROWxHNXFXVC1BaFJQa0owWlNKVnBZY2VhSzllVFczOGtCMS1IUVBRQ0J3dUZJZ2VreENLVnBMWHZ1bHdndl9uV05Xb2k0cTRpeS0zb3E5bFdzVkhHSDl4OGxKOA?oc=5",
    "published_utc": "2026-12-31T04:52:00+00:00",
@@ -6728,6 +6728,23 @@
    "live_wire": false,
    "manual": false,
    "id": "71e3ecf7ae4fa690"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemV1Szd5cXlRRXJTdC1sdDZiQ0psbUwxN2RFb0hVR2N1OG5nalBQWVAyYW5oUExrcU1pX1c0UE1ET3ppaGVfa0IwUDJZWUhRcWVFUUZtSFZvLUpyN3RkN0M1WDUyaWk4aldTS0ZMMnJGQ2xERVJVamNjU3FsaldjSEtpQTlidw?oc=5",
+   "published_utc": "2026-12-29T02:58:52+00:00",
+   "title_original": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ed18cd5662a669d7"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52083,23 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f4a8d841f0663741"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-   "url": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f",
-   "published_utc": "2026-12-10T02:28:17+00:00",
-   "title_original": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "22e57186353ba565"
   },
   {
    "source_id": "manual_ia",
