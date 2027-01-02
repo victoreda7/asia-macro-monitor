@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T08:22:46.168615+00:00",
- "collected_at_utc": "2027-01-02T08:22:46.168615+00:00",
+ "generated_at_utc": "2027-01-02T08:32:45.744631+00:00",
+ "collected_at_utc": "2027-01-02T08:32:45.744631+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 298,
   "korea": 673
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2027-01-02T08:18:00+00:00"
+   "newest": "2027-01-02T07:54:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T08:10:00+00:00"
+   "newest": "2027-01-02T08:31:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1776
+  "ked_global": 1777
  },
  "items": [
   {
@@ -438,7 +438,7 @@
    "source_name": "NHK 経済",
    "title_en": "Sales begin for the first time at department stores, increasing number of food lucky bags as prices continue to rise",
    "url": "https://news.web.nhk/newsweb/na/nd-20270102de00356",
-   "published_utc": "2027-01-02T04:18:32+00:00",
+   "published_utc": "2027-01-02T04:18:00+00:00",
    "title_original": "デパートで初売り始まる 食品の福袋を増やす 物価高続くなか",
    "region": "japan",
    "topics": [
@@ -4115,6 +4115,24 @@
    "live_wire": true,
    "manual": false,
    "id": "28c8950e2d71fad3"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China Extends Loan Subsidies to 2027, Adds 10 Billion Yuan in Guarantees",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbl9CUUNSY1owMTJhd1BYLWtZekZBSllHUXZ2ZTNOY2lySWpwXzBQZUtBczNBR3dYcUxUQVJ5emluWnotRFlYeWVTNm5qQVVCYV9mUHFvZVRhNmlvNkV2WUpnVGhHa1pIaEktY2J4LU1uU0pZaktYOEp6bG1sNEFBNzlrYnQ5d0ZYX0RMTldVWnVNb2RsZk9ZaHhoWFduOFFmaWxPbWFoS051Q1gzUjZFVklYZlJqMEdCbUJNbHdLeGhSV0VT?oc=5",
+   "published_utc": "2026-12-30T08:41:00+00:00",
+   "title_original": "China Extends Loan Subsidies to 2027, Adds 10 Billion Yuan in Guarantees",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "10328555e99bc506"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52083,23 +52101,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c665010436baa539"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
-   "published_utc": "2026-12-10T02:43:00+00:00",
-   "title_original": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4a8d841f0663741"
   },
   {
    "source_id": "manual_ia",
