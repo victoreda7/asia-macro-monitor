@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T01:32:46.021442+00:00
+Última coleta: 2027-01-02T01:42:47.377767+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1038
-  🇨🇳 China          988
+  🇨🇳 China          987
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  677
+  🇰🇷 Coreia do Sul  678
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix CEO warns against complacency as AI memory race heats up
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [japan] [January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on "government bond
   - [korea] South Korea’s 2026 exports top $1 trillion, with global No. 4 in sight
@@ -36,6 +37,7 @@ Total: 3000 manchetes
   - [korea] Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments
   - [taiwan] TSMC contributes 48% of Taiex's 9,871-point gain in 2026
   - [korea] (3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
+  - [china] What’s the next step for Hong Kong as it grows into an offshore yuan hub?
   - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
   - [japan] Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] India is happy to manufacture for the West – but it won’t cut China out
   - [china] China Sets Framework for Retaliation Against Financial Sanctions
   - [japan] Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency
-  - [korea] [Forecast of the 5 largest financial presidents] ② “Interest rates are likely to rise 1-2 more times… Exchange
-  - [japan] Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T01:32:46+00:00",
+      "published_utc": "2027-01-02T01:42:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
