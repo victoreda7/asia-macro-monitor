@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T11:52:45.884812+00:00",
- "collected_at_utc": "2027-01-02T11:52:45.884812+00:00",
+ "generated_at_utc": "2027-01-02T12:03:04.750123+00:00",
+ "collected_at_utc": "2027-01-02T12:03:04.750123+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 297,
   "korea": 671
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 50.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2027-01-02T11:09:38+00:00"
+   "newest": "2027-01-02T11:57:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T05:25:02+00:00"
+   "newest": "2026-12-31T21:28:45+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T09:05:41+00:00"
+   "newest": "2027-01-02T10:27:13+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T11:36:23+00:00"
+   "newest": "2027-01-02T12:00:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T02:38:17+00:00"
+   "newest": "2026-12-31T21:01:02+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1798
+  "ked_global": 1799
  },
  "items": [
   {
@@ -485,6 +485,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a9abc4280a09280c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US restricts China's access to AI chips following Nvidia scandal",
+   "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N488019:0-us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal/",
+   "published_utc": "2027-01-02T05:32:33+00:00",
+   "title_original": "US restricts China's access to AI chips following Nvidia scandal",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bb338ce92cd390ec"
   },
   {
    "source_id": "focus_taiwan",
@@ -16763,6 +16780,24 @@
    "id": "5c2b40a69bf21410"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
+   "published_utc": "2026-12-24T09:16:00+00:00",
+   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a66f8f7212a6abf"
+  },
+  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China urges US not to implement chip bill, confirms 6-month trade truce extension",
@@ -17059,24 +17094,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c29ffd91d142f9b3"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
-   "published_utc": "2026-12-24T08:00:00+00:00",
-   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a66f8f7212a6abf"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52085,24 +52102,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b83614080e4a5f8e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "币界网",
-   "title_en": "China's central bank launches 244.5 billion yuan reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5YU1kZkttU0Q4NFRSeWZfSzQ3UWxrVEJENUdhSU1xRkV6RUhuMXhKYWJrdnZNeFBLZ2tIODlhM2pEWFJmdkxSbW56bEtxUXJa?oc=5",
-   "published_utc": "2026-12-10T03:56:24+00:00",
-   "title_original": "中国央行开展2445亿元逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f297e66606274b67"
   },
   {
    "source_id": "manual_ia",

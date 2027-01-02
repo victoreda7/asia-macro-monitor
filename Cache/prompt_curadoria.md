@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T11:52:45.884812+00:00
+Última coleta: 2027-01-02T12:03:04.750123+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1037
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [china] China vows countermeasures over US car ban as Chinese exports surge
   - [taiwan] ‘The TSMC of Korean real estate’: How Taewon CI&D turns buyer doubt into sellouts
   - [china] EUA restringem o acesso da China a chips de IA após escândalo envolvendo a Nvidia
+  - [china] US restricts China's access to AI chips following Nvidia scandal
   - [taiwan] Manufacturing sector in fast-growth mode still, but challenges loom: TIER
   - [japan] Japan Adjusted Trade Balance
   - [japan] Komei representative Okamoto regarding consumption tax reduction “immediately take measures to prepare for the
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC's U.S. investment shows Taiwan is distinct from China: Lai
   - [korea] AI drives South Korea's exports to exceed US$1 trillion for the first time in 2026, estimated to rank fourth i
   - [japan] Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy
-  - [korea] Korea's monthly exports hit $141.3b in December on record chip sales
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T11:52:46+00:00",
+      "published_utc": "2027-01-02T12:03:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
