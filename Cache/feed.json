@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T03:38:36.313746+00:00",
- "collected_at_utc": "2027-01-02T03:38:36.313746+00:00",
+ "generated_at_utc": "2027-01-02T03:43:01.690472+00:00",
+ "collected_at_utc": "2027-01-02T03:43:01.690472+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1039,
+  "japan": 1038,
   "china": 986,
   "taiwan": 297,
-  "korea": 678
+  "korea": 679
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T03:30:27+00:00"
+   "newest": "2027-01-02T03:18:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T03:00:28+00:00"
+   "newest": "2027-01-02T03:33:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1747
+  "ked_global": 1748
  },
  "items": [
   {
@@ -4922,6 +4922,23 @@
    "live_wire": false,
    "manual": false,
    "id": "900f331de661dc76"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "대한경제",
+   "title_en": "[Looking back at the base interest rate in 2026] ① From 2.50% to 3.25%... Interest rate direction reversed in half a year",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40cHYwTFpQbm5maTlKUkRnZTFMNlNQX0pzYmFhNEFveV83UlR2NDZjRFJvekREV2M2MWJNMDdmOFFyUER5eF9qVVZQMVpiNGJYRGsta2xIWW12UE1ELTI0RGZIS09jbENIbjVnTG1YYjYzUDQ?oc=5",
+   "published_utc": "2026-12-29T21:20:25+00:00",
+   "title_original": "[기준금리로 돌아본 2026년]①2.50%에서 3.25%까지…반년 만에 뒤집힌 금리 방향",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1861e694882c93fa"
   },
   {
    "source_id": "tradingview_live",
@@ -52081,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1b072a83e8074e4a"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Announcement of 20-year JGBs to Be Issued in December 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/announcement/auct20261210e.htm",
-   "published_utc": "2026-12-10T01:30:00+00:00",
-   "title_original": "Announcement of 20-year JGBs to Be Issued in December 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7446d90ed0819a4d"
   },
   {
    "source_id": "manual_ia",
