@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T10:22:48.452093+00:00",
- "collected_at_utc": "2027-01-02T10:22:48.452093+00:00",
+ "generated_at_utc": "2027-01-02T10:32:46.266033+00:00",
+ "collected_at_utc": "2027-01-02T10:32:46.266033+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1036,
+  "japan": 1037,
   "china": 993,
   "taiwan": 299,
-  "korea": 672
+  "korea": 671
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2027-01-02T10:16:13+00:00"
+   "newest": "2027-01-02T09:18:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2027-01-01T00:00:00+09:00"
+   "newest": "2027-01-02T16:58:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T10:20:00+00:00"
+   "newest": "2027-01-02T10:29:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1788
+  "ked_global": 1789
  },
  "items": [
   {
@@ -397,6 +397,23 @@
    "live_wire": false,
    "manual": false,
    "id": "be7336dc7d6b7e80"
+  },
+  {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi held a press conference regarding the situation in Iran.",
+   "url": "https://www.kantei.go.jp/jp/105/statement/2027/0102kaiken.html",
+   "published_utc": "2027-01-02T07:58:00+00:00",
+   "title_original": "高市総理はイラン情勢についての会見を行いました",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f265dfc97d7f0ead"
   },
   {
    "source_id": "tradingview_live",
@@ -10865,6 +10882,24 @@
    "id": "1e14f34a218c0aa2"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEpGNzkzV0djZnVRU0JNb1ZQaDF4R1MwSjR2cUpOWVcyOFJ3YWJuT0JJZlNhWnhrbkVBV29nUlRaVlZ0STI0VFg1Z2ZmMGJUeDJTRlNHRG9JdEctWTMyMnJSNWlGLW5jSDYycjFFTkNkTEFsTnNRZXlvYVo5SUQ2N0RJZms?oc=5",
+   "published_utc": "2026-12-27T11:57:06+00:00",
+   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5758a000e3b6b2e"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "[Breaking news] Miyazaki prefecture gubernatorial election exit poll results",
@@ -12050,24 +12085,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b44d703489a598bc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The fourth quarter regular meeting of the central bank's monetary policy: Comprehensive use of policy interest rates and deposit reserve ratios to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1J4Rm5BNFpfaXZNSVhCaklJV0t5bElnby1yTUhsMk5VaGkzWk5BMXFwd0tRbXFUWmRrSWJBNWlwV3dROWR3eEhDQmI3UXRWTGMzc3VkQVo4dXRnYkJzV3dnOV84SFFyZjYxM2FnSTljSExQQXFqSWlIYk10d3g5TUtDbElUa05TcmdsOA?oc=5",
-   "published_utc": "2026-12-26T12:30:08+00:00",
-   "title_original": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "da507aa1ca537660"
   },
   {
    "source_id": "toyo_keizai",
@@ -16675,24 +16692,6 @@
    "id": "5c2b40a69bf21410"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
-   "published_utc": "2026-12-24T09:16:00+00:00",
-   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a66f8f7212a6abf"
-  },
-  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China urges US not to implement chip bill, confirms 6-month trade truce extension",
@@ -16989,6 +16988,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c29ffd91d142f9b3"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UGFRTHZRQXhCRWVGRUhfemRNX3o4M1Ywc095VHVDR1BTcDMxU0tYOElYUThOV2NleWlpM3FZS2pFQk5ETVNnLWlvWGNzaGVTSVdxUlZhdk42QQ?oc=5",
+   "published_utc": "2026-12-24T08:00:00+00:00",
+   "title_original": "Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a66f8f7212a6abf"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52084,23 +52101,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d4f7b53dcb60ec9c"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
-   "published_utc": "2026-12-10T03:28:00+00:00",
-   "title_original": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3341d80f1244c18c"
   },
   {
    "source_id": "manual_ia",
