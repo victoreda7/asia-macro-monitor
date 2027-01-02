@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T08:52:46.867627+00:00",
- "collected_at_utc": "2027-01-02T08:52:46.867627+00:00",
+ "generated_at_utc": "2027-01-02T09:02:45.948578+00:00",
+ "collected_at_utc": "2027-01-02T09:02:45.948578+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 298,
   "korea": 673
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2027-01-02T07:54:19+00:00"
+   "newest": "2027-01-02T08:36:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T01:01:06+00:00"
+   "newest": "2027-01-02T06:45:06+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-31T21:01:02+00:00"
+   "newest": "2027-01-02T02:38:17+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1779
+  "ked_global": 1780
  },
  "items": [
   {
@@ -34254,23 +34254,6 @@
    "id": "c4854bfa807d7de7"
   },
   {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China Urges Airline Passengers to Leave Power Banks at Home as Safety Rules Tighten",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUx1eFplMXJDWHQ5eFhpWmJFQjFycXd6LTllenFONmpGa0l0Wm1fbDhIRzlfLXpuUVdUQmFjVDJrSEtFNjdFNG9IYzB4eUZjbmZRRVZlNko4RDUzaWp1UFhnZUpzRDkyM1FBUnp1T2Zkb3c1VWFfVi1JaUl1WU9sQkdTa1IzNFlNeXNQTUlobUthSXJUaktGZFJqc0V0Nm9vX25RWXlHaDg1S1h5SmRSMU12VXBUbEJXUGx3OFROMHMwWEVXOUEtRGNoclZucFNtenFlTQ?oc=5",
-   "published_utc": "2026-12-17T15:07:00+00:00",
-   "title_original": "China Urges Airline Passengers to Leave Power Banks at Home as Safety Rules Tighten",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "12e032309075da1e"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "China announces policy to extend US-China trade war ``truce''",
@@ -35159,6 +35142,23 @@
    "live_wire": false,
    "manual": false,
    "id": "41456a56b55f7c3e"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China Urges Airline Passengers to Leave Power Banks at Home as Safety Rules Tighten",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUx1eFplMXJDWHQ5eFhpWmJFQjFycXd6LTllenFONmpGa0l0Wm1fbDhIRzlfLXpuUVdUQmFjVDJrSEtFNjdFNG9IYzB4eUZjbmZRRVZlNko4RDUzaWp1UFhnZUpzRDkyM1FBUnp1T2Zkb3c1VWFfVi1JaUl1WU9sQkdTa1IzNFlNeXNQTUlobUthSXJUaktGZFJqc0V0Nm9vX25RWXlHaDg1S1h5SmRSMU12VXBUbEJXUGx3OFROMHMwWEVXOUEtRGNoclZucFNtenFlTQ?oc=5",
+   "published_utc": "2026-12-17T08:00:00+00:00",
+   "title_original": "China Urges Airline Passengers to Leave Power Banks at Home as Safety Rules Tighten",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "12e032309075da1e"
   },
   {
    "source_id": "gn_cn_caixin",
