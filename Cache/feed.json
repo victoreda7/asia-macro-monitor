@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2027-01-02T04:12:46.640452+00:00",
- "collected_at_utc": "2027-01-02T04:12:46.640452+00:00",
+ "generated_at_utc": "2027-01-02T04:22:46.454268+00:00",
+ "collected_at_utc": "2027-01-02T04:22:46.454268+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1038,
-  "china": 986,
+  "japan": 1039,
+  "china": 985,
   "taiwan": 297,
   "korea": 679
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2027-01-02T03:09:47+00:00"
+   "newest": "2027-01-02T04:12:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -185,9 +185,9 @@
    "source_id": "nhk_economy",
    "name": "NHK 経済",
    "ok": true,
-   "count": 35,
+   "count": 36,
    "error": "",
-   "newest": "2027-01-02T12:35:39+09:00"
+   "newest": "2027-01-02T13:18:32+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T21:27:57+00:00"
+   "newest": "2027-01-02T00:29:07+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-02T04:00:30+00:00"
+   "newest": "2027-01-02T04:11:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1751
+  "ked_global": 1752
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Sales begin for the first time at department stores, increasing number of food lucky bags as prices continue to rise",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00356",
+   "published_utc": "2027-01-02T04:18:32+00:00",
+   "title_original": "デパートで初売り始まる 食品の福袋を増やす 物価高続くなか",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b6c274171d1fe775"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -52080,24 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ab26b69f4b1782ef"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "QQ News",
-   "title_en": "Central Bank: Launches 244.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAycGpvWWt2VGg2VWw5cWdvY3o3eHpqTjV4ZF9adWNiM1pWRTc3ZmdUT2hzd1NvejNCd3RoQS1vU2NxREdiUU9sVlNBSDI4WmdHYUFJUU1n?oc=5",
-   "published_utc": "2026-12-10T01:30:14+00:00",
-   "title_original": "央行：开展2445亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1b072a83e8074e4a"
   },
   {
    "source_id": "manual_ia",
