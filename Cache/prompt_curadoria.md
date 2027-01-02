@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2027-01-02T07:23:09.636575+00:00
+Última coleta: 2027-01-02T07:32:48.890248+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1038
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [taiwan] Manufacturing sector in fast-growth mode still, but challenges loom: TIER
   - [japan] Komei representative Okamoto regarding consumption tax reduction “immediately take measures to prepare for the
   - [japan] Sales begin for the first time at department stores, increasing number of food lucky bags as prices continue t
+  - [korea] Bank of Korea freezes base interest rate for 8 consecutive times... "Uncertainty still remains despite slowing
   - [korea] SK hynix CEO warns against complacency as AI memory race heats up
   - [china] US chip curbs on China set to become law, risking renewed trade tensions
   - [japan] [January bond schedule] Even if the Bank of Japan raises interest rates, the interest rate on "government bond
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [china] China calls on AI developers to ‘control extreme risks’
   - [china] Morningstar names its top China auto stock as 2027 EV subsidies extended
   - [korea] South Korea's Exports Hit $1.1931 Trillion, Likely Ranking Fourth Globally
+  - [korea] SK Hynix targets memory cheaper than DRAM, faster than NAND
   - [korea] South Korea's Exports Set for Growth in 2027, but Semiconductor Reliance Is a Challenge
   - [china] Chinese court declares Evergrande onshore unit bankrupt
   - [japan] Japan, After Pouring Billions Into Chip Plants, Turns to the Missing Link: Design Talent
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Exports Rise for 19th Month as Chip Boom Endures
   - [korea] South Korea exports post best year in more than half a century on AI boom
   - [korea] South Korea's Exports Hit Record $1.193 Trillion in 2026 on Chip Boom
-  - [korea] S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales
-  - [korea] South Korea trade surplus hits record high in Dec on strong exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2027-01-02T07:23:09+00:00",
+      "published_utc": "2027-01-02T07:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
