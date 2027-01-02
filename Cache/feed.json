@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T02:22:48.638919+00:00",
- "collected_at_utc": "2027-01-02T02:22:48.638919+00:00",
+ "generated_at_utc": "2027-01-02T02:33:05.628951+00:00",
+ "collected_at_utc": "2027-01-02T02:33:05.628951+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1038,
-  "china": 987,
+  "china": 986,
   "taiwan": 297,
-  "korea": 678
+  "korea": 679
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 52.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T23:10:12+00:00"
+   "newest": "2027-01-02T00:16:53+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2027-01-02T02:00:00+00:00"
+   "newest": "2027-01-02T02:26:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2027-01-01T23:02:01+00:00"
+   "newest": "2027-01-01T22:48:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2027-01-02T11:00:00+09:00"
+   "newest": "2027-01-02T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1739
+  "ked_global": 1740
  },
  "items": [
   {
@@ -2286,6 +2286,23 @@
    "live_wire": true,
    "manual": false,
    "id": "c47fd66765028c39"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0h5cVdtUGx2MkZLaXdoajZYWGNLSVZQSjktNjVVTzJ0cDhGblZsall5UXZjeEtGc2l0OEJ2RzJkSXJpUXpoNFhGZmZYWElYdmJsVWhISUhrblU5aHJKVlNQa2hKMUxOVXZ6cWpVZW53OTIwLVFGN01pTzdINUlfMXFIMFFTSjV6bGJkUmwyc2VNNVBrcWpwMFFpY2lBRmM?oc=5",
+   "published_utc": "2026-12-31T02:47:13+00:00",
+   "title_original": "Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "be045dc0f4b24aab"
   },
   {
    "source_id": "tradingview_live",
@@ -52082,24 +52099,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9ef0709582fccbef"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 244.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaTmE5MHV6aURUblVUc1JjMVc3TENIcHNvdTNNSHFRQlhmQ3BvbkZhcy05TnhsRHVLY0xVNFlWX1pnQ3E3VnpIOVNxRDUteHV6dU5POUVwOHRNNVZhOXpTVg?oc=5",
-   "published_utc": "2026-12-10T01:25:55+00:00",
-   "title_original": "央行今日开展2445亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff040e8f9cd36727"
   },
   {
    "source_id": "manual_ia",
